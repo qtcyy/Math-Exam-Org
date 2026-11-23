@@ -9,11 +9,11 @@
 \date{}
 
 \newcommand{\blank}{\rule{3em}{0.4pt}}
-\newcommand{\choices}[4]{%
+\newcommand{\choices}[5][0pt]{%
   \par\smallskip
   \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
-    (A) #1 & (B) #2 \\[0.45em]
-    (C) #3 & (D) #4
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
   \end{tabular}\par
 }
 \DeclareRobustCommand{\linkednumber}[3]{%
@@ -144,7 +144,7 @@
   \item 设 $\alpha_1,\alpha_2,\alpha_3$ 是 $\mathbb R^3$ 的一组基。由基
     $(\alpha_1,\tfrac12\alpha_2,\tfrac13\alpha_3)$ 到基
     $(\alpha_1+\alpha_2,\alpha_2+\alpha_3,\alpha_3+\alpha_1)$ 的过渡矩阵为（\qquad）
-    \choices{$\begin{pmatrix}1&0&1\\2&2&0\\0&3&3\end{pmatrix}$}
+    \choices[0.6em]{$\begin{pmatrix}1&0&1\\2&2&0\\0&3&3\end{pmatrix}$}
             {$\begin{pmatrix}1&2&0\\0&2&3\\1&0&3\end{pmatrix}$}
             {$\begin{pmatrix}\tfrac12&\tfrac14&-\tfrac16\\-\tfrac12&\tfrac14&\tfrac16\\
               \tfrac12&-\tfrac14&\tfrac16\end{pmatrix}$}
@@ -155,7 +155,7 @@
   \item 设 $A,B$ 均为二阶矩阵，$A^*,B^*$ 分别为其伴随矩阵。
     若 $|A|=2$、$|B|=3$，则分块矩阵 $\left(\begin{smallmatrix}O&A\\B&O\end{smallmatrix}\right)$
     的伴随矩阵为（\qquad）
-    \choices{$\begin{pmatrix}O&3B^*\\2A^*&O\end{pmatrix}$}
+    \choices[0.6em]{$\begin{pmatrix}O&3B^*\\2A^*&O\end{pmatrix}$}
             {$\begin{pmatrix}O&2B^*\\3A^*&O\end{pmatrix}$}
             {$\begin{pmatrix}O&3A^*\\2B^*&O\end{pmatrix}$}
             {$\begin{pmatrix}O&2A^*\\3B^*&O\end{pmatrix}$}
