@@ -1,0 +1,179 @@
+% 据解析分册（数学二）卷（二）第 12--23 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 将 $\sin t/t$ 在 $t=0$ 处连续延拓为 $1$，得
+    $\int_0^{x^2}(\sin t/t)\,\mathrm dt\sim x^2$，因此 $f(x)/x^2\to-1$。
+    在 $0$ 处展开 $f(x)$，可知 $f(0)=f'(0)=0$、$f''(0)=-2$，
+    故 $x=0$ 是严格极大值点。
+
+  \item \textbf{D。} 对 $x$、$y$ 分别求偏导，得
+    $f_x=\dfrac{\mathrm e^y}{(y-x)^2}$，
+    $f_y=\dfrac{\mathrm e^y}{y-x}-\dfrac{\mathrm e^y}{(y-x)^2}$，故 $f_x+f_y=f$。
+
+  \item \textbf{C。} 在 (C) 中，$a_{2n+1}-a_{2n}$ 单调不增且趋于 $0$，故 $a_{2n}\le a_{2n+1}$。
+    因此偶数项单调增加且有上界 $a_3$，奇数项单调减少且有下界 $a_2$。
+    两个子列都收敛，且因相邻项差趋于 $0$ 而具有同一极限。
+    $a_n=\sqrt n$ 可排除 (A)、(D)。
+    $a_n=\sin\sqrt n$ 有界且相邻项差趋于 $0$，但取最接近 $(2k\pi+\pi/2)^2$
+    和 $(2k\pi+3\pi/2)^2$ 的整数为下标，分别得到趋于 $1$ 和 $-1$ 的子列，可排除 (B)。
+
+  \item \textbf{B。} 将 $x$ 作为积分中的常数，得
+    $y=\dfrac{x}{2}(1-\mathrm e^{-x^2})$。函数在整个实轴上连续，且 $x\to\pm\infty$ 时，
+    $y-x/2=-x\mathrm e^{-x^2}/2\to0$，两端共用一条斜渐近线 $y=x/2$。
+
+  \item \textbf{A。} $\dfrac{\sin^3x}{1+x^2}\cos^4x$、$\ln\dfrac{4+x}{4-x}$ 和
+    $\mathrm e^{x^2}\sin x$ 都是奇函数，在对称区间上的积分为零。
+    因此 $M=\pi$，$N=2\int_0^{\pi/2}\cos^3x\,\mathrm dx=4/3$，$P=-2\pi$，
+    即 $P<N<M$。
+
+  \item \textbf{D。} 沿直线 $y=x$ 趋近原点时，$f(x,x)=1/2$，
+    而沿坐标轴有 $f(x,0)=f(0,y)=0$，故 $f$ 在原点不连续，两条坐标轴上的差商给出
+    $f_x(0,0)=f_y(0,0)=0$。由 $2|xy|\le x^2+y^2$ 得 $|f(x,y)|\le1/2$，
+    从而 $f(x,y)\sin(x+y)\to0$，等于该乘积在原点的值。
+
+  \item \textbf{A。} 令 $u=x+y$、$v=x$，则积分区域为
+    $0\le u\le a$、$0\le v\le u$，雅可比行列式的绝对值为 $1$。
+    因此 $I=\int_0^a\int_0^u f(u)\,\mathrm dv\,\mathrm du=\int_0^a u f(u)\,\mathrm du$。
+
+  \item \textbf{D。} $A^{\mathsf T}A=E$ 表明 $A$ 的两列正交，\textcircled{1}正确。
+    $\beta=A(A^{\mathsf T}\alpha)$，故方程有解，\textcircled{2}错误。
+    又 $A^{\mathsf T}\beta=A^{\mathsf T}AA^{\mathsf T}\alpha=A^{\mathsf T}\alpha$，
+    故\textcircled{3}正确。于是 $\alpha-\beta$ 与 $A$ 的列空间正交，而 $\beta$ 属于该空间，故\textcircled{4}正确。
+
+  \item \textbf{C。} 若 $A$ 不满秩，取非零 $\boldsymbol{x}$ 使 $A\boldsymbol{x}=0$。
+    由 $A=A^{\mathsf T}$ 有
+    $\boldsymbol{x}^{\mathsf T}(AB+B^{\mathsf T}A)\boldsymbol{x}=0$，
+    与正定矛盾。反之，若 $A$ 满秩，取 $B=A^{-1}$，便有 $AB+B^{\mathsf T}A=2E$，
+    它是正定矩阵。
+
+  \item \textbf{B。} 将 $\xi_1,\xi_2,\xi_3$ 单位化，得一组标准正交基 $\eta_1,\eta_2,\eta_3$。
+    在该基下，$\boldsymbol{x}$ 的坐标满足 $y_1=0$、$y_2^2+y_3^2=1$。
+    因此
+    \[
+      \boldsymbol{x}^{\mathsf T}A\boldsymbol{x}
+      =\lambda_2y_2^2+\lambda_3y_3^2
+      \le\lambda_2(y_2^2+y_3^2)=\lambda_2,
+    \]
+    当 $\boldsymbol{x}=\pm\eta_2$ 时取等号。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\ln 2$。} 分部积分后，边界项 $[-\ln x/(1+x)]_1^{+\infty}$ 为零。
+    余下积分为 $\int_1^{+\infty}\frac{\mathrm dx}{x(1+x)}
+    =[\ln x-\ln(1+x)]_1^{+\infty}=\ln2$。
+
+  \item \textbf{$3y+x=3$。} 当 $t=1$ 时，$(x,y)=(3/2,1/2)$，
+    且 $\mathrm dx/\mathrm dt=-1/4$、$\mathrm dy/\mathrm dt=-3/4$。
+    切线斜率为 $3$，因此法线方程为 $y-\frac12=-\frac13(x-\frac32)$。
+
+  \item \textbf{$\mathrm e^x$。} 令 $G(x)=\int_{-\infty}^x f(t)\,\mathrm dt$。
+    由 $f$ 单增和积分收敛知 $f$ 不可能取负值，否则该点左侧的积分发散。
+    若 $f$ 在某点为零，则 $G$ 在该点为零，与题设乘积为 $-1$ 矛盾。
+    因此 $f,G$ 都为正。由题意
+    $\int_{+\infty}^x\mathrm dt/f(t)=-1/G(x)$，
+    两边求导得 $1/f(x)=f(x)/G(x)^2$，故 $G=f$。
+    于是 $f'=G'=f$，结合 $f(0)=1$ 得 $f(x)=\mathrm e^x$，代回满足原式。
+
+  \item \textbf{$\dfrac{\pi}{2}(1+\mathrm e^{-\pi})$。}
+    在 $[0,2\pi]$ 中，实数曲线只在 $[0,\pi]$ 上围成有面积的图形，
+    $x=2\pi$ 仅给出轴上的孤立点。由圆盘法，
+    \[
+      V=\pi\int_0^\pi\mathrm e^{-x}\sin x\,\mathrm dx
+        =-\frac{\pi}{2}\left[\mathrm e^{-x}(\sin x+\cos x)\right]_0^\pi
+        =\frac{\pi}{2}(1+\mathrm e^{-\pi}).
+    \]
+
+  \item \textbf{$-\dfrac12$。} 通解为
+    $y=C\exp\!\left(-\int_0^x(a+\sin^2 t)\,\mathrm dt\right)$。
+    因为被积函数以 $\pi$ 为周期，横坐标增加 $\pi$ 时，指数的增量恒为
+    $-\int_0^\pi(a+\sin^2 t)\,\mathrm dt=-\pi(a+1/2)$。
+    所有解均以 $\pi$ 为周期，当且仅当该增量为零。
+
+  \item \textbf{$a\ne-1$。} 用（I）的两式与（II）的末式联立，得
+    $(x_1,x_2,x_3,x_4)=x_4(2,6,2,1)$。
+    代入（II）的前两式得 $6(a+1)x_4=0$ 和 $(a+1)x_4=0$。
+    因此恰当 $a\ne-1$ 时只有零公共解。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 利用 $\ln(1+u)$ 在 $0$ 处的泰勒展开，有
+    \[
+      \ln\frac{2+x}{2-x}=\ln(1+x/2)-\ln(1-x/2)
+      =x+\frac{x^3}{12}+o(x^3).
+    \]
+    代回后，$1/x^2$ 项相消，故原极限为 $1-1/12=11/12$。
+
+  \item 由抛物线过原点，得 $c=0$。
+    \begin{enumerate}
+      \item 面积 $S=\int_0^1(ax^2+bx)\,\mathrm dx=\dfrac a3+\dfrac b2$。
+      \item 体积 $V=\pi\int_0^1(ax^2+bx)^2\,\mathrm dx
+        =\pi\left(\dfrac{a^2}{5}+\dfrac{ab}{2}+\dfrac{b^2}{3}\right)$。
+      \item 由 $S=\frac13$ 得 $a=1-\frac32 b$，于是
+        \[
+          V=\pi\left(\frac15-\frac b{10}+\frac{b^2}{30}\right)
+            =\pi\left[\frac18+\frac1{30}\left(b-\frac32\right)^2\right].
+        \]
+        当 $a=-\frac54$、$b=\frac32$、$c=0$ 时，$y=x(6-5x)/4$ 在 $[0,1]$ 上非负，
+        故体积最小值 $\pi/8$ 可以取到。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 将 $u=v\mathrm e^{\alpha x+\beta y}$ 代入原方程，约去指数因子得
+        \[
+          \begin{aligned}
+            0={}&v_{xx}-v_{yy}+(2\alpha+2)v_x+(2-2\beta)v_y\\
+                &+(\alpha^2-\beta^2+2\alpha+2\beta)v.
+          \end{aligned}
+        \]
+        令一阶偏导数的系数为零，得 $\alpha=-1$、$\beta=1$，方程化为 $v_{xx}-v_{yy}=0$。
+      \item 写 $v(x,y)=w(\xi,\eta)$。由于
+        $\partial_x=\partial_\xi+\partial_\eta$，$\partial_y=-\partial_\xi+\partial_\eta$，
+        有 $v_{xx}-v_{yy}=4w_{\xi\eta}$，故进一步化为 $w_{\xi\eta}=0$。
+    \end{enumerate}
+
+  \item 按原卷约定，「凹」表示曲线在弦的下方。对任意 $a\le x<t<y\le b$，
+    把 $t$ 写成 $x,y$ 的凸组合，由弦与曲线的关系可得
+    \[
+      \frac{f(t)-f(x)}{t-x}
+      \le\frac{f(y)-f(x)}{y-x}
+      \le\frac{f(y)-f(t)}{y-t}.
+    \]
+    第一处令 $t\to x^+$，第二处令 $t\to y^-$，利用光滑性得到
+    $f'(x)\le[f(y)-f(x)]/(y-x)\le f'(y)$。
+    因此切线斜率在 $[a,b]$ 上单调不减。
+
+  \item 对 $t\ge0$，用极坐标将积分方程写为
+    \[
+      f(t)=4\pi\int_0^t r^3 f(r)\,\mathrm dr+t^4.
+    \]
+    因 $f$ 连续，右侧可导，故 $f'(t)=4\pi t^3 f(t)+4t^3$，且 $f(0)=0$。
+    乘以积分因子 $\mathrm e^{-\pi t^4}$ 得
+    $(\mathrm e^{-\pi t^4}f(t))'=4t^3\mathrm e^{-\pi t^4}$。
+    从 $0$ 积分至 $t$，得
+    \[
+      f(t)=\frac{\mathrm e^{\pi t^4}-1}{\pi},\qquad t\ge0.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $A-E$ 的三行分别是 $(1,1,-3)$ 的 $-2,-1,-1$ 倍，
+        且 $(1,1,-3)(-2,-1,-1)^{\mathsf T}=0$，所以 $(A-E)^2=O$。
+        由此知 $A$ 的特征值全为 $1$。若可相似对角化，则 $A=E$，矛盾。
+      \item 记 $P=(p_1,p_2,p_3)$。由 $AP=PB$ 得
+        \[
+          (A-E)p_1=0,\qquad (A-E)p_2=p_3,\qquad (A-E)p_3=0.
+        \]
+        可取 $p_1=(-1,1,0)^{\mathsf T}$、$p_2=(-1,0,0)^{\mathsf T}$，
+        进而取 $p_3=(A-E)p_2=(2,1,1)^{\mathsf T}$。于是
+        \[
+          P=\begin{pmatrix}-1&-1&2\\1&0&1\\0&0&1\end{pmatrix},
+          \qquad \det P=1.
+        \]
+        该 $P$ 可逆，且满足 $P^{-1}AP=B$。
+    \end{enumerate}
+\end{enumerate}
