@@ -26,6 +26,10 @@ latexmk -xelatex -synctex=1 -interaction=nonstopmode -halt-on-error -outdir=. -a
 
 PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。VS Code 工作区的 LaTeX Workshop 也使用该目录。在 PDF 中点击题号数字，可在题面和同题解析之间来回跳转。
 
+## 做题本
+
+2009、2010、2019 年的做题本位于 `yearly-practice-version/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+
 ## 2009 年数学（一）来源
 
 题面据《2009年考研数学一真题及答案.pdf》录入，并重绘第 2、3 题图形。第 17 题按切点所在截面计算有界立体体积，第 20 题补全通解的自由参数。
