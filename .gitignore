@@ -1,6 +1,6 @@
 .DS_Store
-/yearly-paper/*/*.pdf
-/yearly-practice-version/*/*.pdf
+/yearly-paper/*/*/*.pdf
+/yearly-practice-version/*/*/*.pdf
 *.aux
 *.fdb_latexmk
 *.fls

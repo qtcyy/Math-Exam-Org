@@ -1,32 +1,30 @@
 # 考研数学真题整理
 
-本项目使用 LaTeX 重制历年考研数学试卷。各年份的源码放在 `yearly-paper/<年份>/`，每份试卷使用一个 LaTeX 入口，先排完整试题，再另起一页排答案解析。
+本项目使用 LaTeX 重制历年考研数学试卷。试卷源码按科目和年份放在 `yearly-paper/<科目>/<年份>/`，每份试卷使用一个 LaTeX 入口，先排完整试题，再另起一页排答案解析。
 
 ## 目录
 
 ```text
 yearly-paper/
-├── preamble.tex      # 中文排版、数学公式和插图的公共设置
-├── 2009/
-│   └── main.tex      # 2009 年数学（一）试题及答案解析
-├── 2010/
-│   └── main.tex      # 2010 年数学（一）试题及答案解析
-├── 2011/
-│   └── main.tex      # 2011 年数学（一）试题及答案解析
-├── 2012/
-│   └── main.tex      # 2012 年数学（一）试题及答案解析
-├── 2019/
-│   └── main.tex      # 2019 年数学（一）试题及答案解析
-└── 2020/
-    └── main.tex      # 2020 年数学（一）试题及答案解析
+├── math-1/
+│   ├── preamble.tex
+│   ├── 2009/main.tex
+│   ├── 2010/main.tex
+│   ├── 2011/main.tex
+│   ├── 2012/main.tex
+│   ├── 2019/main.tex
+│   └── 2020/main.tex
+└── math-2/
 ```
+
+数学一使用 `math-1`，数学二使用 `math-2`。试卷和做题本均采用这两级科目目录。
 
 ## 编译
 
 使用包含 XeLaTeX、latexmk、ctex、TikZ、enumitem、needspace 和 hyperref 的 TeX 发行版，例如 MacTeX 或 TeX Live。从项目根目录运行以下命令。
 
 ```sh
-cd yearly-paper/2019
+cd yearly-paper/math-1/2019
 latexmk -xelatex -synctex=1 -interaction=nonstopmode -halt-on-error -outdir=. -auxdir=. main.tex
 ```
 
@@ -34,7 +32,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-2009、2010、2011、2012、2019、2020 年的做题本位于 `yearly-practice-version/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+2009、2010、2011、2012、2019、2020 年的数学一做题本位于 `yearly-practice-version/math-1/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -62,6 +60,6 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 新增试卷
 
-1. 在 `yearly-paper/` 下创建对应年份的目录，参考 `2019/main.tex` 将完整试题和答案解析写入同一文件。一年有多套卷时，按科目命名，例如 `math2.tex`。
+1. 在 `yearly-paper/<科目>/` 下创建对应年份的目录，参考 `yearly-paper/math-1/2019/main.tex` 将完整试题和答案解析写入同一份 `main.tex`。做题本使用 `yearly-practice-version/<科目>/<年份>/main.tex`。
 2. 按原卷录入题型、题号、题干、选项、分值和插图，并根据原卷调整分节。插图可以放在当年目录的 `figures/` 下。
 3. 在当年目录编译对应入口，提交 LaTeX 源码和试卷使用的插图。编译产物留在 LaTeX 入口的同级目录，由 Git 忽略。
