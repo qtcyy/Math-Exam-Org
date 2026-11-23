@@ -12,6 +12,7 @@ yearly-paper/
 │   ├── 2010/main.tex
 │   ├── 2011/main.tex
 │   ├── 2012/main.tex
+│   ├── 2018/main.tex
 │   ├── 2019/main.tex
 │   └── 2020/main.tex
 └── math-2/
@@ -33,7 +34,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009、2010、2011、2012、2019、2020 年的做题本，数学二已整理 2009 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009、2010、2011、2012、2018、2019、2020 年的做题本，数学二已整理 2009 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -50,6 +51,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2012 年数学（一）来源
 
 依据同期参考题解 PDF 的图文题面，与数学一历年题库交叉核对，解析重新推导。第 3 题保留分母中的绝对值，第 14 题使用条件概率 $P(AB\mid\overline C)$。第 20 题在 $a=1$ 时方程组无解，仅 $a=-1$ 时有无穷多解。 [中国考研网参考题解](https://www.chinakaoyan.com/up_files/FCK/File/news/2012/01/12/2012shuxueyishitidaan01.pdf) · [数学一历年题库](https://www.csgraduates.com/study_methods/math/math1/2012/)
+
+## 2018 年数学（一）来源
+
+按公开题面整理全卷 23 题，解析重新推导。第 17 题保留曲面的前侧取向以及 $y^3+2$ 对应的 $\mathrm{d}z\,\mathrm{d}x$。 [Markdown 题面](https://github.com/TsekaLuk/Kaoyan-Math1-Papers/blob/main/papers/2018%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%28%E4%B8%80%29%E7%9C%9F%E9%A2%98.md) · [数学一历年题库](https://www.csgraduates.com/study_methods/math/math1/2018/)
 
 ## 2019 年数学（一）来源
 
