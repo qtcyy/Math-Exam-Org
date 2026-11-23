@@ -1,0 +1,169 @@
+% 据解析分册（数学一）卷（四）第 38--50 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{D。} 由 $u=x$、$v=x^2+y^2$，按链式法则得
+    $z_x=z_u+2xz_v$、$z_y=2yz_v$。因此 $yz_x-xz_y=yz_u$，由 $y\ne0$ 得 $z_u=0$。
+
+  \item \textbf{A。} 在 $x<0$ 和 $x>0$ 上分别积分，得
+    $F(x)=-\mathrm e^{-x}+C_1$ 和 $F(x)=\mathrm e^x+C_2$。
+    在 $x=0$ 处连续要求 $C_1-1=C_2+1$，即 $C_1=C_2+2$。
+    取 $F(0)=C_2+1$ 后，两侧导数都趋于 $1$，由中值定理知 $F'(0)=1=f(0)$。
+
+  \item \textbf{C。} 将 $f$ 偶延拓后再作周期为 $2$ 的延拓，所得傅里叶级数为 $S$。
+    由偶性与周期性，$S(-5/2)=S(1/2)$。
+    在 $1/2$ 处，左、右极限分别为 $1/2$ 和 $1$，由傅里叶级数收敛定理，
+    $S(1/2)=\frac12(\frac12+1)=\frac34$。
+
+  \item \textbf{B。} 由链式法则，
+    \[
+      aF'_x+bF'_y+cF'_z
+      =(c-2a)\mathrm e^{2x-z}+(\pi b-\sqrt2\,c)f'(\pi y-\sqrt2\,z).
+    \]
+    令两项系数均为零，取 $a=1$，则 $c=2$、$b=2\sqrt2/\pi$。
+
+  \item \textbf{D。} 记交换第 $1,3$ 行的初等矩阵为 $P_1$，令 $P_2$ 为 $E$ 的第 $(2,3)$ 元素改成 $-2$
+    得到的初等矩阵。题设给出 $P_1A^*P_2=-E$，故
+    \[
+      (A^*)^{-1}=-P_2P_1=\begin{pmatrix}0&0&-1\\2&-1&0\\-1&0&0\end{pmatrix}.
+    \]
+    因 $\det P_1=-1$、$\det P_2=1$，有 $\det A^*=1$。
+    再由 $(\det A)^2=\det A^*$ 得 $\det A=\pm1$。故 $A=\pm(A^*)^{-1}$，对应选项 D。
+
+  \item \textbf{D。} $r(A)=2$ 说明 $0$ 是特征值，各行和为 $2$ 则说明
+    $(1,1,1)^{\mathsf T}$ 是属于特征值 $2$ 的特征向量。
+    由 $\operatorname{tr}A=5$ 得第三个特征值为 $3$。
+    $A$ 实对称，在单位球面上二次型的最大值等于最大特征值 $3$，在相应的单位特征向量处取得。
+
+  \item \textbf{A。} 由 $AB=A+B$ 得 $(A-E)(B-E)=E$，
+    因此 $(A-E)^{-1}=B-E$，反序相乘也得 $E$，展开即 $AB=BA$。
+    又 $A(B-E)=B$，且 $B-E$ 可逆，故 $r(A)=r(B)$。
+    若 $A\alpha=\lambda\alpha$ 且 $\alpha\ne0$，则由 $A-E$ 可逆知 $\lambda\ne1$，
+    并有 $B\alpha=[1+1/(\lambda-1)]\alpha$。交换 $A,B$ 同理，故两者的特征向量相同。
+    四个结论都正确。
+
+  \item \textbf{B。} $X_k>0$ 几乎处处，且 $\ln X_k$ 独立同分布，
+    $E[\ln X_k]=\int_0^1\ln x\,\mathrm dx=-1$。
+    由大数定律，$n^{-1}\sum_{k=1}^n\ln X_k\xrightarrow{P}-1$，
+    再由指数函数的连续性，原式依概率收敛到 $\mathrm e^{-1}$。
+
+  \item \textbf{A。} $f(t)=DX+(EX+t)^2=1+(1+t)^2$。
+    在 $[-2,0]$ 上，最小值 $1$ 在 $t=-1$ 处取得，最大值 $2$ 在 $t=-2$ 或 $t=0$ 处取得。
+
+  \item \textbf{C。} $X,Y$ 的边缘分布均为 $N(1,2)$，相关系数为 $1/2$，
+    故 $\operatorname{Cov}(X,Y)=\tfrac12\sqrt{2\cdot2}=1$。
+    于是 $X+Y\sim N(2,6)$、$X-Y\sim N(0,2)$，从而 $E[(X-Y)^2]=2$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$7\pi^2/144$。} 令 $u=\arcsin\sqrt x$，则
+    $\mathrm du=\mathrm dx/(2\sqrt{x(1-x)})$，积分上下限变为 $\pi/4,\pi/3$。
+    原积分等于 $2\int_{\pi/4}^{\pi/3}u\,\mathrm du=7\pi^2/144$。
+
+  \item \textbf{$2$。} 设 $G(x)=\int_0^x f(u)\,\mathrm du$。
+    对 $x>0$ 换元 $u=tx$，将原式化为 $G'(x)G(x)=2x^3$，故 $(G^2)'=4x^3$。
+    由 $G(0)=0$ 得 $G(x)^2=x^4$。由于 $f$ 非负，$G(x)=x^2$，
+    所求平均值为 $\frac12G(2)=2$。
+
+  \item \textbf{$-1/2$。} 由 $(1+x^2)^{-1}=1-x^2+O(x^4)$ 和
+    $\cos x=1-x^2/2+O(x^4)$，两式相减再除以 $x^2$，极限为 $-1/2$。
+
+  \item \textbf{$\dfrac{2\pi}{3}(7-4\sqrt2)$。} 用柱坐标 $x=r\cos\theta$、$y=r\sin\theta$。
+    由 $y\ge0$ 得 $0\le\theta\le\pi$，且 $1\le z\le2$、
+    $0\le r\le\sqrt{1-(z-1)^2}$。因此
+    \[
+      I=4\pi\int_1^2\int_0^{\sqrt{1-(z-1)^2}}\frac{r}{\sqrt{r^2+z^2}}\,\mathrm dr\,\mathrm dz
+      =4\pi\int_1^2(\sqrt{2z}-z)\,\mathrm dz
+      =\frac{2\pi}{3}(7-4\sqrt2).
+    \]
+
+  \item \textbf{$-2$。} 系数矩阵第三行等于第一行的 $3$ 倍加上第二行的 $2$ 倍，
+    前两行线性无关，所以右端列向量必须且只须满足相同行关系。
+    即 $3k-1=3(2k+1)+2(k+3)$，得 $k=-2$。
+
+  \item \textbf{$\sqrt6/4$。} $DX=4$，$DY=1/\lambda^2=4$，故
+    $\operatorname{Cov}(X,Z)=4+a$、$\operatorname{Cov}(Y,Z)=-1-4a$。
+    两式相等得 $a=-1$，此时 $Z=X+Y$，有 $DZ=6$、
+    $\operatorname{Cov}(X,Z)=3$，所以 $\rho_{XZ}=3/(2\sqrt6)=\sqrt6/4$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 在 $x>0$ 上，$y=x$ 是原方程的一个特解。令 $u=y-x$，得
+    $u'+u/(2\sqrt x)=0$，故 $(u\mathrm e^{\sqrt x})'=0$。
+    由 $y(1)=2$ 得 $y=x+\mathrm e^{1-\sqrt x}$。
+    因 $y-x\to0$（$x\to+\infty$），斜渐近线为 $y=x$。
+    $y$ 在 $x\to0^+$ 时有有限极限，而在 $x\to+\infty$ 时发散，故无铅直或水平渐近线。
+
+  \item 换元 $u=tx$ 得 $g(x)=\int_0^x f(u)\,\mathrm du$，在 $x=0$ 两边也都为零。
+    因而 $g'=f$，原方程化为 $f'+f=x$。
+    用积分因子 $\mathrm e^x$ 得 $f=x-1+C\mathrm e^{-x}$，由 $f(0)=0$ 得 $C=1$。
+    两曲线的纵坐标之差为 $f(x)-\mathrm e^{-x}=x-1$，所求面积为
+    \[
+      S=\int_0^1(1-x)\,\mathrm dx+\int_1^2(x-1)\,\mathrm dx=1.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 由罗尔定理，存在 $\xi\in(0,1)$ 使 $f'(\xi)=0$。
+        因为 $f''<0$，$f'$ 严格递减，故 $f'(x)>0$（$0<x<\xi$），
+        且 $f'(x)<0$（$\xi<x<1$）。
+      \item 当 $f'(x)\ne0$ 时，$\sqrt{1+[f'(x)]^2}<1+|f'(x)|$。
+        利用 $f'$ 在 $\xi$ 两侧的符号，
+        \[
+          \begin{aligned}
+            \int_0^1\sqrt{1+[f'(x)]^2}\,\mathrm dx
+            &<1+\int_0^\xi f'(x)\,\mathrm dx-\int_\xi^1 f'(x)\,\mathrm dx\\
+            &=1+2f(\xi)\le3.
+          \end{aligned}
+        \]
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item 由 $x^2+(y-a)^2=a^2$ 且 $x\le0$，$C$ 是左半圆弧。
+    补上沿 $y$ 轴从 $O$ 到 $A$ 的线段 $C_1$，组成逆时针的半圆边界。
+    令 $P=\mathrm e^x\sin y-b(x+y)$、$Q=\mathrm e^x\cos y-ax$，
+    则 $Q_x-P_y=b-a$。由格林公式，
+    \[
+      \oint_{C+C_1}P\,\mathrm dx+Q\,\mathrm dy=(b-a)\frac{\pi a^2}{2}.
+    \]
+    在 $C_1$ 上，$x=0$、$\mathrm dx=0$，所以
+    $\int_{C_1}P\,\mathrm dx+Q\,\mathrm dy=\int_0^{2a}\cos y\,\mathrm dy=\sin(2a)$。
+    两式相减，得 $I=\frac{\pi a^2}{2}(b-a)-\sin(2a)$。
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 实对称矩阵的不同特征值对应的特征向量正交。设
+        $\eta_3=(x_1,x_2,x_3)^{\mathsf T}$ 属于特征值 $-1$，
+        则 $x_1+x_2+x_3=0$、$2x_1+2x_2+x_3=0$。
+        故该特征值的特征向量为 $k(-1,1,0)^{\mathsf T}$（$k\ne0$）。
+      \item 将 $\eta_2$ 减去它在 $\eta_1$ 上的投影，得到
+        $(1,1,-2)^{\mathsf T}/3$。将 $\eta_1$、此向量和 $(-1,1,0)^{\mathsf T}$ 单位化为列，取
+        \[
+          P=\begin{pmatrix}
+            1/\sqrt3&1/\sqrt6&-1/\sqrt2\\
+            1/\sqrt3&1/\sqrt6&1/\sqrt2\\
+            1/\sqrt3&-2/\sqrt6&0
+          \end{pmatrix}.
+        \]
+        由于 $P$ 正交且 $AP=P\operatorname{diag}(1,1,-1)$，
+        有 $(AP+P)^{\mathsf T}(AP+P)=\operatorname{diag}(4,4,0)$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $EX=\theta$，故矩估计量为 $\widehat\theta_M=\overline X$。
+        给定样本值 $x_1,\ldots,x_n$，似然在所有样本值都落入
+        $[\theta-\frac12,\theta+\frac12]$ 时等于 $1$，其余时候为 $0$。
+        这等价于 $x_{(n)}-\frac12\le\theta\le x_{(1)}+\frac12$。
+        该区间在题设模型下几乎处处非空，因而所有取值落在
+        $[X_{(n)}-\frac12,X_{(1)}+\frac12]$ 内的统计量均为最大似然估计量。
+      \item 是无偏估计量。由均匀分布关于 $\theta$ 对称，
+        $(2\theta-X_1,\ldots,2\theta-X_n)$ 与原样本同分布。
+        取最小值得 $2\theta-X_{(n)}$ 与 $X_{(1)}$ 同分布，因此
+        $E[X_{(1)}]+E[X_{(n)}]=2\theta$，故 $E[(X_{(1)}+X_{(n)})/2]=\theta$。
+    \end{enumerate}
+\end{enumerate}
