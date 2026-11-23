@@ -1,0 +1,399 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2009 年全国硕士研究生入学统一考试\\数学（二）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\input{figures/q06.tex}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 函数 $\displaystyle f(x)=\frac{x-x^3}{\sin(\pi x)}$ 有多少个可去间断点？（\qquad）
+    \choices{$1$}{$2$}{$3$}{无穷多个}
+
+  \item 当 $x\to0$ 时，$f(x)=x-\sin(ax)$ 与 $g(x)=x^2\ln(1-bx)$ 是等价无穷小。
+    下列哪组参数满足条件？（\qquad）
+    \choices[0.45em]{$a=1,\ b=-\dfrac16$}{$a=1,\ b=\dfrac16$}
+                    {$a=-1,\ b=-\dfrac16$}{$a=-1,\ b=\dfrac16$}
+
+  \item 函数 $z=f(x,y)$ 的全微分为 $\mathrm dz=x\,\mathrm dx+y\,\mathrm dy$。
+    点 $(0,0)$ 对于 $f$ 是（\qquad）
+    \choices{不连续点}{非极值点}{极大值点}{极小值点}
+
+  \Needspace{11\baselineskip}
+  \item 设 $f(x,y)$ 连续，则下式等于（\qquad）
+    \[
+      \int_1^2\mathrm dx\int_x^2 f(x,y)\,\mathrm dy
+      +\int_1^2\mathrm dy\int_y^{4-y}f(x,y)\,\mathrm dx.
+    \]
+    \choices[0.6em]
+      {$\displaystyle\int_1^2\mathrm dx\int_1^{4-x}f(x,y)\,\mathrm dy$}
+      {$\displaystyle\int_1^2\mathrm dx\int_x^{4-x}f(x,y)\,\mathrm dy$}
+      {$\displaystyle\int_1^2\mathrm dy\int_1^{4-y}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_1^2\mathrm dy\int_y^2 f(x,y)\,\mathrm dx$}
+
+  \Needspace{6\baselineskip}
+  \item 已知 $f''$ 不变号，且曲线 $y=f(x)$ 在 $(1,1)$ 处的曲率圆为
+    $x^2+y^2=2$。在 $(1,2)$ 内，$f$（\qquad）
+    \choices{有极值点，无零点}{无极值点，有零点}
+            {有极值点，有零点}{无极值点，无零点}
+
+  \Needspace{22\baselineskip}
+  \item $y=f(x)$ 在 $[-1,3]$ 上的图形如下。
+    \begin{center}
+      \qSixGivenGraph
+    \end{center}
+    哪幅图表示 $\displaystyle F(x)=\int_0^x f(t)\,\mathrm dt$？（\qquad）
+    \qSixOptions
+
+  \Needspace{10\baselineskip}
+  \item 二阶矩阵 $A,B$ 的伴随矩阵分别为 $A^*,B^*$，且 $|A|=2$、$|B|=3$。
+    分块矩阵 $\left(\begin{smallmatrix}O&A\\B&O\end{smallmatrix}\right)$
+    的伴随矩阵为（\qquad）
+    \choices[0.6em]
+      {$\begin{pmatrix}O&3B^*\\2A^*&O\end{pmatrix}$}
+      {$\begin{pmatrix}O&2B^*\\3A^*&O\end{pmatrix}$}
+      {$\begin{pmatrix}O&3A^*\\2B^*&O\end{pmatrix}$}
+      {$\begin{pmatrix}O&2A^*\\3B^*&O\end{pmatrix}$}
+
+  \Needspace{13\baselineskip}
+  \item 设 $A,P$ 均为三阶矩阵，且 $P^{\mathsf T}AP=\operatorname{diag}(1,1,2)$。
+    若 $P=(\alpha_1,\alpha_2,\alpha_3)$，$Q=(\alpha_1+\alpha_2,\alpha_2,\alpha_3)$，
+    则 $Q^{\mathsf T}AQ=$（\qquad）
+    \choices[0.6em]
+      {$\begin{pmatrix}2&1&0\\1&1&0\\0&0&2\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&0\\1&2&0\\0&0&2\end{pmatrix}$}
+      {$\begin{pmatrix}2&0&0\\0&1&0\\0&0&2\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\0&2&0\\0&0&2\end{pmatrix}$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 若 $\displaystyle x=\int_0^{1-t}\mathrm e^{-u^2}\,\mathrm du$，
+    $y=t^2\ln(2-t^2)$，则该参数曲线在 $(0,0)$ 处的切线方程为 \blank。
+
+  \item 若 $\displaystyle\int_{-\infty}^{+\infty}\mathrm e^{k|x|}\,\mathrm dx=1$，
+    则 $k=\blank$。
+
+  \item $\displaystyle\lim_{n\to\infty}\int_0^1\mathrm e^{-x}\sin(nx)\,\mathrm dx=\blank$。
+
+  \item 方程 $xy+\mathrm e^y=x+1$ 确定隐函数 $y=y(x)$，则
+    $\displaystyle\left.\frac{\mathrm d^2y}{\mathrm dx^2}\right|_{x=0}=\blank$。
+
+  \item $y=x^{2x}$ 在 $(0,1]$ 上的最小值为 \blank。
+
+  \item 设 $\alpha,\beta$ 为三维列向量。若 $\alpha\beta^{\mathsf T}$
+    相似于 $\operatorname{diag}(2,0,0)$，则 $\beta^{\mathsf T}\alpha=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （9 分）求极限
+    $\displaystyle\lim_{x\to0}
+    \frac{(1-\cos x)[x-\ln(1+\tan x)]}{\sin^4x}$。
+
+  \item （10 分）在 $x>0$ 时，计算不定积分
+    $\displaystyle\int\ln\!\left(1+\sqrt{\frac{1+x}{x}}\right)\,\mathrm dx$。
+
+  \item （10 分）设 $z=f(x+y,x-y,xy)$，且 $f$ 有二阶连续偏导数。
+    求 $\mathrm dz$ 和 $\displaystyle\frac{\partial^2z}{\partial x\,\partial y}$。
+
+  \Needspace{6\baselineskip}
+  \item （10 分）非负函数 $y=y(x)$（$x\ge0$）满足 $xy''-y'+2=0$。
+    曲线经过原点，与 $x=1$、$y=0$ 围成面积为 $2$ 的平面区域 $D$。
+    求 $D$ 绕 $y$ 轴旋转所得立体的体积。
+
+  \item （10 分）计算 $\displaystyle\iint_D(x-y)\,\mathrm dx\,\mathrm dy$，其中
+    $D=\{(x,y)\mid (x-1)^2+(y-1)^2\le2,\ y\ge x\}$。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）光滑曲线 $y=y(x)$ 定义于 $(-\pi,\pi)$，经过
+    $\bigl(-\pi/\sqrt2,\pi/\sqrt2\bigr)$。当 $-\pi<x<0$ 时，曲线上每一点的法线
+    都经过原点。当 $0\le x<\pi$ 时，$y$ 满足 $y''+y+x=0$。求 $y(x)$。
+
+  \Needspace{8\baselineskip}
+  \item （11 分）
+    \begin{enumerate}
+      \item 证明拉格朗日中值定理。若 $f$ 在 $[a,b]$ 上连续且在 $(a,b)$ 内可导，
+        则存在 $\xi\in(a,b)$ 使 $f(b)-f(a)=f'(\xi)(b-a)$。
+      \item 设 $f$ 在 $0$ 处连续，在 $(0,\delta)$ 内可导（$\delta>0$），且
+        $\lim_{x\to0^+}f'(x)=A$。证明右导数 $f'_+(0)$ 存在且等于 $A$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item （11 分）设
+    \[
+      A=\begin{pmatrix}1&-1&-1\\-1&1&1\\0&-4&-2\end{pmatrix},\qquad
+      \xi_1=\begin{pmatrix}-1\\1\\-2\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 分别求 $A\xi_2=\xi_1$ 和 $A^2\xi_3=\xi_1$ 的所有解向量 $\xi_2,\xi_3$。
+      \item 对第 (1) 问任取的一对解 $\xi_2,\xi_3$，证明 $\xi_1,\xi_2,\xi_3$ 线性无关。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （11 分）设二次型
+    $f(x_1,x_2,x_3)=ax_1^2+ax_2^2+(a-1)x_3^2+2x_1x_3-2x_2x_3$。
+    \begin{enumerate}
+      \item 求 $f$ 的矩阵的所有特征值。
+      \item 若 $f$ 的规范形为 $y_1^2+y_2^2$，求 $a$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。}
+    $\sin(\pi x)$ 的零点为全体整数，且均为一阶零点。
+    分子 $x(1-x)(1+x)$ 仅在 $-1,0,1$ 为零，三个点的商均有有限极限。
+    其余整数处的分子非零，故恰有三个可去间断点。
+
+  \item \textbf{A。}
+    $f(x)=(1-a)x+\tfrac16a^3x^3+O(x^5)$，而 $g(x)=-bx^3+O(x^4)$。
+    各选项中 $b\ne0$。要求两式等价，必须有 $a=1$，并且三次项系数相等，
+    即 $-b=1/6$。
+
+  \item \textbf{D。}
+    全微分可写成 $\mathrm d[(x^2+y^2)/2]$，所以原点邻域内
+    $f(x,y)=f(0,0)+(x^2+y^2)/2$。原点是严格极小值点。
+
+  \item \textbf{C。}
+    第一项区域改按 $y$ 分层为 $1\le y\le2,\ 1\le x\le y$，
+    第二项区域为 $1\le y\le2,\ y\le x\le4-y$。
+    因为 $4-y\ge y$，两项合并后即
+    $\displaystyle\int_1^2\mathrm dy\int_1^{4-y}f(x,y)\,\mathrm dx$。
+
+  \item \textbf{B。}
+    曲率圆在 $(1,1)$ 的切线斜率为 $-1$，圆心位于切线下方，故 $f'(1)=-1$ 且 $f''(1)<0$。
+    又因 $f''$ 不变号，所以 $f'(x)\le-1$（$1<x<2$），且在靠近 $1$ 的一段上严格小于 $-1$。
+    因此 $f$ 严格递减，且
+    $f(2)=1+\int_1^2f'(x)\,\mathrm dx<0$。由连续性知区间内有唯一零点。
+
+  \item \textbf{D。}
+    $F$ 是有界函数的变上限积分，因而连续，且 $F(0)=0$。
+    在 $-1\le x\le0$ 上，$F(x)=x$，排除 A。在 $x=2$ 处要求连续，排除 B。
+    C 在 $x=0$ 处取值为 $1$，因此只剩 D。
+    D 也符合 $F$ 在 $(0,1)$ 递减、在 $(1,2)$ 递增、在 $[2,3]$ 恒定的变化趋势。
+
+  \item \textbf{B。}
+    令 $M=\begin{pmatrix}O&A\\B&O\end{pmatrix}$。
+    交换两组各含两列的列块，置换符号为 $(-1)^4=1$，所得矩阵为
+    $\operatorname{diag}(A,B)$，故 $|M|=6$。
+    由 $M^{-1}=\begin{pmatrix}O&B^{-1}\\A^{-1}&O\end{pmatrix}$，
+    得 $M^*=6M^{-1}=\begin{pmatrix}O&2B^*\\3A^*&O\end{pmatrix}$。
+
+  \item \textbf{A。}
+    设 $R=\begin{pmatrix}1&0&0\\1&1&0\\0&0&1\end{pmatrix}$，则 $Q=PR$。
+    因此
+    $Q^{\mathsf T}AQ=R^{\mathsf T}\operatorname{diag}(1,1,2)R
+      =\begin{pmatrix}2&1&0\\1&1&0\\0&0&2\end{pmatrix}$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$y=2x$。}
+    $x=0$ 时 $t=1$，此时 $y=0$。
+    对参数求导，$x'(t)=-\mathrm e^{-(1-t)^2}$，
+    $y'(t)=2t\ln(2-t^2)-2t^3/(2-t^2)$。
+    所以斜率为 $y'(1)/x'(1)=2$。
+
+  \item \textbf{$-2$。}
+    积分收敛要求 $k<0$。由偶对称性，积分为
+    $2\int_0^\infty\mathrm e^{kx}\,\mathrm dx=-2/k$，解得 $k=-2$。
+
+  \item \textbf{$0$。}
+    分部积分后，边界项的绝对值不超过 $(1+\mathrm e^{-1})/n$，
+    剩余积分的绝对值不超过 $\frac1n\int_0^1\mathrm e^{-x}\,\mathrm dx$。
+    两个上界之和为 $2/n$，故极限为零。
+
+  \item \textbf{$-3$。}
+    代入 $x=0$ 得 $y(0)=0$。一次求导得
+    $y+(x+\mathrm e^y)y'=1$，所以 $y'(0)=1$。
+    再求导得 $(x+\mathrm e^y)y''+2y'+\mathrm e^y(y')^2=0$，
+    从而 $y''(0)=-3$。
+
+  \item \textbf{$\mathrm e^{-2/\mathrm e}$。}
+    $\ln y=2x\ln x$ 的导数为 $2(1+\ln x)$，在 $(0,1/\mathrm e)$ 为负，
+    在 $(1/\mathrm e,1]$ 为正。因此最小值在 $x=1/\mathrm e$ 处取得。
+
+  \item \textbf{$2$。}
+    $\beta^{\mathsf T}\alpha=\operatorname{tr}(\alpha\beta^{\mathsf T})$，
+    由相似不改变迹，结果为 $2+0+0=2$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item $\tan x=x+O(x^3)$，所以
+    $\ln(1+\tan x)=x-\tfrac12x^2+O(x^3)$。
+    再用 $1-\cos x\sim x^2/2$ 和 $\sin x\sim x$，原极限为 $\boxed{1/4}$。
+
+  \Needspace{16\baselineskip}
+  \item 令 $s=\sqrt{(1+x)/x}$，则 $s'=-1/(2x^2s)$ 且 $s^2-1=1/x$。
+    分部积分后得到
+    \[
+      \int\ln(1+s)\,\mathrm dx
+      =x\ln(1+s)+\frac12\int\frac{\mathrm dx}{xs(1+s)}
+      =x\ln(1+s)+\frac{x}{2}-\frac12\int\sqrt{\frac{x}{x+1}}\,\mathrm dx.
+    \]
+    由于
+    $\displaystyle
+      \sqrt{\frac{x}{x+1}}
+      =\frac{\mathrm d}{\mathrm dx}\sqrt{x(x+1)}
+       -\frac{1}{2\sqrt{x(x+1)}}$
+    且 $\displaystyle\frac{\mathrm d}{\mathrm dx}\ln(\sqrt{x}+\sqrt{1+x})
+      =\frac1{2\sqrt{x(x+1)}}$，所以原不定积分为
+    \[
+      x\ln\!\left(1+\sqrt{\frac{1+x}{x}}\right)
+      +\frac{x-\sqrt{x(x+1)}}2
+      +\frac12\ln\!\bigl(\sqrt{x}+\sqrt{x+1}\bigr)+C.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item 用 $f_i,f_{ij}$ 表示 $f$ 关于第 $i,j$ 个自变量的偏导数，均在
+    $(x+y,x-y,xy)$ 处取值。链式法则给出
+    \[
+      \mathrm dz=(f_1+f_2+yf_3)\,\mathrm dx+(f_1-f_2+xf_3)\,\mathrm dy.
+    \]
+    对 $z_x=f_1+f_2+yf_3$ 按 $y$ 求导，并利用 $f_{ij}=f_{ji}$，得
+    \[
+      \frac{\partial^2z}{\partial x\,\partial y}
+      =f_{11}-f_{22}+(x+y)f_{13}+(x-y)f_{23}+xyf_{33}+f_3.
+    \]
+
+  \Needspace{12\baselineskip}
+  \item 对 $x>0$，方程可写成 $\bigl((y'-2)/x\bigr)'=0$，故
+    $y=2x+Cx^2+C_0$。由 $y(0)=0$ 得 $C_0=0$。
+    函数非负，所围面积为 $\int_0^1(2x+Cx^2)\,\mathrm dx=1+C/3=2$，
+    所以 $C=3$。以 $x$ 为半径用圆柱壳积分，得
+    \[
+      V=2\pi\int_0^1x(2x+3x^2)\,\mathrm dx=\frac{17\pi}{6}.
+    \]
+
+  \Needspace{11\baselineskip}
+  \item 作平移与正交变换
+    $u=(x-y)/\sqrt2$、$v=(x+y-2)/\sqrt2$，雅可比行列式绝对值为 $1$。
+    $D$ 化为 $u^2+v^2\le2,\ u\le0$，且 $x-y=\sqrt2u$，故积分为
+    \[
+      2\sqrt2\int_{-\sqrt2}^0u\sqrt{2-u^2}\,\mathrm du
+      =-\left.\frac{2\sqrt2}{3}(2-u^2)^{3/2}\right|_{-\sqrt2}^0
+      =-\frac83.
+    \]
+
+  \Needspace{15\baselineskip}
+  \item 当 $x<0$ 时，位置向量 $(x,y)$ 与切向量 $(1,y')$ 垂直，
+    因而 $x+yy'=0$。积分得 $x^2+y^2$ 为常数，代入已知点得常数 $\pi^2$。
+    由连续性和已知点的纵坐标为正，取 $y=\sqrt{\pi^2-x^2}$。
+    因此在拼接点有 $y(0)=\pi$、$y'(0)=0$。
+
+    右侧方程的通解为 $C_1\cos x+C_2\sin x-x$。代入这两个初值，得
+    \[
+      y(x)=
+      \begin{cases}
+        \sqrt{\pi^2-x^2}, & -\pi<x<0,\\
+        \pi\cos x+\sin x-x, & 0\le x<\pi.
+      \end{cases}
+    \]
+    题给右半区间的方程在 $0$ 处按右二阶导数理解。
+    左右二阶导数分别为 $-1/\pi$ 和 $-\pi$，若要求 $y''(0)$ 双侧存在，条件无解。
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $g(x)=f(x)-f(a)-[f(b)-f(a)](x-a)/(b-a)$。
+        $g$ 满足罗尔定理的条件，且 $g(a)=g(b)=0$。故存在 $\xi\in(a,b)$ 使
+        $g'(\xi)=0$，整理即得 $f(b)-f(a)=f'(\xi)(b-a)$。
+      \item 对任意 $0<x<\delta$，在 $[0,x]$ 上用第 (1) 问，
+        得 $\frac{f(x)-f(0)}x=f'(\xi_x)$，其中 $0<\xi_x<x$。
+        令 $x\to0^+$，则 $\xi_x\to0^+$，右端趋于 $A$。
+        由右导数的定义，$f'_+(0)=A$。
+    \end{enumerate}
+
+  \Needspace{19\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 解 $A\xi_2=\xi_1$ 时，分量 $u,v,w$ 满足 $u-v-w=-1$、$2v+w=1$，
+        所以 $u=-v$、$w=1-2v$。另一方面，直接相乘得
+        $A^2=-2\xi_1(1,1,0)$，故 $A^2\xi_3=\xi_1$ 等价于 $\xi_3$ 的
+        第一、二个分量之和为 $-1/2$。两组通解为
+        \[
+          \xi_2=\begin{pmatrix}0\\0\\1\end{pmatrix}
+                    +s\begin{pmatrix}-1\\1\\-2\end{pmatrix},\qquad
+          \xi_3=\begin{pmatrix}-1/2\\0\\0\end{pmatrix}
+                    +t\begin{pmatrix}-1\\1\\0\end{pmatrix}
+                    +r\begin{pmatrix}0\\0\\1\end{pmatrix},
+          \qquad s,t,r\in\mathbb R.
+        \]
+      \item 由 $A\xi_1=0$、$A\xi_2=\xi_1$ 得 $A^2\xi_1=A^2\xi_2=0$。
+        若 $c_1\xi_1+c_2\xi_2+c_3\xi_3=0$，左乘 $A^2$ 得 $c_3\xi_1=0$，
+        所以 $c_3=0$。再左乘 $A$ 得 $c_2\xi_1=0$，于是 $c_2=c_1=0$。
+        因此三者线性无关。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对称矩阵为
+        $B=\begin{pmatrix}a&0&1\\0&a&-1\\1&-1&a-1\end{pmatrix}$。
+        取正交单位基
+        $\frac1{\sqrt2}(1,1,0)^{\mathsf T}$、
+        $\frac1{\sqrt2}(1,-1,0)^{\mathsf T}$、$(0,0,1)^{\mathsf T}$，
+        对应矩阵分成一阶块 $(a)$ 和二阶块
+        $\begin{pmatrix}a&\sqrt2\\\sqrt2&a-1\end{pmatrix}$。
+        后者减去 $aI$ 的特征多项式为 $\lambda^2+\lambda-2$。
+        所以 $B$ 的特征值为 $a,a+1,a-2$。
+      \item 规范形有两个正平方项，故恰有两个正特征值和一个零特征值。
+        按大小排列为 $a+1>a>a-2$，所以 $a-2=0$，即 $a=2$。
+    \end{enumerate}
+\end{enumerate}
+\end{document}

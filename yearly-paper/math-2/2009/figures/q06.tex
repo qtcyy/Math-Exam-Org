@@ -1,0 +1,56 @@
+% 第 6 题函数图形。刻度与线段端点据题面重绘。
+\newcommand{\qSixAxes}[1]{%
+  \draw[->] (-1.52,0) -- (3.48,0) node[right] {$x$};
+  \draw[->] (0,-1.26) -- (0,2.18) node[above] {$#1(x)$};
+  \foreach \tick in {-1,1,2,3}
+    \draw (\tick,0.07) -- (\tick,0) node[below] {$\tick$};
+  \foreach \tick in {-1,1}
+    \draw (0.08,\tick) -- (0,\tick) node[left] {$\tick$};
+  \node[below left,inner sep=1pt] at (0,0) {$O$};
+}
+\newcommand{\qSixGivenGraph}{%
+  \begin{tikzpicture}[x=0.88cm,y=0.53cm,font=\small]
+    \qSixAxes{f}
+    \draw (0.08,2) -- (0,2) node[left] {$2$};
+    \draw[thick] (-1,1) -- (0,1)
+      (0,-1) .. controls (0.42,-1) and (0.77,-0.66) .. (1,0)
+      .. controls (1.27,0.88) and (1.67,1.75) .. (2,2)
+      (2,0) -- (3,0);
+    \draw[fill=white] (0,1) circle (1.5pt) (2,0) circle (1.5pt);
+  \end{tikzpicture}%
+}
+\newcommand{\qSixOption}[2]{%
+  \begin{tikzpicture}[x=0.88cm,y=0.53cm,baseline=(current bounding box.center),font=\small]
+    \qSixAxes{F}
+    \node[anchor=north west,inner sep=1pt] at (-1.52,-1.06) {(#1)};
+    #2
+  \end{tikzpicture}%
+}
+\newcommand{\qSixOptions}{%
+  \begin{center}
+    \begin{tabular}{@{}cc@{}}
+      \qSixOption{A}{
+        \draw[thick] (-1,1) -- (0,0)
+          .. controls (0.4,-0.42) and (0.76,-0.65) .. (1,-0.65)
+          .. controls (1.48,-0.65) and (1.8,0.04) .. (2,0.62) -- (3,0.62);
+      } &
+      \qSixOption{B}{
+        \draw[thick] (-1,-1) -- (0,0)
+          .. controls (0.4,-0.63) and (0.73,-0.94) .. (1,-0.94)
+          .. controls (1.43,-0.94) and (1.8,0.32) .. (2,1.66)
+          (2,0) -- (3,0);
+        \draw[fill=white] (2,0) circle (1.5pt);
+      } \\[0.6em]
+      \qSixOption{C}{
+        \draw[thick] (-1,0) -- (0,1)
+          .. controls (0.38,0.64) and (0.71,0.43) .. (1,0.43)
+          .. controls (1.45,0.43) and (1.75,0.86) .. (2,1.25) -- (3,1.25);
+      } &
+      \qSixOption{D}{
+        \draw[thick] (-1,-1) -- (0,0)
+          .. controls (0.38,-0.43) and (0.7,-0.72) .. (1,-0.72)
+          .. controls (1.43,-0.72) and (1.75,0) .. (2,0.62) -- (3,0.62);
+      }
+    \end{tabular}
+  \end{center}%
+}
