@@ -1,0 +1,184 @@
+% 据解析分册（数学二）卷（五）第 47--59 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{C。} 换元得 $x\int_0^1g(xt)\,\mathrm dt=\int_0^xg(u)\,\mathrm du$。
+    因 $g$ 连续，$f''(x)=2x/(1+x^2)-g(x)$，于是
+    $\lim_{x\to0}f''(x)/x=2-(-3)=5$。故 $f''$ 在 $0$ 左侧为负、右侧为正，
+    $(0,f(0))$ 是拐点。又 $f'(0)=0$，由两侧 $f''$ 的符号可知 $f'$ 在 $0$ 两侧均为正，
+    所以 $0$ 既非极大值点也非极小值点。
+
+  \item \textbf{C。} 固定 $x\ne0$ 时，随 $y\to0$，$x\cos(1/y)$ 振荡，
+    $y\cos(1/x)\to0$，故内层极限不存在。
+    交换 $x,y$ 同理，因此两个累次极限均不存在。
+    但 $|f(x,y)|\le |x|+|y|$，所以二重极限为 $0$。只有第二、第三个结论正确。
+
+  \item \textbf{A。} 取在内点 $c$ 值为 $1$、其他点值为 $0$ 的函数。
+    它的平方积分为零，且积分上限函数恒为零，在 $c$ 处导数不等于 $f(c)$，故第一、第三个结论均不成立。
+    再取在区间左半段为 $0$、右半段为 $1$ 的阶跃函数，平均值为 $1/2$，函数却取不到这个值，
+    从而第二个结论也不成立。由定积分的区间可加性，两段积分之和恒为 $\int_a^b f(t)\,\mathrm dt$，
+    故只有第四个结论正确。
+
+  \item \textbf{B。} 对两圆在第一象限内围出的公共区域，极坐标条件为
+    $r\le a\cos\theta$、$r\le a\sin\theta$。
+    因而 $0\le r\le a/\sqrt2$，固定 $r$ 时有
+    $\arcsin(r/a)\le\theta\le\arccos(r/a)$。代入面积元 $r\,\mathrm dr\,\mathrm d\theta$ 即得 (B)。
+
+  \item \textbf{A。} 由 $F=f+f'\ge f\ge f(0)>0$，得 $1/F\le1/f$，充分性成立。
+    另一方面，
+    \[
+      0\le\frac1f-\frac1F=\frac{f'}{fF}\le\frac{f'}{f^2},\qquad
+      \int_0^R\frac{f'(x)}{f(x)^2}\,\mathrm dx=\frac1{f(0)}-\frac1{f(R)}\le\frac1{f(0)}.
+    \]
+    因此若 $\int_0^\infty 1/F(x)\,\mathrm dx$ 收敛，则 $\int_0^R 1/f(x)\,\mathrm dx$
+    随 $R$ 单调增加且有上界，故也收敛。必要性成立。
+
+  \item \textbf{D。} 由周期性，$f(19)=f(-1)$。
+    因 $f(0)=0$，所以 $f(-1)=-\int_{-1}^0|x|\,\mathrm dx=-\frac12$。
+
+  \item \textbf{D。} 交换积分次序，区域为 $0\le y\le1$、$0\le x\le\sqrt y$。
+    先对 $x$ 积分，得
+    \[
+      I=\int_0^1\left(\sqrt y+\frac{y^2}{2\sqrt{1+y^3}}\right)\,\mathrm dy
+        =\frac23+\frac{\sqrt2-1}{3}
+        =\frac{\sqrt2+1}{3}.
+    \]
+
+  \item \textbf{B。} $\alpha_1,\alpha_2$ 线性无关，且 $\alpha_3=3\alpha_1+2\alpha_2$，
+    故两组向量的秩均为 $2$。由 $\beta_3$ 在 $\alpha_1,\alpha_2$ 的张成空间内，
+    $\det(\alpha_1,\alpha_2,\beta_3)=2b-10=0$，得 $b=5$。
+    再由 $\det(\beta_1,\beta_2,\beta_3)=3b-a=0$，得 $a=15$。
+
+  \item \textbf{A。} 记 $\Lambda=\operatorname{diag}(1,2,a)$。
+    题给 $Q^{-1}A^*Q=\Lambda^{-1}$，故 $A^*$ 可逆、$A$ 可逆，且
+    \[
+      Q^{-1}AQ=(\det A)(Q^{-1}A^*Q)^{-1}=(\det A)\Lambda .
+    \]
+    正交变换后，$g(\boldsymbol y)=(\det A)\boldsymbol y^{\mathsf T}\Lambda\boldsymbol y$。
+    取 $\boldsymbol y=(1,0,0)^{\mathsf T}$ 得 $\det A=1$。
+    再由 $Q^{-1}AQ=\Lambda$ 得 $2a=\det A=1$，所以 $a=1/2$，二次型正定。
+
+  \item \textbf{B。} 对第一个分块矩阵，用第二列块减去第一列块右乘 $C$，得
+    $\begin{pmatrix}O&AB\\B&O\end{pmatrix}$，故 $r_1=r(B)+r(AB)$。
+    对第二个矩阵，用第二行块减去第一行块左乘 $A$，再用第二列块减去第一列块右乘 $C$，
+    得 $\operatorname{diag}(B,-ABC)$，故 $r_2=r(B)+r(ABC)$。
+    对第三个矩阵，用第二列块减去第一列块右乘 $C$，得 $\operatorname{diag}(BA,B)$，
+    故 $r_3=r(BA)+r(B)$。由 $r(ABC)\le r(AB)\le r(BA)$，得 $r_2\le r_1\le r_3$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$1$。} 通分得 $(\sqrt{1+x^2}-\cos x)/(x\sin x)$。
+    分子由泰勒展开得 $x^2+o(x^2)$，分母等价于 $x^2$，故极限为 $1$。
+
+  \item \textbf{$y=-\dfrac{x}{2}$。} 由 $x'=\mathrm e^{-t^2}>0$、$y'=(2-2t^2)\mathrm e^{-t^2}$，
+    得 $\dfrac{\mathrm dy}{\mathrm dx}=2-2t^2$，$\dfrac{\mathrm d^2y}{\mathrm dx^2}=-4t\mathrm e^{t^2}$。
+    二阶导数仅在 $t=0$ 处变号，所得拐点为 $(0,0)$，其切线斜率为 $2$，故法线斜率为 $-1/2$。
+
+  \item \textbf{$(0,\sqrt3/3)$。} 由原方程得 $(y/x)'=-9x^2+6$，
+    因而 $y=x(-3x^3+6x+C)$。代入 $y(1)=3$ 得 $C=0$。
+    此时 $y''=12-36x^2$，按原卷术语，$y''>0$ 的区间
+    $(0,\sqrt3/3)$ 为所求凹区间。
+
+  \item \textbf{$(-\infty,0)\cup\{\mathrm e\}$。}
+    若 $k<0$，$h(x)=\mathrm e^x-kx$ 严格递增，两端极限分别为 $-\infty$、$+\infty$，故恰有一根。
+    若 $k=0$，无实根。若 $k>0$，根只能在 $x>0$，且满足 $\mathrm e^x/x=k$。
+    函数 $\mathrm e^x/x$ 在 $(0,1)$ 上严格递减、在 $(1,+\infty)$ 上严格递增，
+    两端均趋于 $+\infty$，故只有 $k=\mathrm e$ 时恰有一根。
+
+  \item \textbf{$\dfrac{2v_0}{3}$。} 以 $r$ 表示横向坐标，两岸距离之积为 $(R-r)(R+r)$。
+    由 $v(0)=v_0$，得 $v(r)=v_0(1-r^2/R^2)$，于是
+    $\overline v=\dfrac1{2R}\int_{-R}^R v_0(1-r^2/R^2)\,\mathrm dr=\dfrac{2v_0}{3}$。
+
+  \item \textbf{$\begin{pmatrix}0&1\\-1&1\end{pmatrix}$。}
+    因 $\det A=1$ 且 $P$ 可逆，$PA$ 可逆。
+    对 $(PA)^2=PA$ 两边左乘 $(PA)^{-1}$ 得 $PA=E$，故 $P=A^{-1}$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item
+    \begin{enumerate}
+      \item 由 $f(0)=0$，原点处差商可写为
+        \[
+          \frac{g(x)-g(0)}{x}=\frac{f(x)-xf'(0)}{x^2}.
+        \]
+        由洛必达法则，其极限为 $\lim_{x\to0}[f'(x)-f'(0)]/(2x)=f''(0)/2$。
+      \item 当 $x\ne0$ 时，$g'(x)=[xf'(x)-f(x)]/x^2$，在这些点连续。
+        当 $x\to0$ 时，分子、分母都趋于零，再由洛必达法则和 $f''$ 的连续性，
+        \[
+          \lim_{x\to0}g'(x)=\lim_{x\to0}\frac{xf''(x)}{2x}
+          =\frac12f''(0)=g'(0).
+        \]
+        故 $g'$ 在 $\mathbb R$ 上连续。
+    \end{enumerate}
+
+  \item 曲线在 $(x,y)$ 处的法线可写成 $X+y'Y=x+y'y$。
+    因 $y>0$，由点到直线的距离公式得 $|x+y'y|/\sqrt{1+(y')^2}=y$。
+    两边平方并约去 $(yy')^2$，得 $x^2+2xyy'=y^2$。
+    该式排除 $x=0$，而曲线经过 $(1,2)$，故在包含该点的函数分支上 $x>0$，
+    且
+    \[
+      \left(\frac{x^2+y^2}{x}\right)'=\frac{x^2+2xyy'-y^2}{x^2}=0.
+    \]
+    代入 $(1,2)$ 得 $x^2+y^2=5x$，即 $y=\sqrt{5x-x^2}$（$0<x<5$）。
+    由 $5x-x^2=25/4-(x-5/2)^2$，函数在 $x=5/2$ 处取得极大值 $5/2$，无极小值。
+
+  \item
+    \begin{enumerate}
+      \item 对 $f'(t)$ 和常函数 $1$ 在 $[0,x]$ 上使用柯西--施瓦茨不等式，得
+        $\left[\int_0^x f'(t)\,\mathrm dt\right]^2\le x\int_0^x [f'(t)]^2\,\mathrm dt$。
+      \item 若 $M=0$，结论显然。若 $M>0$，由 $f$ 连续且在两端点均为零，
+        存在 $c\in(0,1)$ 使 $|f(c)|=M$。
+        由 $f(c)=\int_0^c f'(t)\,\mathrm dt=-\int_c^1 f'(t)\,\mathrm dt$，
+        分别在 $[0,c]$ 和 $[c,1]$ 上应用柯西--施瓦茨不等式，得
+        \[
+          \int_0^1 [f'(t)]^2\,\mathrm dt
+          \ge \frac{M^2}{c}+\frac{M^2}{1-c}
+          =\frac{M^2}{c(1-c)}\ge4M^2.
+        \]
+        两边开平方即得结论。
+    \end{enumerate}
+
+  \item 记 $G=x^2+y^2-\frac{\sqrt2}{2}(x+y)$。配方得
+    \[
+      G=\left(x-\frac{\sqrt2}{4}\right)^2
+       +\left(y-\frac{\sqrt2}{4}\right)^2-\frac14.
+    \]
+    设 $D_-=\{(x,y)\mid G\le0\}$。该圆盘的半径及其圆心到原点的距离均为 $1/2$，
+    因此 $D_-\subset D$。
+    由单位圆盘的对称性，$\displaystyle\iint_D G\,\mathrm d\sigma=2\pi\int_0^1 r^3\,\mathrm dr=\pi/2$。
+    再以 $D_-$ 的圆心为极点，得
+    \[
+      \iint_{D_-}G\,\mathrm d\sigma
+      =2\pi\int_0^{1/2}(r^2-\tfrac14)r\,\mathrm dr=-\frac{\pi}{32}.
+    \]
+    取绝对值使 $D_-$ 上的贡献变号，所以 $I=\pi/2-2(-\pi/32)=9\pi/16$。
+
+  \item
+    \begin{enumerate}
+      \item 求导得 $W'=y_1y_2''-y_2y_1''$。代入两解满足的方程，
+        含 $p_2$ 的项相消，得 $W'=-p_1(y_1y_2'-y_2y_1')=-p_1W$。
+      \item 若在解的共同定义区间内有 $W(x_0)=0$，则存在不全为零的常数 $c_1,c_2$，
+        使 $y=c_1y_1+c_2y_2$ 满足 $y(x_0)=y'(x_0)=0$。
+        $y$ 本身也是原方程的解。因 $p_1,p_2$ 连续，由线性微分方程初值问题的唯一性，
+        $y$ 在该区间上恒为零，这与 $y_1,y_2$ 线性无关矛盾，故 $W$ 处处非零。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 按 $A,B,C,D$ 各点列流量守恒方程，
+        \[
+          x_1+x_2=a,\qquad x_1=40+x_3+x_4,\qquad
+          x_4+x_5=b,\qquad x_2+x_3=100+x_5.
+        \]
+        总流入等于总流出，故 $a=140+b$。令 $x_3=s$、$x_5=t$，得通解
+        \[
+          (x_1,x_2,x_3,x_4,x_5)=(40+b+s-t,\,100-s+t,\,s,\,b-t,\,t).
+        \]
+        各流量非负等价于 $0\le t\le b$、$0\le s\le100+t$。
+      \item 封闭 $x_4$ 即令 $t=b$，此时 $x_2=100+b-s$，取 $s=0$ 得最大值 $100+b$。
+    \end{enumerate}
+\end{enumerate}

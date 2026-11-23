@@ -1,0 +1,23 @@
+\begin{tikzpicture}[
+  >={Stealth[length=2mm,width=1.4mm]},
+  flow/.style={postaction={decorate},decoration={markings,
+    mark=at position 0.56 with {\arrow{Stealth[length=2mm,width=1.4mm]}}}}
+]
+  \coordinate (A) at (1.2,0.9);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (2.45,-1.15);
+  \coordinate (D) at (3.7,0);
+  \node[above right] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above right] at (D) {$D$};
+  \draw[<-] (A) -- ++(0,0.8) node[right] {$a$};
+  \draw[->] (B) -- ++(-0.75,0) node[left] {$40$};
+  \draw[->] (C) -- ++(0,-0.9) node[right] {$b$};
+  \draw[->] (D) -- ++(0.75,0) node[right] {$100$};
+  \draw[flow] (A) -- node[pos=0.7,above left] {$x_1$} (B);
+  \draw[flow] (A) -- node[pos=0.55,above] {$x_2$} (D);
+  \draw[flow] (B) -- node[pos=0.65,below] {$x_3$} (D);
+  \draw[flow] (B) -- node[pos=0.6,below left] {$x_4$} (C);
+  \draw[flow] (D) -- node[pos=0.65,below right] {$x_5$} (C);
+\end{tikzpicture}
