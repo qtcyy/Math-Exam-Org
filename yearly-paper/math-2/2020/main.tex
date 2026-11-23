@@ -1,0 +1,374 @@
+% 题面及分值据 2020 年数学（二）试卷扫描 PDF，来源见项目 readme.md。
+% 第 21 题的面积比按非原点处的条件理解，详见解析。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2020 年全国硕士研究生招生考试\\数学（二）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0^+$ 时，以下哪个无穷小量的阶最高？（\qquad）
+    \choices[0.65em]
+      {$\displaystyle\int_0^x(\mathrm e^{t^2}-1)\,\mathrm dt$}
+      {$\displaystyle\int_0^x\ln(1+\sqrt{t^3})\,\mathrm dt$}
+      {$\displaystyle\int_0^{\sin x}\sin(t^2)\,\mathrm dt$}
+      {$\displaystyle\int_0^{1-\cos x}\sqrt{\sin^3 t}\,\mathrm dt$}
+
+  \item 函数 $\displaystyle f(x)=
+    \frac{\mathrm e^{1/(\mathrm e^x-1)}\ln|1+x|}{(\mathrm e^x-1)(x-2)}$
+    有多少个第二类间断点？（\qquad）
+    \choices{$1$}{$2$}{$3$}{$4$}
+
+  \item $\displaystyle\int_0^1\frac{\arcsin\sqrt{x}}{\sqrt{x(1-x)}}\,\mathrm dx=$（\qquad）
+    \choices{$\dfrac{\pi^2}{4}$}{$\dfrac{\pi^2}{8}$}{$\dfrac{\pi}{4}$}{$\dfrac{\pi}{8}$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $f(x)=x^2\ln(1-x)$。当 $n\ge3$ 时，$f^{(n)}(0)=$（\qquad）
+    \choices[0.55em]{$-\dfrac{n!}{n-2}$}{$\dfrac{n!}{n-2}$}
+                     {$-\dfrac{(n-2)!}{n}$}{$\dfrac{(n-2)!}{n}$}
+
+  \Needspace{15\baselineskip}
+  \item 给定函数
+    \[
+      f(x,y)=
+      \begin{cases}
+        xy,&xy\ne0,\\
+        x,&y=0,\\
+        y,&x=0.
+      \end{cases}
+    \]
+    下面四个结论中，正确的有几个？（\qquad）
+    \begin{enumerate}[label=\protect\textcircled{\arabic*},leftmargin=*,itemsep=0.35em]
+      \item $\left.\dfrac{\partial f}{\partial x}\right|_{(0,0)}=1$。
+      \item $\left.\dfrac{\partial^2 f}{\partial x\,\partial y}\right|_{(0,0)}=1$。
+      \item $\displaystyle\lim_{(x,y)\to(0,0)}f(x,y)=0$。
+      \item $\displaystyle\lim_{y\to0}\lim_{x\to0}f(x,y)=0$。
+    \end{enumerate}
+    \choices{$4$}{$3$}{$2$}{$1$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $f$ 在 $[-2,2]$ 上可导，且 $f'(x)>f(x)>0$。下列哪项成立？（\qquad）
+    \choices[0.55em]{$\dfrac{f(-2)}{f(-1)}>1$}{$\dfrac{f(0)}{f(-1)}>\mathrm e$}
+                     {$\dfrac{f(1)}{f(-1)}<\mathrm e^2$}{$\dfrac{f(2)}{f(-1)}<\mathrm e^3$}
+
+  \Needspace{10\baselineskip}
+  \item 四阶矩阵 $A=(a_{ij})$ 不可逆，元素 $a_{12}$ 的代数余子式 $A_{12}\ne0$。
+    设 $A$ 的列向量依次为 $\alpha_1,\alpha_2,\alpha_3,\alpha_4$，伴随矩阵为 $A^*$。
+    下列哪项给出 $A^*x=0$ 的通解？其中 $k_1,k_2,k_3$ 均为任意常数。（\qquad）
+    \choices{$k_1\alpha_1+k_2\alpha_2+k_3\alpha_3$}{$k_1\alpha_1+k_2\alpha_2+k_3\alpha_4$}
+            {$k_1\alpha_1+k_2\alpha_3+k_3\alpha_4$}{$k_1\alpha_2+k_2\alpha_3+k_3\alpha_4$}
+
+  \Needspace{9\baselineskip}
+  \item 设 $A$ 为三阶矩阵，$\alpha_1,\alpha_2$ 是对应特征值 $1$ 的线性无关的特征向量，
+    $\alpha_3$ 是对应特征值 $-1$ 的特征向量。
+    满足 $P^{-1}AP=\operatorname{diag}(1,-1,1)$ 的可逆矩阵 $P$ 可以是（\qquad）
+    \choices{$(\alpha_1+\alpha_3,\alpha_2,-\alpha_3)$}
+            {$(\alpha_1+\alpha_2,\alpha_2,-\alpha_3)$}
+            {$(\alpha_1+\alpha_3,-\alpha_3,\alpha_2)$}
+            {$(\alpha_1+\alpha_2,-\alpha_3,\alpha_2)$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 若 $x=\sqrt{t^2+1}$、$y=\ln(t+\sqrt{t^2+1})$，则
+    $\displaystyle\left.\frac{\mathrm d^2y}{\mathrm dx^2}\right|_{t=1}=\blank$。
+
+  \item $\displaystyle\int_0^1\mathrm dy\int_{\sqrt y}^1\sqrt{x^3+1}\,\mathrm dx=\blank$。
+
+  \item 若 $z=\arctan[xy+\sin(x+y)]$，则
+    $\left.\mathrm dz\right|_{(0,\pi)}=\blank$。
+
+  \item 斜边长为 $2a$ 的等腰直角三角形平板铅直浸入水中，斜边与水面齐平。
+    重力加速度为 $g$，水的密度为 $\rho$。平板一侧所受水压力为 \blank。
+
+  \item 若 $y=y(x)$ 满足 $y''+2y'+y=0$、$y(0)=0$、$y'(0)=1$，则
+    $\displaystyle\int_0^\infty y(x)\,\mathrm dx=\blank$。
+
+  \Needspace{6\baselineskip}
+  \item $\displaystyle\begin{vmatrix}
+    a&0&-1&1\\0&a&1&-1\\-1&1&a&0\\1&-1&0&a
+    \end{vmatrix}=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求曲线 $\displaystyle y=\frac{x^{1+x}}{(1+x)^x}$（$x>0$）的斜渐近线方程。
+
+  \item （10 分）设 $f$ 连续且 $\lim_{x\to0}f(x)/x=1$，
+    $g(x)=\displaystyle\int_0^1 f(xt)\,\mathrm dt$。
+    求 $g'(x)$，并证明 $g'$ 在 $0$ 处连续。
+
+  \item （10 分）求函数 $f(x,y)=x^3+8y^3-xy$ 的极值。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）函数 $f$ 定义于 $(0,\infty)$，且满足
+    \[
+      2f(x)+x^2f(1/x)=\frac{x^2+2x}{\sqrt{1+x^2}}.
+    \]
+    求 $f(x)$，再求曲线 $y=f(x)$、直线 $y=1/2$、$y=\sqrt3/2$ 和 $y$ 轴围成的图形
+    绕 $x$ 轴旋转所得立体的体积。
+
+  \item （10 分）区域 $D$ 由直线 $x=1$、$x=2$、$y=x$ 和 $x$ 轴围成。计算
+    $\displaystyle\iint_D\frac{\sqrt{x^2+y^2}}{x}\,\mathrm dx\,\mathrm dy$。
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $f(x)=\displaystyle\int_1^x\mathrm e^{t^2}\,\mathrm dt$。
+    \begin{enumerate}
+      \item 证明存在 $\xi\in(1,2)$ 使 $f(\xi)=(2-\xi)\mathrm e^{\xi^2}$。
+      \item 证明存在 $\eta\in(1,2)$ 使 $f(2)=(\ln2)\eta\mathrm e^{\eta^2}$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $f$ 可导且 $f'(x)>0$。曲线 $y=f(x)$（$x\ge0$）经过原点 $O$。
+    取曲线上一点 $M$，其切线与 $x$ 轴交于 $T$，$M$ 在 $x$ 轴上的垂足为 $P$。
+    曲线、直线 $MP$ 和 $x$ 轴围成的面积与 $\triangle MTP$ 的面积之比恒为 $3:2$。
+    求曲线方程。
+
+  \Needspace{9\baselineskip}
+  \item （11 分）二次型
+    $f(x_1,x_2,x_3)=x_1^2+x_2^2+x_3^2+2ax_1x_2+2ax_1x_3+2ax_2x_3$
+    经可逆线性变换 $x=Py$ 化为 $g(y_1,y_2,y_3)=y_1^2+y_2^2+4y_3^2+2y_1y_2$。
+    \begin{enumerate}
+      \item 求 $a$。
+      \item 求一个可逆矩阵 $P$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $A$ 为二阶矩阵，$\alpha$ 非零且不是 $A$ 的特征向量。
+    令 $P=(\alpha,A\alpha)$。
+    \begin{enumerate}
+      \item 证明 $P$ 可逆。
+      \item 若 $A^2\alpha+A\alpha-6\alpha=0$，求 $P^{-1}AP$，并判断 $A$ 是否相似于对角矩阵。
+    \end{enumerate}
+\end{enumerate}
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{D。}
+    四个被积函数在 $t\to0^+$ 时分别与 $t^2,t^{3/2},t^2,t^{3/2}$ 等价。
+    积分到上限 $u$ 后，阶数分别由 $u^3,u^{5/2},u^3,u^{5/2}$ 决定。
+    由于 $\sin x\sim x$、$1-\cos x\sim x^2/2$，
+    四项关于 $x$ 的阶数依次为 $3,5/2,3,5$。
+
+  \item \textbf{C。}
+    仅 $x=-1,0,2$ 需要考查。$x=-1$ 处对数发散，其他因子趋于非零有限值。
+    $x\to0^+$ 时，$\ln|1+x|/[(\mathrm e^x-1)(x-2)]\to-1/2$，
+    而指数因子趋于 $+\infty$。$x=2$ 处有分母一阶零点且分子非零。
+    因此这三个点都是第二类间断点。
+
+  \item \textbf{A。}
+    令 $\sqrt{x}=\sin t$，$0\le t\le\pi/2$，原积分化为
+    $2\int_0^{\pi/2}t\,\mathrm dt=\pi^2/4$。
+
+  \item \textbf{A。}
+    $x^2\ln(1-x)=-\sum_{k=3}^\infty x^k/(k-2)$（$|x|<1$），
+    故 $f^{(n)}(0)$ 为 $x^n$ 的系数乘以 $n!$。
+
+  \item \textbf{B。}
+    $f(x,0)=x$，所以结论 1 成立。对固定 $x\ne0$，
+    $f(x,y)$ 随 $y\to0$ 趋于零，而 $f(x,0)=x$，
+    故该点关于 $y$ 的偏导数不存在，结论 2 不成立。
+    在坐标轴上函数值分别趋于零，在轴外 $xy\to0$，因此结论 3 成立。
+    对每个固定 $y$，先令 $x\to0$ 得零，所以结论 4 也成立。
+
+  \item \textbf{B。}
+    $h(x)=\mathrm e^{-x}f(x)$ 的导数为 $\mathrm e^{-x}[f'(x)-f(x)]>0$。
+    对 $x>-1$ 有 $f(x)/f(-1)>\mathrm e^{x+1}$，因此 B 成立而 C、D 不成立。
+    $f$ 为增函数，故 $f(-2)<f(-1)$。
+
+  \item \textbf{C。}
+    $A_{12}\ne0$ 说明去掉第二列后其余三列线性无关。
+    又 $A^*A=O$，这三列都属于 $\ker A^*$。
+    $A^*\ne O$ 使 $\dim\ker A^*\le3$，所以这三列恰成一组基础解系。
+
+  \item \textbf{D。}
+    $AP=P\operatorname{diag}(1,-1,1)$ 要求三列分别属于特征值 $1,-1,1$。
+    $\alpha_1+\alpha_2$ 与 $\alpha_2$ 线性无关，再加 $-\alpha_3$ 仍线性无关。
+    只有 D 同时满足列顺序和可逆性。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$-\sqrt2$。}
+    $x'=t/\sqrt{1+t^2}$、$y'=1/\sqrt{1+t^2}$，故在 $t=1$ 附近
+    $\mathrm dy/\mathrm dx=1/t$，再对 $t$ 求导并除以 $x'$ 得 $-\sqrt{1+t^2}/t^3$。
+
+  \item \textbf{$\dfrac29(2\sqrt2-1)$。}
+    积分域为 $0\le x\le1$、$0\le y\le x^2$。交换积分次序得
+    $\int_0^1 x^2\sqrt{x^3+1}\,\mathrm dx=\frac29[(x^3+1)^{3/2}]_0^1$。
+
+  \item \textbf{$(\pi-1)\,\mathrm dx-\mathrm dy$。}
+    令 $u=xy+\sin(x+y)$，则 $\mathrm dz=\mathrm du/(1+u^2)$。
+    在 $(0,\pi)$ 处 $u=0$，而 $u_x=\pi-1$、$u_y=-1$。
+
+  \item \textbf{$\rho ga^3/3$。}
+    深度 $h$ 处的截线长为 $2(a-h)$，压强为 $\rho gh$。
+    在 $0\le h\le a$ 上积分得
+    $\rho g\int_0^a2h(a-h)\,\mathrm dh=\rho ga^3/3$。
+
+  \item \textbf{$1$。}
+    特征方程有二重根 $-1$，由初值得 $y=x\mathrm e^{-x}$。
+    分部积分给出 $\int_0^\infty x\mathrm e^{-x}\,\mathrm dx=1$。
+
+  \item \textbf{$a^4-4a^2$。}
+    原矩阵为 $\begin{pmatrix}aI&C\\ C&aI\end{pmatrix}$，
+    $C=\begin{pmatrix}-1&1\\1&-1\end{pmatrix}$。
+    在向量 $(v,v)^{\mathsf T}$ 和 $(v,-v)^{\mathsf T}$ 所构成的两个子空间上，
+    对应的作用分别为 $aI+C$ 和 $aI-C$。
+    $C$ 的特征值为 $0,-2$，所以原矩阵的特征值为 $a,a,a-2,a+2$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 当 $x\to+\infty$ 时，$-x\ln(1+1/x)=-1+1/(2x)+O(x^{-2})$，故
+    \[
+      y=x\exp[-x\ln(1+1/x)]
+        =\frac{x}{\mathrm e}+\frac{1}{2\mathrm e}+O(x^{-1}).
+    \]
+    因而斜渐近线为 $y=x/\mathrm e+1/(2\mathrm e)$。
+
+  \Needspace{13\baselineskip}
+  \item 设 $H(x)=\int_0^x f(u)\,\mathrm du$。当 $x\ne0$ 时 $g(x)=H(x)/x$，
+    因此 $g'(x)=f(x)/x-H(x)/x^2$。
+    题设与连续性给出 $f(0)=0$、$f(x)=x+o(|x|)$，
+    积分得到 $H(x)=x^2/2+o(x^2)$。由 $g(0)=0$ 得
+    \[
+      g'(0)=\lim_{x\to0}\frac{H(x)}{x^2}=\frac12.
+    \]
+    再由 $x\ne0$ 时的公式得 $\lim_{x\to0}g'(x)=1-1/2=1/2$，故 $g'$ 在零点连续。
+
+  \Needspace{9\baselineskip}
+  \item 驻点满足 $y=3x^2$、$x=24y^2$，得到 $(0,0)$、$(1/6,1/12)$。
+    Hessian 行列式为 $288xy-1$。在原点取 $-1$，故为鞍点。
+    在另一点取 $3$，且 $f_{xx}=6x=1>0$，故取得极小值
+    $f(1/6,1/12)=-1/216$，无极大值。
+
+  \Needspace{15\baselineskip}
+  \item 将条件中的 $x$ 替换为 $1/x$ 后乘以 $x^2$，得
+    \[
+      f(x)+2x^2f(1/x)=\frac{x+2x^2}{\sqrt{1+x^2}}.
+    \]
+    原式乘 $2$ 再减上式，得 $3f(x)=3x/\sqrt{1+x^2}$。
+    反解 $x=y/\sqrt{1-y^2}$。以 $y$ 为半径作圆柱壳，体积为
+    \[
+      V=2\pi\int_{1/2}^{\sqrt3/2}\frac{y^2}{\sqrt{1-y^2}}\,\mathrm dy
+        =2\pi\int_{\pi/6}^{\pi/3}\sin^2t\,\mathrm dt
+        =\frac{\pi^2}{6}.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item $D$ 可写成 $1\le x\le2$、$0\le y\le x$。
+    内层积分令 $y=xt$，则
+    \[
+      \iint_D\frac{\sqrt{x^2+y^2}}{x}\,\mathrm dx\,\mathrm dy
+        =\int_1^2x\,\mathrm dx\int_0^1\sqrt{1+t^2}\,\mathrm dt
+        =\frac34\bigl[\sqrt2+\ln(1+\sqrt2)\bigr].
+    \]
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $h(x)=(2-x)f(x)$，则 $h(1)=h(2)=0$。
+        由罗尔定理，存在 $\xi\in(1,2)$ 使
+        $0=h'(\xi)=(2-\xi)\mathrm e^{\xi^2}-f(\xi)$。
+      \item 将 $f(2)$ 写成 $\int_1^2(t\mathrm e^{t^2})(1/t)\,\mathrm dt$。
+        对连续函数 $t\mathrm e^{t^2}$ 和正权函数 $1/t$ 用积分中值定理，
+        得 $f(2)=\eta\mathrm e^{\eta^2}\int_1^2\mathrm dt/t
+        =(\ln2)\eta\mathrm e^{\eta^2}$。前一因子严格递增，故 $\eta$ 在开区间内。
+    \end{enumerate}
+
+  \Needspace{14\baselineskip}
+  \item 对 $M=(x,f(x))$ 取 $x>0$，记 $S(x)=\int_0^x f(t)\,\mathrm dt$。
+    切线给出 $PT=f(x)/f'(x)$，故三角形面积为 $f(x)^2/[2f'(x)]$。
+    面积比条件即 $4Sf'=3f^2$。由 $S'=f>0$ 得
+    $(\ln f)'=\tfrac34(\ln S)'$，所以 $f=cS^{3/4}$（$c>0$）。
+    积分 $(S^{1/4})'=c/4$，并用 $S(0)=0$，得 $S=(cx/4)^4$。
+    因而曲线为 $y=kx^3$（$k>0,\ x\ge0$）。
+    代回可验证 $x>0$ 时的面积比。原点的两块面积都为零，
+    面积比与严格导数条件适用于非原点；若要求 $f'(0)>0$，则无解。
+
+  \Needspace{14\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 原二次型矩阵为 $(1-a)I+aJ$，$J$ 是全 $1$ 矩阵。
+        它的特征值是 $1+2a,1-a,1-a$。
+        $g=(y_1+y_2)^2+4y_3^2$ 的秩为 $2$，可逆变换保持秩，
+        所以只能有 $1+2a=0$，即 $a=-1/2$。
+      \item 取单位正交向量
+        $u=(1,-1,0)^{\mathsf T}/\sqrt2$、$v=(1,1,-2)^{\mathsf T}/\sqrt6$、
+        $w=(1,1,1)^{\mathsf T}/\sqrt3$，对应特征值分别为 $3/2,3/2,0$。
+        可取
+        \[
+          P=\left(
+            \sqrt{2/3}\,u+w,\quad
+            \sqrt{2/3}\,u-w,\quad
+            \sqrt{8/3}\,v
+          \right).
+        \]
+        三列线性无关。$Py$ 在 $u,v$ 方向的分量分别为
+        $\sqrt{2/3}(y_1+y_2)$ 和 $\sqrt{8/3}\,y_3$，代回即得 $g$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 若 $\alpha,A\alpha$ 线性相关，由 $\alpha\ne0$ 将有
+        $A\alpha=\lambda\alpha$，与题设矛盾。因此 $P$ 可逆。
+      \item $AP=(A\alpha,6\alpha-A\alpha)$，从而
+        $P^{-1}AP=\begin{pmatrix}0&6\\1&-1\end{pmatrix}$。
+        其特征多项式为 $(\lambda-2)(\lambda+3)$，两个特征值不同，
+        故 $A$ 相似于对角矩阵。
+    \end{enumerate}
+\end{enumerate}
+\end{document}

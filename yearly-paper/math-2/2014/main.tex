@@ -1,0 +1,391 @@
+% 题面与分值核对：SWJTU-Courses 数学二题解 PDF、计算机考研杂货铺题库。
+% https://swjtuhub.cn/考研资料/数学/
+% https://www.csgraduates.com/study_methods/math/math2/2014/
+% 第 22 题 A 的第 3 行第 4 列采用 -3，与题库及 PDF 的参考验算一致。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2014 年全国硕士研究生入学统一考试\\数学（二）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0^+$ 时，若 $[\ln(1+2x)]^\alpha$ 和 $(1-\cos x)^{1/\alpha}$
+    都是比 $x$ 高阶的无穷小，则 $\alpha$ 的可能取值范围是（\qquad）
+    \choices{$(2,\infty)$}{$(1,2)$}{$(1/2,1)$}{$(0,1/2)$}
+
+  \item 下列曲线中有渐近线的是（\qquad）
+    \choices{$y=x+\sin x$}{$y=x^2+\sin x$}
+      {$y=x+\sin(1/x)$}{$y=x^2+\sin(1/x)$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $f$ 二阶可导，令 $g(x)=f(0)(1-x)+f(1)x$。在 $[0,1]$ 上，
+    下列判断正确的是（\qquad）
+    \choices{若 $f'\ge0$，则 $f\ge g$}{若 $f'\ge0$，则 $f\le g$}
+      {若 $f''\ge0$，则 $f\ge g$}{若 $f''\ge0$，则 $f\le g$}
+
+  \Needspace{8\baselineskip}
+  \item 曲线 $x=t^2+7$、$y=t^2+4t+1$ 在 $t=1$ 所对应的点处，
+    曲率半径为（\qquad）
+    \choices{$\dfrac{\sqrt{10}}{50}$}{$\dfrac{\sqrt{10}}{100}$}
+      {$10\sqrt{10}$}{$5\sqrt{10}$}
+
+  \item 设 $f(x)=\arctan x$。若 $f(x)=xf'(\xi)$，则
+    $\displaystyle\lim_{x\to0}\frac{\xi^2}{x^2}=$（\qquad）
+    \choices{$1$}{$2/3$}{$1/2$}{$1/3$}
+
+  \Needspace{13\baselineskip}
+  \item 设 $u(x,y)$ 在有界闭区域 $D$ 上连续，在 $D$ 的内部有二阶连续偏导数，
+    且在内部满足 $u_{xy}\ne0$、$u_{xx}+u_{yy}=0$。下列结论正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.35em]
+      \item 最大值点和最小值点都在 $D$ 的边界上。
+      \item 最大值点和最小值点都在 $D$ 内部。
+      \item 最大值点在 $D$ 内部，最小值点在 $D$ 的边界上。
+      \item 最小值点在 $D$ 内部，最大值点在 $D$ 的边界上。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item 行列式
+    \[
+      \begin{vmatrix}
+        0&a&b&0\\
+        a&0&0&b\\
+        0&c&d&0\\
+        c&0&0&d
+      \end{vmatrix}
+    \]
+    等于（\qquad）
+    \choices{$(ad-bc)^2$}{$-(ad-bc)^2$}{$a^2d^2-b^2c^2$}{$-a^2d^2+b^2c^2$}
+
+  \Needspace{9\baselineskip}
+  \item 设 $\alpha_1,\alpha_2,\alpha_3$ 为三维向量。
+    条件“对任意常数 $k,l$，$\alpha_1+k\alpha_3$ 与 $\alpha_2+l\alpha_3$ 线性无关”
+    是 $\alpha_1,\alpha_2,\alpha_3$ 线性无关的（\qquad）
+    \choices{必要而非充分条件}{充分而非必要条件}{充要条件}{既非充分也非必要条件}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\int_{-\infty}^{1}\frac{\mathrm dx}{x^2+2x+5}=\blank$。
+
+  \item $f$ 为周期是 $4$ 的可导奇函数，且在 $[0,2]$ 上满足 $f'(x)=2(x-1)$，
+    则 $f(7)=\blank$。
+
+  \item 隐函数 $z=z(x,y)$ 由 $\mathrm e^{2yz}+x+y^2+z=7/4$ 确定。
+    则 $\left.\mathrm dz\right|_{(x,y)=(1/2,\,1/2)}=\blank$。
+
+  \item 极坐标曲线 $L$ 的方程为 $r=\theta$，在极坐标点
+    $(r,\theta)=(\pi/2,\pi/2)$ 处的切线方程为 \blank。
+
+  \item 长为 $1$ 的细棒位于 $x$ 轴上的 $[0,1]$，线密度为
+    $\rho(x)=-x^2+2x+1$，其质心坐标为 \blank。
+
+  \item 若二次型 $x_1^2-x_2^2+2ax_1x_3+4x_2x_3$ 的负惯性指数为 $1$，
+    则 $a$ 的取值范围为 \blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求极限
+    \[
+      \lim_{x\to+\infty}
+      \frac{\displaystyle\int_1^x[t^2(\mathrm e^{1/t}-1)-t]\,\mathrm dt}
+        {x^2\ln(1+1/x)} .
+    \]
+
+  \item （10 分）函数 $y=y(x)$ 满足 $x^2+y^2y'=1-y'$，且 $y(2)=0$。
+    求 $y(x)$ 的极大值和极小值。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）令 $D=\{(x,y)\mid 1\le x^2+y^2\le4,\ x\ge0,\ y\ge0\}$。
+    计算
+    \[
+      \iint_D\frac{x\sin\bigl(\pi\sqrt{x^2+y^2}\bigr)}{x+y}\,
+        \mathrm dx\,\mathrm dy .
+    \]
+
+  \Needspace{9\baselineskip}
+  \item （10 分）设 $f$ 二阶连续可导，$z=f(\mathrm e^x\cos y)$ 满足
+    \[
+      \frac{\partial^2z}{\partial x^2}+\frac{\partial^2z}{\partial y^2}
+        =(4z+\mathrm e^x\cos y)\mathrm e^{2x}.
+    \]
+    若 $f(0)=f'(0)=0$，求 $f(u)$。
+
+  \Needspace{11\baselineskip}
+  \item （10 分）函数 $f,g$ 在 $[a,b]$ 上连续，$f$ 单调增加，
+    $0\le g(x)\le1$。证明
+    \begin{enumerate}
+      \item $0\le\displaystyle\int_a^x g(t)\,\mathrm dt\le x-a$（$x\in[a,b]$）。
+      \item $\displaystyle\int_a^{\,a+\int_a^b g(t)\,\mathrm dt} f(x)\,\mathrm dx
+        \le \displaystyle\int_a^b f(x)g(x)\,\mathrm dx$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $f(x)=x/(1+x)$（$x\in[0,1]$），并定义函数列
+    $f_1=f$、$f_n=f\circ f_{n-1}$（$n\ge2$）。
+    记 $S_n$ 为曲线 $y=f_n(x)$、直线 $x=1$ 和 $x$ 轴围成的区域面积，
+    求 $\displaystyle\lim_{n\to\infty}nS_n$。
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $\partial f(x,y)/\partial y=2(y+1)$，
+    且 $f(y,y)=(y+1)^2-(2-y)\ln y$。
+    求曲线 $f(x,y)=0$ 围成的图形绕直线 $y=-1$ 旋转所得立体的体积。
+
+  \Needspace{12\baselineskip}
+  \item （11 分）设 $E$ 为三阶单位矩阵，
+    \[
+      A=\begin{pmatrix}
+        1&-2&3&-4\\
+        0&1&-1&1\\
+        1&2&0&-3
+      \end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 求方程组 $AX=0$ 的一个基础解系。
+      \item 求满足 $AB=E$ 的所有矩阵 $B$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item （11 分）证明下列两个 $n$ 阶矩阵相似。
+    \[
+      \begin{pmatrix}
+        1&1&\cdots&1\\
+        1&1&\cdots&1\\
+        \vdots&\vdots&&\vdots\\
+        1&1&\cdots&1
+      \end{pmatrix},
+      \qquad
+      \begin{pmatrix}
+        0&\cdots&0&1\\
+        0&\cdots&0&2\\
+        \vdots&&\vdots&\vdots\\
+        0&\cdots&0&n
+      \end{pmatrix}.
+    \]
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{B。}
+    两个量分别与 $(2x)^\alpha$、$(x^2/2)^{1/\alpha}$ 等价。
+    除以 $x$ 后，得到的极限要同时为零，需 $\alpha>1$ 与 $2/\alpha>1$，
+    所以 $1<\alpha<2$。
+
+  \item \textbf{C。}
+    当 $x\to\pm\infty$ 时，$\sin(1/x)\to0$，故 C 有斜渐近线 $y=x$。
+    对 A，斜率只能是 $1$，但 $y-x=\sin x$ 没有极限。
+    B、D 具有二次增长，且四条曲线均不在有限点附近发散至无穷大。
+
+  \item \textbf{D。}
+    $g$ 是连接 $(0,f(0))$ 与 $(1,f(1))$ 的弦线。若 $f''\ge0$，则 $f$ 为凸函数，
+    由凸性不等式 $f((1-x)0+x\cdot1)\le(1-x)f(0)+xf(1)$ 即得结论。
+
+  \item \textbf{C。}
+    在 $t=1$ 附近，$x'(t)=2t\ne0$。计算得
+    $\mathrm dy/\mathrm dx=1+2/t$，$\mathrm d^2y/\mathrm dx^2=-1/t^3$。
+    在 $t=1$ 处，曲率半径为 $(1+3^2)^{3/2}/1=10\sqrt{10}$。
+
+  \item \textbf{D。}
+    由 $\arctan x=x/(1+\xi^2)$，得到 $\xi^2=(x-\arctan x)/\arctan x$。
+    利用 $\arctan x=x-x^3/3+O(x^5)$，可知 $\xi^2/x^2\to 1/3$。
+
+  \item \textbf{A。}
+    $u$ 在有界闭区域上连续，因而能取得最大值和最小值。
+    任一内部驻点的 Hessian 行列式为 $u_{xx}u_{yy}-u_{xy}^2
+    =-u_{xx}^2-u_{xy}^2<0$，故内部驻点均不是极值点。
+    因此最大值和最小值都只能在边界取得。
+
+  \item \textbf{B。}
+    按 $1,3,2,4$ 重排行，按 $2,3,1,4$ 重排列，就得到两个相同的对角块
+    $\begin{pmatrix}a&b\\c&d\end{pmatrix}$。
+    行置换为奇置换，列置换为偶置换，故原行列式为 $-(ad-bc)^2$。
+
+  \item \textbf{A。}
+    若 $\alpha_1,\alpha_2,\alpha_3$ 线性无关，则对任意 $k,l$，
+    线性关系 $s(\alpha_1+k\alpha_3)+t(\alpha_2+l\alpha_3)=0$ 都推出 $s=t=0$。
+    反过来，可取 $\alpha_1,\alpha_2$ 线性无关而 $\alpha_3=0$。
+    这时两个组合对所有 $k,l$ 都无关，但原三个向量相关。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$3\pi/8$。}
+    分母是 $(x+1)^2+4$。计算
+    $\bigl[\tfrac12\arctan((x+1)/2)\bigr]_{-\infty}^{1}
+      =\tfrac12(\pi/4+\pi/2)=3\pi/8$。
+
+  \item \textbf{$1$。}
+    由奇性有 $f(0)=0$，积分得 $f(1)=\int_0^1 2(x-1)\,\mathrm dx=-1$。
+    用周期性和奇性得到 $f(7)=f(-1)=-f(1)=1$。
+
+  \item \textbf{$-\tfrac12\,\mathrm dx-\tfrac12\,\mathrm dy$。}
+    当 $x=y=1/2$ 时，方程给出 $\mathrm e^z+z=1$，唯一解是 $z=0$。
+    原等式作全微分，在该点化为 $\mathrm dx+\mathrm dy+2\,\mathrm dz=0$。
+
+  \item \textbf{$y=\pi/2-2x/\pi$。}
+    令 $x=\theta\cos\theta$、$y=\theta\sin\theta$。
+    在 $\theta=\pi/2$ 时，点为 $(0,\pi/2)$，参数导数分别为 $-\pi/2$、$1$，
+    故切线斜率为 $-2/\pi$。
+
+  \item \textbf{$11/20$。}
+    总质量是 $\int_0^1\rho(x)\,\mathrm dx=5/3$，关于原点的一次矩是
+    $\int_0^1x\rho(x)\,\mathrm dx=11/12$。两者相除得 $11/20$。
+
+  \item \textbf{$[-2,2]$。}
+    配方得到 $(x_1+ax_3)^2-(x_2-2x_3)^2+(4-a^2)x_3^2$。
+    三个新变量来自可逆变换，故要求恰有一个负系数，即 $4-a^2\ge0$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 当 $t\to+\infty$ 时，$\mathrm e^{1/t}=1+1/t+1/(2t^2)+O(t^{-3})$，
+    所以被积函数是 $1/2+O(t^{-1})$，分子为 $x/2+O(\ln x)$。
+    分母 $x^2\ln(1+1/x)\sim x$，故极限等于 $1/2$。
+
+  \Needspace{11\baselineskip}
+  \item 移项得 $(1+y^2)y'=1-x^2$，可见 $y'$ 在 $(-\infty,-1)$ 和 $(1,\infty)$
+    为负，在 $(-1,1)$ 为正。因此 $-1$、$1$ 分别是极小值点和极大值点。
+    积分并利用 $y(2)=0$，得
+    \[
+      y+\frac{y^3}{3}=x-\frac{x^3}{3}+\frac23.
+    \]
+    左式严格单调，代入 $x=-1,1$ 分别得 $y(-1)=0$、$y(1)=1$。
+    故极小值为 $0$，极大值为 $1$。
+
+  \Needspace{13\baselineskip}
+  \item 交换 $x,y$ 保持 $D$ 不变，故可把原被积式与交换后的式子相加取平均。
+    两个分子中的 $x,y$ 相加后与分母抵消。改用极坐标得
+    \[
+      \frac12\iint_D \sin\bigl(\pi\sqrt{x^2+y^2}\bigr)\,\mathrm dx\,\mathrm dy
+      =\frac{\pi}{4}\int_1^2 r\sin(\pi r)\,\mathrm dr=-\frac34 .
+    \]
+    末步用分部积分，径向积分等于
+    $\bigl[-r\cos(\pi r)/\pi+\sin(\pi r)/\pi^2\bigr]_1^2=-3/\pi$。
+
+  \Needspace{14\baselineskip}
+  \item 令 $u=\mathrm e^x\cos y$，则 $u_{xx}+u_{yy}=0$，
+    $u_x^2+u_y^2=\mathrm e^{2x}$。因此
+    \[
+      z_{xx}+z_{yy}=f''(u)(u_x^2+u_y^2)+f'(u)(u_{xx}+u_{yy})
+        =f''(u)\mathrm e^{2x}.
+    \]
+    代入题设可得 $f''-4f=u$。齐次解为 $C_1\mathrm e^{2u}+C_2\mathrm e^{-2u}$，
+    一个特解为 $-u/4$。初值给出 $C_1+C_2=0$、$2C_1-2C_2=1/4$。
+    故 $f(u)=(\mathrm e^{2u}-\mathrm e^{-2u})/16-u/4$。
+
+  \Needspace{14\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $0\le g(t)\le1$ 在 $[a,x]$ 上积分，就得到所需的上下界。
+      \item 令 $c=a+\int_a^b g(t)\,\mathrm dt$，第一问保证 $c\in[a,b]$。
+        由于 $\int_a^c(g-1)+\int_c^b g=0$，所需的积分差可写成
+        \[
+          \int_a^c(f(x)-f(c))(g(x)-1)\,\mathrm dx
+          +\int_c^b(f(x)-f(c))g(x)\,\mathrm dx .
+        \]
+        前一项的两个因子都非正，后一项的两个因子都非负，所以积分差非负。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item 直接将 $x/(1+kx)$ 代入 $f$，所得为 $x/[1+(k+1)x]$。
+    由归纳法知 $f_n(x)=x/(1+nx)$，对 $x\in[0,1]$ 均非负。因此
+    \[
+      nS_n=\int_0^1 \frac{nx}{1+nx}\,\mathrm dx
+           =1-\frac{\ln(1+n)}{n}\longrightarrow1 .
+    \]
+
+  \Needspace{15\baselineskip}
+  \item 对 $y$ 积分，写出 $f(x,y)=(y+1)^2+h(x)$。
+    用对角线上的条件得到 $h(x)=-(2-x)\ln x$（$x>0$）。
+    等高曲线为 $(y+1)^2=(2-x)\ln x$，右边非负恰在 $[1,2]$。
+    此图形关于 $y=-1$ 对称，旋转截面为半径 $\sqrt{(2-x)\ln x}$ 的圆。
+    所求体积为
+    \[
+      V=\pi\int_1^2(2-x)\ln x\,\mathrm dx
+        =\pi\left[\left(2x-\frac{x^2}{2}\right)\ln x-2x+\frac{x^2}{4}\right]_1^2
+        =\pi\left(2\ln2-\frac54\right).
+    \]
+
+  \Needspace{17\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 设 $M$ 由 $A$ 的前 3 列组成。因 $\det M=1$，它可逆，且
+        \[
+          M^{-1}=\begin{pmatrix}2&6&-1\\-1&-3&1\\-1&-4&1\end{pmatrix}.
+        \]
+        令 $x_4=1$，则 $AX=0$ 等价于
+        $M(x_1,x_2,x_3)^{\mathsf T}=(4,-1,3)^{\mathsf T}$，
+        求得 $\xi=(-1,2,3,1)^{\mathsf T}$。
+        由于 $A$ 的秩为 $3$，$\xi$ 构成一个基础解系。
+      \item 在 $M^{-1}$ 下方添一行零得到一个特解 $B_0$。任意解与 $B_0$ 的差
+        每一列均属于 $\ker A$，所以所有解为
+        \[
+          B=\begin{pmatrix}2&6&-1\\-1&-3&1\\-1&-4&1\\0&0&0\end{pmatrix}
+             +\xi\begin{pmatrix}s&t&u\end{pmatrix},
+          \qquad s,t,u\in\mathbb R .
+        \]
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item 将两矩阵分别写为 $A=ww^{\mathsf T}$ 和 $B=ve_n^{\mathsf T}$，
+    其中 $w=(1,\ldots,1)^{\mathsf T}$、$v=(1,2,\ldots,n)^{\mathsf T}$，
+    $e_n$ 是第 $n$ 个坐标单位向量。
+    由 $w^{\mathsf T}w=e_n^{\mathsf T}v=n$，可得 $Aw=nw,\ Bv=nv$。
+    又两矩阵均为秩 $1$，各自零空间有 $n-1$ 个线性无关向量。
+    这些零特征值向量分别与 $w$ 或 $v$ 组成特征向量基，
+    故 $A,B$ 都相似于 $\operatorname{diag}(n,0,\ldots,0)$，从而彼此相似。
+\end{enumerate}
+
+\end{document}

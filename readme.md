@@ -17,7 +17,17 @@ yearly-paper/
 │   └── 2020/main.tex
 └── math-2/
     ├── 2009/main.tex
-    └── 2010/main.tex
+    ├── 2010/main.tex
+    ├── 2011/main.tex
+    ├── 2012/main.tex
+    ├── 2013/main.tex
+    ├── 2014/main.tex
+    ├── 2015/main.tex
+    ├── 2016/main.tex
+    ├── 2017/main.tex
+    ├── 2018/main.tex
+    ├── 2019/main.tex
+    └── 2020/main.tex
 ```
 
 数学一使用 `math-1`，数学二使用 `math-2`。试卷和做题本均采用这两级科目目录。
@@ -35,7 +45,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009、2010、2011、2012、2018、2019、2020 年的做题本，数学二已整理 2009、2010 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009、2010、2011、2012、2018、2019、2020 年的做题本，数学二已整理 2009–2020 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -72,6 +82,23 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2010 年数学（二）来源
 
 采用完整题卷 PDF 的题面和分值，并与研招网图版、闽南师范大学存档核对。第 15、17 题在转载版本中分值有差异，本卷分别采用 11、10 分。第 18 题的油罐截面图按参考图用 TikZ 重绘，答案解析重新推导。 [完整题卷 PDF](https://raw.githubusercontent.com/swjtuhub/SWJTU-Courses/main/%E8%80%83%E7%A0%94%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6/%E7%9C%9F%E9%A2%98/%E6%95%B0%E4%BA%8C%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%901989-2019/2010%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%BA%8C%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf) · [研招网同期图版](https://yz.chsi.com.cn/kyzx/kp/201001/20100112/61499663.html) · [闽南师范大学存档](https://math.mnnu.edu.cn/__local/B/DE/A2/A53030CE78143D8754E9407FB31_DE2CEF50_5B80C.pdf?e=.pdf) · [第 18 题参考图](https://www.csgraduates.com/images/math/2010B1.png)
+
+## 2011–2020 年数学（二）来源
+
+各卷的解析重新推导，题面和分值以可核对的历年存档及同期出版版本为准。具体取舍见各年试卷源码的开头注释。[SWJTU-Courses 数学二题卷目录](https://swjtuhub.cn/%E8%80%83%E7%A0%94%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6/) · [数学二历年题库](https://www.csgraduates.com/study_methods/math/math2/)
+
+| 年份 | 交叉核对来源与版本说明 |
+| --- | --- |
+| 2011 | 重绘第 20 题的容器截面。[考研资料下载中心题卷](https://doc.kmf.com/ky_material/93/dd/93dd71e5b134cd8e0fb77b866153fb64.pdf) |
+| 2012 | 第 17 题采用由曲线 $L$ 与弦 $AB$ 围成的区域，第 22 题核正方程有无穷多解的参数。[中国考研网同期题卷](https://www.chinakaoyan.com/up_files/FCK/File/news/2012/01/12/2012shuxueershiti01.pdf) · [浙江科技大学存档](https://lxy.zust.edu.cn/__local/B/50/BC/3729F48C95787C4C970EC771FC8_A925FF5E_5511A.pdf?e=.pdf) |
+| 2013 | 校对第 6、9、18、20、23 题的符号和条件。第 19 题采用 10 分，与卷首解答题 94 分一致。[浙江科技大学存档](https://lxy.zust.edu.cn/__local/C/FD/56/2ED4557F87D89AC233FDD7A55B2_D3A87FBA_27A68E.pdf?e=.pdf) · [第 19 题分值来源](https://doc.kmf.com/ky_material/2c/15/2c15fad6e34f340613589e0bd8a79f57.pdf) |
+| 2014 | 第 22 题矩阵 $A$ 第 3 行第 4 列采用 $-3$。[2014 年数学二题库](https://www.csgraduates.com/study_methods/math/math2/2014/) |
+| 2015 | 重绘第 4 题图形。第 3 题 A 项采用 $\alpha-\beta>1$，第 6 题选项按 SWJTU-Courses 排序。[闽南师范大学存档](https://math.mnnu.edu.cn/__local/9/6C/06/E40CA58379CB232AEBF10076867_080F66DF_608BF.pdf?e=.pdf) |
+| 2016 | 重绘第 4 题图形，解析补全第 16 题的分段及第 19 题的拼接条件。[新东方同期题卷](https://file.xdf.cn/uploads/151228/124_151228170532e5Y1wqxy5kiH4SBz.pdf) |
+| 2017 | 重绘第 6 题速度曲线，并核对第 4–6 题的选项与推导。[考研帮题卷](https://doc.kmf.com/ky_material/e0/03/e003c6b91ae0dd2628f8b44aa17c90d4.pdf) |
+| 2018 | 第 19 题采用 10 分，解答题合计 94 分。[同期题卷](https://edu.sina.com.cn/kaoyan/2017-12-24/doc-ifypxrpp3665822.shtml) · [考研帮题卷](https://cdn1.kybimg.com/ohr/2017/12/24/175523_5a3f798b8251d.pdf) |
+| 2019 | 第 6 题采用「极限等于零是相切且曲率相等的何种条件」的问法，第 19 题保留指数衰减及区间上限。[中国教育在线图文版](https://kaoyan.eol.cn/shiti/shuxue/201812/t20181224_1638327.shtml) · [第 6 题交叉核对题面](https://kmath.cn/math/Share_Paper.aspx?paperid=904&t=share) |
+| 2020 | 以扫描题面核对公式及分值，第 21 题在解析说明面积比适用的范围。[2020 年数学二扫描卷](https://images.eduego.com/Uploads/file/20231226/e2e44b3accc5cdd49dd39739e01c45ba.pdf) |
 
 ## 新增试卷
 

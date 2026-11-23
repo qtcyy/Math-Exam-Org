@@ -1,0 +1,364 @@
+% 题面据中国教育在线图文版与 SWJTU-Courses PDF 交叉校对，链接见 readme.md。
+% 第 6 题依校核题面，问极限等于零是相切且曲率相等的何种条件。
+% 中国教育在线同期图文版交换了两条件次序。第 19 题以指数衰减版本为准。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2019 年全国硕士研究生招生考试\\数学（二）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0$ 时，若 $x-\tan x$ 与 $x^k$ 是同阶无穷小，则 $k=$（\qquad）
+    \choices{$1$}{$2$}{$3$}{$4$}
+
+  \item $y=x\sin x+2\cos x$ 在 $-\pi/2<x<3\pi/2$ 内的拐点为（\qquad）
+    \choices{$(\pi/2,\pi/2)$}{$(0,2)$}{$(\pi,-2)$}{$(3\pi/2,-3\pi/2)$}
+
+  \Needspace{9\baselineskip}
+  \item 下列哪个反常积分发散？（\qquad）
+    \choices[0.6em]{$\displaystyle\int_0^\infty x\mathrm e^{-x}\,\mathrm dx$}
+                    {$\displaystyle\int_0^\infty x\mathrm e^{-x^2}\,\mathrm dx$}
+                    {$\displaystyle\int_0^\infty\frac{\arctan x}{1+x^2}\,\mathrm dx$}
+                    {$\displaystyle\int_0^\infty\frac{x}{1+x^2}\,\mathrm dx$}
+
+  \item 若 $y''+ay'+by=c\mathrm e^x$ 的通解为
+    $y=(C_1+C_2x)\mathrm e^{-x}+\mathrm e^x$，则 $(a,b,c)=$（\qquad）
+    \choices{$(1,0,1)$}{$(1,0,2)$}{$(2,1,3)$}{$(2,1,4)$}
+
+  \Needspace{11\baselineskip}
+  \item 设 $D=\{(x,y)\mid |x|+|y|\le\pi/2\}$，$r=\sqrt{x^2+y^2}$。记
+    \[
+      \begin{aligned}
+        I_1&=\iint_D r\,\mathrm dx\,\mathrm dy,\qquad
+        I_2=\iint_D\sin r\,\mathrm dx\,\mathrm dy,\\
+        I_3&=\iint_D(1-\cos r)\,\mathrm dx\,\mathrm dy.
+      \end{aligned}
+    \]
+    三者的大小关系为（\qquad）
+    \choices{$I_3<I_2<I_1$}{$I_1<I_2<I_3$}{$I_2<I_1<I_3$}{$I_2<I_3<I_1$}
+
+  \Needspace{7\baselineskip}
+  \item 设 $f,g$ 的二阶导数在 $x=a$ 处连续。
+    则 $\displaystyle\lim_{x\to a}\frac{f(x)-g(x)}{(x-a)^2}=0$ 是
+    曲线 $y=f(x)$、$y=g(x)$ 在 $x=a$ 处相切且曲率相等的（\qquad）
+    \choices{充分非必要条件}{充分必要条件}{必要非充分条件}{既非充分又非必要条件}
+
+  \item 四阶矩阵 $A$ 的伴随矩阵为 $A^*$。若 $Ax=0$ 的基础解系由两个向量组成，
+    则 $A^*$ 的秩为（\qquad）
+    \choices{$0$}{$1$}{$2$}{$3$}
+
+  \Needspace{7\baselineskip}
+  \item 三阶实对称矩阵 $A$ 满足 $A^2+A=2E$、$|A|=4$，其中 $E$ 是单位矩阵。
+    二次型 $x^{\mathsf T}Ax$ 的规范形为（\qquad）
+    \choices{$y_1^2+y_2^2+y_3^2$}{$y_1^2+y_2^2-y_3^2$}
+            {$y_1^2-y_2^2-y_3^2$}{$-y_1^2-y_2^2-y_3^2$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\lim_{x\to0}(x+2^x)^{2/x}=\blank$。
+
+  \item 参数曲线 $x=t-\sin t$、$y=1-\cos t$ 在 $t=3\pi/2$ 对应点处的
+    切线在 $y$ 轴上的截距为 \blank。
+
+  \item 设 $f$ 可导，$z=yf(y^2/x)$，则
+    $\displaystyle 2x\frac{\partial z}{\partial x}+y\frac{\partial z}{\partial y}=\blank$。
+
+  \item 曲线 $y=\ln(\cos x)$ 在 $0\le x\le\pi/6$ 上的弧长为 \blank。
+
+  \item 设 $\displaystyle f(x)=x\int_1^x\frac{\sin(t^2)}{t}\,\mathrm dt$，则
+    $\displaystyle\int_0^1f(x)\,\mathrm dx=\blank$。
+
+  \Needspace{7\baselineskip}
+  \item 设 $A=\begin{pmatrix}1&-1&0&0\\-2&1&-1&1\\3&-2&2&-1\\0&0&3&4\end{pmatrix}$，
+    $A_{ij}$ 为元素 $a_{ij}$ 的代数余子式。则 $A_{11}-A_{12}=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）设
+    \[
+      f(x)=\begin{cases}
+        x^{2x},&x>0,\\
+        x\mathrm e^x+1,&x\le0.
+      \end{cases}
+    \]
+    求 $f'(x)$ 和 $f$ 的极值。
+
+  \item （10 分）求不定积分
+    $\displaystyle\int\frac{3x+6}{(x-1)^2(x^2+x+1)}\,\mathrm dx$。
+
+  \Needspace{9\baselineskip}
+  \item （10 分）设 $y=y(x)$ 是微分方程
+    $\displaystyle y'-xy=\frac{\mathrm e^{x^2/2}}{2\sqrt{x}}$
+    满足 $y(1)=\sqrt{\mathrm e}$ 的特解。
+    \begin{enumerate}
+      \item 求 $y(x)$。
+      \item 设 $D=\{(x,y)\mid 1\le x\le2,\ 0\le y\le y(x)\}$，
+        求 $D$ 绕 $x$ 轴旋转一周所得立体的体积。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设 $D=\{(x,y)\mid |x|\le y,\ (x^2+y^2)^3\le y^4\}$，求
+    $\displaystyle\iint_D\frac{x+y}{\sqrt{x^2+y^2}}\,\mathrm dx\,\mathrm dy$。
+
+  \item （10 分）设 $n$ 为正整数，$S_n$ 为曲线 $y=\mathrm e^{-x}\sin x$
+    （$0\le x\le n\pi$）与 $x$ 轴围成的总面积。求 $S_n$ 和
+    $\displaystyle\lim_{n\to\infty}S_n$。
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $u=u(x,y)$ 满足 $2u_{xx}-2u_{yy}+3u_x+3u_y=0$。
+    确定 $a,b$，使代入 $u(x,y)=v(x,y)\mathrm e^{ax+by}$ 后，
+    得到关于 $v$ 且不含一阶偏导数的方程。
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $f$ 在 $[0,1]$ 上二阶可导，且
+    $f(0)=0$、$f(1)=1$、$\displaystyle\int_0^1f(x)\,\mathrm dx=1$。证明：
+    \begin{enumerate}
+      \item 存在 $\xi\in(0,1)$，使 $f'(\xi)=0$。
+      \item 存在 $\eta\in(0,1)$，使 $f''(\eta)<-2$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item （11 分）给定两组列向量
+    \[
+      \begin{aligned}
+        \alpha_1&=(1,1,4)^{\mathsf T},&
+        \alpha_2&=(1,0,4)^{\mathsf T},&
+        \alpha_3&=(1,2,a^2+3)^{\mathsf T},\\
+        \beta_1&=(1,1,a+3)^{\mathsf T},&
+        \beta_2&=(0,2,1-a)^{\mathsf T},&
+        \beta_3&=(1,3,a^2+3)^{\mathsf T}.
+      \end{aligned}
+    \]
+    若两组向量等价，求 $a$ 的取值范围，并将 $\beta_3$ 用
+    $\alpha_1,\alpha_2,\alpha_3$ 线性表示。
+
+  \Needspace{10\baselineskip}
+  \item （11 分）已知矩阵
+    \[
+      A=\begin{pmatrix}-2&-2&1\\2&x&-2\\0&0&-2\end{pmatrix},\qquad
+      B=\begin{pmatrix}2&1&0\\0&-1&0\\0&0&y\end{pmatrix}
+    \]
+    相似。
+    \begin{enumerate}
+      \item 求 $x,y$。
+      \item 求一个可逆矩阵 $P$，使 $P^{-1}AP=B$。
+    \end{enumerate}
+\end{enumerate}
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。} $\tan x=x+x^3/3+o(x^3)$，故 $x-\tan x\sim-x^3/3$。
+
+  \item \textbf{C。} $y''=-x\sin x$ 在 $x=0$ 两侧都为负，
+    在 $x=\pi$ 处从负变正。其余内部点的二阶导数非零，故唯一拐点为 $(\pi,-2)$。
+
+  \item \textbf{D。}
+    A 由分部积分得 $1$。B 令 $t=x^2$ 得 $1/2$。
+    C 令 $u=\arctan x$ 得 $\int_0^{\pi/2}u\,\mathrm du$，收敛。
+    D 的原函数为 $\tfrac12\ln(1+x^2)$，它在无穷远处发散。
+
+  \item \textbf{D。}
+    齐次解的形式表明特征方程有二重根 $-1$，
+    故 $a=2$、$b=1$。将特解 $\mathrm e^x$ 代入即得 $c=4$。
+
+  \item \textbf{A。}
+    在 $D$ 上 $0\le r\le\pi/2$，而在 $0<r<\pi/2$ 内，
+    $1-\cos r<\sin r<r$。第一项不等式由 $\sin r+\cos r>1$ 得到，
+    第二项由 $\sin r<r$ 得到。区域内部有正面积，故 $I_3<I_2<I_1$。
+
+  \item \textbf{A。}
+    若极限为零，对 $f-g$ 在 $a$ 处作二阶展开可知，
+    其常数项、一次项、二次项均为零，因此两曲线相切且曲率相等。
+    反过来，曲率只含二阶导数的绝对值。取 $f(x)=(x-a)^2$、
+    $g(x)=-(x-a)^2$，两曲线相切且曲率相等，但题中商恒为 $2$。
+    因此极限等于零是充分非必要条件。
+
+  \item \textbf{A。} 由秩与零空间维数之和等于 $4$，得 $\operatorname{rank}A=2$。
+    所有三阶子式均为零，故 $A^*=O$。
+
+  \item \textbf{C。}
+    $A$ 的特征值只可能是 $1,-2$。三者之积为 $4$，所以有两个 $-2$、一个 $1$。
+    实对称性保证可正交对角化，再将负平方项的系数归一化即得 C。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$4\mathrm e^2$。}
+    取对数，使用 $x+2^x=1+(1+\ln2)x+o(x)$，
+    得极限的对数为 $2(1+\ln2)$。
+
+  \item \textbf{$3\pi/2+2$。}
+    切点为 $(3\pi/2+1,1)$，斜率为 $\sin t/(1-\cos t)=-1$。
+    将 $x=0$ 代入切线得所求截距。
+
+  \item \textbf{$z$。}
+    令 $u=y^2/x$，则 $2xu_x+yu_y=0$。
+    对 $z=yf(u)$ 使用乘积法则，$f'(u)$ 的项抵消，余下 $yf(u)$。
+
+  \item \textbf{$\tfrac12\ln3$。}
+    斜率为 $-\tan x$，弧长为
+    $\int_0^{\pi/6}\sec x\,\mathrm dx=[\ln(\sec x+\tan x)]_0^{\pi/6}$。
+
+  \item \textbf{$(\cos1-1)/4$。}
+    将积分换序得
+    $-\int_0^1\frac{\sin(t^2)}{t}\int_0^t x\,\mathrm dx\,\mathrm dt
+    =-\tfrac12\int_0^1t\sin(t^2)\,\mathrm dt$，令 $u=t^2$ 即得结果。
+
+  \item \textbf{$-4$。}
+    由第一行展开，$A_{11}-A_{12}=|A|$。
+    向第二、三行分别加第一行的 $2,-3$ 倍，再将第二行加到第三行。
+    取右下三阶子式，得到
+    $\begin{vmatrix}-1&-1&1\\0&1&0\\0&3&4\end{vmatrix}=-4$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 分别求导得
+    \[
+      f'(x)=\begin{cases}
+        2x^{2x}(1+\ln x),&x>0,\\
+        (1+x)\mathrm e^x,&x<0.
+      \end{cases}
+    \]
+    因为 $x^{2x}\to1$，函数在 $0$ 处连续。左差商趋于 $1$，
+    而右差商 $(\mathrm e^{2x\ln x}-1)/x\sim 2\ln x$，趋于 $-\infty$，
+    故 $f'(0)$ 不存在。导数在由 $-1,0,\mathrm e^{-1}$ 分隔的四个区间上依次为
+    负、正、负、正。极小值为 $f(-1)=1-\mathrm e^{-1}$ 和
+    $f(\mathrm e^{-1})=\mathrm e^{-2/\mathrm e}$，极大值为 $f(0)=1$。
+
+  \Needspace{9\baselineskip}
+  \item 部分分式分解给出
+    \[
+      \frac{3x+6}{(x-1)^2(x^2+x+1)}
+        =-\frac{2}{x-1}+\frac3{(x-1)^2}+\frac{2x+1}{x^2+x+1}.
+    \]
+    逐项积分，得 $-2\ln|x-1|-3/(x-1)+\ln(x^2+x+1)+C$。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 乘积分因子 $\mathrm e^{-x^2/2}$ 得
+        $(y\mathrm e^{-x^2/2})'=1/(2\sqrt x)$，所以
+        $y=(\sqrt x+C)\mathrm e^{x^2/2}$。由初值得 $C=0$。
+      \item 由圆盘法得
+        \[
+          V=\pi\int_1^2 y(x)^2\,\mathrm dx
+            =\pi\int_1^2x\mathrm e^{x^2}\,\mathrm dx
+            =\frac\pi2(\mathrm e^4-\mathrm e).
+        \]
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item 用极坐标可得 $\pi/4\le\theta\le3\pi/4$、$0\le r\le\sin^2\theta$。
+    $D$ 关于 $y$ 轴对称，分子的 $x$ 项积分为零，故
+    \[
+      I=\int_{\pi/4}^{3\pi/4}\int_0^{\sin^2\theta}r\sin\theta\,\mathrm dr\,\mathrm d\theta
+       =\frac12\int_{\pi/4}^{3\pi/4}\sin^5\theta\,\mathrm d\theta
+       =\int_0^{1/\sqrt2}(1-u^2)^2\,\mathrm du
+       =\frac{43\sqrt2}{120},
+    \]
+    其中 $u=\cos\theta$。
+
+  \Needspace{11\baselineskip}
+  \item 令 $q=\mathrm e^{-\pi}$。用 $x=k\pi+t$ 得
+    第 $k$ 段（$0\le k<n$）面积为 $q^k\int_0^\pi\mathrm e^{-t}\sin t\,\mathrm dt$，
+    其中基本积分为 $(1+q)/2$。于是
+    \[
+      S_n=\frac{(1+q)(1-q^n)}{2(1-q)},\qquad
+      \lim_{n\to\infty}S_n=\frac{1+q}{2(1-q)}.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item 代入后约去 $\mathrm e^{ax+by}$，左边为
+    \[
+      2v_{xx}-2v_{yy}+(4a+3)v_x+(3-4b)v_y+(2a^2-2b^2+3a+3b)v.
+    \]
+    消去一阶项需 $a=-3/4$、$b=3/4$。此时零阶系数也为零，
+    得到 $v_{xx}-v_{yy}=0$。
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 由于 $f(0)=0$ 且 $f$ 连续，若 $f$ 在全区间均不超过 $1$，
+        积分就会严格小于 $1$。故 $f$ 在内部某处大于 $1$，
+        最大值在内点取得，由费马定理，其导数为零。
+      \item 假设在 $(0,1)$ 上恒有 $f''\ge-2$，则 $g(x)=f(x)+x^2$ 为凸函数。
+        由 $g(0)=0$、$g(1)=2$，得 $g(x)\le2x$，
+        从而 $f(x)\le2x-x^2$。积分给出 $\int_0^1f(x)\,\mathrm dx\le2/3$，
+        与题设矛盾。因此存在 $\eta\in(0,1)$ 使 $f''(\eta)<-2$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item 以两组向量分别为列构矩阵，行列式为 $-(a^2-1)$ 和 $2(a^2-1)$。
+    当 $a\ne\pm1$ 时，两组都张成 $\mathbb R^3$。当 $a=1$ 时，两组都在平面
+    $z=4x$ 内且各含两个无关向量，所以都张成这个平面。
+    当 $a=-1$ 时，第一组仍张成 $z=4x$，而 $\beta_1$ 不在该平面。
+    因而取值范围为 $a\ne-1$。逐分量比较，有
+    $\beta_3=\alpha_1-\alpha_2+\alpha_3$，对所有允许的 $a$ 都成立。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $-2$ 是 $A$ 的一个特征值，故由 $B$ 的对角元知 $y=-2$。
+        比较两者的迹得 $x-4=1+y=-1$，所以 $x=3$。
+      \item 令 $v_1=(3,-6,0)^{\mathsf T}$、$v_2=(3,-3,0)^{\mathsf T}$、
+        $v_3=(-1,2,4)^{\mathsf T}$。直接代入得
+        $Av_1=2v_1$、$Av_2=v_1-v_2$、$Av_3=-2v_3$。
+        因此取 $P=(v_1,v_2,v_3)$ 即有 $AP=PB$。
+        $\det P=36\ne0$，所以 $P^{-1}AP=B$。
+    \end{enumerate}
+\end{enumerate}
+\end{document}

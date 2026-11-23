@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=.30cm,y=.84cm,font=\small]
+  \fill[black!14] (0,1.35) .. controls (3,2.21) and (7,2.21) .. (10,1.35)
+    .. controls (7,.91) and (3,.91) .. (0,1.35);
+  \fill[black!14] (10,1.35) .. controls (14,2.51) and (21,2.51) .. (25,1.35)
+    .. controls (21,.83) and (14,.83) .. (10,1.35);
+  \fill[black!14] (25,1.35) .. controls (26.5,1.87) and (28.5,1.87) .. (30,1.35)
+    .. controls (28.5,1.04) and (26.5,1.04) .. (25,1.35);
+  \draw[->] (-.6,0) -- (32,0) node[right] {$t\,(\mathrm{s})$};
+  \draw[->] (0,-.15) -- (0,2.72) node[above] {$v\,(\mathrm{m/s})$};
+  \foreach \t in {10,25,30} \draw[line width=.35pt] (\t,0) -- (\t,1.35);
+  \foreach \t in {5,10,15,20,25,30} \draw (\t,0) -- ++(0,-.08) node[below] {$\t$};
+  \node[below left] at (0,0) {$0$};
+  \draw[thick] (0,1.35) .. controls (3,2.21) and (7,2.21) .. (10,1.35)
+    .. controls (14,.83) and (21,.83) .. (25,1.35)
+    .. controls (26.5,1.87) and (28.5,1.87) .. (30,1.35);
+  \draw[thick,densely dashed] (0,1.35) .. controls (3,.91) and (7,.91) .. (10,1.35)
+    .. controls (14,2.51) and (21,2.51) .. (25,1.35)
+    .. controls (26.5,1.04) and (28.5,1.04) .. (30,1.35);
+  \node at (5,1.59) {$10$};
+  \node at (17.5,1.65) {$20$};
+  \node[above] at (27.5,1.77) {$3$};
+\end{tikzpicture}
