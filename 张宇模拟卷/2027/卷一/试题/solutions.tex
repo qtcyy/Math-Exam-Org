@@ -1,0 +1,193 @@
+% 据解析分册（数学一）卷（一）第 1--12 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{C。} 当 $x\to0^+$ 时，$y\to+\infty$，故 $x=0$ 是铅直渐近线。
+    当 $x\to\pm\infty$ 时，$\mathrm e^{1/x}=1+1/x+O(x^{-2})$，
+    故 $y=x+3+O(x^{-1})$。两端对应同一条斜渐近线 $y=x+3$，共两条渐近线。
+
+  \item \textbf{B。} 利用 $\lim_{x\to0}\ln(1+x)/x=1$，分别求左右导数，得
+    $F'_+(0)=f'(0)-f(0)$，$F'_-(0)=f'(0)+f(0)$。两者相等当且仅当 $f(0)=0$，
+    此时 $F'(0)=f'(0)$。
+
+  \item \textbf{A。} 记 $D$ 为 $L$ 围成的圆盘，由格林公式，
+    \[
+      I=2\iint_D(x+y-2)\,\mathrm dx\,\mathrm dy,\quad
+      J=2\iint_D(x+y)\,\mathrm dx\,\mathrm dy,\quad
+      K=2\iint_D(y-x)\,\mathrm dx\,\mathrm dy.
+    \]
+    在圆盘内部 $0<x+y<2$，故 $I<0<J$。交换 $x,y$ 保持 $D$ 不变，$K$ 的被积函数变号，
+    因此 $K=0$。
+
+  \item \textbf{D。} 令 $v=\mathrm e^{xy}+z-t$，原方程化为
+    $\displaystyle\int_{\mathrm e^{xy}}^z\varphi(v)\,\mathrm dv=xyz$。
+    对 $x,y$ 分别求偏导，令 $H=z+\mathrm e^{xy}\varphi(\mathrm e^{xy})$，得
+    \[
+      (\varphi(z)-xy)z_x=yH,\qquad
+      (\varphi(z)-xy)z_y=xH.
+    \]
+    故 $xz_x-yz_y=0$。由链式法则，
+    \[
+      xu_x-yu_y=2x^2f'_1-2y^2f'_2+xy(xz_x-yz_y)f'_3
+      =2x^2f'_1-2y^2f'_2.
+    \]
+
+  \item \textbf{A。} 对 $A$ 作初等行变换得到
+    $\begin{pmatrix}1&0&1\\0&1&1\\0&0&0\end{pmatrix}$，故 $r(A)=2$，
+    $A\boldsymbol{x}=\boldsymbol{0}$ 的通解为 $\boldsymbol{x}=k(1,1,-1)^{\mathsf T}$。
+    $A$ 与 $A^{\mathsf T}$ 的秩同为 $2$，所以两者的零空间维数均为 $1$。
+
+  \item \textbf{D。} 由 $A^*=-2A$ 可知 $r(A^*)=r(A)$。若 $A$ 不可逆，由 $A\ne O$，
+    其秩只能为 $1$ 或 $2$，对应的伴随矩阵秩分别为 $0$ 或 $1$，均矛盾。
+    因此 $\det A\ne0$，又 $\det(A^*)=(\det A)^2=-8\det A$，得 $\det A=-8$。
+    由 $AA^*=-2A^2=(\det A)I_3$ 得 $A^2=4I_3$，从而 $A^{10}=4^5I_3$。
+
+  \item \textbf{C。} 令 $M=A-B$，则 $M^2=O$，故 $\operatorname{im}M\subseteq\ker M$。
+    由 $M\ne O$ 得 $1\le r(M)\le3-r(M)$，所以 $r(M)=1$。
+    $M$ 的特征值全为 $0$，其迹也为 $0$。若 $M$ 可相似对角化，则 $M=O$，矛盾。
+
+  \item \textbf{C。} 由正态总体的抽样分布，
+    $9S_1^2/\sigma^2\sim\chi^2(9)$，$\sqrt{10}\,\overline X/S_1\sim t(9)$。
+    又 $10S_2^2/\sigma^2=\sum_{i=1}^{10}(X_i/\sigma)^2\sim\chi^2(10)$。
+    由 $\overline X^2\le S_2^2$ 可知 $\lvert\sqrt{10}\,\overline X/S_2\rvert\le\sqrt{10}$，
+    因此该比值不服从 $t(10)$。
+
+  \item \textbf{A。} 令两个偏导等于零，得到
+    $a+bEX=EY$，$aEX+bE(X^2)=E(XY)$。因此
+    $b=\operatorname{Cov}(X,Y)/DX$，$a=EY-bEX$，代回得
+    \[
+      G(a,b)=E\{[(Y-EY)-b(X-EX)]^2\}
+      =DY-\frac{\operatorname{Cov}^2(X,Y)}{DX}=(1-\rho_{XY}^2)DY.
+    \]
+    最后一项的写法使用了题目选项隐含的 $DY>0$（相关系数有定义）。
+
+  \item \textbf{B。} 记 $S=\sum_{i=1}^n x_i$。似然为 $L(\theta)=\theta^{S-n}(1-\theta)^{n-M}$。
+    内点情形下，令 $(\ln L)'=(S-n)/\theta-(n-M)/(1-\theta)=0$，
+    解得 $\widehat\theta=(S-n)/(S-M)$，且对数似然严格凹。
+    若样本全为 $1$ 或全为 $r+1$，公式分别给出边界值 $0$ 或 $1$，
+    此时似然在题设开区间内只有上确界。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\mathrm e^{1/2}$。} 由泰勒展开，
+    $(\mathrm e^x-1)/\sin x=1+x/2+O(x^2)$，故
+    $\cot x\ln[(\mathrm e^x-1)/\sin x]\to1/2$。对该极限取指数即得所求。
+
+  \item \textbf{$0$。} 记所求积分为 $I$，换元 $x=\pi-t$ 得
+    $I=\int_0^\pi f(1-\cos t)\,\mathrm dt$。由于
+    $f(1+\cos t)+f(1-\cos t)=0$，两式相加得 $2I=0$。
+
+  \item \textbf{$5\sqrt2/2$。} 由参数方程，
+    \[
+      x'(t)=\frac{(t-1)^2}{1+t^2},\qquad
+      \frac{\mathrm dy}{\mathrm dx}=\frac1{(t-1)^2},\qquad
+      \frac{\mathrm d^2y}{\mathrm dx^2}=-\frac{2(1+t^2)}{(t-1)^5}.
+    \]
+    在 $t=2$ 处，$y'=1$、$y''=-10$，故曲率为 $10/(1+1^2)^{3/2}=5\sqrt2/2$。
+
+  \item \textbf{$2\pi R^5$。} 记上半球面为 $\Sigma$。球壳上到原点的距离为 $R$，
+    面密度也为 $R$，故
+    \[
+      I_O=\iint_\Sigma (x^2+y^2+z^2)\rho\,\mathrm dS
+      =R^3\iint_\Sigma\mathrm dS=R^3\cdot2\pi R^2=2\pi R^5.
+    \]
+
+  \item \textbf{$\boldsymbol{x}=k(1,1,1)^{\mathsf T}$，$k\in\mathbb R$。}
+    行和为零说明 $(1,1,1)^{\mathsf T}$ 是非零解。由 $r(A)=2$，
+    解空间维数为 $3-2=1$，因此它张成解空间。
+
+  \item \textbf{$1$。} 由二项分布得 $DX=DY=1/4$，再由
+    $1=D(X+Y)=DX+DY+2\operatorname{Cov}(X,Y)$ 得 $\operatorname{Cov}(X,Y)=1/4$，
+    因此 $\rho=\operatorname{Cov}(X,Y)/\sqrt{DX\cdot DY}=1$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 一阶偏导为
+    \[
+      f_x=3x^2-2xy-y,\qquad f_y=2y-x-x^2.
+    \]
+    令二者同时为零，解得驻点 $(0,0)$、$(1,1)$、$\left(\frac12,\frac38\right)$。
+    二阶偏导为 $f_{xx}=6x-2y$、$f_{xy}=-2x-1$、$f_{yy}=2$。
+    在前两个驻点，$f_{xx}f_{yy}-f_{xy}^2$ 都等于 $-1$，故二者为鞍点。
+    在第三个驻点，$f_{xx}=9/4>0$ 且 $f_{xx}f_{yy}-f_{xy}^2=1/2>0$，
+    因此 $f$ 在 $\left(\frac12,\frac38\right)$ 处取得极小值 $-1/64$，无极大值。
+
+  \item 当 $x\ne0$ 时，令 $u=x^2t$，得
+    $\displaystyle f(x)=x^{-2}\int_0^{x^3}g(u)\,\mathrm du$。求导并结合 $f(0)=0$，
+    \[
+      f'(x)=
+      \begin{cases}
+        \displaystyle 3g(x^3)-\frac{2}{x^3}\int_0^{x^3}g(u)\,\mathrm du,&x\ne0,\\[0.55em]
+        0,&x=0.
+      \end{cases}
+    \]
+    其中 $f'(0)$ 由差商求得。由 $g$ 的连续性，
+    $\displaystyle\lim_{x\to0}x^{-3}\int_0^{x^3}g(u)\,\mathrm du=g(0)=0$。
+    故差商的极限为 $0$，且 $\lim_{x\to0}f'(x)=3g(0)-2g(0)=f'(0)$，
+    所以 $f'$ 在 $x=0$ 处连续。
+
+  \item 任取 $a\le x_1<x_2\le b$ 和 $0<t<1$，记 $x_t=tx_1+(1-t)x_2$。
+    由拉格朗日中值定理，存在 $\xi_1\in(x_1,x_t)$、$\xi_2\in(x_t,x_2)$，使
+    \[
+      \frac{f(x_t)-f(x_1)}{x_t-x_1}
+      =f'(\xi_1)\le f'(\xi_2)
+      =\frac{f(x_2)-f(x_t)}{x_2-x_t}.
+    \]
+    将 $x_t-x_1=(1-t)(x_2-x_1)$ 和 $x_2-x_t=t(x_2-x_1)$ 代入，
+    整理得 $f(x_t)\le tf(x_1)+(1-t)f(x_2)$。当 $t=0,1$ 时等号成立，
+    故按原题采用的术语，曲线在 $[a,b]$ 上是凹的（弦在曲线上方）。
+
+  \item 取 $\Sigma$ 为外侧定向，设它围成区域 $\Omega$。由高斯公式，
+    \[
+      \iiint_\Omega 2xz\bigl[\varphi''(y)+\varphi(y)-\mathrm e^y\bigr]\,\mathrm dV=0.
+    \]
+    若连续的被积函数在第一卦限内某点非零，可取其附近的小球使积分非零。
+    故被积函数处处为零，又 $xz>0$，得 $\varphi''(y)+\varphi(y)=\mathrm e^y$。
+    通解为 $C_1\cos y+C_2\sin y+\frac12\mathrm e^y$。
+    代入 $\varphi(\pi)$ 和 $\varphi'(\pi)$ 的值，得 $C_1=C_2=1/2$，因此
+    \[
+      \varphi(y)=\tfrac12(\cos y+\sin y+\mathrm e^y),\qquad y>0.
+    \]
+
+  \Needspace{8\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $A$ 作初等行变换得到 $\begin{pmatrix}1&0&1\\0&1&2\\0&0&0\end{pmatrix}$，
+        故 $\alpha_1,\alpha_2$ 是一个极大线性无关组，且 $\alpha_3=\alpha_1+2\alpha_2$。
+      \item 令 $B=(\alpha_1,\alpha_2)$，则
+        \[
+          A=BC,\quad C=\begin{pmatrix}1&0&1\\0&1&2\end{pmatrix},\quad
+          CB=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+        \]
+        因 $CB$ 是单位矩阵与平方为零的矩阵之和，
+        $(CB)^{n-1}=\begin{pmatrix}1&n-1\\0&1\end{pmatrix}$。因此
+        \[
+          A^n=B(CB)^{n-1}C
+          =\begin{pmatrix}
+            2&2n-3&4n-4\\
+            2&2n-5&4n-8\\
+            -1&3-n&5-2n
+          \end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 由概率之和为 $1$ 得
+        $\displaystyle\sum_{k=1}^\infty(2^{-k-1}+a3^{-k})=\frac12+\frac a2=1$，故 $a=1$。
+      \item 当 $|p|<1$ 时，对几何级数逐项求导，得 $\sum_{k\ge1}kp^k=p/(1-p)^2$。
+        再求导并乘以 $p$，得 $\sum_{k\ge1}k^2p^k=p(1+p)/(1-p)^3$。
+        分别代入 $p=1/2,1/3$，得到
+        \[
+          EX=1+\frac34=\frac74,\qquad E(X^2)=3+\frac32=\frac92,\qquad
+          DX=\frac92-\left(\frac74\right)^2=\frac{23}{16}.
+        \]
+      \item 记 $p_j=P\{X=j\}$。由 $p_1=7/12$、$p_2=17/72$，
+        \[
+          E(X\mid X>1)=\frac{EX-p_1}{1-p_1}=\frac{14}{5},\qquad
+          E(X\mid X>2)=\frac{EX-p_1-2p_2}{1-p_1-p_2}=\frac{50}{13}.
+        \]
+        因此 $E(X\mid X>1)<E(X\mid X>2)$。
+    \end{enumerate}
+\end{enumerate}
