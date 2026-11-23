@@ -1,0 +1,468 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2020 年全国硕士研究生招生考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0^+$ 时，下列四个无穷小量中，哪一个的阶最高？（\qquad）
+    \choices[0.65em]
+      {$\displaystyle\int_0^x(\mathrm e^{t^2}-1)\,\mathrm dt$}
+      {$\displaystyle\int_0^x\ln(1+\sqrt{t^3})\,\mathrm dt$}
+      {$\displaystyle\int_0^{\sin x}\sin(t^2)\,\mathrm dt$}
+      {$\displaystyle\int_0^{1-\cos x}\sqrt{\sin^3 t}\,\mathrm dt$}
+
+  \Needspace{15\baselineskip}
+  \item 函数 $f$ 在 $(-1,1)$ 上有定义，且 $\lim_{x\to0}f(x)=0$。
+    下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.55em]
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$，则 $f$ 在 $x=0$ 处可导。
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{x^2}=0$，则 $f$ 在 $x=0$ 处可导。
+      \item 若 $f$ 在 $x=0$ 处可导，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$。
+      \item 若 $f$ 在 $x=0$ 处可导，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{x^2}=0$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item 设 $f(x,y)$ 在 $(0,0)$ 处可微，且 $f(0,0)=0$。记
+    \[
+      \boldsymbol n=\left(f_x(0,0),f_y(0,0),-1\right),\qquad
+      \boldsymbol v=(x,y,f(x,y)).
+    \]
+    若非零向量 $\boldsymbol\alpha$ 与 $\boldsymbol n$ 垂直，下列哪个极限一定存在？（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{|\boldsymbol n\cdot\boldsymbol v|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{\|\boldsymbol n\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{|\boldsymbol\alpha\cdot\boldsymbol v|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{\|\boldsymbol\alpha\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
+
+  \Needspace{10\baselineskip}
+  \item 幂级数 $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 的收敛半径为 $R$，$r$ 为实数。
+    下列哪项成立？（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散 $\Rightarrow |r|\ge R$}
+      {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 收敛 $\Rightarrow |r|\le R$}
+      {$|r|\ge R\Rightarrow \displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散}
+      {$|r|\le R\Rightarrow \displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 收敛}
+
+  \Needspace{6\baselineskip}
+  \item 矩阵 $A$ 经初等列变换得到 $B$。下列哪项成立？（\qquad）
+    \choices{存在矩阵 $P$ 使 $PA=B$}{存在矩阵 $P$ 使 $BP=A$}
+            {存在矩阵 $P$ 使 $PB=A$}{$Ax=0$ 与 $Bx=0$ 同解}
+
+  \Needspace{12\baselineskip}
+  \item 以下两条直线交于一点。
+    \[
+      \begin{aligned}
+        L_1\colon &\quad
+          \frac{x-a_2}{a_1}=\frac{y-b_2}{b_1}=\frac{z-c_2}{c_1},\\[0.4em]
+        L_2\colon &\quad
+          \frac{x-a_3}{a_2}=\frac{y-b_3}{b_2}=\frac{z-c_3}{c_2}.
+      \end{aligned}
+    \]
+    记 $\alpha_i=(a_i,b_i,c_i)^{\mathsf T}$（$i=1,2,3$），则（\qquad）
+    \choices{$\alpha_1$ 可由 $\alpha_2,\alpha_3$ 线性表示}
+            {$\alpha_2$ 可由 $\alpha_1,\alpha_3$ 线性表示}
+            {$\alpha_3$ 可由 $\alpha_1,\alpha_2$ 线性表示}
+            {$\alpha_1,\alpha_2,\alpha_3$ 线性无关}
+
+  \Needspace{8\baselineskip}
+  \item 三个事件 $A,B,C$ 满足 $P(A)=P(B)=P(C)=1/4$、$P(AB)=0$、
+    $P(AC)=P(BC)=1/12$。其中恰有一个事件发生的概率为（\qquad）
+    \choices{$\dfrac34$}{$\dfrac23$}{$\dfrac12$}{$\dfrac5{12}$}
+
+  \Needspace{8\baselineskip}
+  \item 从总体 $X$ 抽得简单随机样本 $X_1,\ldots,X_{100}$，且 $P(X=0)=P(X=1)=1/2$。
+    记标准正态分布函数为 $\Phi$。用中心极限定理估计
+    $P\bigl\{\sum_{i=1}^{100}X_i\le55\bigr\}$，结果为（\qquad）
+    \choices{$1-\Phi(1)$}{$\Phi(1)$}{$1-\Phi(0.2)$}{$\Phi(0.2)$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\lim_{x\to0}
+    \left(\frac1{\mathrm e^x-1}-\frac1{\ln(1+x)}\right)=\blank$。
+
+  \item 若 $x=\sqrt{t^2+1}$、$y=\ln(t+\sqrt{t^2+1})$，则
+    $\displaystyle\left.\frac{\mathrm d^2 y}{\mathrm dx^2}\right|_{t=1}=\blank$。
+
+  \item 函数 $f$ 满足 $f''+af'+f=0$（$a>0$）、$f(0)=m$、$f'(0)=n$。
+    则 $\displaystyle\int_0^\infty f(x)\,\mathrm dx=\blank$。
+
+  \item 设 $f(x,y)=\displaystyle\int_0^{xy}\mathrm e^{xt^2}\,\mathrm dt$，则
+    $\displaystyle\left.\frac{\partial^2 f}{\partial x\,\partial y}\right|_{(1,1)}=\blank$。
+
+  \Needspace{6\baselineskip}
+  \item 行列式
+    $\displaystyle\begin{vmatrix}
+      a&0&-1&1\\0&a&1&-1\\-1&1&a&0\\1&-1&0&a
+    \end{vmatrix}=\blank$。
+
+  \item $X$ 在区间 $(-\pi/2,\pi/2)$ 上服从均匀分布。若 $Y=\sin X$，
+    则 $\operatorname{Cov}(X,Y)=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求 $f(x,y)=x^3+8y^3-xy$ 的极值。
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设 $L$ 为圆周 $x^2+y^2=2$，沿逆时针方向。计算
+    \[
+      I=\int_L\frac{4x-y}{4x^2+y^2}\,\mathrm dx
+        +\frac{x+y}{4x^2+y^2}\,\mathrm dy.
+    \]
+
+  \item （10 分）数列 $\{a_n\}$ 满足 $a_1=1$ 及
+    $(n+1)a_{n+1}=(n+\tfrac12)a_n$（$n\ge1$）。证明幂级数
+    $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 在 $|x|<1$ 时收敛，并求其和函数。
+
+  \Needspace{9\baselineskip}
+  \item （10 分）取曲面 $z=\sqrt{x^2+y^2}$（$1\le x^2+y^2\le4$）的下侧为 $\Sigma$。
+    设 $f$ 连续，计算
+    \[
+      \begin{aligned}
+        I=\iint_\Sigma &\bigl[xf(xy)+2x-y\bigr]\,\mathrm dy\,\mathrm dz\\
+                      &+\bigl[yf(xy)+2y+x\bigr]\,\mathrm dz\,\mathrm dx
+                       +\bigl[zf(xy)+z\bigr]\,\mathrm dx\,\mathrm dy.
+      \end{aligned}
+    \]
+
+  \Needspace{8\baselineskip}
+  \item （10 分）设 $f\in C^1[0,2]$，且 $f(0)=f(2)=0$。记
+    $M=\max_{x\in[0,2]}|f(x)|$。证明以下两点。
+    \begin{enumerate}
+      \item 存在 $\xi\in(0,2)$，使 $|f'(\xi)|\ge M$。
+      \item 若 $|f'(x)|\le M$ 对所有 $x\in(0,2)$ 成立，则 $M=0$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）二次型 $f(x_1,x_2)=x_1^2-4x_1x_2+4x_2^2$ 经正交变换
+    $\binom{x_1}{x_2}=Q\binom{y_1}{y_2}$ 化为
+    $g(y_1,y_2)=ay_1^2+4y_1y_2+by_2^2$，且 $a\ge b$。
+    \begin{enumerate}
+      \item 求 $a,b$。
+      \item 求正交矩阵 $Q$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $A$ 为二阶矩阵，非零向量 $\alpha$ 不是 $A$ 的特征向量。
+    记 $P=(\alpha,A\alpha)$。
+    \begin{enumerate}
+      \item 证明 $P$ 可逆。
+      \item 若 $A^2\alpha+A\alpha-6\alpha=0$，求 $P^{-1}AP$，
+        并判断 $A$ 能否相似对角化。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）随机变量 $X_1,X_2,X_3$ 相互独立，$X_1,X_2$ 均服从标准正态分布，
+    且 $P(X_3=0)=P(X_3=1)=1/2$。令 $Y=X_3X_1+(1-X_3)X_2$。
+    \begin{enumerate}
+      \item 求 $(X_1,Y)$ 的联合分布函数，用标准正态分布函数 $\Phi$ 表示。
+      \item 证明 $Y$ 服从标准正态分布。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item （11 分）某元件的寿命 $T$ 具有分布函数
+    \[
+      F(t)=
+      \begin{cases}
+        1-\exp[-(t/\theta)^m], & t\ge0,\\
+        0, & t<0,
+      \end{cases}
+      \qquad \theta>0,\ m>0.
+    \]
+    \begin{enumerate}
+      \item 对 $s,t>0$，求 $P(T>t)$ 和 $P(T>s+t\mid T>s)$。
+      \item 取 $n$ 个同类元件做寿命试验，测得寿命为 $t_1,\ldots,t_n$。
+        若 $m$ 已知，求 $\theta$ 的最大似然估计值。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{D。}
+    当 $t\to0^+$，A、B、C、D 的被积函数依次与 $t^2,t^{3/2},t^2,t^{3/2}$ 等价。
+    利用 $\int_0^u t^p\,\mathrm dt=u^{p+1}/(p+1)$ 以及
+    $\sin x\sim x$、$1-\cos x\sim x^2/2$，四项分别等价于
+    \[
+      \frac{x^3}{3},\qquad \frac25x^{5/2},\qquad
+      \frac{x^3}{3},\qquad \frac25\left(\frac{x^2}{2}\right)^{5/2}.
+    \]
+    所以 D 的阶为 $5$，最高。
+
+  \item \textbf{C。}
+    若 $f$ 在 $0$ 处可导，则由连续性得 $f(0)=0$，故
+    $f(x)=f'(0)x+o(|x|)$。除以 $\sqrt{|x|}$ 后极限为零，所以 C 成立。
+    对 A、B，取 $f(0)=1$ 且 $f(x)=0$（$x\ne0$），两个极限条件都成立，但 $f$
+    在 $0$ 处不连续。对 D，取 $f(x)=x$，相应的商为 $1/x$。
+
+  \item \textbf{A。}
+    记 $r=\sqrt{x^2+y^2}$。可微性给出
+    $f(x,y)=f_x(0,0)x+f_y(0,0)y+o(r)$，
+    故 $\boldsymbol n\cdot\boldsymbol v=o(r)$，A 中极限为零。
+    取 $f(x,y)=x$、$\boldsymbol\alpha=(0,1,0)$。分别沿 $y=0$ 和 $x=0$，
+    B 中的商取 $2,\sqrt2$，C 中取 $0,1$，D 中取 $\sqrt2,0$。
+    这三个极限都未必存在。
+
+  \item \textbf{A。}
+    在 $|r|<R$ 时，$\sum_{n\ge1}a_nr^n$ 绝对收敛，抽出的偶数项之和也收敛。
+    取逆否命题即得 A。对 B、C，考虑 $\sum_{k\ge0}x^{2k+1}$，
+    其 $R=1$，但偶数项在任意 $r$ 处都为零。
+    对 D，取 $\sum_{n\ge1}x^{2n}$，其 $R=1$，偶数项在 $r=1$ 时的和发散。
+
+  \item \textbf{B。}
+    初等列变换等价于右乘可逆矩阵，故存在可逆矩阵 $Q$ 使 $AQ=B$，
+    取 $P=Q^{-1}$ 即得 $BP=A$。
+    例如交换 $A=(1,0)$ 的两列得到 $B=(0,1)$，左乘标量无法将两者相互变换，
+    两个齐次方程的解集也不同。
+
+  \item \textbf{C。}
+    将交点分别写成 $\alpha_2+s\alpha_1$ 与 $\alpha_3+t\alpha_2$。
+    两式相等给出 $\alpha_3=s\alpha_1+(1-t)\alpha_2$，故 C 恒成立。
+
+  \item \textbf{D。}
+    因为 $P(AB)=0$，三者同时发生的概率为零。
+    $A,B,C$ 单独发生的概率分别为 $1/4-1/12$、$1/4-1/12$、
+    $1/4-2/12$。三种情况互斥，和为 $5/12$。
+
+  \item \textbf{B。}
+    令 $S=\sum_{i=1}^{100}X_i$。由独立性，$ES=50$，$\operatorname{Var}(S)=25$。
+    中心极限定理给出
+    $P(S\le55)=P((S-50)/5\le1)\approx\Phi(1)$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$-1$。}
+    $\mathrm e^x-1=x+x^2/2+o(x^2)$，$\ln(1+x)=x-x^2/2+o(x^2)$。
+    原式通分后，分子为 $-x^2+o(x^2)$，分母为 $x^2+o(x^2)$。
+
+  \item \textbf{$-\sqrt2$。}
+    $\mathrm dx/\mathrm dt=t/\sqrt{1+t^2}$，
+    $\mathrm dy/\mathrm dt=1/\sqrt{1+t^2}$。在 $t=1$ 的邻域，
+    $\mathrm dy/\mathrm dx=1/t$，再对 $t$ 求导并除以 $\mathrm dx/\mathrm dt$，
+    得 $\mathrm d^2y/\mathrm dx^2=-\sqrt{1+t^2}/t^3$。
+
+  \item \textbf{$am+n$。}
+    特征方程 $\lambda^2+a\lambda+1=0$ 的两根实部均为负。
+    因此解及其导数在 $+\infty$ 处趋于零，且 $\int_0^\infty f(x)\,\mathrm dx$ 收敛。
+    将方程在 $[0,R]$ 上积分，得
+    \[
+      \int_0^R f(x)\,\mathrm dx=f'(0)-f'(R)+a\bigl(f(0)-f(R)\bigr).
+    \]
+    令 $R\to\infty$ 即得所求。
+
+  \item \textbf{$4\mathrm e$。}
+    先对 $y$ 求导得 $f_y=x\mathrm e^{x^3y^2}$，
+    再对 $x$ 求导得 $(1+3x^3y^2)\mathrm e^{x^3y^2}$。
+    代入 $(1,1)$ 即得答案。
+
+  \item \textbf{$a^4-4a^2$。}
+    将原矩阵写成块矩阵 $\begin{pmatrix}aI&C\\C&aI\end{pmatrix}$，
+    其中 $C=\begin{pmatrix}-1&1\\1&-1\end{pmatrix}$。
+    $C$ 的特征值为 $0,-2$，对应特征向量为 $u=(1,1)^{\mathsf T}$、
+    $v=(1,-1)^{\mathsf T}$。拼接列向量 $(u,\pm u)^{\mathsf T}$、
+    $(v,\pm v)^{\mathsf T}$ 可得原矩阵的一组特征向量，特征值依次为
+    $a,a,a-2,a+2$。相乘得 $a^2(a^2-4)$。
+
+  \item \textbf{$2/\pi$。}
+    由对称性，$EX=E(\sin X)=0$。分部积分得
+    \[
+      \operatorname{Cov}(X,Y)
+      =\frac2\pi\int_0^{\pi/2}x\sin x\,\mathrm dx
+      =\frac2\pi[-x\cos x+\sin x]_0^{\pi/2}
+      =\frac2\pi.
+    \]
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 驻点满足 $y=3x^2$、$x=24y^2$，代入得 $x=216x^4$。
+    因此驻点为 $(0,0)$ 和 $(1/6,1/12)$。Hessian 矩阵为
+    \[
+      \begin{pmatrix}6x&-1\\-1&48y\end{pmatrix}.
+    \]
+    在 $(0,0)$ 处行列式为 $-1$，故为鞍点。在 $(1/6,1/12)$ 处，
+    行列式为 $3$，且 $f_{xx}=1>0$，故为极小点。
+    极小值为 $f(1/6,1/12)=-1/216$，无极大值。
+
+  \item 将被积形式分解为
+    \[
+      \frac12\,\mathrm d\ln(4x^2+y^2)+\frac{x\,\mathrm dy-y\,\mathrm dx}{4x^2+y^2}.
+    \]
+    全微分沿闭曲线的积分为零。令 $u=2x,\ v=y$，第二项变为
+    $\tfrac12(u\,\mathrm dv-v\,\mathrm du)/(u^2+v^2)$。
+    变换把 $L$ 映成逆时针绕原点一周的椭圆，在其上取极坐标
+    $u=\rho\cos\varphi,\ v=\rho\sin\varphi$，上式即为
+    $\tfrac12\,\mathrm d\varphi$。因此 $I=\tfrac12\int_0^{2\pi}\mathrm d\varphi=\pi$。
+
+  \Needspace{12\baselineskip}
+  \item 由递推得 $a_n>0$，且 $a_{n+1}/a_n=(n+1/2)/(n+1)\to1$，
+    所以级数收敛半径为 $1$。在 $|x|<1$ 内设和函数为 $S(x)$，
+    将递推式乘 $x^n$ 并从 $n=1$ 求和，得
+    \[
+      S'(x)-1=xS'(x)+\tfrac12S(x).
+    \]
+    故 $(1-x)S'(x)=1+\tfrac12S(x)$，并且 $S(0)=0$。
+    由此 $[\sqrt{1-x}\,(S(x)+2)]'=0$，
+    从而 $S(x)=2\bigl((1-x)^{-1/2}-1\bigr)$。
+
+  \Needspace{12\baselineskip}
+  \item 记 $r=\sqrt{x^2+y^2}$。曲面为 $z=r$，下侧的有向面积元为
+    $(x/r,y/r,-1)\,\mathrm dx\,\mathrm dy$，其投影区域为 $D=\{1\le r\le2\}$。
+    将题给的三个分量与此面积元作内积，并代入 $z=r$，得到
+    \[
+      \frac{x^2+y^2}{r}f(xy)-rf(xy)
+      +\frac{2(x^2+y^2)}{r}-r=r.
+    \]
+    因而
+    \[
+      I=\iint_D r\,\mathrm dx\,\mathrm dy
+        =\int_0^{2\pi}\int_1^2 r^2\,\mathrm dr\,\mathrm d\varphi
+        =\frac{14\pi}{3}.
+    \]
+
+  \Needspace{11\baselineskip}
+  \item 当 $M=0$ 时 $f\equiv0$。下设 $M>0$，取 $x_0\in(0,2)$ 使
+    $|f(x_0)|=M$，再取距离 $x_0$ 较近的端点 $b\in\{0,2\}$。
+    记 $d=|x_0-b|\le1$，$J$ 为以 $x_0,b$ 为端点的区间。
+    \begin{enumerate}
+      \item 对 $J$ 使用拉格朗日中值定理，得某个内部点 $\xi$ 满足
+        $|f'(\xi)|=M/d\ge M$。
+      \item 因为 $f(x_0)\ne0$ 且 $|f|$ 在 $x_0$ 取极大值，
+        所以 $f$ 在该点取极值，$f'(x_0)=0$。
+        由连续性，$J$ 中靠近 $x_0$ 的一段上 $|f'|<M$。
+        若题设的上界成立，则
+        $M=|f(x_0)-f(b)|\le\int_J|f'(x)|\,\mathrm dx<Md\le M$，
+        矛盾，故 $M=0$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对应的对称矩阵为
+        \[
+          A=\begin{pmatrix}1&-2\\-2&4\end{pmatrix},\qquad
+          B=\begin{pmatrix}a&2\\2&b\end{pmatrix}.
+        \]
+        由 $Q^{\mathsf T}AQ=B$ 和 $Q^{-1}=Q^{\mathsf T}$，两矩阵有相同的迹与行列式，
+        所以 $a+b=5$、$ab-4=0$。由 $a\ge b$ 得 $a=4,b=1$。
+      \item 写成 $A=uu^{\mathsf T}$、$B=vv^{\mathsf T}$，其中
+        $u=(1,-2)^{\mathsf T}$、$v=(2,1)^{\mathsf T}$。
+        等式 $Q^{\mathsf T}AQ=B$ 等价于 $Qv=\pm u$。
+        取垂直向量 $u_\perp=(2,1)^{\mathsf T}$ 与 $v_\perp=(-1,2)^{\mathsf T}$，
+        正交性要求 $Qv_\perp=\pm u_\perp$，符号可独立选择。
+        在两组正交基之间写出相应矩阵，得全部解
+        \[
+          Q=\pm\begin{pmatrix}0&1\\-1&0\end{pmatrix},
+          \qquad
+          Q=\pm\frac15\begin{pmatrix}4&-3\\-3&-4\end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 若两列线性相关，由 $\alpha\ne0$ 可得 $A\alpha=\lambda\alpha$，
+        与题设矛盾，故 $P$ 可逆。
+      \item 由 $A^2\alpha=6\alpha-A\alpha$，有
+        \[
+          AP=(A\alpha,6\alpha-A\alpha)
+          =P\begin{pmatrix}0&6\\1&-1\end{pmatrix},\qquad
+          P^{-1}AP=\begin{pmatrix}0&6\\1&-1\end{pmatrix}.
+        \]
+        其特征多项式为 $\lambda^2+\lambda-6=(\lambda-2)(\lambda+3)$。
+        两特征值不同，所以 $A$ 可相似对角化。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 当 $X_3=0$ 时 $Y=X_2$，当 $X_3=1$ 时 $Y=X_1$。
+        对 $X_3$ 分类，利用独立性得
+        \[
+          P(X_1\le x,Y\le y)
+          =\tfrac12\Phi(x)\Phi(y)+\tfrac12\Phi\bigl(\min\{x,y\}\bigr).
+        \]
+      \item 令上式中的 $x\to+\infty$，得到边缘分布函数
+        $\tfrac12\Phi(y)+\tfrac12\Phi(y)=\Phi(y)$。故 $Y\sim N(0,1)$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 生存概率为 $P(T>t)=\exp[-(t/\theta)^m]$。
+        由 $\{T>s+t\}\subset\{T>s\}$ 得
+        \[
+          P(T>s+t\mid T>s)
+          =\frac{P(T>s+t)}{P(T>s)}
+          =\exp\!\left(-\frac{(s+t)^m-s^m}{\theta^m}\right).
+        \]
+      \item 当 $t>0$ 时，密度为 $mt^{m-1}\theta^{-m}\exp[-t^m/\theta^m]$。
+        设 $S=\sum_{i=1}^n t_i^m$，则独立样本的对数似然为
+        $\ell(\theta)=\text{常数}-nm\ln\theta-S/\theta^m$。
+        因为 $\ell'(\theta)=m(S-n\theta^m)/\theta^{m+1}$ 在
+        $\theta=(S/n)^{1/m}$ 两侧由正变负，所以最大似然估计值为
+        \[
+          \widehat\theta=\left(\frac1n\sum_{i=1}^n t_i^m\right)^{1/m}.
+        \]
+    \end{enumerate}
+\end{enumerate}
+\end{document}

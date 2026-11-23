@@ -1,0 +1,209 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+
+\title{2020 年考研数学（一）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 当 $x\to0^+$ 时，下列四个无穷小量中，哪一个的阶最高？（\qquad）
+    \choices[0.65em]
+      {$\displaystyle\int_0^x(\mathrm e^{t^2}-1)\,\mathrm dt$}
+      {$\displaystyle\int_0^x\ln(1+\sqrt{t^3})\,\mathrm dt$}
+      {$\displaystyle\int_0^{\sin x}\sin(t^2)\,\mathrm dt$}
+      {$\displaystyle\int_0^{1-\cos x}\sqrt{\sin^3 t}\,\mathrm dt$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 函数 $f$ 在 $(-1,1)$ 上有定义，且 $\lim_{x\to0}f(x)=0$。
+    下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.55em]
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$，则 $f$ 在 $x=0$ 处可导。
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{x^2}=0$，则 $f$ 在 $x=0$ 处可导。
+      \item 若 $f$ 在 $x=0$ 处可导，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$。
+      \item 若 $f$ 在 $x=0$ 处可导，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{x^2}=0$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $f(x,y)$ 在 $(0,0)$ 处可微，且 $f(0,0)=0$。记
+    \[
+      \boldsymbol n=\left(f_x(0,0),f_y(0,0),-1\right),\qquad
+      \boldsymbol v=(x,y,f(x,y)).
+    \]
+    若非零向量 $\boldsymbol\alpha$ 与 $\boldsymbol n$ 垂直，下列哪个极限一定存在？（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{|\boldsymbol n\cdot\boldsymbol v|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{\|\boldsymbol n\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{|\boldsymbol\alpha\cdot\boldsymbol v|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{\|\boldsymbol\alpha\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 幂级数 $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 的收敛半径为 $R$，$r$ 为实数。
+    下列哪项成立？（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散 $\Rightarrow |r|\ge R$}
+      {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 收敛 $\Rightarrow |r|\le R$}
+      {$|r|\ge R\Rightarrow \displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散}
+      {$|r|\le R\Rightarrow \displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 收敛}
+  \end{practicequestion}
+
+  \begin{practicequestion} 矩阵 $A$ 经初等列变换得到 $B$。下列哪项成立？（\qquad）
+    \choices{存在矩阵 $P$ 使 $PA=B$}{存在矩阵 $P$ 使 $BP=A$}
+            {存在矩阵 $P$ 使 $PB=A$}{$Ax=0$ 与 $Bx=0$ 同解}
+  \end{practicequestion}
+
+  \begin{practicequestion} 以下两条直线交于一点。
+    \[
+      \begin{aligned}
+        L_1\colon &\quad
+          \frac{x-a_2}{a_1}=\frac{y-b_2}{b_1}=\frac{z-c_2}{c_1},\\[0.4em]
+        L_2\colon &\quad
+          \frac{x-a_3}{a_2}=\frac{y-b_3}{b_2}=\frac{z-c_3}{c_2}.
+      \end{aligned}
+    \]
+    记 $\alpha_i=(a_i,b_i,c_i)^{\mathsf T}$（$i=1,2,3$），则（\qquad）
+    \choices{$\alpha_1$ 可由 $\alpha_2,\alpha_3$ 线性表示}
+            {$\alpha_2$ 可由 $\alpha_1,\alpha_3$ 线性表示}
+            {$\alpha_3$ 可由 $\alpha_1,\alpha_2$ 线性表示}
+            {$\alpha_1,\alpha_2,\alpha_3$ 线性无关}
+  \end{practicequestion}
+
+  \begin{practicequestion} 三个事件 $A,B,C$ 满足 $P(A)=P(B)=P(C)=1/4$、$P(AB)=0$、
+    $P(AC)=P(BC)=1/12$。其中恰有一个事件发生的概率为（\qquad）
+    \choices{$\dfrac34$}{$\dfrac23$}{$\dfrac12$}{$\dfrac5{12}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 从总体 $X$ 抽得简单随机样本 $X_1,\ldots,X_{100}$，且 $P(X=0)=P(X=1)=1/2$。
+    记标准正态分布函数为 $\Phi$。用中心极限定理估计
+    $P\bigl\{\sum_{i=1}^{100}X_i\le55\bigr\}$，结果为（\qquad）
+    \choices{$1-\Phi(1)$}{$\Phi(1)$}{$1-\Phi(0.2)$}{$\Phi(0.2)$}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} $\displaystyle\lim_{x\to0}
+    \left(\frac1{\mathrm e^x-1}-\frac1{\ln(1+x)}\right)=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 若 $x=\sqrt{t^2+1}$、$y=\ln(t+\sqrt{t^2+1})$，则
+    $\displaystyle\left.\frac{\mathrm d^2 y}{\mathrm dx^2}\right|_{t=1}=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 函数 $f$ 满足 $f''+af'+f=0$（$a>0$）、$f(0)=m$、$f'(0)=n$。
+    则 $\displaystyle\int_0^\infty f(x)\,\mathrm dx=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $f(x,y)=\displaystyle\int_0^{xy}\mathrm e^{xt^2}\,\mathrm dt$，则
+    $\displaystyle\left.\frac{\partial^2 f}{\partial x\,\partial y}\right|_{(1,1)}=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 行列式
+    $\displaystyle\begin{vmatrix}
+      a&0&-1&1\\0&a&1&-1\\-1&1&a&0\\1&-1&0&a
+    \end{vmatrix}=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} $X$ 在区间 $(-\pi/2,\pi/2)$ 上服从均匀分布。若 $Y=\sin X$，
+    则 $\operatorname{Cov}(X,Y)=\blank$。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）求 $f(x,y)=x^3+8y^3-xy$ 的极值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）设 $L$ 为圆周 $x^2+y^2=2$，沿逆时针方向。计算
+    \[
+      I=\int_L\frac{4x-y}{4x^2+y^2}\,\mathrm dx
+        +\frac{x+y}{4x^2+y^2}\,\mathrm dy.
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）数列 $\{a_n\}$ 满足 $a_1=1$ 及
+    $(n+1)a_{n+1}=(n+\tfrac12)a_n$（$n\ge1$）。证明幂级数
+    $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 在 $|x|<1$ 时收敛，并求其和函数。
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）取曲面 $z=\sqrt{x^2+y^2}$（$1\le x^2+y^2\le4$）的下侧为 $\Sigma$。
+    设 $f$ 连续，计算
+    \[
+      \begin{aligned}
+        I=\iint_\Sigma &\bigl[xf(xy)+2x-y\bigr]\,\mathrm dy\,\mathrm dz\\
+                      &+\bigl[yf(xy)+2y+x\bigr]\,\mathrm dz\,\mathrm dx
+                       +\bigl[zf(xy)+z\bigr]\,\mathrm dx\,\mathrm dy.
+      \end{aligned}
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）设 $f\in C^1[0,2]$，且 $f(0)=f(2)=0$。记
+    $M=\max_{x\in[0,2]}|f(x)|$。证明以下两点。
+    \begin{enumerate}
+      \item 存在 $\xi\in(0,2)$，使 $|f'(\xi)|\ge M$。
+      \item 若 $|f'(x)|\le M$ 对所有 $x\in(0,2)$ 成立，则 $M=0$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）二次型 $f(x_1,x_2)=x_1^2-4x_1x_2+4x_2^2$ 经正交变换
+    $\binom{x_1}{x_2}=Q\binom{y_1}{y_2}$ 化为
+    $g(y_1,y_2)=ay_1^2+4y_1y_2+by_2^2$，且 $a\ge b$。
+    \begin{enumerate}
+      \item 求 $a,b$。
+      \item 求正交矩阵 $Q$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）设 $A$ 为二阶矩阵，非零向量 $\alpha$ 不是 $A$ 的特征向量。
+    记 $P=(\alpha,A\alpha)$。
+    \begin{enumerate}
+      \item 证明 $P$ 可逆。
+      \item 若 $A^2\alpha+A\alpha-6\alpha=0$，求 $P^{-1}AP$，
+        并判断 $A$ 能否相似对角化。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）随机变量 $X_1,X_2,X_3$ 相互独立，$X_1,X_2$ 均服从标准正态分布，
+    且 $P(X_3=0)=P(X_3=1)=1/2$。令 $Y=X_3X_1+(1-X_3)X_2$。
+    \begin{enumerate}
+      \item 求 $(X_1,Y)$ 的联合分布函数，用标准正态分布函数 $\Phi$ 表示。
+      \item 证明 $Y$ 服从标准正态分布。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）某元件的寿命 $T$ 具有分布函数
+    \[
+      F(t)=
+      \begin{cases}
+        1-\exp[-(t/\theta)^m], & t\ge0,\\
+        0, & t<0,
+      \end{cases}
+      \qquad \theta>0,\ m>0.
+    \]
+    \begin{enumerate}
+      \item 对 $s,t>0$，求 $P(T>t)$ 和 $P(T>s+t\mid T>s)$。
+      \item 取 $n$ 个同类元件做寿命试验，测得寿命为 $t_1,\ldots,t_n$。
+        若 $m$ 已知，求 $\theta$ 的最大似然估计值。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}
