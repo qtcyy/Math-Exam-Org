@@ -1,0 +1,189 @@
+% 据解析分册（数学一）卷（五）第 51--64 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{C。} 换元得 $x\int_0^1g(xt)\,\mathrm dt=\int_0^xg(u)\,\mathrm du$。
+    因 $g$ 连续，$f''(x)=2x/(1+x^2)-g(x)$，于是
+    $\lim_{x\to0}f''(x)/x=2-(-3)=5$。故 $f''$ 在 $0$ 左侧为负、右侧为正，
+    $(0,f(0))$ 是拐点。又 $f'(0)=0$，由两侧 $f''$ 的符号可知 $f'$ 在 $0$ 两侧均为正，
+    所以 $0$ 既非极大值点也非极小值点。
+
+  \item \textbf{C。} 固定 $x\ne0$ 时，随 $y\to0$，$x\cos(1/y)$ 振荡，
+    $y\cos(1/x)\to0$，故内层极限不存在。
+    交换 $x,y$ 同理，因此两个累次极限均不存在。
+    但 $|f(x,y)|\le |x|+|y|$，所以二重极限为 $0$。只有第二、第三个结论正确。
+
+  \item \textbf{D。} 取在内点 $c$ 值为 $1$、其他点值为 $0$ 的函数。
+    它的平方积分为零，且积分上限函数恒为零，在 $c$ 处导数不等于 $f(c)$，故第一、第三个结论均不成立。
+    再取在区间左半段为 $0$、右半段为 $1$ 的阶跃函数，平均值为 $1/2$，函数却取不到这个值，
+    从而第二个结论也不成立。由定积分的区间可加性，两段积分之和恒为 $\int_a^b f(t)\,\mathrm dt$，
+    故只有第四个结论正确。
+
+  \item \textbf{A。} 点 $(x,y)$ 到转轴 $y=-1$ 的距离为 $|y+1|$，质量微元为 $\mathrm dx\,\mathrm dy$。
+    以距离平方乘质量微元并积分，得转动惯量 $\iint_D(y+1)^2\,\mathrm dx\,\mathrm dy$。
+
+  \item \textbf{B。} $\alpha_1,\alpha_2$ 线性无关，且 $\alpha_3=3\alpha_1+2\alpha_2$，
+    故两组向量的秩均为 $2$。由 $\beta_3$ 在 $\alpha_1,\alpha_2$ 的张成空间内，
+    $\det(\alpha_1,\alpha_2,\beta_3)=2b-10=0$，得 $b=5$。
+    再由 $\det(\beta_1,\beta_2,\beta_3)=3b-a=0$，得 $a=15$。
+
+  \item \textbf{A。} 记 $\Lambda=\operatorname{diag}(1,2,a)$。
+    题给 $Q^{-1}A^*Q=\Lambda^{-1}$，故 $A^*$ 可逆、$A$ 可逆，且
+    \[
+      Q^{-1}AQ=(\det A)(Q^{-1}A^*Q)^{-1}=(\det A)\Lambda .
+    \]
+    正交变换后，$g(\boldsymbol y)=(\det A)\boldsymbol y^{\mathsf T}\Lambda\boldsymbol y$。
+    取 $\boldsymbol y=(1,0,0)^{\mathsf T}$ 得 $\det A=1$。
+    再由 $Q^{-1}AQ=\Lambda$ 得 $2a=\det A=1$，所以 $a=1/2$，二次型正定。
+
+  \item \textbf{C。} 取前两式之差作为第二行，并利用前两行消去第三行的前两列，
+    可将增广矩阵化为
+    \[
+      \left(\begin{array}{ccc|c}
+        1&1&a&4\\
+        0&2&a-2&8\\
+        0&0&(a+1)(4-a)&2a(a-4)
+      \end{array}\right).
+    \]
+    若 $a\ne-1,4$，三平面交于一点，对应 A。
+    若 $a=4$，方程组有一个自由未知量，三平面交于一条直线，对应 B。
+    若 $a=-1$，方程组无解，且第一、第三个平面的法向量相反、平面不同，对应 D。
+    因此不可能出现 C 所示的无公共交集且两两相交的情形。
+
+  \item \textbf{B。} 由概率积分变换，$U_i=F(X_i)$ 独立同分布且服从 $U(0,1)$，
+    其期望为 $1/2$、方差为 $1/12$。由中心极限定理，
+    \[
+      P\!\left\{\frac1n\sum_{i=1}^nF(X_i)\le\frac12\right\}
+      =P\!\left\{\frac{\sum_{i=1}^n U_i-n/2}{\sqrt{n/12}}\le0\right\}
+      \longrightarrow\Phi(0)=\frac12 .
+    \]
+
+  \item \textbf{B。} 因 $\sigma>0$，
+    $P(\sigma X+\mu\le y)=F((y-\mu)/\sigma)=G(y)$，
+    故 $Y$ 与 $\sigma X+\mu$ 同分布。因此 $EY=\mu(\sigma+1)$，$DY=\sigma^4$。
+
+  \item \textbf{D。} 似然函数为 $2^{-10}\exp[-\sum_{i=1}^{10}|x_i-\theta|]$。
+    将 $x_i$ 和 $x_{11-i}$ 配对（$i=1,\ldots,5$），每对的距离之和恰在
+    $\theta\in[x_i,x_{11-i}]$ 时取到最小值。因此使似然最大的参数构成区间 $[x_5,x_6]$，
+    其中点 $(x_5+x_6)/2$ 对任意样本都属于此区间。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$1$。} 通分得 $(\sqrt{1+x^2}-\cos x)/(x\sin x)$。
+    分子由泰勒展开得 $x^2+o(x^2)$，分母等价于 $x^2$，故极限为 $1$。
+
+  \item \textbf{$19\pi/12$。} 联立两平面方程得 $y=1$、$x=1-z/2$。
+    绕 $z$ 轴旋转后，高度 $z$ 处的截面是半径 $\sqrt{(1-z/2)^2+1}$ 的圆盘，故
+    \[
+      V=\pi\int_0^1\left[(1-z/2)^2+1\right]\,\mathrm dz=\frac{19\pi}{12}.
+    \]
+
+  \item \textbf{$(0,\sqrt3/3)$。} 由原方程得 $(y/x)'=-9x^2+6$，
+    因而 $y=x(-3x^3+6x+C)$。代入 $y(1)=3$ 得 $C=0$。
+    此时 $y''=12-36x^2$，按原卷术语，$y''>0$ 的区间
+    $(0,\sqrt3/3)$ 为所求凹区间。
+
+  \item \textbf{$-\boldsymbol i+2\boldsymbol k$。} 按旋度的定义，
+    \[
+      \operatorname{rot}\boldsymbol F
+      =(x^2-2x)\boldsymbol i-2xy\boldsymbol j+(2z-2y)\boldsymbol k.
+    \]
+    代入 $(1,0,1)$ 即得所求。
+
+  \item \textbf{$\begin{pmatrix}0&1\\-1&1\end{pmatrix}$。}
+    因 $\det A=1$ 且 $P$ 可逆，$PA$ 可逆。
+    对 $(PA)^2=PA$ 两边左乘 $(PA)^{-1}$ 得 $PA=E$，故 $P=A^{-1}$。
+
+  \item \textbf{$1/2$。} $X$ 是三个独立指数寿命的最大值，故对 $t\ge0$ 有
+    $P(X\le t)=(1-\mathrm e^{-\lambda t})^3$。对尾概率积分，
+    \[
+      EX=\int_0^\infty\!\bigl(3\mathrm e^{-\lambda t}-3\mathrm e^{-2\lambda t}
+        +\mathrm e^{-3\lambda t}\bigr)\,\mathrm dt
+        =\frac{11}{6\lambda}.
+    \]
+    令其等于 $11/3$，得 $\lambda=1/2$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item
+    \begin{enumerate}
+      \item 由 $f(0)=0$，原点处差商可写为
+        \[
+          \frac{g(x)-g(0)}{x}=\frac{f(x)-xf'(0)}{x^2}.
+        \]
+        由洛必达法则，其极限为 $\lim_{x\to0}[f'(x)-f'(0)]/(2x)=f''(0)/2$。
+      \item 当 $x\ne0$ 时，$g'(x)=[xf'(x)-f(x)]/x^2$，在这些点连续。
+        当 $x\to0$ 时，分子、分母都趋于零，再由洛必达法则和 $f''$ 的连续性，
+        \[
+          \lim_{x\to0}g'(x)=\lim_{x\to0}\frac{xf''(x)}{2x}
+          =\frac12f''(0)=g'(0).
+        \]
+        故 $g'$ 在 $\mathbb R$ 上连续。
+    \end{enumerate}
+
+  \item 曲线在 $(x,y)$ 处的法线可写成 $X+y'Y=x+y'y$。
+    因 $y>0$，由点到直线的距离公式得 $|x+y'y|/\sqrt{1+(y')^2}=y$。
+    两边平方并约去 $(yy')^2$，得 $x^2+2xyy'=y^2$。
+    该式排除 $x=0$，而曲线经过 $(1,2)$，故在包含该点的函数分支上 $x>0$，
+    且
+    \[
+      \left(\frac{x^2+y^2}{x}\right)'=\frac{x^2+2xyy'-y^2}{x^2}=0.
+    \]
+    代入 $(1,2)$ 得 $x^2+y^2=5x$，即 $y=\sqrt{5x-x^2}$（$0<x<5$）。
+    由 $5x-x^2=25/4-(x-5/2)^2$，函数在 $x=5/2$ 处取得极大值 $5/2$，无极小值。
+
+  \item 由周期性，在 $0<x<2\pi$ 上有 $f(x)=x$。
+    在一个周期 $[0,2\pi]$ 上计算傅里叶系数，得
+    \[
+      \begin{aligned}
+        a_0&=\frac1\pi\int_0^{2\pi}x\,\mathrm dx=2\pi,\\
+        a_n&=\frac1\pi\int_0^{2\pi}x\cos(nx)\,\mathrm dx=0,\qquad
+        b_n=\frac1\pi\int_0^{2\pi}x\sin(nx)\,\mathrm dx=-\frac2n.
+      \end{aligned}
+    \]
+    后两式由分部积分得到。因此傅里叶级数为
+    $\displaystyle\pi-2\sum_{n=1}^{\infty}\frac{\sin(nx)}n$。
+    由傅里叶级数收敛定理，它在 $x\notin2\pi\mathbb Z$ 时等于 $f(x)$，
+    在 $x\in2\pi\mathbb Z$ 时收敛到左右极限的平均值 $\pi$。
+
+  \Needspace{9\baselineskip}
+  \item 取平面 $z=2-x-y$ 上由 $L$ 围成的部分，投影为 $D=\{(x,y):|x|+|y|\le1\}$。
+    按 $L$ 的给定方向，向上的有向面积元为 $(1,1,1)\,\mathrm dx\,\mathrm dy$。
+    被积向量场的旋度为 $(-2y-4z,-6x-2z,-2x-2y)$，故由斯托克斯公式，
+    \[
+      I=\iint_D(-8x-4y-6z)\,\mathrm dx\,\mathrm dy
+       =\iint_D(-12-2x+2y)\,\mathrm dx\,\mathrm dy.
+    \]
+    由对称性，$x,y$ 两项的积分为零。菱形 $D$ 的面积为 $2$，故 $I=-24$。
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 按 $A,B,C,D$ 各点列流量守恒方程，
+        \[
+          x_1+x_2=a,\qquad x_1=40+x_3+x_4,\qquad
+          x_4+x_5=b,\qquad x_2+x_3=100+x_5.
+        \]
+        总流入等于总流出，故 $a=140+b$。令 $x_3=s$、$x_5=t$，得通解
+        \[
+          (x_1,x_2,x_3,x_4,x_5)=(40+b+s-t,\,100-s+t,\,s,\,b-t,\,t).
+        \]
+        各流量非负等价于 $0\le t\le b$、$0\le s\le100+t$。
+      \item 封闭 $x_4$ 即令 $t=b$，此时 $x_2=100+b-s$，取 $s=0$ 得最大值 $100+b$。
+    \end{enumerate}
+
+  \item 启动时立即故障则 $Y=0$，概率为 $p$。
+    成功启动时 $Y=\min(X,2)$，且指数分布的参数为 $\lambda=1/10$。
+    因此对 $0\le y<2$，$P(Y\le y)=p+(1-p)(1-\mathrm e^{-y/10})$。
+    由于 $0\le Y\le2$，完整分布函数为
+    \[
+      F_Y(y)=\begin{cases}
+        0,&y<0,\\
+        1-(1-p)\mathrm e^{-y/10},&0\le y<2,\\
+        1,&y\ge2.
+      \end{cases}
+    \]
+\end{enumerate}
