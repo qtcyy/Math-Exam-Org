@@ -601,6 +601,25 @@
       =\frac{\varepsilon^2}{2}\,\mathrm dt.
     \]
     分母在椭圆上恒为 $\varepsilon^2$，所以 $I=\int_0^{2\pi}\tfrac12\,\mathrm dt=\pi$。
+    \reviewextension{%
+      \textbf{格林公式与挖孔法}\par
+      使用格林公式前，先检查 $P,Q$ 在整个积分区域及其边界附近是否具有连续的一阶偏导数。
+      若内部有奇点，可以挖去一小块包含奇点的区域。剩余区域 $D$ 的正向边界是外圈逆时针、内圈顺时针。
+
+      若将外圈 $L$ 和内圈 $C$ 都记为逆时针方向，则
+      \[
+        \oint_L(P\,\mathrm dx+Q\,\mathrm dy)
+        -\oint_C(P\,\mathrm dx+Q\,\mathrm dy)
+        =\iint_D(Q_x-P_y)\,\mathrm dx\,\mathrm dy.
+      \]
+      若 $Q_x-P_y$ 在 $D$ 上恒为零，就可以把外圈积分换成更容易计算的内圈积分。
+
+      \textbf{经典例子}\enspace
+      沿不经过原点的逆时针简单闭曲线积分
+      $\frac{-y\,\mathrm dx+x\,\mathrm dy}{x^2+y^2}$。
+      原点在曲线内部时，积分为 $2\pi$。原点在外部时，积分为 $0$。
+      计算前先判断曲线是否围住奇点。
+    }
 
   \Needspace{8\baselineskip}
   \item
