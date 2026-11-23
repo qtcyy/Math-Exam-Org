@@ -1,7 +1,7 @@
 .DS_Store
 /yearly-paper/*/*/*.pdf
 /yearly-practice-version/*/*/*.pdf
-/张宇模拟卷/*/*/*/main.pdf
+/张宇模拟卷/*/*/*/*/main.pdf
 *.aux
 *.fdb_latexmk
 *.fls
