@@ -1,0 +1,203 @@
+% 据解析分册（数学一）卷（二）第 13--26 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 将 $\sin t/t$ 在 $t=0$ 处连续延拓为 $1$，得
+    $\int_0^{x^2}(\sin t/t)\,\mathrm dt\sim x^2$，因此 $f(x)/x^2\to-1$。
+    在 $0$ 处展开 $f(x)$，可知 $f(0)=f'(0)=0$、$f''(0)=-2$，
+    故 $x=0$ 是严格极大值点。
+
+  \item \textbf{C。} $\dfrac{\sin^3x}{1+x^2}\cos^4x$、$\ln\dfrac{4+x}{4-x}$ 和
+    $\mathrm e^{x^2}\sin x$ 都是奇函数，在对称区间上的积分为零。
+    因此 $M=\pi$，$N=2\int_0^{\pi/2}\cos^3x\,\mathrm dx=4/3$，$P=-2\pi$，
+    即 $P<N<M$。
+
+  \item \textbf{D。} 沿直线 $y=x$ 趋近原点时，$f(x,x)=1/2$，
+    而沿坐标轴有 $f(x,0)=f(0,y)=0$，故 $f$ 在原点不连续，两条坐标轴上的差商给出
+    $f_x(0,0)=f_y(0,0)=0$。由 $2|xy|\le x^2+y^2$ 得 $|f(x,y)|\le1/2$，
+    从而 $f(x,y)\sin(x+y)\to0$，等于该乘积在原点的值。
+
+  \item \textbf{B。} 三个曲面在 $xOy$ 面的投影都是 $D=\{(x,y):x^2+y^2\le1\}$。
+    由面积公式 $S=\iint_D\sqrt{1+z_x^2+z_y^2}\,\mathrm dx\,\mathrm dy$，
+    $S_1,S_2,S_3$ 的根号内分别为 $1+x^4+y^4$、$1+x^2+y^2$ 和 $1+x^2y^4+x^4y^2$。
+    在 $D$ 上有
+    \[
+      x^2+y^2\ge x^4+y^4\ge x^2y^4+x^4y^2,
+    \]
+    且在 $D$ 内部两坐标都非零时两处不等号均严格，故 $S_2>S_1>S_3$。
+
+  \item \textbf{D。} $A^{\mathsf T}A=E$ 表明 $A$ 的两列正交，\textcircled{1}正确。
+    $\beta=A(A^{\mathsf T}\alpha)$，故方程有解，\textcircled{2}错误。
+    又 $A^{\mathsf T}\beta=A^{\mathsf T}AA^{\mathsf T}\alpha=A^{\mathsf T}\alpha$，
+    故\textcircled{3}正确。于是 $\alpha-\beta$ 与 $A$ 的列空间正交，而 $\beta$ 属于该空间，故\textcircled{4}正确。
+
+  \item \textbf{C。} 若 $A$ 不满秩，取非零 $\boldsymbol{x}$ 使 $A\boldsymbol{x}=0$。
+    由 $A=A^{\mathsf T}$ 有
+    $\boldsymbol{x}^{\mathsf T}(AB+B^{\mathsf T}A)\boldsymbol{x}=0$，
+    与正定矛盾。反之，若 $A$ 满秩，取 $B=A^{-1}$，便有 $AB+B^{\mathsf T}A=2E$，
+    它是正定矩阵。
+
+  \item \textbf{B。} 将 $\xi_1,\xi_2,\xi_3$ 单位化，得一组标准正交基 $\eta_1,\eta_2,\eta_3$。
+    在该基下，$\boldsymbol{x}$ 的坐标满足 $y_1=0$、$y_2^2+y_3^2=1$。
+    因此
+    \[
+      \boldsymbol{x}^{\mathsf T}A\boldsymbol{x}
+      =\lambda_2y_2^2+\lambda_3y_3^2
+      \le\lambda_2(y_2^2+y_3^2)=\lambda_2,
+    \]
+    当 $\boldsymbol{x}=\pm\eta_2$ 时取等号。
+
+  \item \textbf{A。} 独立意味着 $\operatorname{Cov}(\xi,\eta)=0$。展开后交叉项相消，得
+    $\operatorname{Cov}(\xi,\eta)=a^2DX-b^2DY=a^2\sigma_1^2-b^2\sigma_2^2$，
+    所以 $a^2/b^2=\sigma_2^2/\sigma_1^2$。
+
+  \item \textbf{B。} 展开两个补事件的概率可得
+    \[
+      P(\overline A\,\overline B)-P(\overline A)P(\overline B)=P(AB)-P(A)P(B).
+    \]
+    因此两边同时为正。选项 A 的差值是右边的相反数，选项 C、D 的不等式
+    乘去正的条件概率分母后均等价于 $P(AB)<P(A)P(B)$。
+
+  \item \textbf{D。} 因 $F$ 连续且严格递增于 $X$ 的取值区间，$F(X)\sim U(0,1)$。
+    令 $Z=Y/(X+Y)$，对 $0<z<1$，按 $X$ 的取值积分得
+    \[
+      P(Z\le z)=\int_0^\infty\lambda\mathrm e^{-\lambda x}
+        \bigl(1-\mathrm e^{-\lambda zx/(1-z)}\bigr)\,\mathrm dx=z.
+    \]
+    故 $Z\sim U(0,1)$。其余三个选项都有正概率取到大于 $1$ 的值。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\ln 2$。} 分部积分后，边界项 $[-\ln x/(1+x)]_1^{+\infty}$ 为零。
+    余下积分为 $\int_1^{+\infty}\frac{\mathrm dx}{x(1+x)}
+    =[\ln x-\ln(1+x)]_1^{+\infty}=\ln2$。
+
+  \item \textbf{$-4$。} 由 $y=\mathrm e^{xz^2}$ 消去 $y$。在 $x=1/2$ 附近 $x>0$，
+    由第一式知 $z>0$，故等式可写成 $z-xz^2-\ln(xz)=0$。
+    当 $x=1/2$ 时，左边关于 $z$ 的导数是 $1-z-1/z<0$，且 $z=2$ 满足方程。
+    对 $x$ 求导得
+    \[
+      (1-2xz-1/z)z'=z^2+1/x.
+    \]
+    代入 $x=1/2$、$z=2$ 得 $-\tfrac32z'=6$，故 $z'=-4$。
+
+  \item \textbf{$\mathrm e^x$。} 令 $G(x)=\int_{-\infty}^x f(t)\,\mathrm dt$。
+    由 $f$ 单增和积分收敛知 $f$ 不可能取负值，否则该点左侧的积分发散。
+    若 $f$ 在某点为零，则 $G$ 在该点为零，与题设乘积为 $-1$ 矛盾。
+    因此 $f,G$ 都为正。由题意
+    $\int_{+\infty}^x\mathrm dt/f(t)=-1/G(x)$，
+    两边求导得 $1/f(x)=f(x)/G(x)^2$，故 $G=f$。
+    于是 $f'=G'=f$，结合 $f(0)=1$ 得 $f(x)=\mathrm e^x$，代回满足原式。
+
+  \item \textbf{$4(x-y)$。} 散度与梯度的复合是拉普拉斯算子，故
+    $\operatorname{div}(\operatorname{grad}u)=u_{xx}+u_{yy}+u_{zz}=2y+4x-6y=4(x-y)$。
+
+  \item \textbf{$a\ne-1$。} 用（I）的两式与（II）的末式联立，得
+    $(x_1,x_2,x_3,x_4)=x_4(2,6,2,1)$。
+    代入（II）的前两式得 $6(a+1)x_4=0$ 和 $(a+1)x_4=0$。
+    因此恰当 $a\ne-1$ 时只有零公共解。
+
+  \item \textbf{$1-2/\pi$。} 令 $Z=3X-4Y$。由联合正态性及协方差为零，
+    $Z\sim N(0,1)$。由标准正态密度的对称性，
+    \[
+      E|Z|=\frac{2}{\sqrt{2\pi}}\int_0^\infty z\mathrm e^{-z^2/2}\,\mathrm dz
+      =\sqrt{\frac2\pi}.
+    \]
+    又 $E(|Z|^2)=E(Z^2)=1$，故 $D(|Z|)=1-2/\pi$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 利用 $\ln(1+u)$ 在 $0$ 处的泰勒展开，有
+    \[
+      \ln\frac{2+x}{2-x}=\ln(1+x/2)-\ln(1-x/2)
+      =x+\frac{x^3}{12}+o(x^3).
+    \]
+    代回后，$1/x^2$ 项相消，故原极限为 $1-1/12=11/12$。
+
+  \item 两曲面相交处满足 $1-x^2-y^2=2y$，故 $\Omega$ 的投影为
+    $D=\{(x,y):x^2+(y+1)^2\le2\}$，上下界分别是 $z=1-x^2-y^2$ 和 $z=2y$。
+    由高斯公式及 $\operatorname{div}\boldsymbol A=1+2y$，流出通量为
+    \[
+      \Phi=\iiint_\Omega(1+2y)\,\mathrm dV
+      =\iint_D(1+2y)(1-x^2-y^2-2y)\,\mathrm dx\,\mathrm dy.
+    \]
+    令 $x=r\cos\theta,\ y=r\sin\theta-1$，得
+    \[
+      \Phi=\int_0^{2\pi}\int_0^{\sqrt2}(2r\sin\theta-1)(2-r^2)r\,\mathrm dr\,\mathrm d\theta
+      =-2\pi\int_0^{\sqrt2}(2-r^2)r\,\mathrm dr=-2\pi.
+    \]
+
+  \item 按原卷约定，「凹」表示曲线在弦的下方。对任意 $a\le x<t<y\le b$，
+    把 $t$ 写成 $x,y$ 的凸组合，由弦与曲线的关系可得
+    \[
+      \frac{f(t)-f(x)}{t-x}
+      \le\frac{f(y)-f(x)}{y-x}
+      \le\frac{f(y)-f(t)}{y-t}.
+    \]
+    第一处令 $t\to x^+$，第二处令 $t\to y^-$，利用光滑性得到
+    $f'(x)\le[f(y)-f(x)]/(y-x)\le f'(y)$。
+    因此切线斜率在 $[a,b]$ 上单调不减。
+
+  \item
+    \begin{enumerate}
+      \item 对每个给定的正整数 $n$，换元 $u=x-t$ 得
+        \[
+          \mathrm e^{x/n}\int_0^x f(u)\mathrm e^{-u/n}\,\mathrm du=\cos x-1.
+        \]
+        两边求导，左边为 $(\cos x-1)/n+f(x)$，右边为 $-\sin x$。
+        因此 $f(x)=-\sin x+(1-\cos x)/n$。
+      \item 由 $f(0)=0$ 得 $I_n=-1/n$。将几何级数在 $0$ 到 $s$ 之间逐项积分，
+        得 $\sum_{n=1}^\infty s^n/n=-\ln(1-s)$（$|s|<1$）。取 $s=1/2$，
+        所求和为 $-\frac12\ln2$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $A-E$ 的三行分别是 $(1,1,-3)$ 的 $-2,-1,-1$ 倍，
+        且 $(1,1,-3)(-2,-1,-1)^{\mathsf T}=0$，所以 $(A-E)^2=O$。
+        由此知 $A$ 的特征值全为 $1$。若可相似对角化，则 $A=E$，矛盾。
+      \item 记 $P=(p_1,p_2,p_3)$。由 $AP=PB$ 得
+        \[
+          (A-E)p_1=0,\qquad (A-E)p_2=p_3,\qquad (A-E)p_3=0.
+        \]
+        可取 $p_1=(-1,1,0)^{\mathsf T}$、$p_2=(-1,0,0)^{\mathsf T}$，
+        进而取 $p_3=(A-E)p_2=(2,1,1)^{\mathsf T}$。于是
+        \[
+          P=\begin{pmatrix}-1&-1&2\\1&0&1\\0&0&1\end{pmatrix},
+          \qquad \det P=1.
+        \]
+        该 $P$ 可逆，且满足 $P^{-1}AP=B$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 以概率 $\theta/N$ 取到普通硬币，此时 $X$ 服从 $B(2,1/2)$。
+        以概率 $1-\theta/N$ 取到双面正面硬币，此时 $X=2$。
+        由全概率公式，
+        \[
+          P(X=0)=\frac{\theta}{4N},\qquad P(X=1)=\frac{\theta}{2N},\qquad
+          P(X=2)=1-\frac{3\theta}{4N}.
+        \]
+      \item 似然函数为
+        \[
+          L(\theta)=
+          \left(\frac{\theta}{4N}\right)^{n_0}
+          \left(\frac{\theta}{2N}\right)^{n_1}
+          \left(1-\frac{3\theta}{4N}\right)^{n_2}.
+        \]
+        记 $m=n_0+n_1$。在 $0<\theta<N$，对数似然的导数为
+        \[
+          \frac{m}{\theta}-\frac{3n_2}{4N-3\theta}
+          =\frac{4Nm-3n\theta}{\theta(4N-3\theta)}.
+        \]
+        原解析给出未加约束的公式 $\theta_*=4Nm/(3n)$。
+        由导数符号，限制在 $[0,N]$ 时，最大值在 $\widetilde\theta=\min\{N,\theta_*\}$ 处，
+        其中 $m=0$ 时取 $0$，可直接由似然看出。
+        由于 $\theta$ 是硬币枚数，比较 $\lfloor\widetilde\theta\rfloor$ 与
+        $\lceil\widetilde\theta\rceil$ 处的似然，取较大者对应的整数，
+        若相等则两者都是最大似然估计。
+    \end{enumerate}
+\end{enumerate}
