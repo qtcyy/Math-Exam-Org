@@ -20,7 +20,7 @@ cd yearly-paper/2019
 latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
 ```
 
-试题和答案解析合并生成到 `yearly-paper/2019/build/main.pdf`。在 PDF 中点击题号旁的「查看解析」可跳到同题解析，点击「返回试题」可跳回题面。
+试题和答案解析合并生成到 `yearly-paper/2019/build/main.pdf`。在 PDF 中点击题号数字，可在题面和同题解析之间来回跳转。
 
 ## 2019 年数学（一）来源
 
