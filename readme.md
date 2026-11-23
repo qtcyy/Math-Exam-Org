@@ -13,14 +13,14 @@ yearly-paper/
 
 ## 编译
 
-使用包含 XeLaTeX、latexmk、ctex、TikZ、enumitem 和 needspace 的 TeX 发行版，例如 MacTeX 或 TeX Live。从项目根目录运行以下命令。
+使用包含 XeLaTeX、latexmk、ctex、TikZ、enumitem、needspace 和 hyperref 的 TeX 发行版，例如 MacTeX 或 TeX Live。从项目根目录运行以下命令。
 
 ```sh
 cd yearly-paper/2019
 latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
 ```
 
-试题和答案解析合并生成到 `yearly-paper/2019/build/main.pdf`。
+试题和答案解析合并生成到 `yearly-paper/2019/build/main.pdf`。在 PDF 中点击题号旁的「查看解析」可跳到同题解析，点击「返回试题」可跳回题面。
 
 ## 2019 年数学（一）来源
 

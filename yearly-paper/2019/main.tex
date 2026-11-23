@@ -2,6 +2,7 @@
 \input{../preamble.tex}
 \usepackage{enumitem,needspace,tikz}
 \usetikzlibrary{calc}
+\usepackage[hidelinks]{hyperref}
 
 \title{2019 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
 \author{}
@@ -18,6 +19,15 @@
 \setlist[enumerate,1]{label=(\arabic*),leftmargin=*,itemsep=0.85em}
 \setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
 
+\newcommand{\linkeditem}[3]{%
+  \item\leavevmode
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-\arabic{enumi}}{}}%
+  \mbox{\hyperlink{#2-\arabic{enumi}}{\textcolor{blue!60!black}{\small #3}}}%
+  \enspace\ignorespaces
+}
+\newcommand{\questionitem}{\linkeditem{question}{solution}{查看解析}}
+\newcommand{\solutionitem}{\linkeditem{solution}{question}{返回试题}}
+
 \begin{document}
 \maketitle
 \part*{试题}
@@ -26,10 +36,10 @@
 第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
 
 \begin{enumerate}[series=questions]
-  \item 当 $x\to 0$ 时，$x-\tan x$ 与 $x^k$ 是同阶无穷小，求 $k$。（\qquad）
+  \questionitem 当 $x\to 0$ 时，$x-\tan x$ 与 $x^k$ 是同阶无穷小，求 $k$。（\qquad）
     \choices{$1$}{$2$}{$3$}{$4$}
 
-  \item 对于下列函数，$x=0$ 处的可导性与极值情况如何？（\qquad）
+  \questionitem 对于下列函数，$x=0$ 处的可导性与极值情况如何？（\qquad）
     \[
       f(x)=
       \begin{cases}
@@ -40,13 +50,13 @@
     \choices{可导点，极值点}{不可导点，极值点}
             {可导点，非极值点}{不可导点，非极值点}
 
-  \item 已知数列 $\{u_n\}$ 单调增加且有界。下列哪一项是收敛的级数？（\qquad）
+  \questionitem 已知数列 $\{u_n\}$ 单调增加且有界。下列哪一项是收敛的级数？（\qquad）
     \choices{$\displaystyle\sum_{n=1}^{\infty}\frac{u_n}{n}$}
             {$\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{1}{u_n}$}
             {$\displaystyle\sum_{n=1}^{\infty}\left(1-\frac{u_n}{u_{n+1}}\right)$}
             {$\displaystyle\sum_{n=1}^{\infty}(u_{n+1}^{2}-u_n^{2})$}
 
-  \item 令 $Q(x,y)=x/y^2$。对上半平面 $y>0$ 内的每一条有向光滑闭曲线 $C$，
+  \questionitem 令 $Q(x,y)=x/y^2$。对上半平面 $y>0$ 内的每一条有向光滑闭曲线 $C$，
     若要求
     \[
       \oint_C P(x,y)\,\mathrm{d}x+Q(x,y)\,\mathrm{d}y=0,
@@ -58,13 +68,13 @@
             {$\displaystyle x-\frac{1}{y}$}
 
   \Needspace{6\baselineskip}
-  \item 设 $A$ 为三阶实对称矩阵，$E$ 为三阶单位矩阵。已知 $A^2+A=2E$
+  \questionitem 设 $A$ 为三阶实对称矩阵，$E$ 为三阶单位矩阵。已知 $A^2+A=2E$
     且 $\det A=4$，求二次型 $\boldsymbol{x}^{\mathsf T}A\boldsymbol{x}$ 的规范形。（\qquad）
     \choices{$y_1^2+y_2^2+y_3^2$}{$y_1^2+y_2^2-y_3^2$}
             {$y_1^2-y_2^2-y_3^2$}{$-y_1^2-y_2^2-y_3^2$}
 
   \Needspace{10\baselineskip}
-  \item 如图，三个平面两两相交，三条交线互相平行。将平面方程
+  \questionitem 如图，三个平面两两相交，三条交线互相平行。将平面方程
     $a_{i1}x+a_{i2}y+a_{i3}z=d_i$（$i=1,2,3$）组成线性方程组。
     $A$ 为系数矩阵，$\overline A$ 为增广矩阵，两者的秩分别是多少？（\qquad）
     \begin{center}
@@ -86,11 +96,11 @@
     \choices{$r(A)=2,\ r(\overline A)=3$}{$r(A)=2,\ r(\overline A)=2$}
             {$r(A)=1,\ r(\overline A)=2$}{$r(A)=1,\ r(\overline A)=1$}
 
-  \item 对于随机事件 $A,B$，下列哪个条件与 $P(A)=P(B)$ 等价？（\qquad）
+  \questionitem 对于随机事件 $A,B$，下列哪个条件与 $P(A)=P(B)$ 等价？（\qquad）
     \choices{$P(A\cup B)=P(A)+P(B)$}{$P(AB)=P(A)P(B)$}
             {$P(A\overline B)=P(B\overline A)$}{$P(AB)=P(\overline{AB})$}
 
-  \item 随机变量 $X,Y$ 相互独立，且均服从 $N(\mu,\sigma^2)$。
+  \questionitem 随机变量 $X,Y$ 相互独立，且均服从 $N(\mu,\sigma^2)$。
     概率 $P\{|X-Y|<1\}$ 与参数 $\mu$、$\sigma^2$ 的关系是什么？（\qquad）
     \choices{与 $\mu$ 无关，与 $\sigma^2$ 有关}{与 $\mu$ 有关，与 $\sigma^2$ 无关}
             {与 $\mu$、$\sigma^2$ 都有关}{与 $\mu$、$\sigma^2$ 都无关}
@@ -101,22 +111,22 @@
 第 9--14 题，每题 4 分，共 24 分。
 
 \begin{enumerate}[resume=questions]
-  \item 函数 $f(u)$ 可导，且 $z=f(\sin y-\sin x)+xy$。求
+  \questionitem 函数 $f(u)$ 可导，且 $z=f(\sin y-\sin x)+xy$。求
     $\displaystyle\frac{1}{\cos x}\frac{\partial z}{\partial x}
     +\frac{1}{\cos y}\frac{\partial z}{\partial y}=\blank$。
 
-  \item 微分方程 $2yy'-y^2-2=0$ 在初值 $y(0)=1$ 下的特解为 $y=\blank$。
+  \questionitem 微分方程 $2yy'-y^2-2=0$ 在初值 $y(0)=1$ 下的特解为 $y=\blank$。
 
-  \item 幂级数 $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}x^n$
+  \questionitem 幂级数 $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}x^n$
     在区间 $(0,+\infty)$ 上的和函数 $s(x)=\blank$。
 
-  \item $\Sigma$ 是曲面 $x^2+y^2+4z^2=4$（$z\ge 0$）的上侧。求
+  \questionitem $\Sigma$ 是曲面 $x^2+y^2+4z^2=4$（$z\ge 0$）的上侧。求
     $\displaystyle\iint_{\Sigma}\sqrt{4-x^2-4z^2}\,\mathrm{d}x\,\mathrm{d}y=\blank$。
 
-  \item 三阶矩阵 $A=(\alpha_1,\alpha_2,\alpha_3)$ 的前两列线性无关，且
+  \questionitem 三阶矩阵 $A=(\alpha_1,\alpha_2,\alpha_3)$ 的前两列线性无关，且
     $\alpha_3=-\alpha_1+2\alpha_2$。求 $A\boldsymbol{x}=0$ 的通解：\blank。
 
-  \item 随机变量 $X$ 在 $0<x<2$ 上的概率密度为 $f(x)=x/2$，其他地方密度为 $0$。
+  \questionitem 随机变量 $X$ 在 $0<x<2$ 上的概率密度为 $f(x)=x/2$，其他地方密度为 $0$。
     以 $F$ 表示其分布函数，以 $EX$ 表示其数学期望，则
     $P\{F(X)>EX-1\}=\blank$。
 \end{enumerate}
@@ -126,7 +136,7 @@
 第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
 
 \begin{enumerate}[resume=questions]
-  \item （10 分）函数 $y(x)$ 满足微分方程 $y'+xy=\mathrm{e}^{-x^2/2}$
+  \questionitem （10 分）函数 $y(x)$ 满足微分方程 $y'+xy=\mathrm{e}^{-x^2/2}$
     及初值 $y(0)=0$。
     \begin{enumerate}
       \item 求 $y(x)$。
@@ -134,18 +144,18 @@
     \end{enumerate}
 
   \Needspace{5\baselineskip}
-  \item （10 分）设 $a,b$ 为实数。函数 $z=2+ax^2+by^2$ 在点 $(3,4)$ 处
+  \questionitem （10 分）设 $a,b$ 为实数。函数 $z=2+ax^2+by^2$ 在点 $(3,4)$ 处
     沿 $\boldsymbol{\ell}=-3\boldsymbol{i}-4\boldsymbol{j}$ 的方向导数最大，最大值为 $10$。
     \begin{enumerate}
       \item 求 $a,b$。
       \item 求曲面 $z=2+ax^2+by^2$ 在 $z\ge 0$ 的部分的面积。
     \end{enumerate}
 
-  \item （10 分）在 $x\ge 0$ 的范围内，求 $y=\mathrm{e}^{-x}\sin x$ 与 $x$ 轴
+  \questionitem （10 分）在 $x\ge 0$ 的范围内，求 $y=\mathrm{e}^{-x}\sin x$ 与 $x$ 轴
     所围各部分的总面积。
 
   \Needspace{7\baselineskip}
-  \item （10 分）定义
+  \questionitem （10 分）定义
     \[
       a_n=\int_0^1 x^n\sqrt{1-x^2}\,\mathrm{d}x,\qquad n=0,1,2,\ldots
     \]
@@ -155,11 +165,11 @@
       \item 求 $\displaystyle\lim_{n\to\infty}\frac{a_n}{a_{n-1}}$。
     \end{enumerate}
 
-  \item （10 分）锥面 $x^2+(y-2)^2=(1-z)^2$（$0\le z\le 1$）与平面 $z=0$
+  \questionitem （10 分）锥面 $x^2+(y-2)^2=(1-z)^2$（$0\le z\le 1$）与平面 $z=0$
     围成锥体 $\Omega$。求 $\Omega$ 的形心坐标。
 
   \Needspace{7\baselineskip}
-  \item （11 分）设
+  \questionitem （11 分）设
     $\alpha_1=(1,2,1)^{\mathsf T}$、$\alpha_2=(1,3,2)^{\mathsf T}$、
     $\alpha_3=(1,a,3)^{\mathsf T}$ 构成 $\mathbb{R}^3$ 的一组基。
     向量 $\beta=(1,1,1)^{\mathsf T}$ 在这组基下的坐标为 $(b,c,1)^{\mathsf T}$。
@@ -170,7 +180,7 @@
     \end{enumerate}
 
   \Needspace{9\baselineskip}
-  \item （11 分）已知矩阵
+  \questionitem （11 分）已知矩阵
     \[
       A=\begin{pmatrix}-2&-2&1\\2&x&-2\\0&0&-2\end{pmatrix},
       \qquad
@@ -183,7 +193,7 @@
     \end{enumerate}
 
   \Needspace{7\baselineskip}
-  \item （11 分）设 $X,Y$ 相互独立。$X$ 服从参数为 $1$ 的指数分布，
+  \questionitem （11 分）设 $X,Y$ 相互独立。$X$ 服从参数为 $1$ 的指数分布，
     且 $P\{Y=-1\}=p$、$P\{Y=1\}=1-p$，其中 $0<p<1$。令 $Z=XY$。
     \begin{enumerate}
       \item 求 $Z$ 的概率密度。
@@ -192,7 +202,7 @@
     \end{enumerate}
 
   \Needspace{8\baselineskip}
-  \item （11 分）总体 $X$ 的概率密度为
+  \questionitem （11 分）总体 $X$ 的概率密度为
     \[
       f(x;\sigma^2)=
       \begin{cases}
@@ -218,17 +228,17 @@
 \section*{一、选择题}
 
 \begin{enumerate}[series=solutions]
-  \item \textbf{C。}
+  \solutionitem \textbf{C。}
     $\tan x=x+x^3/3+O(x^5)$，所以
     $(x-\tan x)/x^3\to-1/3$。要使比值趋于非零常数，需取 $k=3$。
 
-  \item \textbf{B。}
+  \solutionitem \textbf{B。}
     $f(0)=0$，左侧差商为 $-x$，趋于 $0$，右侧差商为 $\ln x$，
     趋于 $-\infty$，所以 $f$ 在 $0$ 不可导。
     当 $x<0$ 时 $f(x)=-x^2<0$，当 $0<x<1$ 时 $x\ln x<0$，
     因此 $0$ 是严格极大值点。
 
-  \item \textbf{D。}
+  \solutionitem \textbf{D。}
     由单调有界性，$u_n\to L$。选项 D 的部分和为
     \[
       \sum_{n=1}^{N}(u_{n+1}^2-u_n^2)=u_{N+1}^2-u_1^2
@@ -238,7 +248,7 @@
     并使选项 C 的通项等于 $-1/n$。选项 A 也可发散，例如取
     $u_n=1-1/(n+1)\ge 1/2$，其通项不小于 $1/(2n)$。
 
-  \item \textbf{D。}
+  \solutionitem \textbf{D。}
     若闭路积分恒为零，由格林公式，在 $y>0$ 内应有
     $P_y=Q_x=1/y^2$。A、B 不满足该等式，C 在上半平面的 $x=0$ 处
     无定义。对 D，有
@@ -248,24 +258,24 @@
     \]
     所以沿任一闭曲线的积分为零。
 
-  \item \textbf{C。}
+  \solutionitem \textbf{C。}
     特征值 $\lambda$ 满足 $\lambda^2+\lambda=2$，
     因而 $\lambda\in\{1,-2\}$。三个特征值相乘等于 $4$，
     故它们为 $1,-2,-2$。由实对称矩阵的正交对角化，
     二次型化为一正两负，经非零系数归一化得 $y_1^2-y_2^2-y_3^2$。
 
-  \item \textbf{A。}
+  \solutionitem \textbf{A。}
     任取两个平面，它们相交成直线，所以对应的两个法向量独立，
     $r(A)\ge 2$。三条交线共有方向向量 $\boldsymbol v\ne 0$，
     且该向量与每个法向量都正交，故 $A\boldsymbol v=0$，从而 $r(A)=2$。
     三条交线互相平行且分离，三个平面没有公共点，方程组无解，
     因此 $r(\overline A)>r(A)$，即 $r(\overline A)=3$。
 
-  \item \textbf{C。}
+  \solutionitem \textbf{C。}
     由 $P(A)=P(AB)+P(A\overline B)$ 与
     $P(B)=P(AB)+P(B\overline A)$，两式相减即可得到等价条件。
 
-  \item \textbf{A。}
+  \solutionitem \textbf{A。}
     $X-Y\sim N(0,2\sigma^2)$。记标准正态分布函数为 $\Phi$，则
     \[
       P\{|X-Y|<1\}=2\Phi\!\left(\frac{1}{\sqrt{2}\,\sigma}\right)-1.
@@ -277,22 +287,22 @@
 \section*{二、填空题}
 
 \begin{enumerate}[resume=solutions]
-  \item \textbf{$\dfrac{y}{\cos x}+\dfrac{x}{\cos y}$。}
+  \solutionitem \textbf{$\dfrac{y}{\cos x}+\dfrac{x}{\cos y}$。}
     记 $u=\sin y-\sin x$。由链式法则，
     \[
       z_x=-\cos x\, f'(u)+y,\qquad z_y=\cos y\, f'(u)+x.
     \]
     分别除以 $\cos x$、$\cos y$ 后相加，两个 $f'(u)$ 项抵消。
 
-  \item \textbf{$\sqrt{3\mathrm{e}^x-2}$。}
+  \solutionitem \textbf{$\sqrt{3\mathrm{e}^x-2}$。}
     令 $w=y^2+2$，原方程等价于 $w'=w$，且 $w(0)=3$。
     因此 $w=3\mathrm{e}^x$。由 $y(0)=1$ 取正平方根，其包含初值点的定义区间为
     $x>\ln(2/3)$。
 
-  \item \textbf{$\cos\sqrt{x}$。}
+  \solutionitem \textbf{$\cos\sqrt{x}$。}
     令 $t=\sqrt{x}$，则 $x^n=t^{2n}$，所给级数就是 $\cos t$ 的麦克劳林级数。
 
-  \item \textbf{$32/3$。}
+  \solutionitem \textbf{$32/3$。}
     曲面方程给出 $\sqrt{4-x^2-4z^2}=|y|$。取上侧，投影到
     $xOy$ 平面得圆盘 $x^2+y^2\le 4$，投影方向给出正的
     $\mathrm{d}x\,\mathrm{d}y$。先对 $x$ 积分，再用关于 $y=0$ 的对称性，得
@@ -302,12 +312,12 @@
       =\frac{32}{3}.
     \]
 
-  \item \textbf{$\boldsymbol{x}=k(1,-2,1)^{\mathsf T}$，$k\in\mathbb R$。}
+  \solutionitem \textbf{$\boldsymbol{x}=k(1,-2,1)^{\mathsf T}$，$k\in\mathbb R$。}
     展开线性组合得到
     $(x_1-x_3)\alpha_1+(x_2+2x_3)\alpha_2=0$。
     由于 $\alpha_1,\alpha_2$ 线性无关，令两系数为零，再取 $x_3=k$。
 
-  \item \textbf{$2/3$。}
+  \solutionitem \textbf{$2/3$。}
     $EX=\int_0^2 x\cdot(x/2)\,\mathrm{d}x=4/3$。
     在 $0\le x\le 2$ 时 $F(x)=x^2/4$，故
     \[
@@ -321,7 +331,7 @@
 \section*{三、解答题}
 
 \begin{enumerate}[resume=solutions]
-  \item
+  \solutionitem
     \begin{enumerate}
       \item 两边乘积分因子 $\mathrm{e}^{x^2/2}$，得到
         $(\mathrm{e}^{x^2/2}y)'=1$。从 $0$ 积分至 $x$ 并代入初值，得到
@@ -339,7 +349,7 @@
     \end{enumerate}
 
   \Needspace{8\baselineskip}
-  \item
+  \solutionitem
     \begin{enumerate}
       \item 最大方向导数为梯度的模，取最大值的单位方向与梯度同向。
         所以 $(6a,8b)=10(-3,-4)/5=(-6,-8)$，即 $a=b=-1$。
@@ -354,7 +364,7 @@
     \end{enumerate}
 
   \Needspace{7\baselineskip}
-  \item 面积 $S=\int_0^\infty\mathrm{e}^{-x}|\sin x|\,\mathrm{d}x$
+  \solutionitem 面积 $S=\int_0^\infty\mathrm{e}^{-x}|\sin x|\,\mathrm{d}x$
     收敛，因为被积函数不超过 $\mathrm{e}^{-x}$。
     将积分在 $\pi$ 处分开，后半段令 $x=t+\pi$，可得
     \[
@@ -365,7 +375,7 @@
     从而 $S=(1+\mathrm{e}^{-\pi})/[2(1-\mathrm{e}^{-\pi})]$。
 
   \Needspace{8\baselineskip}
-  \item
+  \solutionitem
     \begin{enumerate}
       \item 在 $0<x<1$ 上，$x^n<x^{n-1}$（$n\ge1$），故 $0<a_n<a_{n-1}$。
         对 $n\ge2$，在积分中将 $x^{n-1}$ 与 $x\sqrt{1-x^2}$ 分开做分部积分，得
@@ -383,7 +393,7 @@
     \end{enumerate}
 
   \Needspace{8\baselineskip}
-  \item 由锥体绕 $x=0,\ y=2$ 的轴对称性，形心的前两个坐标为 $0,2$。
+  \solutionitem 由锥体绕 $x=0,\ y=2$ 的轴对称性，形心的前两个坐标为 $0,2$。
     高度为 $z$ 的截面面积是 $\pi(1-z)^2$，因此
     \[
       \overline z
@@ -394,7 +404,7 @@
     形心坐标为 $(0,2,1/4)$。
 
   \Needspace{10\baselineskip}
-  \item
+  \solutionitem
     \begin{enumerate}
       \item 将 $\beta=b\alpha_1+c\alpha_2+\alpha_3$ 按分量展开，得
         $b+c=0$、$2b+3c+a=1$、$b+2c=-2$，解得 $a=3,\ b=2,\ c=-2$。
@@ -413,7 +423,7 @@
     \end{enumerate}
 
   \Needspace{9\baselineskip}
-  \item
+  \solutionitem
     \begin{enumerate}
       \item 由迹与行列式在相似变换下不变，$x-4=1+y$、$4x-8=-2y$。
         解得 $x=3,\ y=-2$。
@@ -431,7 +441,7 @@
     \end{enumerate}
 
   \Needspace{9\baselineskip}
-  \item
+  \solutionitem
     \begin{enumerate}
       \item 给定 $Y=-1$ 或 $Y=1$，$Z$ 分别与 $-X$ 或 $X$ 同分布。
         将对应密度以权重 $p$ 和 $1-p$ 相加，得到
@@ -453,7 +463,7 @@
     \end{enumerate}
 
   \Needspace{9\baselineskip}
-  \item
+  \solutionitem
     \begin{enumerate}
       \item 用 $u=(x-\mu)/\sigma$ 代换，密度积分为
         $A\int_0^\infty \mathrm{e}^{-u^2/2}\,\mathrm{d}u=A\sqrt{\pi/2}$。
