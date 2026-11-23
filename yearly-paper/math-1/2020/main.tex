@@ -545,7 +545,9 @@
 \section*{三、解答题}
 
 \begin{enumerate}[resume=solutions]
-  \item 函数 $f$ 在整个平面上可微，所以每个极值点都必须满足 $f_x=f_y=0$。
+  \item
+    \knowledgepoint{二元函数的驻点、二阶偏导数判别法、极值与鞍点。}
+    函数 $f$ 在整个平面上可微，所以每个极值点都必须满足 $f_x=f_y=0$。
     先求一阶偏导数，再解驻点方程
     \[
       f_x=3x^2-y=0,\qquad f_y=24y^2-x=0.
@@ -569,7 +571,9 @@
     两个驻点都已判断，因此无极大值。
 
   \Needspace{8\baselineskip}
-  \item 记 $P=(4x-y)/(4x^2+y^2)$、$Q=(x+y)/(4x^2+y^2)$。
+  \item
+    \knowledgepoint{第二类曲线积分、格林公式的适用条件、内外边界的方向。}
+    记 $P=(4x-y)/(4x^2+y^2)$、$Q=(x+y)/(4x^2+y^2)$。
     利用商的求导法则，在原点之外有
     \[
       \frac{\partial Q}{\partial x}
@@ -599,7 +603,9 @@
     分母在椭圆上恒为 $\varepsilon^2$，所以 $I=\int_0^{2\pi}\tfrac12\,\mathrm dt=\pi$。
 
   \Needspace{8\baselineskip}
-  \item \wrongmark 先判断收敛性。当 $x=0$ 时，各项均为零。
+  \item
+    \knowledgepoint{比值判别法、幂级数逐项求导、一阶微分方程求和函数。}
+    \wrongmark 先判断收敛性。当 $x=0$ 时，各项均为零。
     当 $0<|x|<1$ 时，由 $a_1=1$ 和递推式知每个 $a_n$ 都为正，且
     \[
       \left|\frac{a_{n+1}x^{n+1}}{a_nx^n}\right|
@@ -626,7 +632,9 @@
     所以 $S(x)=2\bigl((1-x)^{-1/2}-1\bigr)$（$|x|<1$）。
 
   \Needspace{8\baselineskip}
-  \item 记 $r=\sqrt{x^2+y^2}$，把曲面写为图形 $z=r$。
+  \item
+    \knowledgepoint{第二类曲面积分、曲面的下侧取向、有向面积元与极坐标。}
+    记 $r=\sqrt{x^2+y^2}$，把曲面写为图形 $z=r$。
     它在 $xy$ 平面上的投影为圆环 $D=\{(x,y)\mid 1\le r\le2\}$。
     对图形 $z=r$，关于 $x,y$ 的两条切向量分别为 $(1,0,r_x)$、$(0,1,r_y)$。
     它们的叉积是 $(-r_x,-r_y,1)$，指向上侧。
@@ -654,7 +662,9 @@
     \]
 
   \Needspace{11\baselineskip}
-  \item 若 $M=0$，则 $|f(x)|\le M=0$，所以 $f\equiv0$，
+  \item
+    \knowledgepoint{闭区间上的最值、拉格朗日中值定理、费马定理与积分估计。}
+    若 $M=0$，则 $|f(x)|\le M=0$，所以 $f\equiv0$，
     第（1）问取 $\xi=1$ 即可，第（2）问的结论也已成立。
     以下设 $M>0$。因为 $|f|$ 在闭区间 $[0,2]$ 上连续，所以存在一点 $x_0$
     使 $|f(x_0)|=M$。又因为 $f(0)=f(2)=0$，这个点一定在 $(0,2)$ 内。
@@ -693,6 +703,7 @@
 
   \Needspace{12\baselineskip}
   \item
+    \knowledgepoint{二次型的矩阵表示、正交变换、相似矩阵的迹与行列式。}
     \begin{enumerate}
       \item 将两个二次型分别写为 $\boldsymbol{x}^{\mathsf T}A\boldsymbol{x}$ 和
         $\boldsymbol{y}^{\mathsf T}B\boldsymbol{y}$。对称矩阵的两个非对角元
@@ -743,6 +754,7 @@
 
   \Needspace{10\baselineskip}
   \item
+    \knowledgepoint{向量的线性无关与矩阵可逆、基下的坐标、特征值与相似对角化。}
     \begin{enumerate}
       \item 要证明 $P$ 可逆，只需证明其两列 $\alpha,A\alpha$ 线性无关。
         如果两列线性相关，由于 $\alpha\ne0$，必有 $A\alpha=c\alpha$。
@@ -771,6 +783,7 @@
 
   \Needspace{10\baselineskip}
   \item
+    \knowledgepoint{联合与边缘分布函数、全概率公式、随机变量的独立性。}
     \begin{enumerate}
       \item \wrongmark 记联合分布函数为 $F(x,y)=P(X_1\le x,Y\le y)$。
         由于 $Y$ 由 $X_3$ 决定选取哪个正态变量，把事件按 $X_3=0$ 和 $X_3=1$
@@ -806,6 +819,7 @@
 
   \Needspace{10\baselineskip}
   \item
+    \knowledgepoint{分布函数与概率密度、条件概率、最大似然估计。}
     \begin{enumerate}
       \item $F(t)=P(T\le t)$，所以 $t>0$ 时
         \[
