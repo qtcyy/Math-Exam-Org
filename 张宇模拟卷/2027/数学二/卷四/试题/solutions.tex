@@ -1,0 +1,164 @@
+% 据解析分册（数学二）卷（四）第 36--46 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{C。} 由 $u=x$、$v=x^2+y^2$，按链式法则得
+    $z_x=z_u+2xz_v$、$z_y=2yz_v$。因此 $yz_x-xz_y=yz_u$，由 $y\ne0$ 得 $z_u=0$。
+
+  \item \textbf{D。} 在 $x<0$ 和 $x>0$ 上分别积分，得
+    $F(x)=-\mathrm e^{-x}+C_1$ 和 $F(x)=\mathrm e^x+C_2$。
+    在 $x=0$ 处连续要求 $C_1-1=C_2+1$，即 $C_1=C_2+2$。
+    取 $F(0)=C_2+1$ 后，两侧导数都趋于 $1$，由中值定理知 $F'(0)=1=f(0)$。
+
+  \item \textbf{D。} 特解 $x=x\mathrm e^{0x}$ 和 $x\mathrm e^{-2x}$
+    要求特征根 $0$ 与 $-2$ 的重数都至少为 $2$。
+    因此最低阶的特征多项式为 $\lambda^2(\lambda+2)^2$，
+    展开得 $\lambda^4+4\lambda^3+4\lambda^2$，对应 $y^{(4)}+4y'''+4y''=0$。
+
+  \item \textbf{B。} 由链式法则，
+    \[
+      aF'_x+bF'_y+cF'_z
+      =(c-2a)\mathrm e^{2x-z}+(\pi b-\sqrt2\,c)f'(\pi y-\sqrt2\,z).
+    \]
+    令两项系数均为零，取 $a=1$，则 $c=2$、$b=2\sqrt2/\pi$。
+
+  \item \textbf{B。} 设全微分对应的函数为 $z(x,y)$。
+    由 $z_y=x/y^2$ 得 $z(x,y)=-x/y+\varphi(x)$，所以 $P=z_x=-1/y+\varphi'(x)$。
+    取 $\varphi(x)=x^3/3$ 即得 (B)。(D) 虽在 $x\ne0$ 时也有这种形式，
+    但它在半平面 $y>0$ 内的 $x=0$ 处无定义。
+
+  \item \textbf{B。} 记底面半径为 $r$、高为 $h$。
+    由 $V=\pi r^2h$、$S=2\pi r^2+2\pi rh$，代入 $r'=2$、$h'=-3$ 得
+    \[
+      4rh-3r^2=-100,\qquad 2r+4h=40.
+    \]
+    消去 $h$ 得 $r^2-8r-20=0$。因 $r>0$，得 $r=10\,\mathrm{cm}$、$h=5\,\mathrm{cm}$。
+
+  \item \textbf{A。} $f$ 在 $(-1,0)\cup(0,1)$ 上为负，在 $(-\infty,-1)\cup(1,+\infty)$
+    上为正。对任意积分区间，漏掉 $[-1,1]$ 内一段负值会使积分变大，
+    纳入 $[-1,1]$ 外一段正值也会使积分变大，故唯一的最小值在 $(a,b)=(-1,1)$ 处取得。
+
+  \item \textbf{C。} 记交换第 $1,3$ 行的初等矩阵为 $P_1$，令 $P_2$ 为 $E$ 的第 $(2,3)$ 元素改成 $-2$
+    得到的初等矩阵。题设给出 $P_1A^*P_2=-E$，故
+    \[
+      (A^*)^{-1}=-P_2P_1=\begin{pmatrix}0&0&-1\\2&-1&0\\-1&0&0\end{pmatrix}.
+    \]
+    因 $\det P_1=-1$、$\det P_2=1$，有 $\det A^*=1$。
+    再由 $(\det A)^2=\det A^*$ 得 $\det A=\pm1$。故 $A=\pm(A^*)^{-1}$，对应选项 C。
+
+  \item \textbf{D。} $r(A)=2$ 说明 $0$ 是特征值，各行和为 $2$ 则说明
+    $(1,1,1)^{\mathsf T}$ 是属于特征值 $2$ 的特征向量。
+    由 $\operatorname{tr}A=5$ 得第三个特征值为 $3$。
+    $A$ 实对称，在单位球面上二次型的最大值等于最大特征值 $3$，在相应的单位特征向量处取得。
+
+  \item \textbf{A。} 由 $AB=A+B$ 得 $(A-E)(B-E)=E$，
+    因此 $(A-E)^{-1}=B-E$，反序相乘也得 $E$，展开即 $AB=BA$。
+    又 $A(B-E)=B$，且 $B-E$ 可逆，故 $r(A)=r(B)$。
+    若 $A\alpha=\lambda\alpha$ 且 $\alpha\ne0$，则由 $A-E$ 可逆知 $\lambda\ne1$，
+    并有 $B\alpha=[1+1/(\lambda-1)]\alpha$。交换 $A,B$ 同理，故两者的特征向量相同。
+    四个结论都正确。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$7\pi^2/144$。} 令 $u=\arcsin\sqrt x$，则
+    $\mathrm du=\mathrm dx/(2\sqrt{x(1-x)})$，积分上下限变为 $\pi/4,\pi/3$。
+    原积分等于 $2\int_{\pi/4}^{\pi/3}u\,\mathrm du=7\pi^2/144$。
+
+  \item \textbf{$2$。} 设 $G(x)=\int_0^x f(u)\,\mathrm du$。
+    对 $x>0$ 换元 $u=tx$，将原式化为 $G'(x)G(x)=2x^3$，故 $(G^2)'=4x^3$。
+    由 $G(0)=0$ 得 $G(x)^2=x^4$。由于 $f$ 非负，$G(x)=x^2$，
+    所求平均值为 $\frac12G(2)=2$。
+
+  \item \textbf{$-1/2$。} 由 $(1+x^2)^{-1}=1-x^2+O(x^4)$ 和
+    $\cos x=1-x^2/2+O(x^4)$，两式相减再除以 $x^2$，极限为 $-1/2$。
+
+  \item \textbf{$2$。} 令 $g(x)=\displaystyle\int_1^{\mathrm e^x}\frac{\mathrm dt}{1+t^3}$。
+    则 $g(0)=0$，且 $g'(x)=\dfrac{\mathrm e^x}{1+\mathrm e^{3x}}$，所以 $g'(0)=1/2$。
+    由反函数求导公式得 $f'(0)=1/g'(0)=2$。
+
+  \item \textbf{$(\mathrm e-1)^2$。} 被积函数非负，可交换积分次序。
+    对固定的 $y$，令 $u=x-y$，内层对 $x$ 的积分变为
+    $\int_{-\infty}^{+\infty} f(u)\,\mathrm du=\int_0^1\mathrm e^u\,\mathrm du=\mathrm e-1$。
+    外层再对 $f(y)$ 积分，得 $(\mathrm e-1)^2$。
+
+  \item \textbf{$-2$。} 系数矩阵第三行等于第一行的 $3$ 倍加上第二行的 $2$ 倍，
+    前两行线性无关，所以右端列向量必须且只须满足相同行关系。
+    即 $3k-1=3(2k+1)+2(k+3)$，得 $k=-2$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 在 $x>0$ 上，$y=x$ 是原方程的一个特解。令 $u=y-x$，得
+    $u'+u/(2\sqrt x)=0$，故 $(u\mathrm e^{\sqrt x})'=0$。
+    由 $y(1)=2$ 得 $y=x+\mathrm e^{1-\sqrt x}$。
+    因 $y-x\to0$（$x\to+\infty$），斜渐近线为 $y=x$。
+    $y$ 在 $x\to0^+$ 时有有限极限，而在 $x\to+\infty$ 时发散，故无铅直或水平渐近线。
+
+  \item 换元 $u=tx$ 得 $g(x)=\int_0^x f(u)\,\mathrm du$，在 $x=0$ 两边也都为零。
+    因而 $g'=f$，原方程化为 $f'+f=x$。
+    用积分因子 $\mathrm e^x$ 得 $f=x-1+C\mathrm e^{-x}$，由 $f(0)=0$ 得 $C=1$。
+    两曲线的纵坐标之差为 $f(x)-\mathrm e^{-x}=x-1$，所求面积为
+    \[
+      S=\int_0^1(1-x)\,\mathrm dx+\int_1^2(x-1)\,\mathrm dx=1.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 由罗尔定理，存在 $\xi\in(0,1)$ 使 $f'(\xi)=0$。
+        因为 $f''<0$，$f'$ 严格递减，故 $f'(x)>0$（$0<x<\xi$），
+        且 $f'(x)<0$（$\xi<x<1$）。
+      \item 当 $f'(x)\ne0$ 时，$\sqrt{1+[f'(x)]^2}<1+|f'(x)|$。
+        利用 $f'$ 在 $\xi$ 两侧的符号，
+        \[
+          \begin{aligned}
+            \int_0^1\sqrt{1+[f'(x)]^2}\,\mathrm dx
+            &<1+\int_0^\xi f'(x)\,\mathrm dx-\int_\xi^1 f'(x)\,\mathrm dx\\
+            &=1+2f(\xi)\le3.
+          \end{aligned}
+        \]
+    \end{enumerate}
+
+  \item 设 $t$ 时刻容器中的含盐量为 $m(t)\,\mathrm{mg}$。
+    流入与流出速率相同，所以容器内液体体积恒为 $200\,\mathrm{mL}$。
+    每秒流入的盐量为 $4\times0.5=2\,\mathrm{mg}$，流出的盐量为
+    $4m(t)/200=m(t)/50\,\mathrm{mg}$。故
+    \[
+      m'(t)+\frac{m(t)}{50}=2,\qquad m(0)=m_0.
+    \]
+    解得 $m(t)=100+(m_0-100)\mathrm e^{-t/50}$，所以浓度为
+    \[
+      \left[\frac12+\left(\frac{m_0}{200}-\frac12\right)\mathrm e^{-t/50}\right]
+        \mathrm{mg/mL},\qquad t\ge0.
+    \]
+
+  \item 令 $u=x-1$、$v=y-1$，则区域化为圆盘 $D'=\{(u,v)\mid u^2+v^2\le2\}$，
+    被积函数化为 $u^2+3u+v+3$。由对称性，$3u+v$ 的积分为零，
+    而 $u^2$ 和 $v^2$ 的积分相等。因此
+    \[
+      \iint_D(x^2+x+y)\,\mathrm dx\,\mathrm dy
+      =\frac12\iint_{D'}(u^2+v^2)\,\mathrm du\,\mathrm dv+3\cdot2\pi
+      =\pi\int_0^{\sqrt2}r^3\,\mathrm dr+6\pi=7\pi.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 实对称矩阵的不同特征值对应的特征向量正交。设
+        $\eta_3=(x_1,x_2,x_3)^{\mathsf T}$ 属于特征值 $-1$，
+        则 $x_1+x_2+x_3=0$、$2x_1+2x_2+x_3=0$。
+        故该特征值的特征向量为 $k(-1,1,0)^{\mathsf T}$（$k\ne0$）。
+      \item 将 $\eta_2$ 减去它在 $\eta_1$ 上的投影，得到
+        $(1,1,-2)^{\mathsf T}/3$。将 $\eta_1$、此向量和 $(-1,1,0)^{\mathsf T}$ 单位化为列，取
+        \[
+          P=\begin{pmatrix}
+            1/\sqrt3&1/\sqrt6&-1/\sqrt2\\
+            1/\sqrt3&1/\sqrt6&1/\sqrt2\\
+            1/\sqrt3&-2/\sqrt6&0
+          \end{pmatrix}.
+        \]
+        由于 $P$ 正交且 $AP=P\operatorname{diag}(1,1,-1)$，
+        有 $(AP+P)^{\mathsf T}(AP+P)=\operatorname{diag}(4,4,0)$。
+    \end{enumerate}
+\end{enumerate}
