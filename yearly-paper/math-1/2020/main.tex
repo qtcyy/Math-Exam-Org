@@ -1,7 +1,7 @@
 % 题面来源与版本差异见项目 readme.md。
 \documentclass[UTF8,a4paper,12pt]{ctexart}
 \input{../preamble.tex}
-\usepackage{enumitem,needspace}
+\usepackage{enumitem,needspace,xcolor}
 \usepackage[hidelinks]{hyperref}
 
 \title{2020 年全国硕士研究生招生考试\\数学（一）试题及答案解析}
@@ -9,6 +9,7 @@
 \date{}
 
 \newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\wrongmark}{\mbox{\textcolor{red!65!black}{\small\bfseries 错题}}\enspace\ignorespaces}
 \newcommand{\choices}[5][0pt]{%
   \par\smallskip
   \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
@@ -46,7 +47,7 @@
       {$\displaystyle\int_0^{1-\cos x}\sqrt{\sin^3 t}\,\mathrm dt$}
 
   \Needspace{15\baselineskip}
-  \item 函数 $f$ 在 $(-1,1)$ 上有定义，且 $\lim_{x\to0}f(x)=0$。
+  \item \wrongmark 函数 $f$ 在 $(-1,1)$ 上有定义，且 $\lim_{x\to0}f(x)=0$。
     下列哪项成立？（\qquad）
     \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.55em]
       \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$，则 $f$ 在 $x=0$ 处可导。
@@ -56,7 +57,7 @@
     \end{enumerate}
 
   \Needspace{13\baselineskip}
-  \item 设 $f(x,y)$ 在 $(0,0)$ 处可微，且 $f(0,0)=0$。记
+  \item \wrongmark 设 $f(x,y)$ 在 $(0,0)$ 处可微，且 $f(0,0)=0$。记
     \[
       \boldsymbol n=\left(f_x(0,0),f_y(0,0),-1\right),\qquad
       \boldsymbol v=(x,y,f(x,y)).
@@ -73,7 +74,7 @@
         \frac{\|\boldsymbol\alpha\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
 
   \Needspace{10\baselineskip}
-  \item 幂级数 $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 的收敛半径为 $R$，$r$ 为实数。
+  \item \wrongmark 幂级数 $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 的收敛半径为 $R$，$r$ 为实数。
     下列哪项成立？（\qquad）
     \choices[0.6em]
       {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散 $\Rightarrow |r|\ge R$}
@@ -137,7 +138,7 @@
       a&0&-1&1\\0&a&1&-1\\-1&1&a&0\\1&-1&0&a
     \end{vmatrix}=\blank$。
 
-  \item $X$ 在区间 $(-\pi/2,\pi/2)$ 上服从均匀分布。若 $Y=\sin X$，
+  \item \wrongmark $X$ 在区间 $(-\pi/2,\pi/2)$ 上服从均匀分布。若 $Y=\sin X$，
     则 $\operatorname{Cov}(X,Y)=\blank$。
 \end{enumerate}
 
@@ -155,7 +156,7 @@
         +\frac{x+y}{4x^2+y^2}\,\mathrm dy.
     \]
 
-  \item （10 分）数列 $\{a_n\}$ 满足 $a_1=1$ 及
+  \item \wrongmark （10 分）数列 $\{a_n\}$ 满足 $a_1=1$ 及
     $(n+1)a_{n+1}=(n+\tfrac12)a_n$（$n\ge1$）。证明幂级数
     $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 在 $|x|<1$ 时收敛，并求其和函数。
 
@@ -175,7 +176,7 @@
     记 $M=\max_{x\in[0,2]}|f(x)|$，即 $|f(x)|$ 在 $[0,2]$ 上的最大值。证明以下两点。
     \begin{enumerate}
       \item 存在一点 $\xi\in(0,2)$，使得 $|f'(\xi)|\ge M$。
-      \item 若对任意 $x\in(0,2)$ 都有 $|f'(x)|\le M$，则 $M=0$。
+      \item \wrongmark 若对任意 $x\in(0,2)$ 都有 $|f'(x)|\le M$，则 $M=0$。
     \end{enumerate}
 
   \Needspace{8\baselineskip}
@@ -200,7 +201,7 @@
   \item （11 分）随机变量 $X_1,X_2,X_3$ 相互独立，$X_1,X_2$ 均服从标准正态分布，
     且 $P(X_3=0)=P(X_3=1)=1/2$。令 $Y=X_3X_1+(1-X_3)X_2$。
     \begin{enumerate}
-      \item 求 $(X_1,Y)$ 的联合分布函数，用标准正态分布函数 $\Phi$ 表示。
+      \item \wrongmark 求 $(X_1,Y)$ 的联合分布函数，用标准正态分布函数 $\Phi$ 表示。
       \item 证明 $Y$ 服从标准正态分布。
     \end{enumerate}
 
@@ -243,13 +244,13 @@
     \]
     所以 D 的阶为 $5$，最高。
 
-  \item \textbf{C。}
+  \item \wrongmark \textbf{C。}
     若 $f$ 在 $0$ 处可导，则由连续性得 $f(0)=0$，故
     $f(x)=f'(0)x+o(|x|)$。除以 $\sqrt{|x|}$ 后极限为零，所以 C 成立。
     对 A、B，取 $f(0)=1$ 且 $f(x)=0$（$x\ne0$），两个极限条件都成立，但 $f$
     在 $0$ 处不连续。对 D，取 $f(x)=x$，相应的商为 $1/x$。
 
-  \item \textbf{A。}
+  \item \wrongmark \textbf{A。}
     记 $r=\sqrt{x^2+y^2}$。可微性给出
     $f(x,y)=f_x(0,0)x+f_y(0,0)y+o(r)$，
     故 $\boldsymbol n\cdot\boldsymbol v=o(r)$，A 中极限为零。
@@ -257,7 +258,7 @@
     B 中的商取 $2,\sqrt2$，C 中取 $0,1$，D 中取 $\sqrt2,0$。
     这三个极限都未必存在。
 
-  \item \textbf{A。}
+  \item \wrongmark \textbf{A。}
     在 $|r|<R$ 时，$\sum_{n\ge1}a_nr^n$ 绝对收敛，抽出的偶数项之和也收敛。
     取逆否命题即得 A。对 B、C，考虑 $\sum_{k\ge0}x^{2k+1}$，
     其 $R=1$，但偶数项在任意 $r$ 处都为零。
@@ -320,7 +321,7 @@
     $(v,\pm v)^{\mathsf T}$ 可得原矩阵的一组特征向量，特征值依次为
     $a,a,a-2,a+2$。相乘得 $a^2(a^2-4)$。
 
-  \item \textbf{$2/\pi$。}
+  \item \wrongmark \textbf{$2/\pi$。}
     由对称性，$EX=E(\sin X)=0$。分部积分得
     \[
       \operatorname{Cov}(X,Y)
@@ -354,7 +355,7 @@
     $\tfrac12\,\mathrm d\varphi$。因此 $I=\tfrac12\int_0^{2\pi}\mathrm d\varphi=\pi$。
 
   \Needspace{12\baselineskip}
-  \item 由递推得 $a_n>0$，且 $a_{n+1}/a_n=(n+1/2)/(n+1)\to1$，
+  \item \wrongmark 由递推得 $a_n>0$，且 $a_{n+1}/a_n=(n+1/2)/(n+1)\to1$，
     所以级数收敛半径为 $1$。在 $|x|<1$ 内设和函数为 $S(x)$，
     将递推式乘 $x^n$ 并从 $n=1$ 求和，得
     \[
@@ -386,7 +387,7 @@
     \begin{enumerate}
       \item 对 $J$ 使用拉格朗日中值定理，得某个内部点 $\xi$ 满足
         $|f'(\xi)|=M/d\ge M$。
-      \item 因为 $f(x_0)\ne0$ 且 $|f|$ 在 $x_0$ 取极大值，
+      \item \wrongmark 因为 $f(x_0)\ne0$ 且 $|f|$ 在 $x_0$ 取极大值，
         所以 $f$ 在该点取极值，$f'(x_0)=0$。
         由连续性，$J$ 中靠近 $x_0$ 的一段上 $|f'|<M$。
         若题设的上界成立，则
@@ -435,7 +436,7 @@
   \Needspace{10\baselineskip}
   \item
     \begin{enumerate}
-      \item 当 $X_3=0$ 时 $Y=X_2$，当 $X_3=1$ 时 $Y=X_1$。
+      \item \wrongmark 当 $X_3=0$ 时 $Y=X_2$，当 $X_3=1$ 时 $Y=X_1$。
         对 $X_3$ 分类，利用独立性得
         \[
           P(X_1\le x,Y\le y)
