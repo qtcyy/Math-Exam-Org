@@ -1,0 +1,181 @@
+% 据解析分册（数学一）卷（三）第 27--37 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{B。} 取 $x=R^{-1}\cos\theta$、$y=R^{-1}\sin\theta$，$0\le\theta\le2\pi$。
+    则 $y\,\mathrm dx-x\,\mathrm dy=-R^{-2}\,\mathrm d\theta$，因此
+    \[
+      \frac{I_R}{R^2}
+      =-\int_0^{2\pi}\frac{\mathrm d\theta}{(1+\tfrac12\sin 2\theta)^2}.
+    \]
+    右边是有限且非零的常数，故 $I_R$ 是 $R$ 的二阶无穷小。
+
+  \item \textbf{B。} 将 $F(a)$ 展开为关于 $a$ 的二次函数。由 $n$ 为正整数，
+    $\int_{-\pi}^{\pi}\cos^2 nx\,\mathrm dx=\pi$，因此
+    \[
+      F'(a)=2\pi a-2\int_{-\pi}^{\pi}f(x)\cos nx\,\mathrm dx.
+    \]
+    令 $F'(a)=0$ 得 $a=\pi^{-1}\int_{-\pi}^{\pi}f(x)\cos nx\,\mathrm dx$。
+    又 $F''(a)=2\pi>0$，故该点取得极小值。
+
+  \item \textbf{C。} 把分母写成 $x^{h(x)}$，其中 $h(x)=(\ln x)^{p-1}\ln\ln x$。
+    若 $p\ge1$，则 $h(x)\to+\infty$，故被积函数在充分大的 $x$ 处不超过 $x^{-2}$，积分收敛。
+    若 $0<p<1$，则 $h(x)\to0$，故被积函数在充分大的 $x$ 处不小于 $x^{-1/2}$，积分发散。
+
+  \item \textbf{B。} 给定的顶点顺序使 $L$ 沿顺时针方向绕行。
+    格林公式在逆时针方向给出被积函数 $P_x-Q_y$。反向后有
+    \[
+      \oint_L Q\,\mathrm dx+P\,\mathrm dy
+      =\iint_D(Q_y-P_x)\,\mathrm d\sigma,
+    \]
+    故按格林公式应取 $f=Q_y-P_x$。若仅根据固定区域 $D$ 上的积分等式，
+    还可以加上在 $D$ 上积分为零的函数。
+
+  \item \textbf{A。} 伴随矩阵满足 $A^*=-A^{\mathsf T}$，故 $AA^{\mathsf T}=-(\det A)E$。
+    沿 $A$ 的一个非零行展开行列式，得 $\det A=-\sum_j a_{ij}^2<0$。
+    对矩阵等式取行列式得 $(\det A)^2=-(\det A)^3$，从而 $\det A=-1$ 且 $AA^{\mathsf T}=E$。
+    于是
+    $\det(A+E)=\det(A+AA^{\mathsf T})=\det A\cdot\det(E+A^{\mathsf T})=-\det(A+E)$，
+    故存在非零 $\boldsymbol{x}$ 使 $(A+E)\boldsymbol{x}=0$。
+    同一个 $\boldsymbol{x}$ 也是选项 C、D 中方程的非零解。
+    取 $A=-E$ 满足题设，而此时 $A-E=-2E$ 可逆，故 A 项不成立。
+
+  \item \textbf{A。} 由 $Q^{\mathsf T}=Q^{-1}$，有 $B^{-1}Q^{\mathsf T}AQB=(QB)^{-1}A(QB)$，
+    它与 $A$ 相似。选项 B、C 可取 $A=Q=E$、$B=2E$ 排除。
+    选项 D 取 $A=Q=E$、$B=\begin{pmatrix}1&1\\0&1\end{pmatrix}$，
+    则 $B(B^{\mathsf T})^{-1}$ 的迹为 $1$，而 $A$ 的迹为 $2$，所以特征值不全相同。
+
+  \item \textbf{D。} 若 $(\alpha_1,\alpha_2,\alpha_3)$ 可逆，它的列向量便能表示所有 $\beta_i$，
+    与题意矛盾。因此
+    \[
+      \begin{vmatrix}1&1&a\\1&a&1\\a&1&1\end{vmatrix}=-(a-1)^2(a+2)=0,
+    \]
+    得 $a=1$ 或 $-2$。当 $a=1$，三个 $\alpha_i$ 都等于 $\beta_1=(1,1,1)^{\mathsf T}$，
+    而 $\beta_2=(-2,1,4)^{\mathsf T}$ 无法由它们表示。
+    当 $a=-2$，各 $\beta_i$ 的前两个分量相等，但 $\alpha_2=(1,-2,1)^{\mathsf T}$ 不满足这一条件。
+    故 $a=1$。
+
+  \item \textbf{D。} 因 $DX_i=1$，当 $i\ne j$ 时 $\operatorname{Cov}(X_i,X_j)=\rho$。
+    展开方差和协方差得
+    \[
+      D\xi=D\eta=n+n(n-1)\rho,\qquad \operatorname{Cov}(\xi,\eta)=n^2\rho.
+    \]
+    因此 $\rho_{\xi\eta}=n\rho/[1+(n-1)\rho]$。
+
+  \item \textbf{C。} $\overline X-\mu\sim N(0,4/n)$。若 $Z\sim N(0,1)$，
+    则 $E|Z|=2\int_0^\infty z\mathrm e^{-z^2/2}\,\mathrm dz/\sqrt{2\pi}=\sqrt{2/\pi}$。
+    因而 $E|\overline X-\mu|=4/\sqrt{2\pi n}$。
+    令其不超过 $0.1$，得 $n\ge800/\pi\approx254.65$，最小整数为 $255$。
+
+  \item \textbf{C。} 检验均值有无差异，取原假设 $H_0\colon\mu_1=\mu_2$，
+    备择假设 $H_1\colon\mu_1\ne\mu_2$。第一类错误的概率 $\alpha$ 对应双侧检验的总显著性水平，
+    两个尾部各分配 $\alpha/2$，相应置信度为 $1-\alpha$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$1/\sin 1$。} 由 $f(1)=0$ 得 $g(0)=1$。
+    变上限积分求导得 $f'(x)=2x\sin(x^2)/(1+x^2)$，故 $f'(1)=\sin 1$。
+    由反函数求导公式，$g'(0)=1/f'(1)=1/\sin 1$。
+
+  \item \textbf{$a=1$。} 当 $x<0$ 时，被积函数为 $(a-1)x\mathrm e^{-x}$。
+    因 $\int_{-\infty}^0 x\mathrm e^{-x}\,\mathrm dx$ 发散，要使原积分收敛必须有 $a=1$。
+    此时负半轴上的被积函数恒为零，正半轴上积分为 $2\int_0^\infty x\mathrm e^{-x}\,\mathrm dx=2$。
+
+  \item \textbf{$1/3$。} 令 $u=x+y$，则 $u'=1+u^2$ 且 $u(0)=0$。
+    积分得 $\arctan u=x$，从而在原点附近 $y=\tan x-x=x^3/3+o(x^3)$。
+    故所求极限为 $1/3$。
+
+  \item \textbf{$16\pi/3$。} 设 $\Omega$ 为椭球内部。由高斯公式，所求通量为
+    $\iiint_\Omega(2x+1)\,\mathrm dV$。由椭球关于 $x=0$ 对称，$2x$ 项的积分为零。
+    椭球可由单位球沿 $x,y$ 两方向各伸长 $2$ 倍得到，故其体积为 $4\cdot4\pi/3=16\pi/3$。
+
+  \item \textbf{$4$。} $A$ 为对角元全为 $1$ 的上三角矩阵，
+    因此 $A^{-1}$ 及 $(A^{-1})^3$ 也都是对角元全为 $1$ 的上三角矩阵，迹为 $4$。
+
+  \item \textbf{$(3,2)$（参考答案）。} 均匀分布的期望为 $(a-1)/2$，方差为 $(a+1)^2/12$。
+    直接以均值为中心应用切比雪夫不等式，令 $EX=1$，得 $a=3$，此时
+    \[
+      P\{|X-1|<\varepsilon\}\ge 1-\frac{4}{3\varepsilon^2}.
+    \]
+    右侧达到 $2/3$ 的最小正 $\varepsilon$ 是 $2$，这是参考答案采用的临界值。
+    若只要求此下界不小于 $2/3$，在 $a=3$ 时所有 $\varepsilon\ge2$ 都满足。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 将被积函数分解为
+    \[
+      \frac{2x^2+2x+13}{(x-2)(1+x^2)^2}
+      =\frac1{x-2}-\frac{x+2}{1+x^2}-\frac{3x+4}{(1+x^2)^2}.
+    \]
+    对最后一项，$3x/(1+x^2)^2$ 可直接换元，而令 $x=\tan t$ 得
+    $\int \mathrm dx/(1+x^2)^2=\tfrac12\arctan x+x/[2(1+x^2)]+C$。
+    逐项积分得到
+    \[
+      \ln|x-2|-\tfrac12\ln(1+x^2)-4\arctan x+\frac{3-4x}{2(1+x^2)}+C .
+    \]
+
+  \item 由
+    $f_x=\mathrm e^{2x}(2x+2y^2+4y+1)$、
+    $f_y=2\mathrm e^{2x}(y+1)$，得唯一驻点 $(\frac12,-1)$。
+    在该点 $f_{xx}=f_{yy}=2\mathrm e$、$f_{xy}=0$，
+    二阶导数判别式为 $4\mathrm e^2>0$，且 $f_{xx}>0$，
+    故 $(\frac12,-1)$ 是极小值点，极小值为 $-\mathrm e/2$。函数无极大值点。
+
+  \item 由 $(n+1)^2=n(n-1)+3n+1$，将级数拆为
+    \[
+      \sum_{n=2}^\infty\frac1{(n-2)!}
+      +3\sum_{n=1}^\infty\frac1{(n-1)!}
+      +\sum_{n=0}^\infty\frac1{n!}
+      =5\mathrm e.
+    \]
+    三个级数都由指数函数的幂级数在 $1$ 处求得。
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $x^4(\sqrt{1+x}-1)\sim x^5/2$，故 $a=5$。
+        因 $(1+t)^{1/t}\to\mathrm e$，补定义后可用积分中值定理，
+        得 $\int_0^{x^9}(1+t)^{1/t}\,\mathrm dt\sim\mathrm e x^9$，故 $b=9$。
+      \item 由 $0\le z\le y$，取柱面的上半支 $y=3\sqrt{5-x^2}/\sqrt5$。
+        在 $xOz$ 平面上投影，面积元为 $\sqrt{1+(y'(x))^2}\,\mathrm dz\,\mathrm dx$。
+        对 $z$ 积分得
+        \[
+          \begin{aligned}
+            S&=\int_{-\sqrt5}^{\sqrt5}y(x)\sqrt{1+(y'(x))^2}\,\mathrm dx\\
+             &=\frac65\int_0^{\sqrt5}\sqrt{25+4x^2}\,\mathrm dx
+              =15\int_0^{2/\sqrt5}\sqrt{1+t^2}\,\mathrm dt
+              =9+\frac{15}{4}\ln5.
+          \end{aligned}
+        \]
+        末步用到原函数 $\tfrac12[t\sqrt{1+t^2}+\ln(t+\sqrt{1+t^2})]$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $M=A^2-E$。直接计算得
+        $M=\begin{pmatrix}0&0&0\\1&0&0\\1&0&0\end{pmatrix}$ 且 $AM=M$。
+        因此 $A^n-A^{n-2}=A^{n-2}M=M$，即 $A^n=A^{n-2}+A^2-E$。
+      \item 分别按奇数和偶数指数递推，
+        \[
+          A^{99}=A+49M=\begin{pmatrix}1&0&0\\50&0&1\\49&1&0\end{pmatrix},
+          \qquad
+          A^{100}=E+50M=\begin{pmatrix}1&0&0\\50&1&0\\50&0&1\end{pmatrix}.
+        \]
+      \item $M\ne O$、$M^2=O$，且 $A^{100}-E=50M\ne O$。
+        故 $(A^2-E)(A^{100}-E)=50M^2=O$，两者是零因子。
+    \end{enumerate}
+
+  \item 记三人的打包时间分别为 $X_A,X_B,X_C$，则等待时间为 $W=\min(X_A,X_B)$，
+    $T=W+X_C$。当 $w>0$ 时，$P(W>w)=P(X_A>w)P(X_B>w)=\mathrm e^{-2\lambda w}$，
+    所以 $W$ 服从参数 $2\lambda$ 的指数分布，且与 $X_C$ 独立。
+    对 $t>0$ 使用卷积公式，
+    \[
+      f_T(t)=\int_0^t 2\lambda\mathrm e^{-2\lambda w}\lambda\mathrm e^{-\lambda(t-w)}
+        \,\mathrm dw=2\lambda\mathrm e^{-\lambda t}(1-\mathrm e^{-\lambda t}).
+    \]
+    当 $t\le0$ 时，取 $f_T(t)=0$。
+\end{enumerate}
