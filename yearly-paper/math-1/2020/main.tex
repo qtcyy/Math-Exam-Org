@@ -396,7 +396,8 @@
 \section*{二、填空题}
 
 \begin{enumerate}[resume=solutions]
-  \item \textbf{$-1$。}
+  \item \textbf{$-1$。}\par
+    \knowledgepoint{无穷大量之差的极限、通分、二阶泰勒展开。}
     两个倒数在 $x\to0$ 时的主项都是 $1/x$。先通分，可以看清相减时哪些项抵消。
     \[
       \frac1{\mathrm e^x-1}-\frac1{\ln(1+x)}
@@ -411,7 +412,8 @@
     分子为 $-x^2+o(x^2)$，而分母中两个因子都与 $x$ 等价，
     所以分母为 $x^2+o(x^2)$。分子、分母同除以 $x^2$ 后取极限，得 $-1$。
 
-  \item \textbf{$-\sqrt2$。}
+  \item \textbf{$-\sqrt2$。}\par
+    \knowledgepoint{参数方程确定的函数求导、链式法则、一阶与二阶导数。}
     设 $s=\sqrt{1+t^2}$，则 $x=s$、$y=\ln(t+s)$，从而
     \[
       \frac{\mathrm dx}{\mathrm dt}=\frac{t}{s},\qquad
@@ -433,7 +435,8 @@
     \]
     代入 $t=1$，得到 $-\sqrt2$。
 
-  \item \textbf{$am+n$。}
+  \item \textbf{$am+n$。}\par
+    \knowledgepoint{二阶常系数齐次线性微分方程、特征根与解的衰减、反常积分。}
     方程可改写为 $f=-(f'+af)'$，因此先在有限区间 $[0,R]$ 上积分：
     \[
       \int_0^R f(x)\,\mathrm dx
@@ -448,7 +451,8 @@
     这三种情况下，$f(R)$ 和 $f'(R)$ 都随 $R\to+\infty$ 趋于 $0$。
     因此上式的右端趋于 $f'(0)+af(0)=n+am$，同时说明反常积分收敛。
 
-  \item \textbf{$4\mathrm e$。}
+  \item \textbf{$4\mathrm e$。}\par
+    \knowledgepoint{变上限积分求导、混合偏导数、链式法则与乘积求导法则。}
     先对 $y$ 求偏导。此时 $x$ 固定，被积函数与 $y$ 无关，
     只有积分上限 $xy$ 随 $y$ 变化。由变上限积分求导公式和链式法则，
     \[
@@ -464,7 +468,8 @@
     \]
     在 $(1,1)$ 处，指数为 $1$，括号内为 $4$，故答案为 $4\mathrm e$。
 
-  \item \textbf{$a^4-4a^2$。}
+  \item \textbf{$a^4-4a^2$。}\par
+    \knowledgepoint{行列式的行列倍加性质、按行展开与代数余子式。}
     第 $1,2$ 行的后两项互为相反数，第 $3,4$ 行的前两项也互为相反数。
     因此先把第 $2$ 行加到第 $1$ 行，把第 $4$ 行加到第 $3$ 行，
     再让第 $2$ 列减去第 $1$ 列，第 $4$ 列减去第 $3$ 列。
@@ -484,7 +489,8 @@
         =a^2(a^2-4)=a^4-4a^2.
     \]
 
-  \item \wrongmark \textbf{$2/\pi$。}
+  \item \wrongmark \textbf{$2/\pi$。}\par
+    \knowledgepoint{均匀分布的密度、数学期望与协方差、对称区间上的积分与分部积分。}
     $X$ 的均匀分布区间长度为 $\pi$，所以其密度在
     $(-\pi/2,\pi/2)$ 上为 $1/\pi$，其余地方为 $0$。
     由协方差定义及 $Y=\sin X$，
