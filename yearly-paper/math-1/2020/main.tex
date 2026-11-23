@@ -235,54 +235,138 @@
 
 \begin{enumerate}[series=solutions]
   \item \textbf{D。}
-    当 $t\to0^+$，A、B、C、D 的被积函数依次与 $t^2,t^{3/2},t^2,t^{3/2}$ 等价。
-    利用 $\int_0^u t^p\,\mathrm dt=u^{p+1}/(p+1)$ 以及
-    $\sin x\sim x$、$1-\cos x\sim x^2/2$，四项分别等价于
-    \[
-      \frac{x^3}{3},\qquad \frac25x^{5/2},\qquad
-      \frac{x^3}{3},\qquad \frac25\left(\frac{x^2}{2}\right)^{5/2}.
-    \]
-    所以 D 的阶为 $5$，最高。
+    把每个积分化成 $c x^p$（$c\ne 0$）的等价无穷小，就可以比较指数 $p$。
+    当 $x\to0^+$ 时，$p$ 越大，$x^p$ 越快趋于 $0$，无穷小的阶越高。
+
+    先比较被积函数，再代入各项给定的积分上限。
+    若 $g(t)\sim t^p$（$t\to 0^+$，$p>-1$），则
+    $\int_0^u g(t)\,\mathrm dt\sim u^{p+1}/(p+1)$（$u\to0^+$）。
+    这里可对两者的比值用洛必达法则，求导后的比值正是 $g(u)/u^p$，趋于 $1$。
+    \begin{itemize}[leftmargin=*,nosep]
+      \item A 项中，$\mathrm e^{t^2}-1\sim t^2$，上限为 $x$，积分等价于 $x^3/3$。
+      \item B 项中，$\ln(1+t^{3/2})\sim t^{3/2}$，上限为 $x$，积分等价于 $\tfrac25 x^{5/2}$。
+      \item C 项中，$\sin(t^2)\sim t^2$，上限 $\sin x\sim x$，积分等价于 $x^3/3$。
+      \item D 项中，$\sqrt{\sin^3 t}=(\sin t)^{3/2}\sim t^{3/2}$，
+        但上限 $1-\cos x\sim x^2/2$，积分等价于
+        $\tfrac25(x^2/2)^{5/2}$。
+    \end{itemize}
+    D 的指数是 $2\cdot\tfrac52=5$，大于其余三项的指数 $3,\tfrac52,3$。
 
   \item \wrongmark \textbf{C。}
-    若 $f$ 在 $0$ 处可导，则由连续性得 $f(0)=0$，故
-    $f(x)=f'(0)x+o(|x|)$。除以 $\sqrt{|x|}$ 后极限为零，所以 C 成立。
-    对 A、B，取 $f(0)=1$ 且 $f(x)=0$（$x\ne0$），两个极限条件都成立，但 $f$
-    在 $0$ 处不连续。对 D，取 $f(x)=x$，相应的商为 $1/x$。
+    题目给出的是 $\lim_{x\to0}f(x)=0$。如果再知道 $f$ 在 $0$ 处可导，
+    就能由连续性得到 $f(0)=0$。此时
+    \[
+      \frac{f(x)}{\sqrt{|x|}}
+      =\frac{f(x)-f(0)}{x}
+       \cdot\frac{x}{\sqrt{|x|}}
+      \longrightarrow f'(0)\cdot 0=0.
+    \]
+    第二个因子的绝对值为 $\sqrt{|x|}$，因此左右两侧都趋于 $0$，C 成立。
+
+    A 可取 $f(x)=|x|$。比值 $|x|/\sqrt{|x|}$ 趋于 $0$，
+    函数在原点的左右导数却分别为 $-1$ 和 $1$。
+    B 可令 $f(x)=0$（$x\ne0$），单独令 $f(0)=1$。
+    极限只看 $x\ne0$ 的函数值，因而 $\lim_{x\to0}f(x)/x^2=0$，
+    但 $f$ 在原点不连续，也就不可导。
+    D 可取 $f(x)=x$，它在原点可导，而 $f(x)/x^2=1/x$ 不趋于 $0$。
 
   \item \wrongmark \textbf{A。}
-    记 $r=\sqrt{x^2+y^2}$。可微性给出
-    $f(x,y)=f_x(0,0)x+f_y(0,0)y+o(r)$，
-    故 $\boldsymbol n\cdot\boldsymbol v=o(r)$，A 中极限为零。
-    取 $f(x,y)=x$、$\boldsymbol\alpha=(0,1,0)$。分别沿 $y=0$ 和 $x=0$，
-    B 中的商取 $2,\sqrt2$，C 中取 $0,1$，D 中取 $\sqrt2,0$。
-    这三个极限都未必存在。
+    记 $r=\sqrt{x^2+y^2}$，$a=f_x(0,0)$，$b=f_y(0,0)$。
+    由 $f(0,0)=0$ 及可微性，
+    \[
+      f(x,y)=ax+by+o(r).
+    \]
+    于是 $\boldsymbol n\cdot\boldsymbol v=ax+by-f(x,y)=o(r)$。
+    点积恰好消去了线性部分，取绝对值再除以 $r$，极限是 $0$。
+
+    B、C、D 可用同一个例子检验。令 $f(x,y)=x$，则
+    $\boldsymbol n=(1,0,-1)$、$\boldsymbol v=(x,y,x)$。
+    取与 $\boldsymbol n$ 垂直的 $\boldsymbol\alpha=(0,1,0)$，得到
+    \[
+      \boldsymbol n\times\boldsymbol v=(y,-2x,y),\qquad
+      \boldsymbol\alpha\cdot\boldsymbol v=y,\qquad
+      \boldsymbol\alpha\times\boldsymbol v=(x,0,-x).
+    \]
+    因此三项的商沿两条坐标轴分别为
+    \[
+      \begin{array}{c|ccc}
+        & \text{B} & \text{C} & \text{D}\\ \hline
+        y=0 & 2 & 0 & \sqrt2\\
+        x=0 & \sqrt2 & 1 & 0
+      \end{array}
+    \]
+    每一列的两个值都不同，所以 B、C、D 的极限均可能不存在。
 
   \item \wrongmark \textbf{A。}
-    在 $|r|<R$ 时，$\sum_{n\ge1}a_nr^n$ 绝对收敛，抽出的偶数项之和也收敛。
-    取逆否命题即得 A。对 B、C，考虑 $\sum_{k\ge0}x^{2k+1}$，
-    其 $R=1$，但偶数项在任意 $r$ 处都为零。
-    对 D，取 $\sum_{n\ge1}x^{2n}$，其 $R=1$，偶数项在 $r=1$ 时的和发散。
+    当 $|r|<R$ 时，原幂级数在 $x=r$ 处绝对收敛。特别地，
+    \[
+      \sum_{n=1}^{\infty}|a_{2n}r^{2n}|
+      \le \sum_{n=1}^{\infty}|a_n r^n|<\infty.
+    \]
+    因此偶数项级数也绝对收敛。取逆否命题，若偶数项级数发散，
+    就不可能有 $|r|<R$，只能有 $|r|\ge R$，所以 A 成立。
+
+    对 B 和 C，取幂级数 $x+x^3+x^5+\cdots$，其收敛半径为 $1$。
+    偶数项系数全为 $0$，取 $r=2$ 时，偶数项级数仍收敛。
+    对 D，取幂级数 $x^2+x^4+x^6+\cdots$，其收敛半径同样为 $1$。
+    取 $r=1$ 时，偶数项级数变成 $1+1+\cdots$，在端点发散。
 
   \item \textbf{B。}
-    初等列变换等价于右乘可逆矩阵，故存在可逆矩阵 $Q$ 使 $AQ=B$，
-    取 $P=Q^{-1}$ 即得 $BP=A$。
-    例如交换 $A=(1,0)$ 的两列得到 $B=(0,1)$，左乘标量无法将两者相互变换，
-    两个齐次方程的解集也不同。
+    对矩阵作一次初等列变换，相当于在右侧乘一个可逆的初等矩阵。
+    连续作几次变换时，这些初等矩阵的乘积仍可逆。因而存在可逆矩阵 $Q$，
+    使 $AQ=B$。将两侧右乘 $Q^{-1}$ 得 $A=BQ^{-1}$，
+    令 $P=Q^{-1}$ 就得到 B 项中的 $BP=A$。
+
+    交换 $A=(1,0)$ 的两列得到 $B=(0,1)$。
+    这个例子里，左乘只能乘一个标量，无论乘什么都无法把 $A$ 化为 $B$，
+    或把 $B$ 化为 $A$，所以 A、C 不能保证成立。
+    对向量 $(x_1,x_2)^{\mathsf T}$，两个齐次方程分别要求 $x_1=0$ 和 $x_2=0$，
+    解集不同，所以 D 也不成立。
 
   \item \textbf{C。}
-    将交点分别写成 $\alpha_2+s\alpha_1$ 与 $\alpha_3+t\alpha_2$。
-    两式相等给出 $\alpha_3=s\alpha_1+(1-t)\alpha_2$，故 C 恒成立。
+    $L_1$ 经过 $\boldsymbol\alpha_2$，方向向量为 $\boldsymbol\alpha_1$。
+    同理，$L_2$ 经过 $\boldsymbol\alpha_3$，方向向量为 $\boldsymbol\alpha_2$。
+    用各自的参数 $s,t$ 表示同一个交点，有
+    \[
+      \boldsymbol\alpha_2+s\boldsymbol\alpha_1
+        =\boldsymbol\alpha_3+t\boldsymbol\alpha_2.
+    \]
+    移项得 $\boldsymbol\alpha_3=s\boldsymbol\alpha_1+(1-t)\boldsymbol\alpha_2$，
+    这正是 C 所说的线性表示。由于等式中 $\boldsymbol\alpha_3$ 的系数非零，
+    三个向量必线性相关，D 不成立。
+    取 $\boldsymbol\alpha_1=(1,1,1)^{\mathsf T}$ 和
+    $\boldsymbol\alpha_2=(1,2,3)^{\mathsf T}$，两向量不平行。
+    若令 $\boldsymbol\alpha_3=\boldsymbol\alpha_2$，两线仍相交，但 A 不成立。
+    若令 $\boldsymbol\alpha_3=\boldsymbol\alpha_1$，两线也相交，但 B 不成立。
 
   \item \textbf{D。}
-    因为 $P(AB)=0$，三者同时发生的概率为零。
-    $A,B,C$ 单独发生的概率分别为 $1/4-1/12$、$1/4-1/12$、
-    $1/4-2/12$。三种情况互斥，和为 $5/12$。
+    “恰有一个发生”包含“仅 $A$”“仅 $B$”“仅 $C$”三种互斥情况。
+    由于 $A\cap B\cap C\subseteq A\cap B$ 且 $P(AB)=0$，
+    三者同时发生的概率也为 $0$。从各事件的概率中减去与其他事件重叠的部分，
+    得到
+    \begin{align*}
+      P(\text{仅 } A)&=\tfrac14-0-\tfrac1{12}+0=\tfrac16,\\
+      P(\text{仅 } B)&=\tfrac14-0-\tfrac1{12}+0=\tfrac16,\\
+      P(\text{仅 } C)&=\tfrac14-\tfrac1{12}-\tfrac1{12}+0=\tfrac1{12}.
+    \end{align*}
+    每一行最后加回的是被减了两次的三重交集，本题中其概率为 $0$。
+    将三种情况的概率相加，得 $\tfrac16+\tfrac16+\tfrac1{12}=\tfrac5{12}$。
 
   \item \textbf{B。}
-    令 $S=\sum_{i=1}^{100}X_i$。由独立性，$ES=50$，$\operatorname{Var}(S)=25$。
-    中心极限定理给出
-    $P(S\le55)=P((S-50)/5\le1)\approx\Phi(1)$。
+    每个 $X_i$ 只取 $0$ 或 $1$，两者等可能，所以
+    $E X_i=E(X_i^2)=1/2$，$\operatorname{Var}(X_i)=1/2-(1/2)^2=1/4$。
+    设 $S=\sum_{i=1}^{100}X_i$。简单随机样本的各分量独立，
+    因而 $E S=100\cdot(1/2)=50$，$\operatorname{Var}(S)=100\cdot(1/4)=25$，
+    标准差为 $5$。
+
+    用中心极限定理，$(S-50)/5$ 的分布可用标准正态分布近似。
+    将阈值 $55$ 也作同样的标准化，有
+    \[
+      P(S\le55)
+      =P\!\left(\frac{S-50}{5}\le\frac{55-50}{5}\right)
+      \approx\Phi(1).
+    \]
+    题目要的是阈值左侧的概率，直接取标准正态分布函数值即可。
 \end{enumerate}
 
 \Needspace{8\baselineskip}
@@ -290,94 +374,227 @@
 
 \begin{enumerate}[resume=solutions]
   \item \textbf{$-1$。}
-    $\mathrm e^x-1=x+x^2/2+o(x^2)$，$\ln(1+x)=x-x^2/2+o(x^2)$。
-    原式通分后，分子为 $-x^2+o(x^2)$，分母为 $x^2+o(x^2)$。
+    两个倒数在 $x\to0$ 时的主项都是 $1/x$。先通分，可以看清相减时哪些项抵消。
+    \[
+      \frac1{\mathrm e^x-1}-\frac1{\ln(1+x)}
+      =\frac{\ln(1+x)-(\mathrm e^x-1)}
+            {(\mathrm e^x-1)\ln(1+x)}.
+    \]
+    分子中的一次项会抵消，因此把两个函数都展开到二阶：
+    \[
+      \mathrm e^x-1=x+\tfrac12x^2+o(x^2),\qquad
+      \ln(1+x)=x-\tfrac12x^2+o(x^2).
+    \]
+    分子为 $-x^2+o(x^2)$，而分母中两个因子都与 $x$ 等价，
+    所以分母为 $x^2+o(x^2)$。分子、分母同除以 $x^2$ 后取极限，得 $-1$。
 
   \item \textbf{$-\sqrt2$。}
-    $\mathrm dx/\mathrm dt=t/\sqrt{1+t^2}$，
-    $\mathrm dy/\mathrm dt=1/\sqrt{1+t^2}$。在 $t=1$ 的邻域，
-    $\mathrm dy/\mathrm dx=1/t$，再对 $t$ 求导并除以 $\mathrm dx/\mathrm dt$，
-    得 $\mathrm d^2y/\mathrm dx^2=-\sqrt{1+t^2}/t^3$。
+    设 $s=\sqrt{1+t^2}$，则 $x=s$、$y=\ln(t+s)$，从而
+    \[
+      \frac{\mathrm dx}{\mathrm dt}=\frac{t}{s},\qquad
+      \frac{\mathrm dy}{\mathrm dt}
+        =\frac{1+t/s}{t+s}=\frac1s.
+    \]
+    在 $t=1$ 附近，$\mathrm dx/\mathrm dt\ne0$，可用 $x$ 作为自变量。
+    由链式法则，
+    \[
+      \frac{\mathrm dy}{\mathrm dx}
+        =\frac{\mathrm dy/\mathrm dt}{\mathrm dx/\mathrm dt}=\frac1t.
+    \]
+    二阶导数是对 $x$ 求导。将 $\mathrm d/\mathrm dx$ 换成
+    $(\mathrm dx/\mathrm dt)^{-1}\mathrm d/\mathrm dt$，得
+    \[
+      \frac{\mathrm d^2y}{\mathrm dx^2}
+      =\frac{\mathrm d(1/t)/\mathrm dt}{\mathrm dx/\mathrm dt}
+      =-\frac{s}{t^3}.
+    \]
+    代入 $t=1$，得到 $-\sqrt2$。
 
   \item \textbf{$am+n$。}
-    特征方程 $\lambda^2+a\lambda+1=0$ 的两根实部均为负。
-    因此解及其导数在 $+\infty$ 处趋于零，且 $\int_0^\infty f(x)\,\mathrm dx$ 收敛。
-    将方程在 $[0,R]$ 上积分，得
+    方程可改写为 $f=-(f'+af)'$，因此先在有限区间 $[0,R]$ 上积分：
     \[
-      \int_0^R f(x)\,\mathrm dx=f'(0)-f'(R)+a\bigl(f(0)-f(R)\bigr).
+      \int_0^R f(x)\,\mathrm dx
+      =f'(0)+af(0)-f'(R)-af(R).
     \]
-    令 $R\to\infty$ 即得所求。
+    为了令 $R\to+\infty$，考察特征方程 $\lambda^2+a\lambda+1=0$。
+    当 $a>2$ 时，两实根的积为 $1$、和为 $-a$，故两根均为负数。
+    当 $a=2$ 时，重根为 $-1$，解由 $\mathrm e^{-x}$ 和
+    $x\mathrm e^{-x}$ 线性组合而成。
+    当 $0<a<2$ 时，两根为共轭复根，实部为 $-a/2$，解是
+    $\mathrm e^{-ax/2}$ 与有界的正弦、余弦线性组合的乘积。
+    这三种情况下，$f(R)$ 和 $f'(R)$ 都随 $R\to+\infty$ 趋于 $0$。
+    因此上式的右端趋于 $f'(0)+af(0)=n+am$，同时说明反常积分收敛。
 
   \item \textbf{$4\mathrm e$。}
-    先对 $y$ 求导得 $f_y=x\mathrm e^{x^3y^2}$，
-    再对 $x$ 求导得 $(1+3x^3y^2)\mathrm e^{x^3y^2}$。
-    代入 $(1,1)$ 即得答案。
+    先对 $y$ 求偏导。此时 $x$ 固定，被积函数与 $y$ 无关，
+    只有积分上限 $xy$ 随 $y$ 变化。由变上限积分求导公式和链式法则，
+    \[
+      f_y(x,y)=\mathrm e^{x(xy)^2}\frac{\partial(xy)}{\partial y}
+              =x\mathrm e^{x^3y^2}.
+    \]
+    再对 $x$ 求偏导。前面的因子 $x$ 和指数 $x^3y^2$ 都随 $x$ 变化，所以
+    \[
+      \frac{\partial^2 f}{\partial x\,\partial y}
+      =\mathrm e^{x^3y^2}
+       +x\mathrm e^{x^3y^2}\cdot3x^2y^2
+      =(1+3x^3y^2)\mathrm e^{x^3y^2}.
+    \]
+    在 $(1,1)$ 处，指数为 $1$，括号内为 $4$，故答案为 $4\mathrm e$。
 
   \item \textbf{$a^4-4a^2$。}
-    将原矩阵写成块矩阵 $\begin{pmatrix}aI&C\\C&aI\end{pmatrix}$，
-    其中 $C=\begin{pmatrix}-1&1\\1&-1\end{pmatrix}$。
-    $C$ 的特征值为 $0,-2$，对应特征向量为 $u=(1,1)^{\mathsf T}$、
-    $v=(1,-1)^{\mathsf T}$。拼接列向量 $(u,\pm u)^{\mathsf T}$、
-    $(v,\pm v)^{\mathsf T}$ 可得原矩阵的一组特征向量，特征值依次为
-    $a,a,a-2,a+2$。相乘得 $a^2(a^2-4)$。
+    第 $1,2$ 行的后两项互为相反数，第 $3,4$ 行的前两项也互为相反数。
+    因此先把第 $2$ 行加到第 $1$ 行，把第 $4$ 行加到第 $3$ 行，
+    再让第 $2$ 列减去第 $1$ 列，第 $4$ 列减去第 $3$ 列。
+    这些变换都保持行列式的值，所得行列式为
+    \[
+      \begin{vmatrix}
+        a&0&0&0\\
+        0&a&1&-2\\
+        0&0&a&0\\
+        1&-2&0&a
+      \end{vmatrix}.
+    \]
+    先沿第 $1$ 行展开，再用原第 $3$ 行中唯一可能非零的项展开。
+    两个 $a$ 的余子式符号都为正，故原行列式等于
+    \[
+      a^2\begin{vmatrix}a&-2\\-2&a\end{vmatrix}
+        =a^2(a^2-4)=a^4-4a^2.
+    \]
 
   \item \wrongmark \textbf{$2/\pi$。}
-    由对称性，$EX=E(\sin X)=0$。分部积分得
+    $X$ 的均匀分布区间长度为 $\pi$，所以其密度在
+    $(-\pi/2,\pi/2)$ 上为 $1/\pi$，其余地方为 $0$。
+    由协方差定义及 $Y=\sin X$，
     \[
-      \operatorname{Cov}(X,Y)
-      =\frac2\pi\int_0^{\pi/2}x\sin x\,\mathrm dx
-      =\frac2\pi[-x\cos x+\sin x]_0^{\pi/2}
-      =\frac2\pi.
+      \operatorname{Cov}(X,Y)=E(X\sin X)-E(X)E(\sin X).
     \]
+    因为 $x$ 和 $\sin x$ 都是奇函数，在关于 $0$ 对称的区间上
+    分别积分得 $E(X)=E(\sin X)=0$。
+    乘积 $x\sin x$ 是偶函数，所以
+    \[
+      E(X\sin X)
+        =\frac1\pi\int_{-\pi/2}^{\pi/2}x\sin x\,\mathrm dx
+        =\frac2\pi\int_0^{\pi/2}x\sin x\,\mathrm dx.
+    \]
+    最后对 $x\sin x$ 分部积分：
+    \[
+      \int_0^{\pi/2}x\sin x\,\mathrm dx
+      =[-x\cos x]_0^{\pi/2}+\int_0^{\pi/2}\cos x\,\mathrm dx
+      =0+1=1.
+    \]
+    代回可得 $\operatorname{Cov}(X,Y)=2/\pi$。
 \end{enumerate}
 
 \Needspace{8\baselineskip}
 \section*{三、解答题}
 
 \begin{enumerate}[resume=solutions]
-  \item 驻点满足 $y=3x^2$、$x=24y^2$，代入得 $x=216x^4$。
-    因此驻点为 $(0,0)$ 和 $(1/6,1/12)$。Hessian 矩阵为
+  \item 函数 $f$ 在整个平面上可微，所以每个极值点都必须满足 $f_x=f_y=0$。
+    先求一阶偏导数，再解驻点方程
     \[
-      \begin{pmatrix}6x&-1\\-1&48y\end{pmatrix}.
+      f_x=3x^2-y=0,\qquad f_y=24y^2-x=0.
     \]
-    在 $(0,0)$ 处行列式为 $-1$，故为鞍点。在 $(1/6,1/12)$ 处，
-    行列式为 $3$，且 $f_{xx}=1>0$，故为极小点。
-    极小值为 $f(1/6,1/12)=-1/216$，无极大值。
+    将 $y=3x^2$ 代入 $x=24y^2$，得 $x=216x^4$，
+    即 $x(216x^3-1)=0$。所以 $x=0$ 或 $x=1/6$，
+    相应的 $y$ 分别为 $0$ 和 $1/12$。
 
-  \item 将被积形式分解为
+    用二阶偏导数判别驻点。这里 $f_{xx}=6x$、$f_{xy}=-1$、$f_{yy}=48y$，
+    判别式为 $D=f_{xx}f_{yy}-f_{xy}^2$。
+    \begin{itemize}
+      \item 在 $(0,0)$ 处，$D=0\cdot0-(-1)^2=-1<0$，因此是鞍点。
+      \item 在 $(1/6,1/12)$ 处，$D=1\cdot4-(-1)^2=3>0$，且 $f_{xx}=1>0$，
+        因此是极小值点。
+    \end{itemize}
+    所以函数的极小值为
     \[
-      \frac12\,\mathrm d\ln(4x^2+y^2)+\frac{x\,\mathrm dy-y\,\mathrm dx}{4x^2+y^2}.
+      f\!\left(\frac16,\frac1{12}\right)
+      =\frac1{216}+\frac8{1728}-\frac1{72}=-\frac1{216}.
     \]
-    全微分沿闭曲线的积分为零。令 $u=2x,\ v=y$，第二项变为
-    $\tfrac12(u\,\mathrm dv-v\,\mathrm du)/(u^2+v^2)$。
-    变换把 $L$ 映成逆时针绕原点一周的椭圆，在其上取极坐标
-    $u=\rho\cos\varphi,\ v=\rho\sin\varphi$，上式即为
-    $\tfrac12\,\mathrm d\varphi$。因此 $I=\tfrac12\int_0^{2\pi}\mathrm d\varphi=\pi$。
+    两个驻点都已判断，因此无极大值。
 
-  \Needspace{12\baselineskip}
-  \item \wrongmark 由递推得 $a_n>0$，且 $a_{n+1}/a_n=(n+1/2)/(n+1)\to1$，
-    所以级数收敛半径为 $1$。在 $|x|<1$ 内设和函数为 $S(x)$，
-    将递推式乘 $x^n$ 并从 $n=1$ 求和，得
+  \Needspace{8\baselineskip}
+  \item 记 $P=(4x-y)/(4x^2+y^2)$、$Q=(x+y)/(4x^2+y^2)$。
+    利用商的求导法则，在原点之外有
     \[
-      S'(x)-1=xS'(x)+\tfrac12S(x).
+      \frac{\partial Q}{\partial x}
+        =\frac{-4x^2+y^2-8xy}{(4x^2+y^2)^2}
+        =\frac{\partial P}{\partial y}.
     \]
-    故 $(1-x)S'(x)=1+\tfrac12S(x)$，并且 $S(0)=0$。
-    由此 $[\sqrt{1-x}\,(S(x)+2)]'=0$，
-    从而 $S(x)=2\bigl((1-x)^{-1/2}-1\bigr)$。
+    原点处分母为零，不能直接在整个圆盘上应用格林公式。
+    取 $0<\varepsilon<1$，在圆内挖去小椭圆 $4x^2+y^2\le\varepsilon^2$。
+    记小椭圆的逆时针边界为 $C_\varepsilon$。剩余区域 $D$ 的正向边界
+    包含逆时针的外圈 $L$ 和顺时针的内圈 $-C_\varepsilon$，因为沿边界前进时区域在左侧。
+    对该区域应用格林公式，得
+    \[
+      \int_L(P\,\mathrm dx+Q\,\mathrm dy)
+      -\int_{C_\varepsilon}(P\,\mathrm dx+Q\,\mathrm dy)
+      =\iint_D\left(\frac{\partial Q}{\partial x}
+                  -\frac{\partial P}{\partial y}\right)\mathrm dx\,\mathrm dy=0.
+    \]
+    因而只需计算小椭圆上的积分。在 $C_\varepsilon$ 上令
+    $x=(\varepsilon/2)\cos t$、$y=\varepsilon\sin t$，其中 $0\le t\le2\pi$。
+    沿椭圆有 $4x\,\mathrm dx+y\,\mathrm dy
+    =\tfrac12\,\mathrm d(4x^2+y^2)=0$，而
+    \[
+      x\,\mathrm dy-y\,\mathrm dx
+      =\frac{\varepsilon^2}{2}(\cos^2t+\sin^2t)\,\mathrm dt
+      =\frac{\varepsilon^2}{2}\,\mathrm dt.
+    \]
+    分母在椭圆上恒为 $\varepsilon^2$，所以 $I=\int_0^{2\pi}\tfrac12\,\mathrm dt=\pi$。
 
-  \Needspace{12\baselineskip}
-  \item 记 $r=\sqrt{x^2+y^2}$。曲面为 $z=r$，下侧的有向面积元为
-    $(x/r,y/r,-1)\,\mathrm dx\,\mathrm dy$，其投影区域为 $D=\{1\le r\le2\}$。
-    将题给的三个分量与此面积元作内积，并代入 $z=r$，得到
+  \Needspace{8\baselineskip}
+  \item \wrongmark 先判断收敛性。当 $x=0$ 时，各项均为零。
+    当 $0<|x|<1$ 时，由 $a_1=1$ 和递推式知每个 $a_n$ 都为正，且
     \[
-      \frac{x^2+y^2}{r}f(xy)-rf(xy)
-      +\frac{2(x^2+y^2)}{r}-r=r.
+      \left|\frac{a_{n+1}x^{n+1}}{a_nx^n}\right|
+        =\frac{n+1/2}{n+1}|x|\longrightarrow |x|<1.
     \]
-    因而
+    因此由比值判别法，幂级数在 $|x|<1$ 时绝对收敛。
+
+    令 $S(x)=\sum_{n=1}^{\infty}a_nx^n$。在收敛区间内部逐项求导，
+    将首项 $a_1$ 单独写出，使剩余各项能使用递推式
+    \begin{align*}
+      S'(x)
+        &=a_1+\sum_{n=1}^\infty(n+1)a_{n+1}x^n\\
+        &=1+\sum_{n=1}^\infty n a_nx^n
+             +\frac12\sum_{n=1}^\infty a_nx^n
+         =1+xS'(x)+\frac12S(x).
+    \end{align*}
+    移项得 $(1-x)S'(x)=\tfrac12(S(x)+2)$。
+    把两边合成一个乘积的导数，得到
+    \[
+      \bigl[\sqrt{1-x}\,(S(x)+2)\bigr]'
+      =\frac{(1-x)S'(x)-(S(x)+2)/2}{\sqrt{1-x}}=0.
+    \]
+    因此 $\sqrt{1-x}\,(S(x)+2)$ 在 $(-1,1)$ 上为常数。由 $S(0)=0$ 知该常数为 $2$，
+    所以 $S(x)=2\bigl((1-x)^{-1/2}-1\bigr)$（$|x|<1$）。
+
+  \Needspace{8\baselineskip}
+  \item 记 $r=\sqrt{x^2+y^2}$，把曲面写为图形 $z=r$。
+    它在 $xy$ 平面上的投影为圆环 $D=\{(x,y)\mid 1\le r\le2\}$。
+    对图形 $z=r$，关于 $x,y$ 的两条切向量分别为 $(1,0,r_x)$、$(0,1,r_y)$。
+    它们的叉积是 $(-r_x,-r_y,1)$，指向上侧。
+    题目要求下侧，取相反方向，得到有向面积元
+    \[
+      (r_x,r_y,-1)\,\mathrm dx\,\mathrm dy
+      =\left(\frac{x}{r},\frac{y}{r},-1\right)\mathrm dx\,\mathrm dy.
+    \]
+    题中的三项分别对应通量的三个分量。在曲面上代入 $z=r$，
+    与有向面积元的三个分量相乘后相加。被积函数化为
+    \begin{align*}
+      &\frac{x}{r}\bigl[xf(xy)+2x-y\bigr]
+       +\frac{y}{r}\bigl[yf(xy)+2y+x\bigr]
+       -\bigl[rf(xy)+r\bigr]\\
+      &\qquad=\left(\frac{x^2+y^2}{r}-r\right)f(xy)
+           +\frac{-xy+xy}{r}+\frac{2(x^2+y^2)}{r}-r
+       =r.
+    \end{align*}
+    其中 $x^2+y^2=r^2$，所以含 $f(xy)$ 的项恰好抵消。
+    投影区域是完整圆环，换成极坐标，面积元再提供一个因子 $r$，
     \[
       I=\iint_D r\,\mathrm dx\,\mathrm dy
-        =\int_0^{2\pi}\int_1^2 r^2\,\mathrm dr\,\mathrm d\varphi
-        =\frac{14\pi}{3}.
+        =\int_0^{2\pi}\int_1^2 r^2\,\mathrm dr\,\mathrm d\theta
+        =2\pi\left[\frac{r^3}{3}\right]_1^2=\frac{14\pi}{3}.
     \]
 
   \Needspace{11\baselineskip}
@@ -418,74 +635,160 @@
         因此 $M=0$。
     \end{enumerate}
 
-  \Needspace{13\baselineskip}
+  \Needspace{12\baselineskip}
   \item
     \begin{enumerate}
-      \item 对应的对称矩阵为
+      \item 将两个二次型分别写为 $\boldsymbol{x}^{\mathsf T}A\boldsymbol{x}$ 和
+        $\boldsymbol{y}^{\mathsf T}B\boldsymbol{y}$。对称矩阵的两个非对角元
+        相等，它们的和是交叉项系数，因此
         \[
           A=\begin{pmatrix}1&-2\\-2&4\end{pmatrix},\qquad
           B=\begin{pmatrix}a&2\\2&b\end{pmatrix}.
         \]
-        由 $Q^{\mathsf T}AQ=B$ 和 $Q^{-1}=Q^{\mathsf T}$，两矩阵有相同的迹与行列式，
-        所以 $a+b=5$、$ab-4=0$。由 $a\ge b$ 得 $a=4,b=1$。
-      \item 写成 $A=uu^{\mathsf T}$、$B=vv^{\mathsf T}$，其中
-        $u=(1,-2)^{\mathsf T}$、$v=(2,1)^{\mathsf T}$。
-        等式 $Q^{\mathsf T}AQ=B$ 等价于 $Qv=\pm u$。
-        取垂直向量 $u_\perp=(2,1)^{\mathsf T}$ 与 $v_\perp=(-1,2)^{\mathsf T}$，
-        正交性要求 $Qv_\perp=\pm u_\perp$，符号可独立选择。
-        在两组正交基之间写出相应矩阵，得全部解
+        将 $\boldsymbol{x}=Q\boldsymbol{y}$ 代入第一个二次型，得
+        $B=Q^{\mathsf T}AQ$。由于 $Q$ 正交，$Q^{\mathsf T}=Q^{-1}$，故
+        $A,B$ 相似，迹和行列式分别相等。比较可得
+        \[
+          a+b=1+4=5,\qquad ab-4=1\cdot4-(-2)^2=0.
+        \]
+        所以 $a,b$ 是方程 $t^2-5t+4=(t-1)(t-4)=0$ 的两根。
+        由 $a\ge b$，得 $a=4,\ b=1$。
+      \item 代入上问结果，两个二次型可分别写成 $(x_1-2x_2)^2$ 和
+        $(2y_1+y_2)^2$。相应地，令
+        $u=(1,-2)^{\mathsf T}$、$v=(2,1)^{\mathsf T}$，有
+        $A=uu^{\mathsf T}$、$B=vv^{\mathsf T}$。于是
+        \[
+          Q^{\mathsf T}AQ=(Q^{\mathsf T}u)(Q^{\mathsf T}u)^{\mathsf T}
+          =vv^{\mathsf T}.
+        \]
+        两个外积相等，其列空间都由对应向量张成，所以 $Q^{\mathsf T}u$ 是 $v$ 的倍数。
+        两向量长度相同，故该倍数为 $1$ 或 $-1$。等价地，$Qv=\varepsilon u$，
+        其中 $\varepsilon\in\{1,-1\}$。
+
+        再取 $v_\perp=(-1,2)^{\mathsf T}$、$u_\perp=(2,1)^{\mathsf T}$。
+        这两个向量分别与 $v,u$ 垂直，且长度都为 $\sqrt{5}$。
+        正交变换保持长度和垂直关系，故 $Qv_\perp=\eta u_\perp$，
+        其中 $\eta\in\{1,-1\}$。反过来，每组符号都把一组等长的正交基映到
+        另一组等长的正交基，所得 $Q$ 正交，且满足 $Q^{\mathsf T}AQ=B$。
+
+        将两条向量等式合并，得到
+        \[
+          Q=(\varepsilon u,\eta u_\perp)(v,v_\perp)^{-1}
+           =\frac{\varepsilon uv^{\mathsf T}+\eta u_\perp v_\perp^{\mathsf T}}{5}.
+        \]
+        当 $\varepsilon=\eta$ 和 $\varepsilon=-\eta$ 时，分别得到
         \[
           Q=\pm\begin{pmatrix}0&1\\-1&0\end{pmatrix},
           \qquad
           Q=\pm\frac15\begin{pmatrix}4&-3\\-3&-4\end{pmatrix}.
         \]
+        两个符号已取遍所有可能，因此这四个矩阵是全部解。
     \end{enumerate}
 
   \Needspace{10\baselineskip}
   \item
     \begin{enumerate}
-      \item 若两列线性相关，由 $\alpha\ne0$ 可得 $A\alpha=\lambda\alpha$，
-        与题设矛盾，故 $P$ 可逆。
-      \item 由 $A^2\alpha=6\alpha-A\alpha$，有
+      \item 要证明 $P$ 可逆，只需证明其两列 $\alpha,A\alpha$ 线性无关。
+        如果两列线性相关，由于 $\alpha\ne0$，必有 $A\alpha=c\alpha$。
+        这意味着 $\alpha$ 是 $A$ 的特征向量，与题设矛盾。所以两列线性无关，$P$ 可逆。
+      \item 设 $B=P^{-1}AP$，则 $AP=PB$。
+        $P$ 的列向量按顺序是 $\alpha$ 和 $A\alpha$，因此 $B$ 的每一列
+        就是 $AP$ 对应列在这组基下的坐标。
         \[
-          AP=(A\alpha,6\alpha-A\alpha)
-          =P\begin{pmatrix}0&6\\1&-1\end{pmatrix},\qquad
-          P^{-1}AP=\begin{pmatrix}0&6\\1&-1\end{pmatrix}.
+          A\alpha=0\cdot\alpha+1\cdot A\alpha,\qquad
+          A^2\alpha=6\alpha-A\alpha.
         \]
-        其特征多项式为 $\lambda^2+\lambda-6=(\lambda-2)(\lambda+3)$。
-        两特征值不同，所以 $A$ 可相似对角化。
+        把系数分别放入第一列和第二列，得到
+        \[
+          P^{-1}AP=B=\begin{pmatrix}0&6\\1&-1\end{pmatrix}.
+        \]
+        求特征多项式得
+        \[
+          \det(\lambda I-B)
+           =\begin{vmatrix}\lambda&-6\\-1&\lambda+1\end{vmatrix}
+           =\lambda^2+\lambda-6=(\lambda-2)(\lambda+3).
+        \]
+        $A$ 与 $B$ 相似，故 $A$ 的特征值也是 $2,-3$。
+        两个不同特征值对应的特征向量线性无关，能组成 $\mathbb R^2$ 的一组基。
+        因此 $A$ 可相似对角化，对角元可取 $2,-3$。
     \end{enumerate}
 
   \Needspace{10\baselineskip}
   \item
     \begin{enumerate}
-      \item \wrongmark 当 $X_3=0$ 时 $Y=X_2$，当 $X_3=1$ 时 $Y=X_1$。
-        对 $X_3$ 分类，利用独立性得
+      \item \wrongmark 记联合分布函数为 $F(x,y)=P(X_1\le x,Y\le y)$。
+        由于 $Y$ 由 $X_3$ 决定选取哪个正态变量，把事件按 $X_3=0$ 和 $X_3=1$
+        分成两个互斥部分。
+        \begin{align*}
+          F(x,y)={}&P(X_3=0,X_1\le x,X_2\le y)\\
+                   &+P(X_3=1,X_1\le x,X_1\le y).
+        \end{align*}
+        第一项对应 $Y=X_2$，由 $X_1,X_2,X_3$ 相互独立，得
         \[
-          P(X_1\le x,Y\le y)
-          =\tfrac12\Phi(x)\Phi(y)+\tfrac12\Phi\bigl(\min\{x,y\}\bigr).
+          P(X_3=0,X_1\le x,X_2\le y)
+            =\tfrac12\Phi(x)\Phi(y).
         \]
-      \item 令上式中的 $x\to+\infty$，得到边缘分布函数
-        $\tfrac12\Phi(y)+\tfrac12\Phi(y)=\Phi(y)$。故 $Y\sim N(0,1)$。
+        第二项对应 $Y=X_1$。其中两个不等式都约束同一个 $X_1$，
+        同时成立等价于 $X_1\le\min\{x,y\}$。又因 $X_1$ 与 $X_3$ 独立，
+        第二项为 $\tfrac12\Phi(\min\{x,y\})$。因此
+        \[
+          F(x,y)=
+          \begin{cases}
+            \tfrac12\Phi(x)\Phi(y)+\tfrac12\Phi(x), & x\le y,\\
+            \tfrac12\Phi(x)\Phi(y)+\tfrac12\Phi(y), & x>y.
+          \end{cases}
+        \]
+      \item 固定 $y$，令 $x\to+\infty$，事件 $\{X_1\le x,Y\le y\}$
+        逐渐扩大到 $\{Y\le y\}$。此时在上式取 $x>y$ 的分支，
+        再用 $\Phi(x)\to1$，得到
+        \[
+          P(Y\le y)=\lim_{x\to+\infty}F(x,y)
+            =\tfrac12\Phi(y)+\tfrac12\Phi(y)=\Phi(y).
+        \]
+        所以 $Y$ 的分布函数是标准正态分布函数，即 $Y\sim N(0,1)$。
     \end{enumerate}
 
-  \Needspace{13\baselineskip}
+  \Needspace{10\baselineskip}
   \item
     \begin{enumerate}
-      \item 生存概率为 $P(T>t)=\exp[-(t/\theta)^m]$。
-        由 $\{T>s+t\}\subset\{T>s\}$ 得
+      \item $F(t)=P(T\le t)$，所以 $t>0$ 时
         \[
+          P(T>t)=1-F(t)=\exp[-(t/\theta)^m].
+        \]
+        对 $s,t>0$，事件 $\{T>s+t\}$ 已经包含了寿命超过 $s$ 的要求，
+        因此 $\{T>s+t\}\cap\{T>s\}=\{T>s+t\}$。
+        由条件概率公式可得
+        \begin{align*}
           P(T>s+t\mid T>s)
-          =\frac{P(T>s+t)}{P(T>s)}
-          =\exp\!\left(-\frac{(s+t)^m-s^m}{\theta^m}\right).
-        \]
-      \item 当 $t>0$ 时，密度为 $mt^{m-1}\theta^{-m}\exp[-t^m/\theta^m]$。
-        设 $S=\sum_{i=1}^n t_i^m$，则独立样本的对数似然为
-        $\ell(\theta)=\text{常数}-nm\ln\theta-S/\theta^m$。
-        因为 $\ell'(\theta)=m(S-n\theta^m)/\theta^{m+1}$ 在
-        $\theta=(S/n)^{1/m}$ 两侧由正变负，所以最大似然估计值为
+           &=\frac{P(T>s+t)}{P(T>s)}\\
+           &=\frac{\exp[-((s+t)/\theta)^m]}{\exp[-(s/\theta)^m]}
+            =\exp\!\left(-\frac{(s+t)^m-s^m}{\theta^m}\right).
+        \end{align*}
+      \item 对 $t>0$，由 $f(t)=F'(t)$ 和链式法则可得密度
         \[
-          \widehat\theta=\left(\frac1n\sum_{i=1}^n t_i^m\right)^{1/m}.
+          f(t)=m t^{m-1}\theta^{-m}\exp[-t^m/\theta^m].
+        \]
+        $F(0)=0$，所以样本寿命 $t_1,\ldots,t_n$ 几乎必然都大于 $0$。
+        记 $S=\sum_{i=1}^n t_i^m$。各元件独立抽取，故似然为各样本密度的乘积
+        \[
+          L(\theta)=\prod_{i=1}^n f(t_i)
+            =m^n\left(\prod_{i=1}^n t_i^{m-1}\right)
+              \theta^{-nm}\exp[-S/\theta^m].
+        \]
+        前面的因子只含观测值和已知的 $m$。对似然取对数，将与 $\theta$
+        无关的部分合记为常数 $C$，得
+        \[
+          \ell(\theta)=C-nm\ln\theta-\frac{S}{\theta^m},
+          \qquad
+          \ell'(\theta)=\frac{m}{\theta^{m+1}}(S-n\theta^m).
+        \]
+        因 $S>0$，方程 $\ell'(\theta)=0$ 有唯一正根 $(S/n)^{1/m}$。
+        导数在根的左侧为正、右侧为负，故该点使对数似然在 $\theta>0$
+        上取得最大值。对数函数严格递增，因此这也是原似然的最大点，
+        即
+        \[
+          \widehat\theta
+            =\left(\frac1n\sum_{i=1}^n t_i^m\right)^{1/m}.
         \]
     \end{enumerate}
 \end{enumerate}
