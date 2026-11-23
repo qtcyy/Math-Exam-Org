@@ -1,6 +1,6 @@
 # 考研数学真题整理
 
-本项目使用 LaTeX 重制历年考研数学试卷。各年份的源码放在 `yearly-paper/<年份>/`，每份试卷可以独立编译。
+本项目使用 LaTeX 重制历年考研数学试卷。各年份的源码放在 `yearly-paper/<年份>/`，每份试卷使用一个 LaTeX 入口，先排完整试题，再另起一页排答案解析。
 
 ## 目录
 
@@ -8,8 +8,7 @@
 yearly-paper/
 ├── preamble.tex      # 中文排版、数学公式和插图的公共设置
 └── 2019/
-    ├── main.tex      # 2019 年数学（一）完整试题
-    └── solutions.tex # 2019 年数学（一）答案解析
+    └── main.tex      # 2019 年数学（一）试题及答案解析
 ```
 
 ## 编译
@@ -18,10 +17,10 @@ yearly-paper/
 
 ```sh
 cd yearly-paper/2019
-latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex solutions.tex
+latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
 ```
 
-试题和答案解析分别生成到 `yearly-paper/2019/build/main.pdf` 和 `yearly-paper/2019/build/solutions.pdf`。
+试题和答案解析合并生成到 `yearly-paper/2019/build/main.pdf`。
 
 ## 2019 年数学（一）来源
 
@@ -29,6 +28,6 @@ latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex 
 
 ## 新增试卷
 
-1. 在 `yearly-paper/` 下创建对应年份的目录，分别建立试题和答案解析入口，可参考 `2019/main.tex` 与 `2019/solutions.tex`。一年有多套卷时，按科目命名，例如 `math2.tex` 和 `math2-solutions.tex`。
+1. 在 `yearly-paper/` 下创建对应年份的目录，参考 `2019/main.tex` 将完整试题和答案解析写入同一文件。一年有多套卷时，按科目命名，例如 `math2.tex`。
 2. 按原卷录入题型、题号、题干、选项、分值和插图，并根据原卷调整分节。插图可以放在当年目录的 `figures/` 下。
 3. 在当年目录编译对应入口，提交 LaTeX 源码和试卷使用的插图。编译产物统一放在 `build/`。
