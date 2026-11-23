@@ -835,6 +835,29 @@
         \]
         所以 $Y$ 的分布函数是标准正态分布函数，即 $Y\sim N(0,1)$。
     \end{enumerate}
+    \reviewextension{%
+      \textbf{求联合分布函数的方法}\par
+      从定义 $F_{X,Y}(x,y)=P(X\le x,Y\le y)$ 出发，同时考虑两个不等式。
+      \begin{itemize}[leftmargin=*,nosep]
+        \item \textbf{已知联合分布律或联合密度}　离散型对满足两个不等式的点求和。
+          已知联合密度 $f_{X,Y}$ 时，在对应区域上积分，得到
+          \[
+            F_{X,Y}(x,y)=\int_{-\infty}^x\int_{-\infty}^y
+                         f_{X,Y}(u,v)\,\mathrm dv\,\mathrm du.
+          \]
+        \item \textbf{两个变量由其他变量变换得到}　代入表达式，把两个不等式换成对原变量的约束，
+          再计算对应事件的概率。若两个条件都约束同一个变量 $U$，
+          则 $\{U\le x,\,U\le y\}=\{U\le\min(x,y)\}$。
+        \item \textbf{有离散变量决定分支}　按该变量的取值用全概率公式。
+          设它为 $Z$，对每个概率为正的取值 $z$ 计算条件概率，再加权求和，
+          \[
+            F_{X,Y}(x,y)=\sum_z P(Z=z)\,P(X\le x,Y\le y\mid Z=z).
+          \]
+        \item \textbf{已知 $X,Y$ 独立}　可直接用 $F_{X,Y}(x,y)=F_X(x)F_Y(y)$。
+      \end{itemize}
+      本题按 $X_3$ 分类。$X_3=0$ 时用 $X_1,X_2$ 的独立性，
+      $X_3=1$ 时用 $\min(x,y)$ 合并对 $X_1$ 的两个条件。
+    }
 
   \Needspace{10\baselineskip}
   \item
