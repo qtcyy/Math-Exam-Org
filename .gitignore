@@ -1,5 +1,5 @@
 .DS_Store
-build/
+/yearly-paper/*/*.pdf
 *.aux
 *.fdb_latexmk
 *.fls
@@ -7,3 +7,4 @@ build/
 *.out
 *.synctex.gz
 *.toc
+*.xdv

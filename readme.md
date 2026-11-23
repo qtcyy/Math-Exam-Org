@@ -21,10 +21,10 @@ yearly-paper/
 
 ```sh
 cd yearly-paper/2019
-latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
+latexmk -xelatex -synctex=1 -interaction=nonstopmode -halt-on-error -outdir=. -auxdir=. main.tex
 ```
 
-试题和答案解析合并生成到 `yearly-paper/2019/build/main.pdf`。在 PDF 中点击题号数字，可在题面和同题解析之间来回跳转。
+PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。VS Code 工作区的 LaTeX Workshop 也使用该目录。在 PDF 中点击题号数字，可在题面和同题解析之间来回跳转。
 
 ## 2009 年数学（一）来源
 
@@ -42,4 +42,4 @@ latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
 
 1. 在 `yearly-paper/` 下创建对应年份的目录，参考 `2019/main.tex` 将完整试题和答案解析写入同一文件。一年有多套卷时，按科目命名，例如 `math2.tex`。
 2. 按原卷录入题型、题号、题干、选项、分值和插图，并根据原卷调整分节。插图可以放在当年目录的 `figures/` 下。
-3. 在当年目录编译对应入口，提交 LaTeX 源码和试卷使用的插图。编译产物统一放在 `build/`。
+3. 在当年目录编译对应入口，提交 LaTeX 源码和试卷使用的插图。编译产物留在 LaTeX 入口的同级目录，由 Git 忽略。
