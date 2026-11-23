@@ -1,0 +1,422 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2011 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 曲线 $y=(x-1)(x-2)^2(x-3)^3(x-4)^4$ 的拐点是（\qquad）
+    \choices{$(1,0)$}{$(2,0)$}{$(3,0)$}{$(4,0)$}
+
+  \item 数列 $\{a_n\}$ 单调减少且趋于 $0$，部分和 $S_n=\sum_{k=1}^n a_k$
+    （$n=1,2,\ldots$）无界。幂级数 $\sum_{n=1}^{\infty}a_n(x-1)^n$ 的收敛域为（\qquad）
+    \choices{$(-1,1]$}{$[-1,1)$}{$[0,2)$}{$(0,2]$}
+
+  \item 设 $f$ 具有二阶连续导数，且 $f(x)>0$、$f'(0)=0$。
+    下列哪一项能保证 $z=f(x)\ln f(y)$ 在 $(0,0)$ 处取得极小值？（\qquad）
+    \choices{$f(0)>1,\ f''(0)>0$}{$f(0)>1,\ f''(0)<0$}
+            {$f(0)<1,\ f''(0)>0$}{$f(0)<1,\ f''(0)<0$}
+
+  \Needspace{9\baselineskip}
+  \item 设
+    \[
+      I=\int_0^{\pi/4}\ln\sin x\,\mathrm dx,\qquad
+      J=\int_0^{\pi/4}\ln\cot x\,\mathrm dx,\qquad
+      K=\int_0^{\pi/4}\ln\cos x\,\mathrm dx.
+    \]
+    则 $I,J,K$ 的大小关系是（\qquad）
+    \choices{$I<J<K$}{$I<K<J$}{$J<I<K$}{$K<J<I$}
+
+  \Needspace{10\baselineskip}
+  \item 将三阶矩阵 $A$ 的第二列加到第一列，得到 $B$。再交换 $B$ 的第二、三行，
+    得到单位矩阵。记
+    \[
+      P_1=\begin{pmatrix}1&0&0\\1&1&0\\0&0&1\end{pmatrix},\qquad
+      P_2=\begin{pmatrix}1&0&0\\0&0&1\\0&1&0\end{pmatrix},
+    \]
+    则 $A=$（\qquad）
+    \choices{$P_1P_2$}{$P_1^{-1}P_2$}{$P_2P_1$}{$P_2P_1^{-1}$}
+
+  \Needspace{7\baselineskip}
+  \item 设 $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$ 为四阶矩阵，$A^*$ 为其伴随矩阵。
+    若 $(1,0,1,0)^{\mathsf T}$ 是 $Ax=0$ 的一个基础解系，则 $A^*x=0$ 的基础解系可以是（\qquad）
+    \choices{$\alpha_1,\alpha_3$}{$\alpha_1,\alpha_2$}
+            {$\alpha_1,\alpha_2,\alpha_3$}{$\alpha_2,\alpha_3,\alpha_4$}
+
+  \item 分布函数 $F_1,F_2$ 对应的概率密度 $f_1,f_2$ 均连续。
+    以下哪一个函数一定是概率密度？（\qquad）
+    \choices{$f_1(x)f_2(x)$}{$2f_2(x)F_1(x)$}
+            {$f_1(x)F_2(x)$}{$f_1(x)F_2(x)+f_2(x)F_1(x)$}
+
+  \item 设 $X,Y$ 相互独立且期望存在，$U=\max\{X,Y\}$、$V=\min\{X,Y\}$。
+    则 $E(UV)=$（\qquad）
+    \choices{$E(U)E(V)$}{$E(X)E(Y)$}{$E(U)E(Y)$}{$E(X)E(V)$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 曲线 $\displaystyle y=\int_0^x\tan t\,\mathrm dt$（$0\le x\le\pi/4$）的弧长 $s=\blank$。
+
+  \item 微分方程 $y'+y=\mathrm e^{-x}\cos x$ 满足初值 $y(0)=0$ 的解为 $y=\blank$。
+
+  \item 设 $\displaystyle F(x,y)=\int_0^{xy}\frac{\sin t}{1+t^2}\,\mathrm dt$，
+    则 $\displaystyle\left.\frac{\partial^2 F}{\partial x^2}\right|_{(x,y)=(0,2)}=\blank$。
+
+  \item $L$ 是柱面 $x^2+y^2=1$ 与平面 $z=x+y$ 的交线。从 $z$ 轴正向朝负向看，
+    $L$ 取逆时针方向。则 $\displaystyle\oint_L xz\,\mathrm dx+x\,\mathrm dy+\frac{y^2}{2}\,\mathrm dz=\blank$。
+
+  \item 若二次曲面 $x^2+3y^2+z^2+2axy+2xz+2yz=4$ 经正交变换化为
+    $y_1^2+4z_1^2=4$，则 $a=\blank$。
+
+  \item 若 $(X,Y)$ 服从二维正态分布 $N(\mu,\mu;\sigma^2,\sigma^2;0)$，则 $E(XY^2)=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求极限
+    $\displaystyle\lim_{x\to0}\left(\frac{\ln(1+x)}{x}\right)^{1/(\mathrm e^x-1)}$。
+
+  \item （9 分）设 $z=f(xy,yg(x))$，其中 $f$ 具有二阶连续偏导数，$g$ 可导，
+    并在 $x=1$ 处取得极值 $g(1)=1$。求
+    $\displaystyle\left.\frac{\partial^2z}{\partial x\,\partial y}\right|_{(x,y)=(1,1)}$。
+
+  \item （10 分）设 $k$ 为实参数，求方程 $k\arctan x-x=0$ 的不同实根个数。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）
+    \begin{enumerate}
+      \item 证明对任意正整数 $n$，有
+        $\displaystyle \frac1{n+1}<\ln\!\left(1+\frac1n\right)<\frac1n$。
+      \item 设 $\displaystyle a_n=1+\frac12+\cdots+\frac1n-\ln n$（$n=1,2,\ldots$），
+        证明数列 $\{a_n\}$ 收敛。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）函数 $f(x,y)$ 具有二阶连续偏导数，满足 $f(1,y)=f(x,1)=0$。
+    设 $D=[0,1]\times[0,1]$，且 $\iint_D f(x,y)\,\mathrm dx\,\mathrm dy=a$。
+    计算
+    \[
+      I=\iint_D xyf_{xy}''(x,y)\,\mathrm dx\,\mathrm dy.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item （11 分）向量组
+    $\alpha_1=(1,0,1)^{\mathsf T}$、$\alpha_2=(0,1,1)^{\mathsf T}$、
+    $\alpha_3=(1,3,5)^{\mathsf T}$，不能由向量组
+    $\beta_1=(1,1,1)^{\mathsf T}$、$\beta_2=(1,2,3)^{\mathsf T}$、
+    $\beta_3=(3,4,a)^{\mathsf T}$ 线性表示。
+    \begin{enumerate}
+      \item 求 $a$。
+      \item 将 $\beta_1,\beta_2,\beta_3$ 由 $\alpha_1,\alpha_2,\alpha_3$ 线性表示。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）设 $A$ 是秩为 $2$ 的三阶实对称矩阵，且
+    \[
+      A\begin{pmatrix}1&1\\0&0\\-1&1\end{pmatrix}
+        =\begin{pmatrix}-1&1\\0&0\\1&1\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 求 $A$ 的所有特征值和特征向量。
+      \item 求矩阵 $A$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item （11 分）随机变量 $X,Y$ 的概率分布分别为
+    \[
+      \begin{array}{c|cc}
+        X&0&1\\ \hline
+        P&1/3&2/3
+      \end{array}
+      \qquad
+      \begin{array}{c|ccc}
+        Y&-1&0&1\\ \hline
+        P&1/3&1/3&1/3
+      \end{array}
+    \]
+    且 $P\{X^2=Y^2\}=1$。
+    \begin{enumerate}
+      \item 求 $(X,Y)$ 的联合分布。
+      \item 求 $Z=XY$ 的分布。
+      \item 求相关系数 $\rho_{XY}$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $X_1,\ldots,X_n$ 是来自正态总体 $N(\mu_0,\sigma^2)$ 的简单随机样本。
+    其中 $\mu_0$ 已知、$\sigma^2>0$ 未知，$\overline X$ 和 $S^2$ 分别为样本均值和样本方差。
+    \begin{enumerate}
+      \item 求 $\sigma^2$ 的最大似然估计量 $\widehat{\sigma}^{\,2}$。
+      \item 求 $E(\widehat{\sigma}^{\,2})$ 与 $\operatorname{Var}(\widehat{\sigma}^{\,2})$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。}
+    在 $x=3$ 附近，$y=(x-3)^3h(x)$，其中 $h(3)=2$，故
+    $y''=12(x-3)+O((x-3)^2)$，二阶导数在 $3$ 两侧变号。
+    在 $x=4$ 附近，$(x-4)^4$ 的其余因子在 $4$ 处为正，故 $y''$ 在两侧均为正。
+    $y''(2)=-32\ne0$。若记 $y=(x-1)g(x)$，则 $y''(1)=2g'(1)\ne0$，
+    因为 $g(1)\ne0$ 且
+    $g'(1)/g(1)=2/(1-2)+3/(1-3)+4/(1-4)\ne0$。
+    因而所列各点中，只有 $(3,0)$ 是拐点。
+
+  \item \textbf{C。}
+    $a_n$ 有界，因此 $|x-1|<1$ 时可与等比级数比较，得到绝对收敛。
+    $x=2$ 时原级数为 $\sum a_n$，由部分和无界可知发散，故收敛半径为 $1$。
+    $x=0$ 时为 $\sum(-1)^na_n$，因为 $a_n\ge0$ 且单调趋于零而收敛。
+    收敛域为 $[0,2)$。
+
+  \item \textbf{A。}
+    由 $f'(0)=0$ 可知 $(0,0)$ 为驻点。该点的二阶偏导数为
+    \[
+      z_{xx}=f''(0)\ln f(0),\qquad z_{xy}=0,\qquad z_{yy}=f''(0).
+    \]
+    若 $f(0)>1$ 且 $f''(0)>0$，两个对角元均为正，海塞矩阵正定，
+    所以 $(0,0)$ 为严格极小值点。
+
+  \item \textbf{B。}
+    对 $0<x<\pi/4$，有 $0<\sin x<\cos x<1<\cot x$。
+    取对数并积分，得到 $I<K<0<J$，即 $I<K<J$。
+    靠近 $0$ 的对数奇点可积，因此比较成立。
+
+  \item \textbf{D。}
+    把第二列加到第一列对应右乘 $P_1$，故 $B=AP_1$。
+    交换第二、三行对应左乘 $P_2$，故 $P_2B=I$。
+    由于 $P_2^{-1}=P_2$，解得 $A=P_2P_1^{-1}$。
+
+  \item \textbf{D。}
+    由 $\ker A=\operatorname{span}\{(1,0,1,0)^{\mathsf T}\}$ 得 $r(A)=3$。
+    此时伴随矩阵有非零的三阶余子式，且 $AA^*=O$，
+    所以 $r(A^*)=1$。由 $A^*A=O$，$\operatorname{im}A$ 包含于 $\ker A^*$，
+    两者维数均为 $3$，故相等。原列向量唯一的独立关系为 $\alpha_1+\alpha_3=0$，
+    因而 $\alpha_2,\alpha_3,\alpha_4$ 可作为 $\ker A^*$ 的一组基。
+
+  \item \textbf{D。}
+    $F_1F_2$ 在 $-\infty$ 与 $+\infty$ 处的极限分别为 $0$ 和 $1$。
+    其导数 $f_1F_2+f_2F_1$ 非负，且在实轴上的积分为 $1$，
+    所以该导数必为概率密度。
+
+  \item \textbf{B。}
+    每对取值的最大值与最小值之积等于原来两值的乘积，
+    故 $UV=XY$。由 $X,Y$ 独立，$E(UV)=E(X)E(Y)$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$\ln(1+\sqrt2)$。}
+    $y'=\tan x$，故弧长元为 $\sqrt{1+\tan^2x}\,\mathrm dx=\sec x\,\mathrm dx$。
+    所求弧长为 $[\ln(\sec x+\tan x)]_0^{\pi/4}=\ln(1+\sqrt2)$。
+
+  \item \textbf{$\mathrm e^{-x}\sin x$。}
+    方程两边乘以 $\mathrm e^x$，得到 $(\mathrm e^xy)'=\cos x$。
+    从 $0$ 积到 $x$ 并代入 $y(0)=0$，得 $\mathrm e^xy=\sin x$。
+
+  \item \textbf{$4$。}
+    记 $h(t)=\sin t/(1+t^2)$。由积分上限求导法则，
+    $F_x=yh(xy)$，$F_{xx}=y^2h'(xy)$。
+    $h'(0)=1$，代入 $(0,2)$ 得 $4$。
+
+  \item \textbf{$\pi$。}
+    在 $L$ 上代入 $z=x+y$、$\mathrm dz=\mathrm dx+\mathrm dy$，投影后沿单位圆
+    逆时针积分。令 $P=x(x+y)+y^2/2$、$Q=x+y^2/2$。
+    格林公式给出
+    \[
+      \oint_L xz\,\mathrm dx+x\,\mathrm dy+\tfrac12y^2\,\mathrm dz
+      =\iint_{x^2+y^2\le1}(1-x-y)\,\mathrm dx\,\mathrm dy
+      =\pi.
+    \]
+    其中 $x,y$ 项的积分因圆盘的对称性均为零。
+
+  \item \textbf{$1$。}
+    对称系数矩阵为 $M=\begin{pmatrix}1&a&1\\a&3&1\\1&1&1\end{pmatrix}$。
+    变换后有一个零特征值，故
+    $\det M=-(a-1)^2=0$，得到 $a=1$。
+
+  \item \textbf{$\mu(\sigma^2+\mu^2)$。}
+    二维正态分布的相关系数为零，故 $X,Y$ 独立。
+    $E(XY^2)=E(X)E(Y^2)=\mu(\sigma^2+\mu^2)$。
+\end{enumerate}
+
+\Needspace{9\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 当 $x$ 接近 $0$ 时底数为正。对原式取对数，有
+    \[
+      \frac{\ln\!\bigl(\ln(1+x)/x\bigr)}{\mathrm e^x-1}
+        =\frac{-x/2+O(x^2)}{x+O(x^2)}
+        \longrightarrow -\frac12.
+    \]
+    因而原极限为 $\mathrm e^{-1/2}$。
+
+  \Needspace{10\baselineskip}
+  \item 记 $f$ 的自变量为 $u,v$。链式法则给出
+    $z_x=yf_u(xy,yg(x))+yg'(x)f_v(xy,yg(x))$。
+    由 $g$ 在 $1$ 处可导且取极值，得 $g'(1)=0$。
+    又 $g(1)=1$，所以 $z_x(1,y)=yf_u(y,y)$。对 $y$ 求导并令 $y=1$，得到
+    \[
+      \left.z_{xy}\right|_{(1,1)}
+        =f_u(1,1)+f_{uu}(1,1)+f_{uv}(1,1).
+    \]
+
+  \Needspace{10\baselineskip}
+  \item 令 $\phi(x)=k\arctan x-x$。它是奇函数，且 $\phi(0)=0$。
+    若 $k\le1$，则 $\phi'(x)=k/(1+x^2)-1\le0$，
+    且除 $k=1,x=0$ 外均严格小于零，因而只有一个实根 $0$。
+    若 $k>1$，则在正半轴上，$\phi$ 先严格递增至 $x=\sqrt{k-1}$，
+    然后严格递减且趋于 $-\infty$。因此恰有一个正根。
+    由奇性还有一个负根，连同 $0$ 共三个不同实根。
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $1/t$ 在 $[n,n+1]$ 上严格递减，故
+        \[
+          \frac1{n+1}<\int_n^{n+1}\frac{\mathrm dt}{t}
+            =\ln(1+1/n)<\frac1n.
+        \]
+      \item $a_{n+1}-a_n=1/(n+1)-\ln(1+1/n)<0$。
+        另一方面，用上一不等式的右半边求和，
+        \[
+          \sum_{k=1}^{n}\frac1k >
+          \sum_{k=1}^{n}\ln\!\left(1+\frac1k\right)=\ln(n+1)>\ln n.
+        \]
+        故 $a_n>0$。数列单调减少且有下界，因此收敛。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item 令 $G(y)=\int_0^1 f(x,y)\,\mathrm dx$。
+    对 $x$ 分部积分，边界项在 $x=0$ 因因子 $x$ 消失，
+    在 $x=1$ 因 $f(1,y)\equiv0$ 蕴含 $f_y(1,y)=0$ 而消失。因此
+    \[
+      \int_0^1 x f''_{xy}(x,y)\,\mathrm dx=-G'(y).
+    \]
+    再对 $y$ 分部积分，注意 $G(1)=0$，于是
+    \[
+      I=-\int_0^1yG'(y)\,\mathrm dy=\int_0^1G(y)\,\mathrm dy=a.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 以 $\alpha_i$ 为列的矩阵行列式为 $1$，
+        故三向量张成 $\mathbb R^3$。题设表明 $\beta_i$ 无法张成 $\mathbb R^3$，
+        因而 $\det(\beta_1,\beta_2,\beta_3)=a-5=0$，得 $a=5$。
+      \item 若 $(r,s,t)^{\mathsf T}=u\alpha_1+v\alpha_2+w\alpha_3$，
+        比较分量得 $r=u+w,\ s=v+3w,\ t=u+v+5w$，故 $w=t-r-s$。
+        分别代入三个 $\beta_i$ 可得
+        \[
+          \begin{aligned}
+            \beta_1&=2\alpha_1+4\alpha_2-\alpha_3,\\
+            \beta_2&=\alpha_1+2\alpha_2,\\
+            \beta_3&=5\alpha_1+10\alpha_2-2\alpha_3.
+          \end{aligned}
+        \]
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 由题中两列可读出特征值 $-1,1$，对应特征向量
+        $u=(1,0,-1)^{\mathsf T}$ 和 $v=(1,0,1)^{\mathsf T}$。
+        因 $r(A)=2$，另一个特征值为 $0$。
+        实对称矩阵不同特征值的特征向量正交，故 $w=(0,1,0)^{\mathsf T}$
+        可取为 $0$ 对应的特征向量。各特征空间由相应向量张成，
+        其非零倍数即为全部特征向量。
+      \item 将上述特征向量单位化，利用正交谱分解得
+        \[
+          A=-\frac{uu^{\mathsf T}}{2}+\frac{vv^{\mathsf T}}{2}
+            =\begin{pmatrix}0&0&1\\0&0&0\\1&0&0\end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $P\{X^2=Y^2\}=1$，故只有 $(0,0),(1,-1),(1,1)$
+        可能有正概率。利用 $Y$ 的分布，三点的概率均为 $1/3$。联合分布为
+        \[
+          \begin{array}{c|ccc}
+            X\backslash Y&-1&0&1\\ \hline
+            0&0&1/3&0\\
+            1&1/3&0&1/3
+          \end{array}
+        \]
+      \item 三点上的 $Z=XY$ 分别为 $0,-1,1$，所以
+        $P\{Z=-1\}=P\{Z=0\}=P\{Z=1\}=1/3$。
+      \item $E(X)=2/3$、$E(Y)=0$、$E(XY)=E(Z)=0$，
+        故协方差为零。两者方差均为正，所以 $\rho_{XY}=0$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $v=\sigma^2$、$Q=\sum_{i=1}^n(X_i-\mu_0)^2$。给定样本后，
+        \[
+          \ell(v)=-\frac n2\ln(2\pi v)-\frac{Q}{2v},
+          \qquad \ell'(v)=\frac{Q-nv}{2v^2}.
+        \]
+        几乎必然有 $Q>0$，此时导数在 $v=Q/n$ 处由正变负。
+        故 $\widehat{\sigma}^{\,2}=Q/n$。
+      \item 标准化后的 $n$ 个变量独立且均服从 $N(0,1)$，故
+        $Q/\sigma^2\sim\chi^2(n)$，其期望为 $n$、方差为 $2n$。
+        因而
+        \[
+          E(\widehat{\sigma}^{\,2})=\sigma^2,\qquad
+          \operatorname{Var}(\widehat{\sigma}^{\,2})=\frac{2\sigma^4}{n}.
+        \]
+    \end{enumerate}
+\end{enumerate}
+\end{document}
