@@ -11,6 +11,19 @@
 \newcommand{\blank}{\rule{3em}{0.4pt}}
 \newcommand{\wrongmark}{\mbox{\textcolor{red!65!black}{\small\bfseries 错题}}\enspace\ignorespaces}
 \newcommand{\knowledgepoint}[1]{\textcolor{blue!75!black}{\textbf{知识点}\enspace #1}\par}
+\newcommand{\reviewextension}[1]{%
+  \par\smallskip
+  \begingroup
+  \setlength{\fboxsep}{7pt}%
+  \noindent\fbox{%
+    \begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+      \small
+      \textbf{复习与扩展}\par\smallskip
+      #1
+    \end{minipage}%
+  }\par
+  \endgroup
+}
 \newcommand{\choices}[4]{%
   \par\smallskip
   \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
@@ -492,6 +505,27 @@
         两个事件交集的概率仍是 $\mathrm{e}^{-1}$，
         与两事件概率乘积 $\mathrm{e}^{-2}$ 不同。因此 $X,Z$ 不独立。
     \end{enumerate}
+    \reviewextension{%
+      \textbf{怎样判断两个随机变量是否独立}\par
+      对任意实数 $u,v$，若联合分布函数都满足
+      \[
+        F_{U,V}(u,v)=F_U(u)F_V(v),
+      \]
+      则 $U,V$ 独立。独立时上式也必然成立。
+      \begin{itemize}[leftmargin=*,nosep]
+        \item \textbf{已知联合分布律或联合密度。}
+          离散型逐对检查 $P(U=u,V=v)=P(U=u)P(V=v)$。
+          有联合密度时，检查 $f_{U,V}(u,v)=f_U(u)f_V(v)$ 是否几乎处处成立。
+        \item \textbf{证明不独立。}
+          只需各找一个由 $U,V$ 决定的事件 $A,B$，使 $P(A\cap B)\ne P(A)P(B)$。
+          本题由 $X=|Z|$ 找到 $A=\{X>1\}$、$B=\{|Z|>1\}$。
+          两事件几乎处处相同，设共同概率为 $q$，则 $0<q<1$，
+          交集的概率为 $q$，而概率乘积为 $q^2$。
+        \item \textbf{用协方差排除独立。}
+          当二阶矩有限时，独立必有协方差为零，因此协方差非零即可判定不独立。
+          本题取 $p=1/2$ 时协方差为零，仍可用上面的事件判定不独立。
+      \end{itemize}
+    }
 
   \Needspace{9\baselineskip}
   \item
