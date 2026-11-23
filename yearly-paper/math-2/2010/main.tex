@@ -1,0 +1,401 @@
+% 题面与分值以 SWJTU-Courses 所存 2010 年数学二 PDF 为底本。
+% 对照闽南师范大学存档及研招网图版 https://yz.chsi.com.cn/kyzx/kp/201001/20100112/61499663.html
+% 第 15、17 题的分值在转载中有差异，此处分别采用 11、10 分。
+% 第 18 题图据 https://www.csgraduates.com/images/math/2010B1.png 重绘。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2010 年全国硕士研究生入学统一考试\\数学（二）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 函数 $\displaystyle f(x)=\frac{x^2-x}{x^2-1}\sqrt{1+\frac1{x^2}}$
+    有多少个无穷间断点？（\qquad）
+    \choices{$0$}{$1$}{$2$}{$3$}
+
+  \Needspace{9\baselineskip}
+  \item $y_1,y_2$ 是一阶线性非齐次方程 $y'+p(x)y=q(x)$ 的两个特解。
+    若 $\lambda y_1+\mu y_2$ 是该非齐次方程的解，且 $\lambda y_1-\mu y_2$
+    是对应齐次方程的解，则（\qquad）
+    \choices[0.5em]
+      {$\lambda=\dfrac12,\ \mu=\dfrac12$}{$\lambda=-\dfrac12,\ \mu=-\dfrac12$}
+      {$\lambda=\dfrac23,\ \mu=\dfrac13$}{$\lambda=\dfrac23,\ \mu=\dfrac23$}
+
+  \item 曲线 $y=x^2$ 与 $y=a\ln x$（$a\ne0$）相切，则 $a=$（\qquad）
+    \choices{$4\mathrm e$}{$3\mathrm e$}{$2\mathrm e$}{$\mathrm e$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $m,n$ 为正整数。反常积分
+    $\displaystyle\int_0^1\frac{\sqrt[m]{\ln^2(1-x)}}{\sqrt[n]{x}}\,\mathrm dx$
+    的收敛性（\qquad）
+    \choices{仅与 $m$ 有关}{仅与 $n$ 有关}{与 $m,n$ 都有关}{与 $m,n$ 都无关}
+
+  \Needspace{8\baselineskip}
+  \item 函数 $z=z(x,y)$ 由方程 $F(y/x,z/x)=0$ 确定。
+    设 $F$ 可微，对第二个自变量的偏导数 $F_2'\ne0$，
+    则 $\displaystyle x\frac{\partial z}{\partial x}+y\frac{\partial z}{\partial y}=$（\qquad）
+    \choices{$x$}{$z$}{$-x$}{$-z$}
+
+  \Needspace{11\baselineskip}
+  \item $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\sum_{j=1}^n
+    \frac{n}{(n+i)(n^2+j^2)}=$（\qquad）
+    \choices[0.65em]
+      {$\displaystyle\int_0^1\mathrm dx\int_0^x\frac{\mathrm dy}{(1+x)(1+y^2)}$}
+      {$\displaystyle\int_0^1\mathrm dx\int_0^x\frac{\mathrm dy}{(1+x)(1+y)}$}
+      {$\displaystyle\int_0^1\mathrm dx\int_0^1\frac{\mathrm dy}{(1+x)(1+y)}$}
+      {$\displaystyle\int_0^1\mathrm dx\int_0^1\frac{\mathrm dy}{(1+x)(1+y^2)}$}
+
+  \Needspace{9\baselineskip}
+  \item 向量组 I 为 $\alpha_1,\ldots,\alpha_r$，向量组 II 为 $\beta_1,\ldots,\beta_s$。
+    若 I 可由 II 线性表示，下列哪项一定成立？（\qquad）
+    \choices{若 I 线性无关，则 $r\le s$}{若 I 线性相关，则 $r>s$}
+            {若 II 线性无关，则 $r\le s$}{若 II 线性相关，则 $r>s$}
+
+  \Needspace{12\baselineskip}
+  \item 设 $A$ 为四阶实对称矩阵，且 $A^2+A=O$。若 $\operatorname{rank}(A)=3$，
+    则 $A$ 相似于（\qquad）
+    \choices{$\operatorname{diag}(1,1,1,0)$}{$\operatorname{diag}(1,1,-1,0)$}
+            {$\operatorname{diag}(1,-1,-1,0)$}{$\operatorname{diag}(-1,-1,-1,0)$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 三阶常系数线性齐次方程 $y'''-2y''+y'-2y=0$ 的通解为 $y=\blank$。
+
+  \item 曲线 $\displaystyle y=\frac{2x^3}{x^2+1}$ 的渐近线方程为 \blank。
+
+  \item 函数 $y=\ln(1-2x)$ 在 $x=0$ 处的 $n$ 阶导数 $y^{(n)}(0)=\blank$。
+
+  \item 对数螺线 $r=\mathrm e^\theta$ 在 $0\le\theta\le\pi$ 上的弧长为 \blank。
+
+  \item 长方形的长 $l$ 和宽 $w$ 分别以 $2\,\mathrm{cm/s}$ 和 $3\,\mathrm{cm/s}$ 的速率增加。
+    当 $l=12\,\mathrm{cm}$、$w=5\,\mathrm{cm}$ 时，对角线长度增加的速率为 \blank。
+
+  \item 三阶矩阵 $A,B$ 满足 $|A|=3$、$|B|=2$、$|A^{-1}+B|=2$。
+    则 $|A+B^{-1}|=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （11 分）求函数
+    $\displaystyle f(x)=\int_1^{x^2}(x^2-t)\mathrm e^{-t^2}\,\mathrm dt$
+    的单调区间和极值。
+
+  \Needspace{10\baselineskip}
+  \item （10 分）设 $n=1,2,\ldots$。
+    \begin{enumerate}
+      \item 比较 $\displaystyle\int_0^1|\ln t|[\ln(1+t)]^n\,\mathrm dt$
+        与 $\displaystyle\int_0^1t^n|\ln t|\,\mathrm dt$ 的大小，并说明理由。
+      \item 令 $\displaystyle u_n=\int_0^1|\ln t|[\ln(1+t)]^n\,\mathrm dt$，
+        求 $\displaystyle\lim_{n\to\infty}u_n$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （10 分）函数 $y=f(x)$ 由参数方程
+    $x=2t+t^2$、$y=\psi(t)$（$t>-1$）确定。设 $\psi$ 二阶可导，
+    且 $\psi(1)=5/2$、$\psi'(1)=6$。已知
+    $\displaystyle\frac{\mathrm d^2y}{\mathrm dx^2}=\frac3{4(1+t)}$，求 $\psi(t)$。
+
+  \Needspace{15\baselineskip}
+  \item （10 分）一个高为 $l$ 的柱形贮油罐，底面为长轴 $2a$、短轴 $2b$ 的椭圆。
+    将油罐平放后，油深为 $3b/2$，如图所示。设长度单位为米，
+    油的密度为 $\rho\,\mathrm{kg/m^3}$，求油的质量。
+    \begin{center}
+      \input{figures/q18.tex}
+    \end{center}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）设 $u=f(x,y)$ 有二阶连续偏导数，且满足
+    \[
+      4\frac{\partial^2u}{\partial x^2}
+      +12\frac{\partial^2u}{\partial x\,\partial y}
+      +5\frac{\partial^2u}{\partial y^2}=0.
+    \]
+    求 $a,b$，使方程经过 $\xi=x+ay$、$\eta=x+by$ 的变换后化为
+    $\displaystyle\frac{\partial^2u}{\partial\xi\,\partial\eta}=0$。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）计算
+    \[
+      \begin{aligned}
+        I&=\iint_D r^2\sin\theta\sqrt{1-r^2\cos(2\theta)}\,\mathrm dr\,\mathrm d\theta,\\
+        D&=\bigl\{(r,\theta)\mid 0\le r\le\sec\theta,\ 0\le\theta\le\pi/4\bigr\}.
+      \end{aligned}
+    \]
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设 $f$ 在 $[0,1]$ 上连续、在 $(0,1)$ 内可导，
+    且 $f(0)=0$、$f(1)=1/3$。证明存在 $\xi\in(0,1/2)$、$\eta\in(1/2,1)$，
+    使 $f'(\xi)+f'(\eta)=\xi^2+\eta^2$。
+
+  \Needspace{10\baselineskip}
+  \item （11 分）设
+    \[
+      A=\begin{pmatrix}\lambda&1&1\\0&\lambda-1&0\\1&1&\lambda\end{pmatrix},
+      \qquad b=\begin{pmatrix}a\\1\\1\end{pmatrix}.
+    \]
+    已知方程组 $Ax=b$ 有两个不同的解。
+    \begin{enumerate}
+      \item 求 $\lambda,a$。
+      \item 求 $Ax=b$ 的通解。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）设
+    \[
+      A=\begin{pmatrix}0&-1&4\\-1&3&a\\4&a&0\end{pmatrix}.
+    \]
+    正交矩阵 $Q$ 使 $Q^{\mathsf T}AQ$ 为对角矩阵。
+    已知 $Q$ 的第一列为 $\frac1{\sqrt6}(1,2,1)^{\mathsf T}$，求 $a,Q$。
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{B。}
+    在原定义域内，$f(x)=\operatorname{sgn}(x)\sqrt{1+x^2}/(x+1)$。
+    因此 $x=0$ 处的左右极限分别为 $-1,1$，它是跳跃间断点。
+    $x=1$ 处极限为 $\sqrt2/2$，是可去间断点。
+    只有 $x=-1$ 处的函数值绝对值趋于无穷大。
+
+  \item \textbf{A。}
+    记线性微分算子 $L[y]=y'+py$。由 $L[y_1]=L[y_2]=q$，得
+    $L[\lambda y_1+\mu y_2]=(\lambda+\mu)q$，
+    $L[\lambda y_1-\mu y_2]=(\lambda-\mu)q$。
+    因 $q$ 不恒为零，故 $\lambda+\mu=1$、$\lambda-\mu=0$，
+    所以 $\lambda=\mu=1/2$。
+
+  \item \textbf{C。}
+    设切点横坐标为 $x_0>0$。函数值和斜率相同给出
+    $x_0^2=a\ln x_0$、$2x_0=a/x_0$。代入得到 $\ln x_0=1/2$，
+    从而 $a=2x_0^2=2\mathrm e$。
+
+  \item \textbf{D。}
+    当 $x\to0^+$ 时，被积函数与 $x^{2/m-1/n}$ 等价，且
+    $2/m-1/n>-1$，故在 $0$ 附近可积。
+    当 $x\to1^-$ 时，$x^{-1/n}$ 有界，令 $t=-\ln(1-x)$，
+    将 $|\ln(1-x)|^{2/m}$ 的端点积分化为 $\int^\infty t^{2/m}\mathrm e^{-t}\,\mathrm dt$，
+    指数衰减保证收敛。因此对任意正整数 $m,n$，原积分都收敛。
+
+  \item \textbf{B。}
+    分别对方程关于 $x,y$ 求偏导，再乘以 $x,y$ 并相加。
+    第一自变量 $y/x$ 的贡献正好抵消，剩下
+    \[
+      \frac{F_2'}{x}\bigl(xz_x+yz_y-z\bigr)=0.
+    \]
+    由 $F_2'\ne0$ 得 $xz_x+yz_y=z$。
+
+  \item \textbf{D。}
+    将求和项写成
+    $\dfrac1{n^2}\dfrac1{(1+i/n)[1+(j/n)^2]}$。
+    这是连续函数 $1/[(1+x)(1+y^2)]$ 在 $[0,1]^2$ 上按正方形网格作出的黎曼和。
+    两个下标各自取遍 $1,\ldots,n$，所以对应 D 的积分域与被积函数。
+
+  \item \textbf{A。}
+    I 的张成空间包含于 II 的张成空间。当 I 线性无关时，
+    $r=\operatorname{rank}(\mathrm I)\le\operatorname{rank}(\mathrm{II})\le s$。
+    取 I 为 $(v,2v)$、II 为 $(v,w)$ 可否定 B，
+    取 I 为 $(v,2v)$、II 为 $(v)$ 可否定 C，
+    取 I 为 $(v)$、II 为 $(v,2v)$ 可否定 D，其中 $v,w$ 线性无关。
+
+  \item \textbf{D。}
+    实对称矩阵可正交对角化，且 $A^2+A=O$ 使每个特征值满足
+    $\lambda(\lambda+1)=0$。由秩为 $3$，恰有三个非零特征值，均为 $-1$，
+    另一个特征值为 $0$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$C_1\mathrm e^{2x}+C_2\cos x+C_3\sin x$。}
+    特征多项式为 $(\lambda-2)(\lambda^2+1)$，特征根为 $2,\pm\mathrm i$。
+
+  \item \textbf{$y=2x$。}
+    分母在实轴上无零点，且
+    $2x^3/(x^2+1)-2x=-2x/(x^2+1)\to0$（$x\to\pm\infty$），
+    因此只有斜渐近线 $y=2x$。
+
+  \item \textbf{$-2^n(n-1)!$。}
+    在 $|x|<1/2$ 时，$\ln(1-2x)=-\sum_{k\ge1}(2x)^k/k$。
+    用 $x^n$ 的系数乘 $n!$ 即得 $y^{(n)}(0)$。
+
+  \item \textbf{$\sqrt2(\mathrm e^\pi-1)$。}
+    极坐标弧长元为 $\sqrt{r^2+(\mathrm dr/\mathrm d\theta)^2}\,\mathrm d\theta$。
+    代入 $r=\mathrm e^\theta$，积分为
+    $\sqrt2\int_0^\pi\mathrm e^\theta\,\mathrm d\theta=\sqrt2(\mathrm e^\pi-1)$。
+
+  \item \textbf{$3\,\mathrm{cm/s}$。}
+    记对角线长为 $d$，由 $d^2=l^2+w^2$ 得 $d'=(ll'+ww')/d$。
+    所求时刻 $d=13$，于是 $d'=(12\cdot2+5\cdot3)/13=3\,\mathrm{cm/s}$。
+
+  \item \textbf{$3$。}
+    由 $A(A^{-1}+B)B^{-1}=A+B^{-1}$，得到
+    $|A+B^{-1}|=|A|\lvert A^{-1}+B\rvert/|B|=3$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 对积分求导。上限处因子 $x^2-t$ 为零，所以
+    \[
+      f'(x)=2x\int_1^{x^2}\mathrm e^{-t^2}\,\mathrm dt.
+    \]
+    积分的符号与 $x^2-1$ 相同。故 $f$ 在 $(-\infty,-1)$ 和 $(0,1)$ 上递减，
+    在 $(-1,0)$ 和 $(1,\infty)$ 上递增。
+    极小值为 $f(-1)=f(1)=0$，在 $x=0$ 处取得局部极大值
+    \[
+      f(0)=\int_0^1 t\mathrm e^{-t^2}\,\mathrm dt
+      =\frac{1-\mathrm e^{-1}}2.
+    \]
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $0<t<1$，有 $0<\ln(1+t)<t$ 且 $|\ln t|>0$，
+        所以第一项积分严格小于第二项。
+      \item 以 $|\ln t|=-\ln t$ 作分部积分，得
+        \[
+          \int_0^1t^n|\ln t|\,\mathrm dt
+          =\frac1{n+1}\int_0^1t^n\,\mathrm dt=\frac1{(n+1)^2}.
+        \]
+        这里 $t\to0^+$ 时 $t^{n+1}\ln t\to0$，故边界项为零。
+        由 $0<u_n<1/(n+1)^2$，得到 $\lim_{n\to\infty}u_n=0$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item $x'(t)=2(1+t)>0$。记 $v(t)=\mathrm dy/\mathrm dx$，则
+    \[
+      v'(t)=\frac{\mathrm d^2y}{\mathrm dx^2}\,x'(t)=\frac32,\qquad
+      v(1)=\frac{\psi'(1)}{x'(1)}=\frac32.
+    \]
+    因此 $v(t)=3t/2$，从而 $\psi'(t)=x'(t)v(t)=3t(1+t)$。
+    积分后用 $\psi(1)=5/2$ 确定常数为零，得到
+    $\psi(t)=t^3+\tfrac32t^2$。
+
+  \Needspace{13\baselineskip}
+  \item 以截面中心为原点，竖直坐标记为 $y$。椭圆底部为 $y=-b$，油面为 $y=b/2$。
+    高度 $y$ 处的截线长为 $2a\sqrt{1-y^2/b^2}$，所以油的截面积为
+    \[
+      S=2a\int_{-b}^{b/2}\sqrt{1-y^2/b^2}\,\mathrm dy
+        =2ab\int_{-1}^{1/2}\sqrt{1-v^2}\,\mathrm dv
+        =ab\left(\frac{2\pi}{3}+\frac{\sqrt3}{4}\right).
+    \]
+    将截面积乘罐的轴向长度 $l$ 和密度 $\rho$，得油的质量
+    $\rho lab\bigl(2\pi/3+\sqrt3/4\bigr)$ 千克。
+
+  \Needspace{12\baselineskip}
+  \item 链式法则给出 $\partial_x=\partial_\xi+\partial_\eta$、
+    $\partial_y=a\partial_\xi+b\partial_\eta$，所以原方程变为
+    \[
+      (5a^2+12a+4)u_{\xi\xi}
+      +[8+12(a+b)+10ab]u_{\xi\eta}
+      +(5b^2+12b+4)u_{\eta\eta}=0.
+    \]
+    两个纯二阶项的系数都必须为零。因 $5s^2+12s+4=(5s+2)(s+2)$，
+    且变换可逆要求 $a\ne b$，故 $(a,b)=(-2,-2/5)$ 或 $(-2/5,-2)$。
+    两种情形的混合项系数均为 $-64/5$，约去后得 $u_{\xi\eta}=0$。
+
+  \Needspace{14\baselineskip}
+  \item 令 $x=r\cos\theta,\ y=r\sin\theta$。条件
+    $0\le r\cos\theta\le1$、$0\le\theta\le\pi/4$ 将积分域化为
+    $0\le y\le x\le1$。由 $\mathrm dx\,\mathrm dy=r\,\mathrm dr\,\mathrm d\theta$，
+    得
+    \[
+      I=\int_0^1\mathrm dx\int_0^x y\sqrt{1-x^2+y^2}\,\mathrm dy
+        =\frac13\int_0^1[1-(1-x^2)^{3/2}]\,\mathrm dx.
+    \]
+    令 $x=\sin t$，则 $\int_0^1(1-x^2)^{3/2}\,\mathrm dx
+    =\int_0^{\pi/2}\cos^4t\,\mathrm dt=3\pi/16$。
+    因而 $I=1/3-\pi/16$。
+
+  \Needspace{9\baselineskip}
+  \item 令 $g(x)=f(x)-x^3/3$，则 $g(1)=g(0)=0$。
+    分别对 $[0,1/2]$ 与 $[1/2,1]$ 使用拉格朗日中值定理，
+    可在各自内部取到 $\xi,\eta$，使
+    \[
+      \tfrac12g'(\xi)=g(1/2)-g(0),\qquad
+      \tfrac12g'(\eta)=g(1)-g(1/2).
+    \]
+    相加得到 $g'(\xi)+g'(\eta)=0$，即 $f'(\xi)+f'(\eta)=\xi^2+\eta^2$。
+
+  \Needspace{14\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 有两个不同解意味着 $A$ 奇异。沿第二行展开，
+        $|A|=(\lambda-1)(\lambda^2-1)=0$，故 $\lambda\in\{1,-1\}$。
+        $\lambda=1$ 时第二行方程为 $0=1$，故 $\lambda=-1$。
+        此时第二行给出 $x_2=-1/2$。第一、三行相加得 $2x_2=a+1$，
+        所以 $a=-2$。
+      \item 第三行给出 $x_1-x_3=3/2$。令 $x_3=t$，得到
+        \[
+          x=\begin{pmatrix}3/2\\-1/2\\0\end{pmatrix}
+            +t\begin{pmatrix}1\\0\\1\end{pmatrix},\qquad t\in\mathbb R.
+        \]
+    \end{enumerate}
+
+  \Needspace{17\baselineskip}
+  \item $Q$ 的第一列是 $A$ 的单位特征向量，而
+    $A(1,2,1)^{\mathsf T}=(2,5+a,4+2a)^{\mathsf T}$。
+    比较第一分量知相应特征值为 $2$，再比较其余分量得 $a=-1$。
+    此时直接相乘可验证 $(1,0,-1)^{\mathsf T}$、$(1,-1,1)^{\mathsf T}$
+    分别是特征值 $-4,5$ 的特征向量。单位化后可取
+    \[
+      Q=\begin{pmatrix}
+        1/\sqrt6 & 1/\sqrt2 & 1/\sqrt3\\
+        2/\sqrt6 & 0 & -1/\sqrt3\\
+        1/\sqrt6 & -1/\sqrt2 & 1/\sqrt3
+      \end{pmatrix},\qquad
+      Q^{\mathsf T}AQ=\operatorname{diag}(2,-4,5).
+    \]
+    三个特征空间均为一维，其余解可由这个 $Q$ 的后两列独立变号或互换得到。
+\end{enumerate}
+\end{document}

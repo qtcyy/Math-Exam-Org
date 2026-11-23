@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+  \begin{scope}
+    \clip (0,0) ellipse [x radius=2,y radius=1.15];
+    \fill[black!12] (-2,-1.15) rectangle (2,0.575);
+    \draw[thick] (-2,0.575) -- (2,0.575);
+  \end{scope}
+  \draw (0,0) ellipse [x radius=2,y radius=1.15];
+  \draw[densely dashed] (1.732,0.575) -- (2.65,0.575)
+    (0,-1.15) -- (2.65,-1.15) (0,1.15) -- (2.65,1.15)
+    (-2,0) -- (-2,-1.52) (2,0) -- (2,-1.52);
+  \draw[<->] (2.48,-1.15) -- node[right] {$3b/2$} (2.48,0.575);
+  \draw[<->] (2.48,0.575) -- node[right] {$b/2$} (2.48,1.15);
+  \draw[<->] (-2,-1.45) -- node[below] {$2a$} (2,-1.45);
+\end{tikzpicture}

@@ -16,7 +16,8 @@ yearly-paper/
 │   ├── 2019/main.tex
 │   └── 2020/main.tex
 └── math-2/
-    └── 2009/main.tex
+    ├── 2009/main.tex
+    └── 2010/main.tex
 ```
 
 数学一使用 `math-1`，数学二使用 `math-2`。试卷和做题本均采用这两级科目目录。
@@ -34,7 +35,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009、2010、2011、2012、2018、2019、2020 年的做题本，数学二已整理 2009 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009、2010、2011、2012、2018、2019、2020 年的做题本，数学二已整理 2009、2010 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -67,6 +68,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2009 年数学（二）来源
 
 以完整题卷 PDF 为底本，对照考研资料下载中心版与当年图版核对题面。第 6 题的题干图和四幅选项图用 TikZ 重绘。解析重新推导，第 20 题说明拼接点的右二阶导数约定，第 22 题给出含两个自由参数的完整 $A^2\xi_3=\xi_1$ 解集。 [完整题卷 PDF](https://raw.githubusercontent.com/swjtuhub/SWJTU-Courses/main/%E8%80%83%E7%A0%94%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6/%E7%9C%9F%E9%A2%98/%E6%95%B0%E4%BA%8C%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%901989-2019/2009%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%BA%8C%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf) · [考研资料下载中心版](https://doc.kmf.com/ky_material/8b/1a/8b1ac02f8091b6be3d76dba35f00bfdc.pdf) · [当年参考答案图版](https://edu.sina.com.cn/kaoyan/2009-01-13/1644183671.shtml)
+
+## 2010 年数学（二）来源
+
+采用完整题卷 PDF 的题面和分值，并与研招网图版、闽南师范大学存档核对。第 15、17 题在转载版本中分值有差异，本卷分别采用 11、10 分。第 18 题的油罐截面图按参考图用 TikZ 重绘，答案解析重新推导。 [完整题卷 PDF](https://raw.githubusercontent.com/swjtuhub/SWJTU-Courses/main/%E8%80%83%E7%A0%94%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6/%E7%9C%9F%E9%A2%98/%E6%95%B0%E4%BA%8C%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%901989-2019/2010%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%BA%8C%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf) · [研招网同期图版](https://yz.chsi.com.cn/kyzx/kp/201001/20100112/61499663.html) · [闽南师范大学存档](https://math.mnnu.edu.cn/__local/B/DE/A2/A53030CE78143D8754E9407FB31_DE2CEF50_5B80C.pdf?e=.pdf) · [第 18 题参考图](https://www.csgraduates.com/images/math/2010B1.png)
 
 ## 新增试卷
 
