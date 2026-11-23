@@ -1,0 +1,438 @@
+% 题面来源：《2010shuxue1.doc》。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2010 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 极限
+    $\displaystyle\lim_{x\to\infty}\left[\frac{x^2}{(x-a)(x+b)}\right]^x=$（\qquad）
+    \choices{$1$}{$\mathrm e$}{$\mathrm e^{a-b}$}{$\mathrm e^{b-a}$}
+
+  \item 设函数 $z=z(x,y)$ 由 $F(y/x,z/x)=0$ 确定，其中 $F$ 可微且 $F'_2\ne0$。\par\nobreak
+    则 $\displaystyle x\frac{\partial z}{\partial x}+y\frac{\partial z}{\partial y}=$（\qquad）
+    \choices{$x$}{$z$}{$-x$}{$-z$}
+
+  \item 设 $m,n$ 是正整数，反常积分
+    $\displaystyle\int_0^1\frac{\sqrt[m]{\ln^2(1-x)}}{\sqrt[n]{x}}\,\mathrm dx$
+    的收敛性（\qquad）
+    \choices{仅与 $m$ 的取值有关}{仅与 $n$ 的取值有关}
+            {与 $m,n$ 的取值都有关}{与 $m,n$ 的取值都无关}
+
+  \Needspace{9\baselineskip}
+  \item $\displaystyle\lim_{n\to\infty}
+    \sum_{i=1}^n\sum_{j=1}^n\frac{n}{(n+i)(n^2+j^2)}=$（\qquad）
+    \choices[0.35em]
+      {$\displaystyle\int_0^1\!\mathrm dx\int_0^x\frac{\mathrm dy}{(1+x)(1+y^2)}$}
+      {$\displaystyle\int_0^1\!\mathrm dx\int_0^x\frac{\mathrm dy}{(1+x)(1+y)}$}
+      {$\displaystyle\int_0^1\!\mathrm dx\int_0^1\frac{\mathrm dy}{(1+x)(1+y)}$}
+      {$\displaystyle\int_0^1\!\mathrm dx\int_0^1\frac{\mathrm dy}{(1+x)(1+y^2)}$}
+
+  \item 设 $A,B$ 分别为 $m\times n$、$n\times m$ 矩阵，$E$ 为 $m$ 阶单位矩阵。若 $AB=E$，则（\qquad）
+    \choices{$r(A)=m,\ r(B)=m$}{$r(A)=m,\ r(B)=n$}
+            {$r(A)=n,\ r(B)=m$}{$r(A)=n,\ r(B)=n$}
+
+  \Needspace{11\baselineskip}
+  \item 设 $A$ 为四阶实对称矩阵，且 $A^2+A=O$。若 $r(A)=3$，则 $A$ 相似于（\qquad）
+    \choices[0.6em]
+      {$\begin{pmatrix}1&&&\\&1&&\\&&1&\\&&&0\end{pmatrix}$}
+      {$\begin{pmatrix}1&&&\\&1&&\\&&-1&\\&&&0\end{pmatrix}$}
+      {$\begin{pmatrix}1&&&\\&-1&&\\&&-1&\\&&&0\end{pmatrix}$}
+      {$\begin{pmatrix}-1&&&\\&-1&&\\&&-1&\\&&&0\end{pmatrix}$}
+
+  \Needspace{10\baselineskip}
+  \item 设随机变量 $X$ 的分布函数为
+    \[
+      F(x)=
+      \begin{cases}
+        0,& x<0,\\
+        \tfrac12,& 0\le x<1,\\
+        1-\mathrm e^{-x}, & x\ge1,
+      \end{cases}
+    \]
+    则 $P\{X=1\}=$（\qquad）
+    \choices{$0$}{$\dfrac12$}{$\dfrac12-\mathrm e^{-1}$}{$1-\mathrm e^{-1}$}
+
+  \Needspace{10\baselineskip}
+  \item 设 $f_1(x)$ 为标准正态分布的概率密度，$f_2(x)$ 为 $[-1,3]$ 上均匀分布的概率密度。
+    若
+    \[
+      f(x)=
+      \begin{cases}
+        af_1(x),& x\le0,\\
+        bf_2(x),& x>0
+      \end{cases}
+      \qquad (a>0,\ b>0)
+    \]
+    为概率密度，则 $a,b$ 应满足（\qquad）
+    \choices{$2a+3b=4$}{$3a+2b=4$}{$a+b=1$}{$a+b=2$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 设
+    $\begin{cases}x=\mathrm e^{-t},\\y=\displaystyle\int_0^t\ln(1+u^2)\,\mathrm du,\end{cases}$
+    则 $\displaystyle\left.\frac{\mathrm d^2y}{\mathrm dx^2}\right|_{t=0}=\blank$。
+
+  \item $\displaystyle\int_0^{\pi^2}\sqrt x\cos\sqrt x\,\mathrm dx=\blank$。
+
+  \item 已知曲线 $L$ 的方程为 $y=1-|x|$（$x\in[-1,1]$），起点为 $(-1,0)$，
+    终点为 $(1,0)$，则 $\displaystyle\int_L xy\,\mathrm dx+x^2\,\mathrm dy=\blank$。
+
+  \item 设 $\Omega=\{(x,y,z)\mid x^2+y^2\le z\le 1\}$，其形心的竖坐标 $\overline z=\blank$。
+
+  \item 设 $\alpha_1=(1,2,-1,0)^{\mathsf T}$、$\alpha_2=(1,1,0,2)^{\mathsf T}$、
+    $\alpha_3=(2,1,1,a)^{\mathsf T}$。若这三个向量生成的向量空间维数为 $2$，
+    则 $a=\blank$。
+
+  \item 随机变量 $X$ 的概率分布为 $\displaystyle P\{X=k\}=\frac{C}{k!}$，
+    $k=0,1,2,\ldots$，则 $E(X^2)=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求微分方程 $y''-3y'+2y=2x\mathrm e^x$ 的通解。
+
+  \item （10 分）求函数
+    $\displaystyle f(x)=\int_1^{x^2}(x^2-t)\mathrm e^{-t^2}\,\mathrm dt$
+    的单调区间与极值。
+
+  \Needspace{9\baselineskip}
+  \item （10 分）
+    \begin{enumerate}
+      \item 比较
+        $\displaystyle\int_0^1|\ln t|[\ln(1+t)]^n\,\mathrm dt$ 与
+        $\displaystyle\int_0^1 t^n|\ln t|\,\mathrm dt$（$n=1,2,\ldots$）的大小，并说明理由。
+      \item 记 $\displaystyle u_n=\int_0^1|\ln t|[\ln(1+t)]^n\,\mathrm dt$
+        （$n=1,2,\ldots$），求 $\displaystyle\lim_{n\to\infty}u_n$。
+    \end{enumerate}
+
+  \item （10 分）求幂级数 $\displaystyle\sum_{n=1}^\infty\frac{(-1)^{n-1}}{2n-1}x^{2n}$
+    的收敛域及和函数。
+
+  \Needspace{10\baselineskip}
+  \item （10 分）设 $P$ 是椭球面 $S\colon x^2+y^2+z^2-yz=1$ 上的动点。
+    若 $S$ 在 $P$ 处的切平面与 $xOy$ 面垂直，求 $P$ 的轨迹 $C$，并计算
+    \[
+      I=\iint_\Sigma
+      \frac{(x+\sqrt3)|y-2z|}{\sqrt{4+y^2+z^2-4yz}}\,\mathrm dS,
+    \]
+    其中 $\Sigma$ 是椭球面 $S$ 位于曲线 $C$ 上方的部分。
+
+  \Needspace{10\baselineskip}
+  \item （11 分）设
+    \[
+      A=\begin{pmatrix}\lambda&1&1\\0&\lambda-1&0\\1&1&\lambda\end{pmatrix},
+      \qquad b=\begin{pmatrix}a\\1\\1\end{pmatrix},
+    \]
+    已知线性方程组 $Ax=b$ 存在两个不同的解。
+    \begin{enumerate}
+      \item 求 $\lambda,a$。
+      \item 求方程组 $Ax=b$ 的通解。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （11 分）已知二次型 $f(x_1,x_2,x_3)=x^{\mathsf T}Ax$ 在正交变换 $x=Qy$
+    下的标准形为 $y_1^2+y_2^2$，且 $Q$ 的第三列为
+    $(\sqrt2/2,0,\sqrt2/2)^{\mathsf T}$。
+    \begin{enumerate}
+      \item 求矩阵 $A$。
+      \item 证明 $A+E$ 为正定矩阵，其中 $E$ 为三阶单位矩阵。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item （11 分）二维随机变量 $(X,Y)$ 的概率密度为
+    \[
+      f(x,y)=A\mathrm e^{-2x^2+2xy-y^2},\qquad x,y\in\mathbb R.
+    \]
+    求常数 $A$ 及条件概率密度 $f_{Y\mid X}(y\mid x)$。
+
+  \Needspace{9\baselineskip}
+  \item （11 分）总体 $X$ 的概率分布为
+    \[
+      \begin{array}{c|ccc}
+        X&1&2&3\\ \hline
+        P&1-\theta&\theta-\theta^2&\theta^2
+      \end{array}
+    \]
+    其中参数 $\theta\in(0,1)$ 未知。从总体中抽取容量为 $n$ 的简单随机样本，
+    以 $N_i$ 表示样本中等于 $i$ 的个数（$i=1,2,3$）。
+    求常数 $a_1,a_2,a_3$，使 $T=\sum_{i=1}^3a_iN_i$ 为 $\theta$ 的无偏估计量，并求 $T$ 的方差。
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。}
+    底数为 $[(1-a/x)(1+b/x)]^{-1}$。取对数后，利用 $\ln(1+t)=t+O(t^2)$，
+    得到
+    \[
+      -x\bigl[\ln(1-a/x)+\ln(1+b/x)\bigr]\longrightarrow a-b.
+    \]
+    所求极限为 $\mathrm e^{a-b}$。
+
+  \item \textbf{B。}
+    记 $D=x\partial_x+y\partial_y$，则 $D(y/x)=0$，
+    $D(z/x)=(Dz-z)/x$。对隐式方程作用 $D$，有
+    $F'_2(Dz-z)/x=0$。由 $F'_2\ne0$，得 $xz_x+yz_y=z$。
+
+  \item \textbf{D。}
+    当 $x\to0^+$ 时，$-\ln(1-x)\sim x$，故被积函数等价于
+    $x^{2/m-1/n}$。因 $2/m-1/n>-1$，积分在 $0$ 端收敛。
+    在 $1/2\le x<1$ 上，$x^{-1/n}$ 有界，只需考察 $|\ln(1-x)|^{2/m}$。
+    令 $u=-\ln(1-x)$，所得尾部积分为 $\int_{\ln2}^\infty u^{2/m}\mathrm e^{-u}\,\mathrm du$，
+    亦收敛。因此任意正整数 $m,n$ 都使该积分收敛。
+
+  \item \textbf{D。}
+    原和式可写成
+    \[
+      \sum_{i=1}^n\sum_{j=1}^n
+      \frac{1}{(1+i/n)(1+(j/n)^2)}\,\frac1{n^2}.
+    \]
+    这是函数 $[(1+x)(1+y^2)]^{-1}$ 在 $[0,1]^2$ 上的黎曼和，
+    其极限对应选项 D 的累次积分。
+
+  \item \textbf{A。}
+    由 $r(AB)=r(E)=m$ 和 $r(AB)\le \min\{r(A),r(B)\}$，两矩阵的秩均不小于 $m$。
+    又因 $A$ 有 $m$ 行、$B$ 有 $m$ 列，二者的秩均不大于 $m$，
+    故 $r(A)=r(B)=m$。
+
+  \item \textbf{D。}
+    $A^2+A=O$ 表明每个特征值满足 $\lambda(\lambda+1)=0$。
+    实对称矩阵 $A$ 可正交对角化，秩为 $3$ 意味着恰有三个非零特征值，
+    所以对角元为 $-1,-1,-1,0$。
+
+  \item \textbf{C。}
+    点概率等于分布函数在该点的跳跃量，故
+    $P\{X=1\}=F(1)-F(1^-)=1-\mathrm e^{-1}-1/2=1/2-\mathrm e^{-1}$。
+
+  \item \textbf{A。}
+    标准正态分布关于 $0$ 对称，故 $\int_{-\infty}^0f_1(x)\,\mathrm dx=1/2$。
+    均匀分布在 $(0,3]$ 上的概率为 $3/4$。归一化条件为
+    $a/2+3b/4=1$，即 $2a+3b=4$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$0$。}
+    $x'=-\mathrm e^{-t}$、$y'=\ln(1+t^2)$、$y''=2t/(1+t^2)$，此处撇号表示对 $t$ 求导。
+    由参数方程的求导公式
+    \[
+      \frac{\mathrm d^2y}{\mathrm dx^2}=\frac{y''x'-y'x''}{(x')^3},
+    \]
+    代入 $t=0$ 时的 $x'=-1$ 和 $y'=y''=0$ 即得答案。
+
+  \item \textbf{$-4\pi$。}
+    令 $t=\sqrt x$，再分部积分，得
+    \[
+      \int_0^{\pi^2}\sqrt x\cos\sqrt x\,\mathrm dx
+        =2\int_0^\pi t^2\cos t\,\mathrm dt
+        =-4\int_0^\pi t\sin t\,\mathrm dt
+        =-4\pi.
+    \]
+
+  \Needspace{11\baselineskip}
+  \item \textbf{$0$。}
+    按 $x$ 递增的方向参数化折线。$y=1-|x|$ 是偶函数，
+    而除折点外 $y'$ 是奇函数。因此 $xy+x^2y'$ 为奇函数，在 $[-1,1]$ 上的积分为零。
+    \begin{center}
+      \begin{tikzpicture}[x=1.6cm,y=1cm,font=\small]
+        \draw[->] (-1.42,0) -- (1.55,0) node[right] {$x$};
+        \draw[->] (0,-0.35) -- (0,1.35) node[above] {$y$};
+        \draw[thick,->] (-1,0) -- (-0.48,0.52);
+        \draw[thick] (-0.48,0.52) -- (0,1);
+        \draw[thick,->] (0,1) -- (0.52,0.48);
+        \draw[thick] (0.52,0.48) -- (1,0);
+        \node[below] at (-1,0) {$-1$};
+        \node[below] at (1,0) {$1$};
+        \node[below left] at (0,0) {$0$};
+        \node[above left] at (0,1) {$1$};
+      \end{tikzpicture}
+    \end{center}
+
+  \item \textbf{$2/3$。}
+    在高度 $z\in[0,1]$ 处，截面为半径 $\sqrt z$ 的圆盘，面积为 $\pi z$。因此
+    \[
+      \overline z=\frac{\int_0^1z\cdot\pi z\,\mathrm dz}{\int_0^1\pi z\,\mathrm dz}
+        =\frac{\pi/3}{\pi/2}=\frac23.
+    \]
+
+  \item \textbf{$6$。}
+    $\alpha_1,\alpha_2$ 线性无关，故维数为 $2$ 时有
+    $\alpha_3=s\alpha_1+t\alpha_2$。从第三、第一分量依次得 $s=-1,\ t=3$，
+    这也满足第二分量。比较第四分量即得 $a=6$。
+
+  \item \textbf{$2$。}
+    由 $\sum_{k=0}^\infty C/k!=C\mathrm e=1$ 得 $C=\mathrm e^{-1}$。
+    所以 $X$ 服从参数为 $1$ 的泊松分布，
+    $E(X^2)=\operatorname{Var}(X)+(EX)^2=1+1=2$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 特征方程为 $(r-1)(r-2)=0$，故齐次通解为 $C_1\mathrm e^x+C_2\mathrm e^{2x}$。
+    令 $y=\mathrm e^xv$，原方程化为 $v''-v'=2x$。
+    取 $v=-x^2-2x$ 即得一组特解。因此通解为
+    \[
+      y=C_1\mathrm e^x+C_2\mathrm e^{2x}-x(x+2)\mathrm e^x.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item 对含参积分求导，上限项因 $x^2-t=0$ 而消失，故
+    \[
+      f'(x)=2x\int_1^{x^2}\mathrm e^{-t^2}\,\mathrm dt.
+    \]
+    积分与 $x^2-1$ 同号，所以 $f$ 在 $(-\infty,-1)$、$(0,1)$ 上递减，
+    在 $(-1,0)$、$(1,+\infty)$ 上递增。
+    $f(-1)=f(1)=0$ 为极小值，$x=0$ 处取得极大值
+    \[
+      f(0)=\int_1^0(-t)\mathrm e^{-t^2}\,\mathrm dt
+        =\tfrac12(1-\mathrm e^{-1}).
+    \]
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $0<t<1$，有 $0<\ln(1+t)=\int_0^t(1+s)^{-1}\,\mathrm ds<t$。取 $n$ 次幂并乘以 $|\ln t|>0$，
+        积分后得第一项严格小于第二项。
+      \item 分部积分，并利用 $\lim_{t\to0^+}t^{n+1}\ln t=0$，
+        得
+        \[
+          \int_0^1t^n|\ln t|\,\mathrm dt
+            =\frac1{n+1}\int_0^1t^n\,\mathrm dt=\frac1{(n+1)^2}.
+        \]
+        因此 $0<u_n<1/(n+1)^2$，由夹逼定理得 $\lim_{n\to\infty}u_n=0$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item $x=0$ 时各项均为零。对 $x\ne0$，相邻项绝对值之比趋于 $x^2$，故 $|x|<1$ 时绝对收敛，$|x|>1$ 时发散。
+    $x=\pm1$ 时是收敛的交错级数，故收敛域为 $[-1,1]$。
+    在 $|x|<1$ 时，将 $1/(1+t^2)=\sum_{k=0}^{\infty}(-1)^kt^{2k}$ 逐项积分，
+    得
+    \[
+      \arctan x=\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{2n-1}x^{2n-1}.
+    \]
+    乘以 $x$ 即得原级数的和为 $x\arctan x$。
+    在 $[-1,1]$ 上，原级数各项的绝对值随项数递减，交错级数的余项一致地趋于零，
+    故和函数连续，端点的取值也由同一公式给出。
+
+  \Needspace{10\baselineskip}
+  \item 令 $F=x^2+y^2+z^2-yz-1$。$S$ 的法向量为
+    $\nabla F=(2x,2y-z,2z-y)$。切平面与 $xOy$ 面垂直，当且仅当
+    $\nabla F$ 与 $(0,0,1)$ 正交，故轨迹 $C$ 为
+    \[
+      z=y/2,\qquad x^2+\tfrac34y^2=1.
+    \]
+    $\Sigma$ 取 $z=y/2+\sqrt{1-x^2-\tfrac34y^2}$，投影为 $D=\{(x,y):x^2+\tfrac34y^2\le1\}$。
+    在 $D$ 内部，$F_z\ne0$，且利用曲面方程可得
+    \[
+      \|\nabla F\|^2=4+y^2+z^2-4yz,\qquad
+      \mathrm dS=\frac{\|\nabla F\|}{|2z-y|}\,\mathrm dx\,\mathrm dy.
+    \]
+    代入后，$I=\iint_D(x+\sqrt3)\,\mathrm dx\,\mathrm dy$。
+    由 $D$ 关于 $y$ 轴对称，$x$ 项积分为零，
+    故 $I=\sqrt3\cdot\pi\cdot1\cdot(2/\sqrt3)=2\pi$。
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 方程组有两个不同的解，故 $\det A=0$。
+        计算得 $\det A=(\lambda-1)^2(\lambda+1)$。
+        $\lambda=1$ 时第二行给出 $0=1$，所以 $\lambda=-1$。
+        此时第二行给出 $x_2=-1/2$，将第一、三行相加得 $2x_2=a+1$，
+        从而 $a=-2$。
+      \item 代入得 $x_2=-1/2$、$x_1-x_3=3/2$。
+        令 $x_3=t$，通解为
+        \[
+          x=\begin{pmatrix}3/2\\-1/2\\0\end{pmatrix}
+            +t\begin{pmatrix}1\\0\\1\end{pmatrix},\qquad t\in\mathbb R.
+        \]
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 设 $u=(1,0,1)^{\mathsf T}/\sqrt2$ 是 $Q$ 的第三列。
+        由 $Q^{\mathsf T}AQ=\operatorname{diag}(1,1,0)$ 及 $Q$ 的正交性，
+        \[
+          A=I-uu^{\mathsf T}
+            =\begin{pmatrix}1/2&0&-1/2\\0&1&0\\-1/2&0&1/2\end{pmatrix}.
+        \]
+      \item 因 $Q^{\mathsf T}(A+E)Q=\operatorname{diag}(2,2,1)$，
+        对任意非零向量 $x=Qy$，有
+        $x^{\mathsf T}(A+E)x=2y_1^2+2y_2^2+y_3^2>0$。所以 $A+E$ 正定。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item 配方得 $f(x,y)=A\mathrm e^{-x^2}\mathrm e^{-(y-x)^2}$。
+    对 $y$ 积分，得边缘密度 $f_X(x)=A\sqrt\pi\,\mathrm e^{-x^2}$。
+    再对 $x$ 积分并令总概率为 $1$，得 $A=1/\pi$。所以
+    \[
+      f_{Y\mid X}(y\mid x)=\frac{f(x,y)}{f_X(x)}
+        =\frac{1}{\sqrt\pi}\mathrm e^{-(y-x)^2},\qquad x,y\in\mathbb R.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item 由三个计数的期望，
+    \[
+      ET=n\bigl[a_1+(a_2-a_1)\theta+(a_3-a_2)\theta^2\bigr].
+    \]
+    令上式对 $\theta\in(0,1)$ 恒等于 $\theta$，比较系数得
+    $a_1=0$、$a_2=a_3=1/n$。
+    此时 $T=(N_2+N_3)/n$，而 $N_2+N_3$ 是样本中取值为 $2$ 或 $3$ 的个数，
+    服从二项分布 $B(n,\theta)$。因此
+    $\operatorname{Var}(T)=\theta(1-\theta)/n$。
+\end{enumerate}
+\end{document}
