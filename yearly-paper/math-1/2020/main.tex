@@ -11,6 +11,19 @@
 \newcommand{\blank}{\rule{3em}{0.4pt}}
 \newcommand{\wrongmark}{\mbox{\textcolor{red!65!black}{\small\bfseries 错题}}\enspace\ignorespaces}
 \newcommand{\knowledgepoint}[1]{\textcolor{blue!75!black}{\textbf{知识点}\enspace #1}\par}
+\newcommand{\reviewextension}[1]{%
+  \par\smallskip
+  \begingroup
+  \setlength{\fboxsep}{7pt}%
+  \noindent\fbox{%
+    \begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+      \small
+      \textbf{复习与扩展}\par\smallskip
+      #1
+    \end{minipage}%
+  }\par
+  \endgroup
+}
 \newcommand{\choices}[5][0pt]{%
   \par\smallskip
   \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
@@ -411,6 +424,20 @@
     \]
     分子为 $-x^2+o(x^2)$，而分母中两个因子都与 $x$ 等价，
     所以分母为 $x^2+o(x^2)$。分子、分母同除以 $x^2$ 后取极限，得 $-1$。
+    \reviewextension{%
+      常见函数在 $x=0$ 附近的泰勒展开式
+      \[
+        \begin{aligned}
+          \mathrm e^x &= 1+x+\tfrac12x^2+O(x^3),
+          & \ln(1+x) &= x-\tfrac12x^2+O(x^3),\\
+          \sin x &= x-\tfrac16x^3+O(x^5),
+          & \cos x &= 1-\tfrac12x^2+O(x^4),\\
+          \frac1{1-x} &= 1+x+x^2+O(x^3),
+          & (1+x)^\alpha &= 1+\alpha x+\tfrac{\alpha(\alpha-1)}{2}x^2+O(x^3).
+        \end{aligned}
+      \]
+      求差的极限时，若低阶项相消，就继续展开到第一个未抵消的项。
+    }
 
   \item \textbf{$-\sqrt2$。}\par
     \knowledgepoint{参数方程确定的函数求导、链式法则、一阶与二阶导数。}
