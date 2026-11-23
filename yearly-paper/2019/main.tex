@@ -1,21 +1,210 @@
 \documentclass[UTF8,a4paper,12pt]{ctexart}
 \input{../preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usetikzlibrary{calc}
 
-% 录入时按原卷补充科目名称，并核对各节标题与分值。
-\title{2019 年全国硕士研究生招生考试数学试题}
+\title{2019 年全国硕士研究生入学统一考试\\数学（一）试题}
 \author{}
 \date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[4]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #1 & (B) #2 \\[0.45em]
+    (C) #3 & (D) #4
+  \end{tabular}\par
+}
+\setlist[enumerate,1]{label=(\arabic*),leftmargin=*,itemsep=0.85em}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
 
 \begin{document}
 \maketitle
 
 \section*{一、选择题}
-% 按原卷录入题干、选项和分值，保留原题号。
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
 
+\begin{enumerate}[series=questions]
+  \item 当 $x\to 0$ 时，$x-\tan x$ 与 $x^k$ 是同阶无穷小，求 $k$。（\qquad）
+    \choices{$1$}{$2$}{$3$}{$4$}
+
+  \item 对于下列函数，$x=0$ 处的可导性与极值情况如何？（\qquad）
+    \[
+      f(x)=
+      \begin{cases}
+        x|x|, & x\le 0,\\
+        x\ln x, & x>0.
+      \end{cases}
+    \]
+    \choices{可导点，极值点}{不可导点，极值点}
+            {可导点，非极值点}{不可导点，非极值点}
+
+  \item 已知数列 $\{u_n\}$ 单调增加且有界。下列哪一项是收敛的级数？（\qquad）
+    \choices{$\displaystyle\sum_{n=1}^{\infty}\frac{u_n}{n}$}
+            {$\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{1}{u_n}$}
+            {$\displaystyle\sum_{n=1}^{\infty}\left(1-\frac{u_n}{u_{n+1}}\right)$}
+            {$\displaystyle\sum_{n=1}^{\infty}(u_{n+1}^{2}-u_n^{2})$}
+
+  \item 令 $Q(x,y)=x/y^2$。对上半平面 $y>0$ 内的每一条有向光滑闭曲线 $C$，
+    若要求
+    \[
+      \oint_C P(x,y)\,\mathrm{d}x+Q(x,y)\,\mathrm{d}y=0,
+    \]
+    则 $P(x,y)$ 可以选为下列哪一个函数？（\qquad）
+    \choices{$\displaystyle y-\frac{x^2}{y^3}$}
+            {$\displaystyle\frac{1}{y}-\frac{x^2}{y^3}$}
+            {$\displaystyle\frac{1}{x}-\frac{1}{y}$}
+            {$\displaystyle x-\frac{1}{y}$}
+
+  \Needspace{6\baselineskip}
+  \item 设 $A$ 为三阶实对称矩阵，$E$ 为三阶单位矩阵。已知 $A^2+A=2E$
+    且 $\det A=4$，求二次型 $\boldsymbol{x}^{\mathsf T}A\boldsymbol{x}$ 的规范形。（\qquad）
+    \choices{$y_1^2+y_2^2+y_3^2$}{$y_1^2+y_2^2-y_3^2$}
+            {$y_1^2-y_2^2-y_3^2$}{$-y_1^2-y_2^2-y_3^2$}
+
+  \Needspace{10\baselineskip}
+  \item 如图，三个平面两两相交，三条交线互相平行。将平面方程
+    $a_{i1}x+a_{i2}y+a_{i3}z=d_i$（$i=1,2,3$）组成线性方程组。
+    $A$ 为系数矩阵，$\overline A$ 为增广矩阵，两者的秩分别是多少？（\qquad）
+    \begin{center}
+      \begin{tikzpicture}[x=1.25cm,y=1cm,line join=round]
+        \coordinate (back) at (0,1.4);
+        \coordinate (left) at (-0.9,0.45);
+        \coordinate (right) at (0.9,0.45);
+        \foreach \first/\second in {back/left,back/right,left/right}{
+          \coordinate (start) at ($(\first)!-0.34!(\second)$);
+          \coordinate (end) at ($(\first)!1.34!(\second)$);
+          \draw[gray!75] (start) -- (end) -- ($(end)+(0,0.55)$)
+            -- ($(start)+(0,0.55)$) -- cycle;
+        }
+        \foreach \crossing in {back,left,right}{
+          \draw[semithick] (\crossing) -- ($(\crossing)+(0,0.55)$);
+        }
+      \end{tikzpicture}
+    \end{center}
+    \choices{$r(A)=2,\ r(\overline A)=3$}{$r(A)=2,\ r(\overline A)=2$}
+            {$r(A)=1,\ r(\overline A)=2$}{$r(A)=1,\ r(\overline A)=1$}
+
+  \item 对于随机事件 $A,B$，下列哪个条件与 $P(A)=P(B)$ 等价？（\qquad）
+    \choices{$P(A\cup B)=P(A)+P(B)$}{$P(AB)=P(A)P(B)$}
+            {$P(A\overline B)=P(B\overline A)$}{$P(AB)=P(\overline{AB})$}
+
+  \item 随机变量 $X,Y$ 相互独立，且均服从 $N(\mu,\sigma^2)$。
+    概率 $P\{|X-Y|<1\}$ 与参数 $\mu$、$\sigma^2$ 的关系是什么？（\qquad）
+    \choices{与 $\mu$ 无关，与 $\sigma^2$ 有关}{与 $\mu$ 有关，与 $\sigma^2$ 无关}
+            {与 $\mu$、$\sigma^2$ 都有关}{与 $\mu$、$\sigma^2$ 都无关}
+\end{enumerate}
+
+\Needspace{6\baselineskip}
 \section*{二、填空题}
-% 按原卷录入题干、填空位置和分值，保留原题号。
+第 9--14 题，每题 4 分，共 24 分。
 
+\begin{enumerate}[resume=questions]
+  \item 函数 $f(u)$ 可导，且 $z=f(\sin y-\sin x)+xy$。求
+    $\displaystyle\frac{1}{\cos x}\frac{\partial z}{\partial x}
+    +\frac{1}{\cos y}\frac{\partial z}{\partial y}=\blank$。
+
+  \item 微分方程 $2yy'-y^2-2=0$ 在初值 $y(0)=1$ 下的特解为 $y=\blank$。
+
+  \item 幂级数 $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}x^n$
+    在区间 $(0,+\infty)$ 上的和函数 $s(x)=\blank$。
+
+  \item $\Sigma$ 是曲面 $x^2+y^2+4z^2=4$（$z\ge 0$）的上侧。求
+    $\displaystyle\iint_{\Sigma}\sqrt{4-x^2-4z^2}\,\mathrm{d}x\,\mathrm{d}y=\blank$。
+
+  \item 三阶矩阵 $A=(\alpha_1,\alpha_2,\alpha_3)$ 的前两列线性无关，且
+    $\alpha_3=-\alpha_1+2\alpha_2$。求 $A\boldsymbol{x}=0$ 的通解：\blank。
+
+  \item 随机变量 $X$ 在 $0<x<2$ 上的概率密度为 $f(x)=x/2$，其他地方密度为 $0$。
+    以 $F$ 表示其分布函数，以 $EX$ 表示其数学期望，则
+    $P\{F(X)>EX-1\}=\blank$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
 \section*{三、解答题}
-% 按原卷录入题干、小问和分值，保留原题号。
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
 
+\begin{enumerate}[resume=questions]
+  \item （10 分）函数 $y(x)$ 满足微分方程 $y'+xy=\mathrm{e}^{-x^2/2}$
+    及初值 $y(0)=0$。
+    \begin{enumerate}
+      \item 求 $y(x)$。
+      \item 求曲线 $y=y(x)$ 的凹凸区间和拐点。
+    \end{enumerate}
+
+  \Needspace{5\baselineskip}
+  \item （10 分）设 $a,b$ 为实数。函数 $z=2+ax^2+by^2$ 在点 $(3,4)$ 处
+    沿 $\boldsymbol{\ell}=-3\boldsymbol{i}-4\boldsymbol{j}$ 的方向导数最大，最大值为 $10$。
+    \begin{enumerate}
+      \item 求 $a,b$。
+      \item 求曲面 $z=2+ax^2+by^2$ 在 $z\ge 0$ 的部分的面积。
+    \end{enumerate}
+
+  \item （10 分）在 $x\ge 0$ 的范围内，求 $y=\mathrm{e}^{-x}\sin x$ 与 $x$ 轴
+    所围各部分的总面积。
+
+  \Needspace{7\baselineskip}
+  \item （10 分）定义
+    \[
+      a_n=\int_0^1 x^n\sqrt{1-x^2}\,\mathrm{d}x,\qquad n=0,1,2,\ldots
+    \]
+    \begin{enumerate}
+      \item 证明 $\{a_n\}$ 单调减少，且
+        $a_n=\dfrac{n-1}{n+2}a_{n-2}$（$n\ge 2$）。
+      \item 求 $\displaystyle\lim_{n\to\infty}\frac{a_n}{a_{n-1}}$。
+    \end{enumerate}
+
+  \item （10 分）锥面 $x^2+(y-2)^2=(1-z)^2$（$0\le z\le 1$）与平面 $z=0$
+    围成锥体 $\Omega$。求 $\Omega$ 的形心坐标。
+
+  \Needspace{7\baselineskip}
+  \item （11 分）设
+    $\alpha_1=(1,2,1)^{\mathsf T}$、$\alpha_2=(1,3,2)^{\mathsf T}$、
+    $\alpha_3=(1,a,3)^{\mathsf T}$ 构成 $\mathbb{R}^3$ 的一组基。
+    向量 $\beta=(1,1,1)^{\mathsf T}$ 在这组基下的坐标为 $(b,c,1)^{\mathsf T}$。
+    \begin{enumerate}
+      \item 求 $a,b,c$。
+      \item 证明 $\alpha_2,\alpha_3,\beta$ 也是 $\mathbb{R}^3$ 的一组基，
+        并求由基 $(\alpha_2,\alpha_3,\beta)$ 到基 $(\alpha_1,\alpha_2,\alpha_3)$ 的过渡矩阵。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）已知矩阵
+    \[
+      A=\begin{pmatrix}-2&-2&1\\2&x&-2\\0&0&-2\end{pmatrix},
+      \qquad
+      B=\begin{pmatrix}2&1&0\\0&-1&0\\0&0&y\end{pmatrix}
+    \]
+    相似。
+    \begin{enumerate}
+      \item 求 $x,y$。
+      \item 求一个可逆矩阵 $P$，使 $P^{-1}AP=B$。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （11 分）设 $X,Y$ 相互独立。$X$ 服从参数为 $1$ 的指数分布，
+    且 $P\{Y=-1\}=p$、$P\{Y=1\}=1-p$，其中 $0<p<1$。令 $Z=XY$。
+    \begin{enumerate}
+      \item 求 $Z$ 的概率密度。
+      \item 求使 $X$ 和 $Z$ 不相关的 $p$。
+      \item 判断 $X$ 和 $Z$ 是否独立。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）总体 $X$ 的概率密度为
+    \[
+      f(x;\sigma^2)=
+      \begin{cases}
+        \dfrac{A}{\sigma}\exp\!\left(-\dfrac{(x-\mu)^2}{2\sigma^2}\right),
+        & x\ge\mu,\\
+        0, & x<\mu.
+      \end{cases}
+    \]
+    其中 $\mu$ 已知，$\sigma>0$ 未知，$A$ 为常数。
+    $X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的简单随机样本。
+    \begin{enumerate}
+      \item 求 $A$。
+      \item 求 $\sigma^2$ 的最大似然估计量。
+    \end{enumerate}
+\end{enumerate}
 \end{document}

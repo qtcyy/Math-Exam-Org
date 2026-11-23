@@ -8,22 +8,27 @@
 yearly-paper/
 ├── preamble.tex      # 中文排版、数学公式和插图的公共设置
 └── 2019/
-    └── main.tex      # 首份试卷的录入骨架
+    ├── main.tex      # 2019 年数学（一）完整试题
+    └── solutions.tex # 2019 年数学（一）答案解析
 ```
 
 ## 编译
 
-使用包含 XeLaTeX、latexmk 和 ctex 的 TeX 发行版，例如 MacTeX 或 TeX Live。从项目根目录运行以下命令。
+使用包含 XeLaTeX、latexmk、ctex、TikZ、enumitem 和 needspace 的 TeX 发行版，例如 MacTeX 或 TeX Live。从项目根目录运行以下命令。
 
 ```sh
 cd yearly-paper/2019
-latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
+latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex solutions.tex
 ```
 
-生成的 PDF 位于 `yearly-paper/2019/build/main.pdf`。
+试题和答案解析分别生成到 `yearly-paper/2019/build/main.pdf` 和 `yearly-paper/2019/build/solutions.pdf`。
+
+## 2019 年数学（一）来源
+
+试题主要据中国教育在线网页各分页的图片录入。第 13–16 题的题面在原图中缺失，参考启航教育版补齐。答案解析按题号重新推导，第 3 题采用 D，第 11 题采用 $\cos\sqrt{x}$，第 19 题修正原图推导中形心公式代入时颠倒的分子和分母。 [中国教育在线原图](https://kaoyan.eol.cn/shiti/shuxue/201812/t20181224_1638381.shtml) · [启航教育补充资料](https://www.scqihangky.com/zl/2019sx1.pdf)
 
 ## 新增试卷
 
-1. 在 `yearly-paper/` 下创建对应年份的目录，复制 `2019/main.tex`，并按原卷修改标题和科目。一年有多套卷时，各套使用独立入口，例如 `math1.tex`、`math2.tex`、`math3.tex`。
+1. 在 `yearly-paper/` 下创建对应年份的目录，分别建立试题和答案解析入口，可参考 `2019/main.tex` 与 `2019/solutions.tex`。一年有多套卷时，按科目命名，例如 `math2.tex` 和 `math2-solutions.tex`。
 2. 按原卷录入题型、题号、题干、选项、分值和插图，并根据原卷调整分节。插图可以放在当年目录的 `figures/` 下。
 3. 在当年目录编译对应入口，提交 LaTeX 源码和试卷使用的插图。编译产物统一放在 `build/`。

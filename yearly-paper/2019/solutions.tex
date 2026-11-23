@@ -1,0 +1,270 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace}
+
+\title{2019 年全国硕士研究生入学统一考试\\数学（一）答案解析}
+\author{}
+\date{}
+
+\setlist[enumerate,1]{label=(\arabic*),leftmargin=*,itemsep=0.9em}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。}
+    $\tan x=x+x^3/3+O(x^5)$，所以
+    $(x-\tan x)/x^3\to-1/3$。要使比值趋于非零常数，需取 $k=3$。
+
+  \item \textbf{B。}
+    $f(0)=0$，左侧差商为 $-x$，趋于 $0$，右侧差商为 $\ln x$，
+    趋于 $-\infty$，所以 $f$ 在 $0$ 不可导。
+    当 $x<0$ 时 $f(x)=-x^2<0$，当 $0<x<1$ 时 $x\ln x<0$，
+    因此 $0$ 是严格极大值点。
+
+  \item \textbf{D。}
+    由单调有界性，$u_n\to L$。选项 D 的部分和为
+    \[
+      \sum_{n=1}^{N}(u_{n+1}^2-u_n^2)=u_{N+1}^2-u_1^2
+      \longrightarrow L^2-u_1^2.
+    \]
+    取 $u_n=-1/n$，可使选项 B 的通项绝对值等于 $n$，
+    并使选项 C 的通项等于 $-1/n$。选项 A 也可发散，例如取
+    $u_n=1-1/(n+1)\ge 1/2$，其通项不小于 $1/(2n)$。
+
+  \item \textbf{D。}
+    若闭路积分恒为零，由格林公式，在 $y>0$ 内应有
+    $P_y=Q_x=1/y^2$。A、B 不满足该等式，C 在上半平面的 $x=0$ 处
+    无定义。对 D，有
+    \[
+      P\,\mathrm{d}x+Q\,\mathrm{d}y
+      =\mathrm{d}\!\left(\frac{x^2}{2}-\frac{x}{y}\right),
+    \]
+    所以沿任一闭曲线的积分为零。
+
+  \item \textbf{C。}
+    特征值 $\lambda$ 满足 $\lambda^2+\lambda=2$，
+    因而 $\lambda\in\{1,-2\}$。三个特征值相乘等于 $4$，
+    故它们为 $1,-2,-2$。由实对称矩阵的正交对角化，
+    二次型化为一正两负，经非零系数归一化得 $y_1^2-y_2^2-y_3^2$。
+
+  \item \textbf{A。}
+    任取两个平面，它们相交成直线，所以对应的两个法向量独立，
+    $r(A)\ge 2$。三条交线共有方向向量 $\boldsymbol v\ne 0$，
+    且该向量与每个法向量都正交，故 $A\boldsymbol v=0$，从而 $r(A)=2$。
+    三条交线互相平行且分离，三个平面没有公共点，方程组无解，
+    因此 $r(\overline A)>r(A)$，即 $r(\overline A)=3$。
+
+  \item \textbf{C。}
+    由 $P(A)=P(AB)+P(A\overline B)$ 与
+    $P(B)=P(AB)+P(B\overline A)$，两式相减即可得到等价条件。
+
+  \item \textbf{A。}
+    $X-Y\sim N(0,2\sigma^2)$。记标准正态分布函数为 $\Phi$，则
+    \[
+      P\{|X-Y|<1\}=2\Phi\!\left(\frac{1}{\sqrt{2}\,\sigma}\right)-1.
+    \]
+    该式随 $\sigma^2$ 增大而减小，与 $\mu$ 无关。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$\dfrac{y}{\cos x}+\dfrac{x}{\cos y}$。}
+    记 $u=\sin y-\sin x$。由链式法则，
+    \[
+      z_x=-\cos x\, f'(u)+y,\qquad z_y=\cos y\, f'(u)+x.
+    \]
+    分别除以 $\cos x$、$\cos y$ 后相加，两个 $f'(u)$ 项抵消。
+
+  \item \textbf{$\sqrt{3\mathrm{e}^x-2}$。}
+    令 $w=y^2+2$，原方程等价于 $w'=w$，且 $w(0)=3$。
+    因此 $w=3\mathrm{e}^x$。由 $y(0)=1$ 取正平方根，其包含初值点的定义区间为
+    $x>\ln(2/3)$。
+
+  \item \textbf{$\cos\sqrt{x}$。}
+    令 $t=\sqrt{x}$，则 $x^n=t^{2n}$，所给级数就是 $\cos t$ 的麦克劳林级数。
+
+  \item \textbf{$32/3$。}
+    曲面方程给出 $\sqrt{4-x^2-4z^2}=|y|$。取上侧，投影到
+    $xOy$ 平面得圆盘 $x^2+y^2\le 4$，投影方向给出正的
+    $\mathrm{d}x\,\mathrm{d}y$。先对 $x$ 积分，再用关于 $y=0$ 的对称性，得
+    \[
+      \iint_\Sigma |y|\,\mathrm{d}x\,\mathrm{d}y
+      =4\int_0^2 y\sqrt{4-y^2}\,\mathrm{d}y
+      =\frac{32}{3}.
+    \]
+
+  \item \textbf{$\boldsymbol{x}=k(1,-2,1)^{\mathsf T}$，$k\in\mathbb R$。}
+    展开线性组合得到
+    $(x_1-x_3)\alpha_1+(x_2+2x_3)\alpha_2=0$。
+    由于 $\alpha_1,\alpha_2$ 线性无关，令两系数为零，再取 $x_3=k$。
+
+  \item \textbf{$2/3$。}
+    $EX=\int_0^2 x\cdot(x/2)\,\mathrm{d}x=4/3$。
+    在 $0\le x\le 2$ 时 $F(x)=x^2/4$，故
+    \[
+      P\{F(X)>EX-1\}
+      =P\!\left\{X>\frac{2}{\sqrt3}\right\}
+      =1-F\!\left(\frac{2}{\sqrt3}\right)=\frac23.
+    \]
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item
+    \begin{enumerate}
+      \item 两边乘积分因子 $\mathrm{e}^{x^2/2}$，得到
+        $(\mathrm{e}^{x^2/2}y)'=1$。从 $0$ 积分至 $x$ 并代入初值，得到
+        $y(x)=x\mathrm{e}^{-x^2/2}$。
+      \item $y''=x(x^2-3)\mathrm{e}^{-x^2/2}$。
+        按 $y''>0$ 对应凹、$y''<0$ 对应凸，凹区间为
+        $(-\sqrt3,0)$、$(\sqrt3,+\infty)$，凸区间为
+        $(-\infty,-\sqrt3)$、$(0,\sqrt3)$。
+        $y''$ 在三个零点处均变号，拐点为
+        \[
+          \bigl(-\sqrt3,-\sqrt3\,\mathrm{e}^{-3/2}\bigr),\qquad
+          (0,0),\qquad
+          \bigl(\sqrt3,\sqrt3\,\mathrm{e}^{-3/2}\bigr).
+        \]
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 最大方向导数为梯度的模，取最大值的单位方向与梯度同向。
+        所以 $(6a,8b)=10(-3,-4)/5=(-6,-8)$，即 $a=b=-1$。
+      \item 曲面 $z=2-x^2-y^2$ 在 $z\ge 0$ 的部分投影到圆盘
+        $x^2+y^2\le 2$，面积元为 $\sqrt{1+4x^2+4y^2}\,\mathrm{d}x\,\mathrm{d}y$。
+        换成极坐标，有
+        \[
+          S=2\pi\int_0^{\sqrt2}r\sqrt{1+4r^2}\,\mathrm{d}r
+          =\frac{\pi}{6}\left[(1+4r^2)^{3/2}\right]_{0}^{\sqrt2}
+          =\frac{13\pi}{3}.
+        \]
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item 面积 $S=\int_0^\infty\mathrm{e}^{-x}|\sin x|\,\mathrm{d}x$
+    收敛，因为被积函数不超过 $\mathrm{e}^{-x}$。
+    将积分在 $\pi$ 处分开，后半段令 $x=t+\pi$，可得
+    \[
+      S=\int_0^\pi \mathrm{e}^{-x}\sin x\,\mathrm{d}x+\mathrm{e}^{-\pi}S
+        =\frac{1+\mathrm{e}^{-\pi}}2+\mathrm{e}^{-\pi}S.
+    \]
+    这里第一段用原函数 $-\mathrm{e}^{-x}(\sin x+\cos x)/2$ 求值。
+    从而 $S=(1+\mathrm{e}^{-\pi})/[2(1-\mathrm{e}^{-\pi})]$。
+
+  \Needspace{8\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 在 $0<x<1$ 上，$x^n<x^{n-1}$（$n\ge1$），故 $0<a_n<a_{n-1}$。
+        对 $n\ge2$，在积分中将 $x^{n-1}$ 与 $x\sqrt{1-x^2}$ 分开做分部积分，得
+        \[
+          a_n=\frac{n-1}{3}\int_0^1 x^{n-2}(1-x^2)^{3/2}\,\mathrm{d}x
+             =\frac{n-1}{3}(a_{n-2}-a_n).
+        \]
+        两端的边界项均为零。移项即得 $a_n=\dfrac{n-1}{n+2}a_{n-2}$。
+      \item 由递推式与单调性，
+        \[
+          \frac{n-1}{n+2}=\frac{a_n}{a_{n-2}}
+          <\frac{a_n}{a_{n-1}}<1.
+        \]
+        应用夹逼定理，所求极限为 $1$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item 由锥体绕 $x=0,\ y=2$ 的轴对称性，形心的前两个坐标为 $0,2$。
+    高度为 $z$ 的截面面积是 $\pi(1-z)^2$，因此
+    \[
+      \overline z
+       =\frac{\int_0^1 z\,\pi(1-z)^2\,\mathrm{d}z}
+              {\int_0^1 \pi(1-z)^2\,\mathrm{d}z}
+       =\frac{\pi/12}{\pi/3}=\frac14.
+    \]
+    形心坐标为 $(0,2,1/4)$。
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 将 $\beta=b\alpha_1+c\alpha_2+\alpha_3$ 按分量展开，得
+        $b+c=0$、$2b+3c+a=1$、$b+2c=-2$，解得 $a=3,\ b=2,\ c=-2$。
+      \item 由 $\beta=2\alpha_1-2\alpha_2+\alpha_3$，可写成
+        $\alpha_1=\alpha_2-\alpha_3/2+\beta/2$。
+        因此 $\alpha_2,\alpha_3,\beta$ 张成 $\mathbb R^3$，三个向量构成一组基。
+        设 $U=(\alpha_2,\alpha_3,\beta)$、$V=(\alpha_1,\alpha_2,\alpha_3)$，
+        则所求 $P$ 满足 $UP=V$，其每一列就是对应旧坐标下的表示：
+        \[
+          P=\begin{pmatrix}
+            1&1&0\\
+            -1/2&0&1\\
+            1/2&0&0
+          \end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 由迹与行列式在相似变换下不变，$x-4=1+y$、$4x-8=-2y$。
+        解得 $x=3,\ y=-2$。
+      \item 写 $P=(p_1,p_2,p_3)$，将 $AP=PB$ 按列拆开，得到
+        \[
+          (A-2I)p_1=0,\qquad (A+I)p_2=p_1,\qquad (A+2I)p_3=0.
+        \]
+        依次取 $p_1=(1,-2,0)^{\mathsf T}$、$p_2=(1,-1,0)^{\mathsf T}$、
+        $p_3=(-1,2,4)^{\mathsf T}$，代入满足三式。于是
+        \[
+          P=\begin{pmatrix}1&1&-1\\-2&-1&2\\0&0&4\end{pmatrix},
+          \qquad \det P=4\ne0.
+        \]
+        因此该矩阵满足 $P^{-1}AP=B$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 给定 $Y=-1$ 或 $Y=1$，$Z$ 分别与 $-X$ 或 $X$ 同分布。
+        将对应密度以权重 $p$ 和 $1-p$ 相加，得到
+        \[
+          f_Z(z)=
+          \begin{cases}
+            p\mathrm{e}^{z},& z<0,\\
+            (1-p)\mathrm{e}^{-z},& z>0,\\
+            0,&z=0.
+          \end{cases}
+        \]
+      \item 由独立性，$\operatorname{Cov}(X,XY)
+        =\bigl(EX^2-(EX)^2\bigr)EY=\operatorname{Var}(X)EY=1-2p$，
+        其中 $EX^2=E(X^2)$。故 $p=1/2$ 时不相关。
+      \item 因为 $|Z|=X$ 几乎处处成立，所以事件
+        $\{X>1\}$ 和 $\{|Z|>1\}$ 几乎处处相同，概率均为 $\mathrm{e}^{-1}$。
+        两个事件交集的概率仍是 $\mathrm{e}^{-1}$，
+        与两事件概率乘积 $\mathrm{e}^{-2}$ 不同。因此 $X,Z$ 不独立。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 用 $u=(x-\mu)/\sigma$ 代换，密度积分为
+        $A\int_0^\infty \mathrm{e}^{-u^2/2}\,\mathrm{d}u=A\sqrt{\pi/2}$。
+        令其等于 $1$，得 $A=\sqrt{2/\pi}$。
+      \item 令 $v=\sigma^2$、$T=\sum_{i=1}^n(x_i-\mu)^2$。
+        对于来自该分布的观测 $x_i\ge\mu$，对数似然及其导数为
+        \[
+          \ell(v)=n\ln A-\frac n2\ln v-\frac{T}{2v},\qquad
+          \ell'(v)=\frac{T-nv}{2v^2}.
+        \]
+        $T>0$ 几乎处处成立。此时导数在 $v=T/n$ 两侧由正变负，故
+        \[
+          \widehat{\sigma^2}=\frac1n\sum_{i=1}^n(X_i-\mu)^2.
+        \]
+    \end{enumerate}
+\end{enumerate}
+\end{document}
