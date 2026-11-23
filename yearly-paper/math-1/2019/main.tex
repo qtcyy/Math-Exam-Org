@@ -10,6 +10,7 @@
 
 \newcommand{\blank}{\rule{3em}{0.4pt}}
 \newcommand{\wrongmark}{\mbox{\textcolor{red!65!black}{\small\bfseries 错题}}\enspace\ignorespaces}
+\newcommand{\knowledgepoint}[1]{\textcolor{blue!75!black}{\textbf{知识点}\enspace #1}\par}
 \newcommand{\choices}[4]{%
   \par\smallskip
   \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
@@ -234,17 +235,20 @@
 \section*{一、选择题}
 
 \begin{enumerate}[series=solutions]
-  \item \textbf{C。}
+  \item \textbf{C。}\par
+    \knowledgepoint{同阶无穷小的判定、正切函数的泰勒展开。}
     $\tan x=x+x^3/3+O(x^5)$，所以
     $(x-\tan x)/x^3\to-1/3$。要使比值趋于非零常数，需取 $k=3$。
 
-  \item \textbf{B。}
+  \item \textbf{B。}\par
+    \knowledgepoint{分段函数的左右导数、可导性判定、极值的定义。}
     $f(0)=0$，左侧差商为 $-x$，趋于 $0$，右侧差商为 $\ln x$，
     趋于 $-\infty$，所以 $f$ 在 $0$ 不可导。
     当 $x<0$ 时 $f(x)=-x^2<0$，当 $0<x<1$ 时 $x\ln x<0$，
     因此 $0$ 是严格极大值点。
 
-  \item \textbf{D。}
+  \item \textbf{D。}\par
+    \knowledgepoint{单调有界数列的收敛性、裂项相消、级数收敛的必要条件与比较判别法。}
     由单调有界性，$u_n\to L$。选项 D 的部分和为
     \[
       \sum_{n=1}^{N}(u_{n+1}^2-u_n^2)=u_{N+1}^2-u_1^2
@@ -254,7 +258,8 @@
     并使选项 C 的通项等于 $-1/n$。选项 A 也可发散，例如取
     $u_n=1-1/(n+1)\ge 1/2$，其通项不小于 $1/(2n)$。
 
-  \item \textbf{D。}
+  \item \textbf{D。}\par
+    \knowledgepoint{第二类曲线积分、格林公式、全微分与闭路积分。}
     若闭路积分恒为零，由格林公式，在 $y>0$ 内应有
     $P_y=Q_x=1/y^2$。A、B 不满足该等式，C 在上半平面的 $x=0$ 处
     无定义。对 D，有
@@ -264,24 +269,28 @@
     \]
     所以沿任一闭曲线的积分为零。
 
-  \item \textbf{C。}
+  \item \textbf{C。}\par
+    \knowledgepoint{矩阵多项式与特征值、实对称矩阵的正交对角化、二次型规范形。}
     特征值 $\lambda$ 满足 $\lambda^2+\lambda=2$，
     因而 $\lambda\in\{1,-2\}$。三个特征值相乘等于 $4$，
     故它们为 $1,-2,-2$。由实对称矩阵的正交对角化，
     二次型化为一正两负，经非零系数归一化得 $y_1^2-y_2^2-y_3^2$。
 
-  \item \wrongmark \textbf{A。}
+  \item \wrongmark \textbf{A。}\par
+    \knowledgepoint{平面法向量与交线方向、矩阵的秩、线性方程组的有解判据。}
     任取两个平面，它们相交成直线，所以对应的两个法向量独立，
     $r(A)\ge 2$。三条交线共有方向向量 $\boldsymbol v\ne 0$，
     且该向量与每个法向量都正交，故 $A\boldsymbol v=0$，从而 $r(A)=2$。
     三条交线互相平行且分离，三个平面没有公共点，方程组无解，
     因此 $r(\overline A)>r(A)$，即 $r(\overline A)=3$。
 
-  \item \textbf{C。}
+  \item \textbf{C。}\par
+    \knowledgepoint{事件的互斥分解、概率加法公式。}
     由 $P(A)=P(AB)+P(A\overline B)$ 与
     $P(B)=P(AB)+P(B\overline A)$，两式相减即可得到等价条件。
 
-  \item \textbf{A。}
+  \item \textbf{A。}\par
+    \knowledgepoint{独立正态变量的线性组合、标准化与正态分布的对称性。}
     $X-Y\sim N(0,2\sigma^2)$。记标准正态分布函数为 $\Phi$，则
     \[
       P\{|X-Y|<1\}=2\Phi\!\left(\frac{1}{\sqrt{2}\,\sigma}\right)-1.
@@ -293,22 +302,26 @@
 \section*{二、填空题}
 
 \begin{enumerate}[resume=solutions]
-  \item \textbf{$\dfrac{y}{\cos x}+\dfrac{x}{\cos y}$。}
+  \item \textbf{$\dfrac{y}{\cos x}+\dfrac{x}{\cos y}$。}\par
+    \knowledgepoint{多元复合函数的偏导数、链式法则。}
     记 $u=\sin y-\sin x$。由链式法则，
     \[
       z_x=-\cos x\, f'(u)+y,\qquad z_y=\cos y\, f'(u)+x.
     \]
     分别除以 $\cos x$、$\cos y$ 后相加，两个 $f'(u)$ 项抵消。
 
-  \item \textbf{$\sqrt{3\mathrm{e}^x-2}$。}
+  \item \textbf{$\sqrt{3\mathrm{e}^x-2}$。}\par
+    \knowledgepoint{微分方程的变量代换、可分离变量方程、初值条件与解的分支。}
     令 $w=y^2+2$，原方程等价于 $w'=w$，且 $w(0)=3$。
     因此 $w=3\mathrm{e}^x$。由 $y(0)=1$ 取正平方根，其包含初值点的定义区间为
     $x>\ln(2/3)$。
 
-  \item \textbf{$\cos\sqrt{x}$。}
+  \item \textbf{$\cos\sqrt{x}$。}\par
+    \knowledgepoint{余弦函数的麦克劳林级数、幂级数和函数的换元。}
     令 $t=\sqrt{x}$，则 $x^n=t^{2n}$，所给级数就是 $\cos t$ 的麦克劳林级数。
 
-  \item \textbf{$32/3$。}
+  \item \textbf{$32/3$。}\par
+    \knowledgepoint{第二类曲面积分的取向与投影、圆盘上的二重积分、对称性。}
     曲面方程给出 $\sqrt{4-x^2-4z^2}=|y|$。取上侧，投影到
     $xOy$ 平面得圆盘 $x^2+y^2\le 4$，投影方向给出正的
     $\mathrm{d}x\,\mathrm{d}y$。先对 $x$ 积分，再用关于 $y=0$ 的对称性，得
@@ -318,12 +331,14 @@
       =\frac{32}{3}.
     \]
 
-  \item \textbf{$\boldsymbol{x}=k(1,-2,1)^{\mathsf T}$，$k\in\mathbb R$。}
+  \item \textbf{$\boldsymbol{x}=k(1,-2,1)^{\mathsf T}$，$k\in\mathbb R$。}\par
+    \knowledgepoint{矩阵列向量的线性表示、线性无关、齐次线性方程组的通解。}
     展开线性组合得到
     $(x_1-x_3)\alpha_1+(x_2+2x_3)\alpha_2=0$。
     由于 $\alpha_1,\alpha_2$ 线性无关，令两系数为零，再取 $x_3=k$。
 
-  \item \textbf{$2/3$。}
+  \item \textbf{$2/3$。}\par
+    \knowledgepoint{由密度求期望与分布函数、随机事件的等价变换、尾概率。}
     $EX=\int_0^2 x\cdot(x/2)\,\mathrm{d}x=4/3$。
     在 $0\le x\le 2$ 时 $F(x)=x^2/4$，故
     \[
@@ -338,6 +353,7 @@
 
 \begin{enumerate}[resume=solutions]
   \item
+    \knowledgepoint{一阶线性微分方程的积分因子、初值问题、凹凸性与拐点判定。}
     \begin{enumerate}
       \item 两边乘积分因子 $\mathrm{e}^{x^2/2}$，得到
         $(\mathrm{e}^{x^2/2}y)'=1$。从 $0$ 积分至 $x$ 并代入初值，得到
@@ -356,6 +372,7 @@
 
   \Needspace{8\baselineskip}
   \item
+    \knowledgepoint{梯度与最大方向导数、曲面的投影与面积元、极坐标积分。}
     \begin{enumerate}
       \item 最大方向导数为梯度的模，取最大值的单位方向与梯度同向。
         所以 $(6a,8b)=10(-3,-4)/5=(-6,-8)$，即 $a=b=-1$。
@@ -370,7 +387,9 @@
     \end{enumerate}
 
   \Needspace{7\baselineskip}
-  \item 面积 $S=\int_0^\infty\mathrm{e}^{-x}|\sin x|\,\mathrm{d}x$
+  \item
+    \knowledgepoint{平面图形的面积、反常积分的比较判别、换元与三角函数的周期性。}
+    面积 $S=\int_0^\infty\mathrm{e}^{-x}|\sin x|\,\mathrm{d}x$
     收敛，因为被积函数不超过 $\mathrm{e}^{-x}$。
     将积分在 $\pi$ 处分开，后半段令 $x=t+\pi$，可得
     \[
@@ -382,6 +401,7 @@
 
   \Needspace{8\baselineskip}
   \item \wrongmark
+    \knowledgepoint{定积分的单调性、分部积分与递推关系、夹逼定理。}
     \begin{enumerate}
       \item 在 $0<x<1$ 上，$x^n<x^{n-1}$（$n\ge1$），故 $0<a_n<a_{n-1}$。
         对 $n\ge2$，在积分中将 $x^{n-1}$ 与 $x\sqrt{1-x^2}$ 分开做分部积分，得
@@ -399,7 +419,9 @@
     \end{enumerate}
 
   \Needspace{8\baselineskip}
-  \item 由锥体绕 $x=0,\ y=2$ 的轴对称性，形心的前两个坐标为 $0,2$。
+  \item
+    \knowledgepoint{空间立体的形心、轴对称性、平行截面面积与一阶矩。}
+    由锥体绕 $x=0,\ y=2$ 的轴对称性，形心的前两个坐标为 $0,2$。
     高度为 $z$ 的截面面积是 $\pi(1-z)^2$，因此
     \[
       \overline z
@@ -411,6 +433,7 @@
 
   \Needspace{10\baselineskip}
   \item
+    \knowledgepoint{向量在给定基下的坐标、基的判定、过渡矩阵的方向与列向量。}
     \begin{enumerate}
       \item 将 $\beta=b\alpha_1+c\alpha_2+\alpha_3$ 按分量展开，得
         $b+c=0$、$2b+3c+a=1$、$b+2c=-2$，解得 $a=3,\ b=2,\ c=-2$。
@@ -430,6 +453,7 @@
 
   \Needspace{9\baselineskip}
   \item
+    \knowledgepoint{相似矩阵的迹与行列式、按列求解矩阵方程、可逆性的验证。}
     \begin{enumerate}
       \item 由迹与行列式在相似变换下不变，$x-4=1+y$、$4x-8=-2y$。
         解得 $x=3,\ y=-2$。
@@ -448,6 +472,7 @@
 
   \Needspace{9\baselineskip}
   \item
+    \knowledgepoint{条件密度与全概率、协方差与不相关、随机变量独立性的判定。}
     \begin{enumerate}
       \item 给定 $Y=-1$ 或 $Y=1$，$Z$ 分别与 $-X$ 或 $X$ 同分布。
         将对应密度以权重 $p$ 和 $1-p$ 相加，得到
@@ -470,6 +495,7 @@
 
   \Needspace{9\baselineskip}
   \item
+    \knowledgepoint{概率密度的归一化、正态积分的对称性、最大似然估计。}
     \begin{enumerate}
       \item 用 $u=(x-\mu)/\sigma$ 代换，密度积分为
         $A\int_0^\infty \mathrm{e}^{-u^2/2}\,\mathrm{d}u=A\sqrt{\pi/2}$。
