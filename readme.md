@@ -7,6 +7,8 @@
 ```text
 yearly-paper/
 ├── preamble.tex      # 中文排版、数学公式和插图的公共设置
+├── 2009/
+│   └── main.tex      # 2009 年数学（一）试题及答案解析
 └── 2019/
     └── main.tex      # 2019 年数学（一）试题及答案解析
 ```
@@ -21,6 +23,10 @@ latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
 ```
 
 试题和答案解析合并生成到 `yearly-paper/2019/build/main.pdf`。在 PDF 中点击题号数字，可在题面和同题解析之间来回跳转。
+
+## 2009 年数学（一）来源
+
+题面据《2009年考研数学一真题及答案.pdf》录入，并重绘第 2、3 题图形。第 17 题按切点所在截面计算有界立体体积，第 20 题补全通解的自由参数。
 
 ## 2019 年数学（一）来源
 
