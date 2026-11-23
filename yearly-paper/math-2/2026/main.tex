@@ -1,0 +1,347 @@
+% 题面主要据环球网校完整题解卷，对照掌上考研版和数学二历年题库。
+% 第 3、5、6、7、17、22 题以完整题解卷校对符号和积分范围。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2026 年全国硕士研究生招生考试\\数学（二）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0$ 时，$ax^2+bx+\arcsin x$ 与 $\sqrt[3]{1+x^2}-1$ 等价。
+    求常数 $a,b$。（\qquad）
+    \choices[0.45em]
+      {$a=\dfrac13,\ b=-1$}{$a=\dfrac13,\ b=1$}
+      {$a=\dfrac23,\ b=-1$}{$a=\dfrac23,\ b=1$}
+
+  \item 一个二阶线性非齐次微分方程有两个特解 $y_1(x),y_2(x)$。
+    若 $2\lambda y_1+\mu y_2$ 解该非齐次方程，而 $\lambda y_1-2\mu y_2$
+    解相应的齐次方程，则 $\lambda,\mu$ 为（\qquad）
+    \choices[0.45em]
+      {$\lambda=\dfrac15,\ \mu=\dfrac25$}{$\lambda=\dfrac25,\ \mu=\dfrac15$}
+      {$\lambda=\dfrac14,\ \mu=\dfrac12$}{$\lambda=\dfrac12,\ \mu=\dfrac14$}
+
+  \item 隐函数 $z=z(x,y)$ 满足 $x-az=\mathrm e^{y+az}$，其中 $a$ 是非零常数。
+    下列等式成立的是（\qquad）
+    \choices[0.45em]
+      {$\dfrac{\partial z}{\partial x}-\dfrac{\partial z}{\partial y}=\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}-\dfrac{\partial z}{\partial y}=-\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=-\dfrac1a$}
+
+  \Needspace{10\baselineskip}
+  \item 一根均匀细棒的线密度为 $1$，两端在 $(-1,0)$ 和 $(1,0)$。
+    点 $(0,1)$ 处放置质量为 $m$ 的质点，记引力常量为 $G$。
+    该质点对细棒的引力大小为（\qquad）
+    \choices[0.5em]
+      {$\displaystyle\int_0^1\frac{2Gmx}{(1+x^2)^{1/2}}\,\mathrm dx$}
+      {$\displaystyle\int_0^1\frac{2Gm}{(1+x^2)^{1/2}}\,\mathrm dx$}
+      {$\displaystyle\int_0^1\frac{2Gmx}{(1+x^2)^{3/2}}\,\mathrm dx$}
+      {$\displaystyle\int_0^1\frac{2Gm}{(1+x^2)^{3/2}}\,\mathrm dx$}
+
+  \Needspace{12\baselineskip}
+  \item $f$ 在 $[-1,1]$ 上有定义。下列关于它的判断正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.45em]
+      \item 若 $f$ 在 $(-1,0)$ 递减、在 $(0,1)$ 递增，则 $f(0)$ 为极小值。
+      \item 若 $f(0)$ 为极小值，则 $f$ 在 $(-1,0)$ 递减、在 $(0,1)$ 递增。
+      \item 若 $f$ 的图形在 $[-1,1]$ 上是凹的，则
+        $\dfrac{f(x)-f(1)}{x-1}$ 在 $[-1,1)$ 上递增。
+      \item 若 $\dfrac{f(x)-f(1)}{x-1}$ 在 $[-1,1)$ 上递增，则
+        $f$ 的图形在 $[-1,1]$ 上是凹的。
+    \end{enumerate}
+
+  \item 设 $\displaystyle f(x)=\int_1^{x^3}\frac{\mathrm e^t}{1+t^2}\,\mathrm dt$，
+    $g$ 是 $f$ 的反函数，则（\qquad）
+    \choices[0.45em]
+      {$g(0)=1,\ g'(0)=\dfrac32\mathrm e$}{$g(0)=1,\ g'(0)=\dfrac{2}{3\mathrm e}$}
+      {$g(1)=0,\ g'(1)=\dfrac32\mathrm e$}{$g(1)=0,\ g'(1)=\dfrac{2}{3\mathrm e}$}
+
+  \Needspace{11\baselineskip}
+  \item $f(x,y)$ 在 $D=[0,1]\times[0,1]$ 上连续并满足 $f(x,y)=f(y,x)$。
+    下列哪项等于 $\displaystyle\iint_D f(x,y)\,\mathrm dx\,\mathrm dy$？（\qquad）
+    \choices[0.55em]
+      {$\displaystyle 2\lim_{n\to\infty}\sum_{i=1}^n\sum_{j=n+1-i}^n
+        f\left(\frac in,\frac jn\right)\frac1{n^2}$}
+      {$\displaystyle \frac12\lim_{n\to\infty}\sum_{i=1}^n\sum_{j=i}^n
+        f\left(\frac in,\frac jn\right)\frac1{n^2}$}
+      {$\displaystyle 2\lim_{n\to\infty}\sum_{i=1}^{2n}\sum_{j=1}^{2n+1-i}
+        f\left(\frac i{2n},\frac j{2n}\right)\frac1{n^2}$}
+      {$\displaystyle \frac12\lim_{n\to\infty}\sum_{i=1}^{2n}\sum_{j=1}^i
+        f\left(\frac i{2n},\frac j{2n}\right)\frac1{n^2}$}
+
+  \item 将单位矩阵的行进行有限次两两交换可以得到置换矩阵。设 $A$ 是
+    $n$ 阶置换矩阵，记其伴随矩阵为 $A^*$。下列结论总成立的是（\qquad）
+    \choices{$A^*$ 是置换矩阵}{$A^{-1}$ 是置换矩阵}
+             {$A^{-1}=A^*$}{$A^{-1}=-A^*$}
+
+  \Needspace{8\baselineskip}
+  \item 给定
+    \[
+      A=\begin{pmatrix}1&0&1\\0&0&1\\1&1&3\\1&1&1\end{pmatrix},\qquad
+      C=\begin{pmatrix}2&0\\1&1\\1&1\\a&b\end{pmatrix}.
+    \]
+    若矩阵方程 $AB=C$ 有解，则（\qquad）
+    \choices{$a=-1,\ b=-1$}{$a=2,\ b=2$}{$a=-1,\ b=2$}{$a=2,\ b=-1$}
+
+  \item 三阶矩阵 $A$ 和 $B$ 满足 $AB+BA=A^2+B^2$，且 $A\ne B$。
+    下列结论错误的是（\qquad）
+    \choices{$(A-B)^3=O$}{$A-B$ 的特征值只有 $0$}
+             {$A,B$ 不可能均为对角矩阵}{$A-B$ 只有一个线性无关的特征向量}
+\end{enumerate}
+
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item 若反常积分 $\displaystyle\int_0^{+\infty}\frac{\arctan x}{x^p(1+x)}\,\mathrm dx$
+    收敛，则实数 $p$ 的取值范围为 \blank。
+
+  \item $\displaystyle\lim_{x\to0}\left[\frac1x-\frac{\ln(1+x)}{x\sin x}\right]=$\blank。
+
+  \item 曲线 $x^2+2\sqrt3\,xy+y^2=1$ 在 $(0,1)$ 处的曲率半径为 \blank。
+
+  \item $f$ 可微，且 $\mathrm df(0,0)=\pi\,\mathrm dx+3\,\mathrm dy$。
+    设 $g(x)=f(\ln x,\sin\pi x)$，则 $g'(1)=$\blank。
+
+  \item $f(x)=\ln(2+x)$ 在 $[0,2]$ 上的平均值为 \blank。
+
+  \item 设
+    \[
+      A=\begin{pmatrix}1&b&-1\\a+2&3&-3a\end{pmatrix}.
+    \]
+    若二次型 $x^{\mathsf T}AA^{\mathsf T}x$ 的规范形为 $y_1^2$，则 $a+b=$\blank。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。解答应写出文字说明、证明过程或演算步骤。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）计算
+    $\displaystyle I=\int_{-1}^{1}\mathrm dx
+       \int_{|x|}^{\sqrt{2-x^2}}y\sin\sqrt{x^2+y^2}\,\mathrm dy$。
+
+  \item （12 分）已知 $g$ 连续，定义
+    $\displaystyle f(x)=\int_0^{x^2}g(xt)\,\mathrm dt$。
+    求 $f'(x)$，并判断 $f'$ 在 $x=0$ 是否连续。
+
+  \item （12 分）求 $f(x,y)=(2x^2-y^2)\mathrm e^x$ 的极值。
+
+  \item （12 分）记曲线 $y=1/(1+x^2)$（$x\ge0$）的拐点为 $M(x_0,y_0)$，
+    原点为 $O$。第一象限中的区域 $D$ 由线段 $OM$、上述曲线中 $x\ge x_0$ 的部分、
+    以及 $x$ 轴正半轴围成。求 $D$ 绕 $x$ 轴一周所得的体积。
+
+  \item （12 分）求 $x^2y''-2xy'-(y')^2=0$ 在 $x>2$ 上满足
+    $y(3)=\dfrac12$、$y'(3)=-9$ 的解。
+
+  \Needspace{11\baselineskip}
+  \item （12 分）设
+    \[
+      \alpha_1=\begin{pmatrix}1\\0\\-1\\-1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}1\\-1\\0\\-2\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}0\\-1\\1\\-1\end{pmatrix},\quad
+      \alpha_4=\begin{pmatrix}0\\1\\-1\\1\end{pmatrix}.
+    \]
+    记 $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$，$G=(\alpha_1,\alpha_2)$。
+    \begin{enumerate}
+      \item 证明 $\alpha_1,\alpha_2$ 构成所给向量组的一个极大线性无关组。
+      \item 确定满足 $A=GH$ 的矩阵 $H$，并计算 $A^{10}$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{A。}
+    $\arcsin x=x+O(x^3)$，而 $\sqrt[3]{1+x^2}-1\sim x^2/3$。
+    为使两式等价，$x$ 的系数 $b+1$ 必须为零，$x^2$ 的系数 $a$ 必须等于 $1/3$。
+
+  \item \textbf{B。}
+    设线性微分算子为 $L$，两特解满足 $L[y_1]=L[y_2]=h$，其中 $h$ 不恒为零。
+    对两组合应用 $L$，依次得 $2\lambda+\mu=1$、$\lambda-2\mu=0$。
+    解得 $\lambda=2/5$、$\mu=1/5$。
+
+  \item \textbf{A。}
+    令 $E=\mathrm e^{y+az}$。全微分给出
+    $a(1+E)\,\mathrm dz=\mathrm dx-E\,\mathrm dy$，
+    因此 $z_x-z_y=(1+E)/(a(1+E))=1/a$。
+
+  \item \textbf{D。}
+    长度为 $\mathrm dx$ 的小段质量也是 $\mathrm dx$，距质点为 $\sqrt{1+x^2}$。
+    水平分力随 $x$ 变号，积分后为零。竖直分力为
+    $Gm\,\mathrm dx/(1+x^2)^{3/2}$，在正半轴积分再乘二即得 D。
+
+  \item \textbf{C。}
+    图形凹向上时，在 $-1\le u<v<1$ 取 $v=(1-s)u+s$，$0<s<1$。
+    由 $f(v)\le(1-s)f(u)+sf(1)$ 可得
+    \[
+      \frac{f(u)-f(1)}{u-1}\le\frac{f(v)-f(1)}{v-1}.
+    \]
+    A 可用 $f(x)=|x|$（$x\ne0$）、$f(0)=2$ 排除。
+    B 可用 $f(x)=x^2(1-x)^2$ 排除，它在 $0$ 处为极小值，
+    却在 $(1/2,1)$ 上递减。
+    D 取 $f(x)=x^4-x^3$，相应差商为 $x^3$，但在 $0<x<1/2$ 有 $f''(x)<0$。
+
+  \item \textbf{B。}
+    $f(1)=0$，故 $g(0)=1$。由变上限积分求导，
+    $f'(x)=3x^2\mathrm e^{x^3}/(1+x^6)$，所以
+    $g'(0)=1/f'(1)=2/(3\mathrm e)$。
+
+  \item \textbf{D。}
+    选项 D 的网格步长为 $1/(2n)$，而 $1/(2n^2)$ 等于两倍网格面积。
+    $j\le i$ 的网格给出三角形 $0\le y\le x\le1$ 的黎曼和。
+    交换 $x,y$ 保持被积函数不变，故该三角形的积分乘二就是目标积分。
+    令 $f\equiv1$ 可排除 B、C。令 $f(x,y)=x+y$，则原积分为 $1$，
+    A 对应的是 $x+y\ge1$ 的三角形积分的两倍，等于 $4/3$。
+
+  \item \textbf{B。}
+    $A^{\mathsf T}A=I$，因此 $A^{-1}=A^{\mathsf T}$。
+    $A$ 的转置同样在每行和每列恰有一个 $1$，其余为 $0$。
+    又 $A^*=(\det A)A^{-1}$，而 $\det A$ 随行交换次数的奇偶可取 $1$ 或 $-1$，
+    所以其余各项均非恒成立。
+
+  \item \textbf{A。}
+    $A$ 的第四行等于第三行减去第二行的两倍。
+    行之间的这一关系在 $C=AB$ 中保留，故 $a=b=-1$。
+    $A$ 的前三行线性无关，确定对应的 $B$ 后第四行自动满足。
+
+  \item \textbf{D。}
+    令 $N=A-B$，则 $N\ne O$ 且 $N^2=O$。
+    这给出 $N^3=O$ 和 $\lambda^2=0$，因此 A、B 成立。
+    若 $A,B$ 都是对角矩阵，$N$ 的对角元都只能为零，与 $N\ne O$ 矛盾。
+    由 $\operatorname{im}N\subseteq\ker N$ 得
+    $1\le r(N)\le3-r(N)$，所以 $r(N)=1$，
+    唯一特征值 $0$ 的特征空间维数是 $2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$0<p<2$。}
+    被积函数在 $0^+$ 与 $x^{1-p}$ 等价，在 $+\infty$ 与
+    $(\pi/2)x^{-p-1}$ 等价。两端的幂函数比较判别分别要求 $p<2$、$p>0$。
+
+  \item \textbf{$\dfrac12$。}
+    通分为 $(\sin x-\ln(1+x))/(x\sin x)$。
+    分子为 $x^2/2+o(x^2)$，分母与 $x^2$ 等价。
+
+  \item \textbf{$4$。}
+    在 $(0,1)$，隐式求导得 $y'=-\sqrt3$。
+    第二次求导并代入得 $2+4\sqrt3\,y'+2(y')^2+2y''=0$，故 $y''=2$。
+    曲率半径 $R=(1+(y')^2)^{3/2}/|y''|=4$。
+
+  \item \textbf{$-2\pi$。}
+    $x=1$ 时，$f$ 的两个自变量为 $0,0$，导数分别为 $1,-\pi$。
+    由链式法则 $g'(1)=\pi\cdot1+3(-\pi)$。
+
+  \item \textbf{$3\ln2-1$。}
+    平均值为 $\tfrac12\int_0^2\ln(2+x)\,\mathrm dx$。
+    令 $u=x+2$，可由原函数 $u\ln u-u$ 求得。
+
+  \item \textbf{$2$。}
+    规范形表明 $r(AA^{\mathsf T})=1$。
+    因 $u^{\mathsf T}AA^{\mathsf T}u=\|A^{\mathsf T}u\|^2$，有 $r(AA^{\mathsf T})=r(A)$。
+    第二行是第一行的 $a+2$ 倍，故 $-3a=-(a+2)$、$3=(a+2)b$，给出 $a=b=1$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 区域是圆盘 $x^2+y^2\le2$ 中满足 $y\ge|x|$ 的扇形。
+    在极坐标中 $\pi/4\le\theta\le3\pi/4$、$0\le r\le\sqrt2$。
+    \begin{align*}
+      I&=\int_{\pi/4}^{3\pi/4}\sin\theta\,\mathrm d\theta
+         \int_0^{\sqrt2}r^2\sin r\,\mathrm dr\\
+       &=\sqrt2\,\bigl[-r^2\cos r+2r\sin r+2\cos r\bigr]_0^{\sqrt2}
+         =4\sin\sqrt2-2\sqrt2.
+    \end{align*}
+
+  \item 对 $x\ne0$ 作代换 $u=xt$，得到
+    $\displaystyle f(x)=\frac1x\int_0^{x^3}g(u)\,\mathrm du$。
+    因而
+    \[
+      f'(x)=3x\,g(x^3)-\frac1{x^2}\int_0^{x^3}g(u)\,\mathrm du\qquad(x\ne0).
+    \]
+    $g$ 在零附近有界，积分为 $O(|x|^3)$。由 $f(0)=0$ 及
+    $f(x)/x=O(|x|)$ 得 $f'(0)=0$。上式右端的两项在 $x\to0$ 时都趋于 $0$，
+    故 $f'$ 在 $0$ 处连续。
+
+  \item $f_y=-2y\mathrm e^x$，故驻点必有 $y=0$。
+    此时 $f_x=2x(x+2)\mathrm e^x$，得到 $(0,0)$ 与 $(-2,0)$。
+    两点的 Hessian 分别是
+    $\operatorname{diag}(4,-2)$ 和 $\mathrm e^{-2}\operatorname{diag}(-4,-2)$。
+    前者对应鞍点，后者给出极大值 $f(-2,0)=8\mathrm e^{-2}$，无极小值。
+
+  \item $y''=(6x^2-2)/(1+x^2)^3$ 在 $x_0=1/\sqrt3$ 处变号，
+    此时 $y_0=3/4$。线段 $OM$ 绕轴生成的圆锥体积为
+    $\pi x_0y_0^2/3=\sqrt3\pi/16$。
+    剩余部分以圆盘法计算，令 $x=\tan t$，
+    \[
+      \pi\int_{1/\sqrt3}^{+\infty}\frac{\mathrm dx}{(1+x^2)^2}
+        =\pi\int_{\pi/6}^{\pi/2}\cos^2t\,\mathrm dt
+        =\frac{\pi^2}{6}-\frac{\sqrt3\pi}{8}.
+    \]
+    相加得到 $V=\pi^2/6-\sqrt3\pi/16$。
+
+  \item 令 $v=y'/x^2$，则 $v'=v^2$，$v(3)=-1$。
+    分离变量得 $-1/v=x-2$，故
+    $y'=-x^2/(x-2)=-x-2-4/(x-2)$。积分并用 $y(3)=1/2$ 得
+    \[
+      y(x)=11-\frac{x^2}{2}-2x-4\ln(x-2),\qquad x>2.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 前两个向量的前两行构成可逆二阶矩阵，故二者线性无关。
+        直接计算有 $\alpha_3=\alpha_2-\alpha_1$、$\alpha_4=\alpha_1-\alpha_2$，
+        从而它们张成原向量组的全部向量。
+      \item 将各列的坐标排成矩阵，有
+        \[
+          H=\begin{pmatrix}1&0&-1&1\\0&1&1&-1\end{pmatrix},\qquad
+          HG=\begin{pmatrix}1&-1\\0&1\end{pmatrix}.
+        \]
+        $(HG-I_2)^2=O$，所以 $(HG)^9=I_2+9(HG-I_2)$，进而
+        \[
+          A^{10}=G(HG)^9H
+            =\begin{pmatrix}
+              1&-8&-9&9\\
+              0&-1&-1&1\\
+              -1&9&10&-10\\
+              -1&7&8&-8
+            \end{pmatrix}.
+        \]
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

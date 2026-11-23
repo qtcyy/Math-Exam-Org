@@ -1,0 +1,185 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2021 年考研数学（二）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 在 $x\to0$ 时，$\displaystyle\int_0^{x^2}(\mathrm e^{t^3}-1)\,\mathrm dt$
+    与 $x^7$ 相比属于哪一类无穷小量？（\qquad）
+    \choices{低阶无穷小}{等价无穷小}{高阶无穷小}{同阶但不等价的无穷小}
+  \end{practicequestion}
+
+  \begin{practicequestion} 定义
+    \[
+      f(x)=\begin{cases}
+        (\mathrm e^x-1)/x,& x\ne0,\\
+        1,&x=0.
+      \end{cases}
+    \]
+    关于 $f$ 在 $x=0$ 处的性质，哪项正确？（\qquad）
+    \choices{连续并取得极大值}{连续并取得极小值}
+            {可导，导数为 $0$}{可导，导数非零}
+  \end{practicequestion}
+
+  \begin{practicequestion} 某圆柱的底面半径与高分别以 $2\,\mathrm{cm/s}$ 和 $-3\,\mathrm{cm/s}$ 的速率变化。
+    在底面半径为 $10\,\mathrm{cm}$、高为 $5\,\mathrm{cm}$ 时，
+    体积与表面积的变化率依次为（\qquad）
+    \choices{$125\pi\,\mathrm{cm^3/s},\ 40\pi\,\mathrm{cm^2/s}$}
+            {$125\pi\,\mathrm{cm^3/s},\ -40\pi\,\mathrm{cm^2/s}$}
+            {$-100\pi\,\mathrm{cm^3/s},\ 40\pi\,\mathrm{cm^2/s}$}
+            {$-100\pi\,\mathrm{cm^3/s},\ -40\pi\,\mathrm{cm^2/s}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 函数 $f(x)=ax-b\ln x$（$a>0$）有两个零点。求 $b/a$ 的取值范围。（\qquad）
+    \choices[0.4em]{$(\mathrm e,+\infty)$}{$(0,\mathrm e)$}
+            {$\bigl(0,1/\mathrm e\bigr)$}{$\bigl(1/\mathrm e,+\infty\bigr)$}
+  \end{practicequestion}
+
+  \begin{practicequestion} $\sec x$ 在 $x=0$ 处的二次泰勒多项式为 $1+ax+bx^2$。确定 $a,b$。（\qquad）
+    \choices{$a=1,\ b=-1/2$}{$a=1,\ b=1/2$}{$a=0,\ b=-1/2$}{$a=0,\ b=1/2$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 可微函数 $f(x,y)$ 满足
+    \[
+      f(x+1,\mathrm e^x)=x(x+1)^2,\qquad f(x,x^2)=2x^2\ln x.
+    \]
+    那么 $\mathrm df(1,1)=$（\qquad）
+    \choices{$\mathrm dx+\mathrm dy$}{$\mathrm dx-\mathrm dy$}
+            {$\mathrm dy$}{$-\mathrm dy$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知 $f$ 在 $[0,1]$ 上连续。哪项表示
+    $\displaystyle\int_0^1 f(x)\,\mathrm dx$？（\qquad）
+    \choices[0.65em]
+      {$\displaystyle\lim_{n\to\infty}\sum_{k=1}^n f\left(\frac{2k-1}{2n}\right)\frac1{2n}$}
+      {$\displaystyle\lim_{n\to\infty}\sum_{k=1}^n f\left(\frac{2k-1}{2n}\right)\frac1n$}
+      {$\displaystyle\lim_{n\to\infty}\sum_{k=1}^{2n} f\left(\frac{k-1}{2n}\right)\frac1n$}
+      {$\displaystyle\lim_{n\to\infty}\sum_{k=1}^{2n} f\left(\frac{k}{2n}\right)\frac2n$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 求二次型
+    \[
+      f(x_1,x_2,x_3)=(x_1+x_2)^2+(x_2+x_3)^2-(x_3-x_1)^2
+    \]
+    的正、负惯性指数。（\qquad）
+    \choices{$2,0$}{$1,1$}{$2,1$}{$1,2$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 三阶矩阵 $A=(\alpha_1,\alpha_2,\alpha_3)$、$B=(\beta_1,\beta_2,\beta_3)$
+    满足 $\alpha_1,\alpha_2,\alpha_3$ 都能用 $\beta_1,\beta_2$ 线性表示。
+    下列哪个结论成立？（\qquad）
+    \choices{$Ax=0$ 的解都是 $Bx=0$ 的解}
+            {$A^{\mathsf T}x=0$ 的解都是 $B^{\mathsf T}x=0$ 的解}
+            {$Bx=0$ 的解都是 $Ax=0$ 的解}
+            {$B^{\mathsf T}x=0$ 的解都是 $A^{\mathsf T}x=0$ 的解}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设
+    \[
+      A=\begin{pmatrix}1&0&-1\\2&-1&1\\-1&2&-5\end{pmatrix}.
+    \]
+    可逆下三角矩阵 $P$ 与可逆上三角矩阵 $Q$ 使 $PAQ$ 为对角矩阵。
+    以下哪一组可以作为 $P,Q$？（\qquad）
+    \choices[0.8em]
+      {$\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix},\
+        \begin{pmatrix}1&0&1\\0&1&3\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\2&-1&0\\-3&2&1\end{pmatrix},\
+        \begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\2&-1&0\\-3&2&1\end{pmatrix},\
+        \begin{pmatrix}1&0&1\\0&1&3\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\0&1&0\\1&3&1\end{pmatrix},\
+        \begin{pmatrix}1&2&-3\\0&-1&2\\0&0&1\end{pmatrix}$}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} $\displaystyle\int_{-\infty}^{+\infty}|x|\,3^{-x^2}\,\mathrm dx=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 曲线 $y=y(x)$ 的参数方程为
+    \[
+      \begin{cases}
+        x=2\mathrm e^t+t+1,\\
+        y=4(t-1)\mathrm e^t+t^2.
+      \end{cases}
+    \]
+    则 $\left.\dfrac{\mathrm d^2y}{\mathrm dx^2}\right|_{t=0}=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 若隐函数 $z=z(x,y)$ 由 $(x+1)z+y\ln z-\arctan(2xy)=1$ 确定，
+    则 $\left.\dfrac{\partial z}{\partial x}\right|_{(0,2)}=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 令 $\displaystyle f(t)=\int_1^{t^2}\mathrm dx\int_{\sqrt{x}}^t
+    \sin\frac{x}{y}\,\mathrm dy$，则 $f'(\pi/2)=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $y'''-y=0$ 的通解为 $y=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 多项式
+    \[
+      f(x)=\begin{vmatrix}x&x&1&2x\\1&x&2&-1\\2&1&x&1\\2&-1&1&x\end{vmatrix}
+    \]
+    的 $x^3$ 项系数为 \blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。写出必要的说明、证明或演算步骤。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）计算极限
+    \[
+      \lim_{x\to0}\left(
+        \frac{1+\displaystyle\int_0^x\mathrm e^{t^2}\,\mathrm dt}{\mathrm e^x-1}
+        -\frac1{\sin x}\right).
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）求曲线 $\displaystyle y=\frac{x|x|}{1+x}$ 的凹凸区间与渐近线。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $\displaystyle\int\frac{f(x)}{\sqrt{x}}\,\mathrm dx
+    =\frac{x^2}{6}-x+C$，记 $L$ 为 $y=f(x)$ 在 $4\le x\le 9$ 上的曲线段。
+    求 $L$ 的弧长 $s$，以及 $L$ 绕 $x$ 轴一周形成的曲面面积 $A$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）函数 $y=y(x)$（$x>0$）满足 $xy'-6y=-6$，且 $y(\sqrt{3})=10$。
+    \begin{enumerate}
+      \item 求 $y(x)$。
+      \item 对曲线上任意一点 $P$，记该点法线的纵截距为 $I_P$。
+        求使 $I_P$ 最小的点 $P$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）区域 $D$ 由曲线 $(x^2+y^2)^2=x^2-y^2$（$x\ge0,\ y\ge0$）
+    与 $x$ 轴围成。计算 $\displaystyle\iint_D xy\,\mathrm dx\,\mathrm dy$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）矩阵
+    \[
+      A=\begin{pmatrix}2&1&0\\1&2&0\\1&a&b\end{pmatrix}
+    \]
+    恰有两个不同的特征值且可相似对角化。求 $a,b$，并给出使
+    $P^{-1}AP$ 为对角矩阵的可逆矩阵 $P$。
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}

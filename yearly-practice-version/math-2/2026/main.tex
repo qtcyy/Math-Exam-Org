@@ -1,0 +1,177 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2026 年考研数学（二）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 当 $x\to0$ 时，$ax^2+bx+\arcsin x$ 与 $\sqrt[3]{1+x^2}-1$ 等价。
+    求常数 $a,b$。（\qquad）
+    \choices[0.45em]
+      {$a=\dfrac13,\ b=-1$}{$a=\dfrac13,\ b=1$}
+      {$a=\dfrac23,\ b=-1$}{$a=\dfrac23,\ b=1$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 一个二阶线性非齐次微分方程有两个特解 $y_1(x),y_2(x)$。
+    若 $2\lambda y_1+\mu y_2$ 解该非齐次方程，而 $\lambda y_1-2\mu y_2$
+    解相应的齐次方程，则 $\lambda,\mu$ 为（\qquad）
+    \choices[0.45em]
+      {$\lambda=\dfrac15,\ \mu=\dfrac25$}{$\lambda=\dfrac25,\ \mu=\dfrac15$}
+      {$\lambda=\dfrac14,\ \mu=\dfrac12$}{$\lambda=\dfrac12,\ \mu=\dfrac14$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 隐函数 $z=z(x,y)$ 满足 $x-az=\mathrm e^{y+az}$，其中 $a$ 是非零常数。
+    下列等式成立的是（\qquad）
+    \choices[0.45em]
+      {$\dfrac{\partial z}{\partial x}-\dfrac{\partial z}{\partial y}=\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}-\dfrac{\partial z}{\partial y}=-\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=-\dfrac1a$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 一根均匀细棒的线密度为 $1$，两端在 $(-1,0)$ 和 $(1,0)$。
+    点 $(0,1)$ 处放置质量为 $m$ 的质点，记引力常量为 $G$。
+    该质点对细棒的引力大小为（\qquad）
+    \choices[0.5em]
+      {$\displaystyle\int_0^1\frac{2Gmx}{(1+x^2)^{1/2}}\,\mathrm dx$}
+      {$\displaystyle\int_0^1\frac{2Gm}{(1+x^2)^{1/2}}\,\mathrm dx$}
+      {$\displaystyle\int_0^1\frac{2Gmx}{(1+x^2)^{3/2}}\,\mathrm dx$}
+      {$\displaystyle\int_0^1\frac{2Gm}{(1+x^2)^{3/2}}\,\mathrm dx$}
+  \end{practicequestion}
+
+  \begin{practicequestion} $f$ 在 $[-1,1]$ 上有定义。下列关于它的判断正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.45em]
+      \item 若 $f$ 在 $(-1,0)$ 递减、在 $(0,1)$ 递增，则 $f(0)$ 为极小值。
+      \item 若 $f(0)$ 为极小值，则 $f$ 在 $(-1,0)$ 递减、在 $(0,1)$ 递增。
+      \item 若 $f$ 的图形在 $[-1,1]$ 上是凹的，则
+        $\dfrac{f(x)-f(1)}{x-1}$ 在 $[-1,1)$ 上递增。
+      \item 若 $\dfrac{f(x)-f(1)}{x-1}$ 在 $[-1,1)$ 上递增，则
+        $f$ 的图形在 $[-1,1]$ 上是凹的。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $\displaystyle f(x)=\int_1^{x^3}\frac{\mathrm e^t}{1+t^2}\,\mathrm dt$，
+    $g$ 是 $f$ 的反函数，则（\qquad）
+    \choices[0.45em]
+      {$g(0)=1,\ g'(0)=\dfrac32\mathrm e$}{$g(0)=1,\ g'(0)=\dfrac{2}{3\mathrm e}$}
+      {$g(1)=0,\ g'(1)=\dfrac32\mathrm e$}{$g(1)=0,\ g'(1)=\dfrac{2}{3\mathrm e}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} $f(x,y)$ 在 $D=[0,1]\times[0,1]$ 上连续并满足 $f(x,y)=f(y,x)$。
+    下列哪项等于 $\displaystyle\iint_D f(x,y)\,\mathrm dx\,\mathrm dy$？（\qquad）
+    \choices[0.55em]
+      {$\displaystyle 2\lim_{n\to\infty}\sum_{i=1}^n\sum_{j=n+1-i}^n
+        f\left(\frac in,\frac jn\right)\frac1{n^2}$}
+      {$\displaystyle \frac12\lim_{n\to\infty}\sum_{i=1}^n\sum_{j=i}^n
+        f\left(\frac in,\frac jn\right)\frac1{n^2}$}
+      {$\displaystyle 2\lim_{n\to\infty}\sum_{i=1}^{2n}\sum_{j=1}^{2n+1-i}
+        f\left(\frac i{2n},\frac j{2n}\right)\frac1{n^2}$}
+      {$\displaystyle \frac12\lim_{n\to\infty}\sum_{i=1}^{2n}\sum_{j=1}^i
+        f\left(\frac i{2n},\frac j{2n}\right)\frac1{n^2}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 将单位矩阵的行进行有限次两两交换可以得到置换矩阵。设 $A$ 是
+    $n$ 阶置换矩阵，记其伴随矩阵为 $A^*$。下列结论总成立的是（\qquad）
+    \choices{$A^*$ 是置换矩阵}{$A^{-1}$ 是置换矩阵}
+             {$A^{-1}=A^*$}{$A^{-1}=-A^*$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 给定
+    \[
+      A=\begin{pmatrix}1&0&1\\0&0&1\\1&1&3\\1&1&1\end{pmatrix},\qquad
+      C=\begin{pmatrix}2&0\\1&1\\1&1\\a&b\end{pmatrix}.
+    \]
+    若矩阵方程 $AB=C$ 有解，则（\qquad）
+    \choices{$a=-1,\ b=-1$}{$a=2,\ b=2$}{$a=-1,\ b=2$}{$a=2,\ b=-1$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 三阶矩阵 $A$ 和 $B$ 满足 $AB+BA=A^2+B^2$，且 $A\ne B$。
+    下列结论错误的是（\qquad）
+    \choices{$(A-B)^3=O$}{$A-B$ 的特征值只有 $0$}
+             {$A,B$ 不可能均为对角矩阵}{$A-B$ 只有一个线性无关的特征向量}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} 若反常积分 $\displaystyle\int_0^{+\infty}\frac{\arctan x}{x^p(1+x)}\,\mathrm dx$
+    收敛，则实数 $p$ 的取值范围为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $\displaystyle\lim_{x\to0}\left[\frac1x-\frac{\ln(1+x)}{x\sin x}\right]=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 曲线 $x^2+2\sqrt3\,xy+y^2=1$ 在 $(0,1)$ 处的曲率半径为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $f$ 可微，且 $\mathrm df(0,0)=\pi\,\mathrm dx+3\,\mathrm dy$。
+    设 $g(x)=f(\ln x,\sin\pi x)$，则 $g'(1)=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $f(x)=\ln(2+x)$ 在 $[0,2]$ 上的平均值为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设
+    \[
+      A=\begin{pmatrix}1&b&-1\\a+2&3&-3a\end{pmatrix}.
+    \]
+    若二次型 $x^{\mathsf T}AA^{\mathsf T}x$ 的规范形为 $y_1^2$，则 $a+b=$\blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。解答应写出文字说明、证明过程或演算步骤。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）计算
+    $\displaystyle I=\int_{-1}^{1}\mathrm dx
+       \int_{|x|}^{\sqrt{2-x^2}}y\sin\sqrt{x^2+y^2}\,\mathrm dy$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）已知 $g$ 连续，定义
+    $\displaystyle f(x)=\int_0^{x^2}g(xt)\,\mathrm dt$。
+    求 $f'(x)$，并判断 $f'$ 在 $x=0$ 是否连续。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）求 $f(x,y)=(2x^2-y^2)\mathrm e^x$ 的极值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）记曲线 $y=1/(1+x^2)$（$x\ge0$）的拐点为 $M(x_0,y_0)$，
+    原点为 $O$。第一象限中的区域 $D$ 由线段 $OM$、上述曲线中 $x\ge x_0$ 的部分、
+    以及 $x$ 轴正半轴围成。求 $D$ 绕 $x$ 轴一周所得的体积。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）求 $x^2y''-2xy'-(y')^2=0$ 在 $x>2$ 上满足
+    $y(3)=\dfrac12$、$y'(3)=-9$ 的解。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设
+    \[
+      \alpha_1=\begin{pmatrix}1\\0\\-1\\-1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}1\\-1\\0\\-2\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}0\\-1\\1\\-1\end{pmatrix},\quad
+      \alpha_4=\begin{pmatrix}0\\1\\-1\\1\end{pmatrix}.
+    \]
+    记 $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$，$G=(\alpha_1,\alpha_2)$。
+    \begin{enumerate}
+      \item 证明 $\alpha_1,\alpha_2$ 构成所给向量组的一个极大线性无关组。
+      \item 确定满足 $A=GH$ 的矩阵 $H$，并计算 $A^{10}$。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}

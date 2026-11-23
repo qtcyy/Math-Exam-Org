@@ -1,0 +1,372 @@
+% 题面与分值以郑州工商学院存档为底本，交叉核对来源见项目 readme.md。
+% 第 3 题表面积含两个底面。第 10 题右下元素据同期题解取 -5。
+% 第 7 题 D 项求和至 2n，第 14 题求 f 的一阶导数。第 20 题保留 x>0。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2021 年全国硕士研究生招生考试\\数学（二）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 在 $x\to0$ 时，$\displaystyle\int_0^{x^2}(\mathrm e^{t^3}-1)\,\mathrm dt$
+    与 $x^7$ 相比属于哪一类无穷小量？（\qquad）
+    \choices{低阶无穷小}{等价无穷小}{高阶无穷小}{同阶但不等价的无穷小}
+
+  \Needspace{9\baselineskip}
+  \item 定义
+    \[
+      f(x)=\begin{cases}
+        (\mathrm e^x-1)/x,& x\ne0,\\
+        1,&x=0.
+      \end{cases}
+    \]
+    关于 $f$ 在 $x=0$ 处的性质，哪项正确？（\qquad）
+    \choices{连续并取得极大值}{连续并取得极小值}
+            {可导，导数为 $0$}{可导，导数非零}
+
+  \Needspace{7\baselineskip}
+  \item 某圆柱的底面半径与高分别以 $2\,\mathrm{cm/s}$ 和 $-3\,\mathrm{cm/s}$ 的速率变化。
+    在底面半径为 $10\,\mathrm{cm}$、高为 $5\,\mathrm{cm}$ 时，
+    体积与表面积的变化率依次为（\qquad）
+    \choices{$125\pi\,\mathrm{cm^3/s},\ 40\pi\,\mathrm{cm^2/s}$}
+            {$125\pi\,\mathrm{cm^3/s},\ -40\pi\,\mathrm{cm^2/s}$}
+            {$-100\pi\,\mathrm{cm^3/s},\ 40\pi\,\mathrm{cm^2/s}$}
+            {$-100\pi\,\mathrm{cm^3/s},\ -40\pi\,\mathrm{cm^2/s}$}
+
+  \Needspace{7\baselineskip}
+  \item 函数 $f(x)=ax-b\ln x$（$a>0$）有两个零点。求 $b/a$ 的取值范围。（\qquad）
+    \choices[0.4em]{$(\mathrm e,+\infty)$}{$(0,\mathrm e)$}
+            {$\bigl(0,1/\mathrm e\bigr)$}{$\bigl(1/\mathrm e,+\infty\bigr)$}
+
+  \Needspace{7\baselineskip}
+  \item $\sec x$ 在 $x=0$ 处的二次泰勒多项式为 $1+ax+bx^2$。确定 $a,b$。（\qquad）
+    \choices{$a=1,\ b=-1/2$}{$a=1,\ b=1/2$}{$a=0,\ b=-1/2$}{$a=0,\ b=1/2$}
+
+  \Needspace{8\baselineskip}
+  \item 可微函数 $f(x,y)$ 满足
+    \[
+      f(x+1,\mathrm e^x)=x(x+1)^2,\qquad f(x,x^2)=2x^2\ln x.
+    \]
+    那么 $\mathrm df(1,1)=$（\qquad）
+    \choices{$\mathrm dx+\mathrm dy$}{$\mathrm dx-\mathrm dy$}
+            {$\mathrm dy$}{$-\mathrm dy$}
+
+  \Needspace{10\baselineskip}
+  \item 已知 $f$ 在 $[0,1]$ 上连续。哪项表示
+    $\displaystyle\int_0^1 f(x)\,\mathrm dx$？（\qquad）
+    \choices[0.65em]
+      {$\displaystyle\lim_{n\to\infty}\sum_{k=1}^n f\left(\frac{2k-1}{2n}\right)\frac1{2n}$}
+      {$\displaystyle\lim_{n\to\infty}\sum_{k=1}^n f\left(\frac{2k-1}{2n}\right)\frac1n$}
+      {$\displaystyle\lim_{n\to\infty}\sum_{k=1}^{2n} f\left(\frac{k-1}{2n}\right)\frac1n$}
+      {$\displaystyle\lim_{n\to\infty}\sum_{k=1}^{2n} f\left(\frac{k}{2n}\right)\frac2n$}
+
+  \Needspace{8\baselineskip}
+  \item 求二次型
+    \[
+      f(x_1,x_2,x_3)=(x_1+x_2)^2+(x_2+x_3)^2-(x_3-x_1)^2
+    \]
+    的正、负惯性指数。（\qquad）
+    \choices{$2,0$}{$1,1$}{$2,1$}{$1,2$}
+
+  \Needspace{8\baselineskip}
+  \item 三阶矩阵 $A=(\alpha_1,\alpha_2,\alpha_3)$、$B=(\beta_1,\beta_2,\beta_3)$
+    满足 $\alpha_1,\alpha_2,\alpha_3$ 都能用 $\beta_1,\beta_2$ 线性表示。
+    下列哪个结论成立？（\qquad）
+    \choices{$Ax=0$ 的解都是 $Bx=0$ 的解}
+            {$A^{\mathsf T}x=0$ 的解都是 $B^{\mathsf T}x=0$ 的解}
+            {$Bx=0$ 的解都是 $Ax=0$ 的解}
+            {$B^{\mathsf T}x=0$ 的解都是 $A^{\mathsf T}x=0$ 的解}
+
+  \Needspace{13\baselineskip}
+  \item 设
+    \[
+      A=\begin{pmatrix}1&0&-1\\2&-1&1\\-1&2&-5\end{pmatrix}.
+    \]
+    可逆下三角矩阵 $P$ 与可逆上三角矩阵 $Q$ 使 $PAQ$ 为对角矩阵。
+    以下哪一组可以作为 $P,Q$？（\qquad）
+    \choices[0.8em]
+      {$\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix},\
+        \begin{pmatrix}1&0&1\\0&1&3\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\2&-1&0\\-3&2&1\end{pmatrix},\
+        \begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\2&-1&0\\-3&2&1\end{pmatrix},\
+        \begin{pmatrix}1&0&1\\0&1&3\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\0&1&0\\1&3&1\end{pmatrix},\
+        \begin{pmatrix}1&2&-3\\0&-1&2\\0&0&1\end{pmatrix}$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\int_{-\infty}^{+\infty}|x|\,3^{-x^2}\,\mathrm dx=$\blank。
+
+  \item 曲线 $y=y(x)$ 的参数方程为
+    \[
+      \begin{cases}
+        x=2\mathrm e^t+t+1,\\
+        y=4(t-1)\mathrm e^t+t^2.
+      \end{cases}
+    \]
+    则 $\left.\dfrac{\mathrm d^2y}{\mathrm dx^2}\right|_{t=0}=$\blank。
+
+  \item 若隐函数 $z=z(x,y)$ 由 $(x+1)z+y\ln z-\arctan(2xy)=1$ 确定，
+    则 $\left.\dfrac{\partial z}{\partial x}\right|_{(0,2)}=$\blank。
+
+  \item 令 $\displaystyle f(t)=\int_1^{t^2}\mathrm dx\int_{\sqrt{x}}^t
+    \sin\frac{x}{y}\,\mathrm dy$，则 $f'(\pi/2)=$\blank。
+
+  \item $y'''-y=0$ 的通解为 $y=$\blank。
+
+  \Needspace{8\baselineskip}
+  \item 多项式
+    \[
+      f(x)=\begin{vmatrix}x&x&1&2x\\1&x&2&-1\\2&1&x&1\\2&-1&1&x\end{vmatrix}
+    \]
+    的 $x^3$ 项系数为 \blank。
+\end{enumerate}
+
+\Needspace{9\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。写出必要的说明、证明或演算步骤。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）计算极限
+    \[
+      \lim_{x\to0}\left(
+        \frac{1+\displaystyle\int_0^x\mathrm e^{t^2}\,\mathrm dt}{\mathrm e^x-1}
+        -\frac1{\sin x}\right).
+    \]
+
+  \item （12 分）求曲线 $\displaystyle y=\frac{x|x|}{1+x}$ 的凹凸区间与渐近线。
+
+  \item （12 分）设 $\displaystyle\int\frac{f(x)}{\sqrt{x}}\,\mathrm dx
+    =\frac{x^2}{6}-x+C$，记 $L$ 为 $y=f(x)$ 在 $4\le x\le 9$ 上的曲线段。
+    求 $L$ 的弧长 $s$，以及 $L$ 绕 $x$ 轴一周形成的曲面面积 $A$。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）函数 $y=y(x)$（$x>0$）满足 $xy'-6y=-6$，且 $y(\sqrt{3})=10$。
+    \begin{enumerate}
+      \item 求 $y(x)$。
+      \item 对曲线上任意一点 $P$，记该点法线的纵截距为 $I_P$。
+        求使 $I_P$ 最小的点 $P$。
+    \end{enumerate}
+
+  \item （12 分）区域 $D$ 由曲线 $(x^2+y^2)^2=x^2-y^2$（$x\ge0,\ y\ge0$）
+    与 $x$ 轴围成。计算 $\displaystyle\iint_D xy\,\mathrm dx\,\mathrm dy$。
+
+  \item （12 分）矩阵
+    \[
+      A=\begin{pmatrix}2&1&0\\1&2&0\\1&a&b\end{pmatrix}
+    \]
+    恰有两个不同的特征值且可相似对角化。求 $a,b$，并给出使
+    $P^{-1}AP$ 为对角矩阵的可逆矩阵 $P$。
+\end{enumerate}
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。}
+    $\mathrm e^{t^3}-1=t^3+O(t^6)$，故积分为 $x^8/4+O(x^{14})$，
+    除以 $x^7$ 后趋于 $0$。
+
+  \item \textbf{D。}
+    当 $x\to0$ 时，$f(x)=1+x/2+O(x^2)$，于是 $f'(0)=1/2$。
+
+  \item \textbf{C。}
+    设半径、高分别为 $r,h$。由 $V=\pi r^2h$、$S=2\pi(r^2+rh)$，
+    得
+    \[
+      V'=\pi(2rr'h+r^2h')=-100\pi,\qquad
+      S'=2\pi(2rr'+r'h+rh')=40\pi.
+    \]
+
+  \item \textbf{A。}
+    零点方程等价于 $\ln x/x=a/b$（$b=0$ 时无零点）。
+    函数 $\ln x/x$ 在 $(0,\mathrm e)$ 上递增，在 $(\mathrm e,+\infty)$ 上递减，
+    并从 $-\infty$ 升至 $1/\mathrm e$，随后降至 $0$。
+    因而有两个交点恰当且仅当 $0<a/b<1/\mathrm e$。
+
+  \item \textbf{D。}
+    取 $\cos x=1-x^2/2+O(x^4)$ 的倒数，得 $\sec x=1+x^2/2+O(x^4)$。
+
+  \item \textbf{C。}
+    对两条已知等式分别在 $x=0$、$x=1$ 求导。
+    若 $a=f_x(1,1)$，$b=f_y(1,1)$，则 $a+b=1$、$a+2b=2$。
+    解得 $a=0,b=1$，故全微分为 $\mathrm dy$。
+
+  \item \textbf{B。}
+    将 $[0,1]$ 分成 $n$ 个等长小区间。
+    第 $k$ 段的中点为 $(2k-1)/(2n)$，相应权长为 $1/n$。
+
+  \item \textbf{B。}
+    取 $u=x_1+x_2$、$v=x_2+x_3$、$w=x_2$ 作为新的独立变量。
+    二次型化为 $2uv=((u+v)^2-(u-v)^2)/2$，有一正一负两个平方项。
+
+  \item \textbf{D。}
+    若 $B^{\mathsf T}x=0$，则 $x$ 与 $B$ 的每个列向量正交，
+    进而与 $\beta_1,\beta_2$ 的每个线性组合正交，故 $A^{\mathsf T}x=0$。
+    取 $A=0,\ B=I$ 可排除 A、B 两项。
+    对于 C 项，取 $A=(0,e_1,0)$、$B=(e_1,0,0)$，则 $Be_2=0$ 而 $Ae_2=e_1$，
+    其中 $e_1,e_2$ 是前两个标准基向量。
+
+  \item \textbf{C。}
+    代入 C 项得到
+    \[
+      PA=\begin{pmatrix}1&0&-1\\0&1&-3\\0&0&0\end{pmatrix},
+      \qquad PAQ=\operatorname{diag}(1,1,0).
+    \]
+    A 项的 $(2,1)$ 元、B 项的 $(1,3)$ 元及 D 项的 $(1,2)$ 元均非零。
+\end{enumerate}
+
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$1/\ln 3$。}
+    由偶性并令 $u=x^2$，原式化为
+    $\displaystyle 2\int_0^\infty x\,3^{-x^2}\,\mathrm dx
+      =\int_0^\infty \mathrm e^{-u\ln3}\,\mathrm du=1/\ln3$。
+
+  \item \textbf{$2/3$。}
+    在 $t=0$ 处，$\dot x=3$、$\dot y=0$、$\ddot y=6$，故
+    $\displaystyle\frac{\ddot y\,\dot x-\dot y\,\ddot x}{\dot x^3}=\frac23$。
+
+  \item \textbf{$1$。}
+    在 $(x,y)=(0,2)$ 时，$z+2\ln z=1$ 在 $z>0$ 上的唯一解为 $z=1$。
+    将隐式方程左端减去 $1$ 记作 $F(x,y,z)$，
+    此时 $F_z=1+2=3$、$F_x=z-2y=-3$，故 $z_x=-F_x/F_z=1$。
+
+  \item \textbf{$\dfrac{\pi}{2}\cos\dfrac{2}{\pi}$。}
+    在 $t=\pi/2$ 附近对两重变上限积分求导。外层上限处的内积分为零，
+    所以
+    \[
+      f'(t)=\int_1^{t^2}\sin(x/t)\,\mathrm dx
+        =t\bigl(\cos(1/t)-\cos t\bigr).
+    \]
+
+  \item \textbf{$y=C_1\mathrm e^x+\mathrm e^{-x/2}
+    (C_2\cos(\sqrt3\,x/2)+C_3\sin(\sqrt3\,x/2))$。}
+    $r^3-1=(r-1)(r^2+r+1)$ 的根为 $1,(-1\pm\sqrt3\,\mathrm i)/2$，
+    其中 $C_1,C_2,C_3$ 为任意实常数。
+
+  \item \textbf{$-5$。}
+    第 2 至 4 行只有对角元含 $x$。要得到 $x^3$，首行只能选第 2 或第 4 列的含 $x$ 元素，
+    由相应的一行改选第 1 列，其余两行取对角元。
+    这两项分别为 $-x(1)x^2$ 和 $-(2x)(2)x^2$，故所求系数为 $-5$。
+\end{enumerate}
+
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 先通分，分母 $(\mathrm e^x-1)\sin x\sim x^2$。
+    由 $\int_0^x\mathrm e^{t^2}\,\mathrm dt=x+O(x^3)$ 得分子
+    \[
+      \sin x\left(1+\int_0^x\mathrm e^{t^2}\,\mathrm dt\right)-(\mathrm e^x-1)
+      =\frac{x^2}{2}+O(x^3).
+    \]
+    因而极限为 $\boxed{1/2}$。
+
+  \item 在 $x\ne-1$ 时，$x^2/(1+x)=x-1+1/(1+x)$。
+    将 $f$ 分段写为
+    \[
+      f(x)=\begin{cases}x-1+\dfrac1{x+1},&x\ge0,\\[4pt]
+                          -x+1-\dfrac1{x+1},&x<0,\ x\ne-1.\end{cases}
+    \]
+    二阶导数在 $x>0$ 时为 $2/(x+1)^3$，在 $x<0$ 且 $x\ne-1$ 时
+    为 $-2/(x+1)^3$。按本卷使用的凹凸术语，凹区间为
+    $(-\infty,-1)$ 和 $(0,+\infty)$，凸区间为 $(-1,0)$，
+    曲线在 $(0,0)$ 有拐点。
+    $x=-1$ 处函数发散，故为铅直渐近线。由分段式中的余项趋于零可知，
+    $y=x-1$ 与 $y=-x+1$ 分别为右、左斜渐近线。
+
+  \item 对不定积分等式求导，得 $f(x)=\sqrt{x}(x/3-1)$，它在 $[4,9]$ 上为正。
+    由 $f'(x)=(\sqrt x-1/\sqrt x)/2$ 可得
+    $\sqrt{1+[f'(x)]^2}=(\sqrt x+1/\sqrt x)/2$，所以
+    \[
+      \begin{aligned}
+        s&=\int_4^9 \frac12\left(\sqrt{x}+\frac1{\sqrt{x}}\right)\,\mathrm dx
+          =\left[\frac{x^{3/2}}3+\sqrt{x}\right]_4^9=\frac{22}{3},\\
+        A&=\pi\int_4^9 (x+1)\left(\frac{x}{3}-1\right)\,\mathrm dx
+          =\pi\left[\frac{x^3}{9}-\frac{x^2}{3}-x\right]_4^9
+          =\frac{425\pi}{9}.
+      \end{aligned}
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 将原方程写成 $x(y-1)'=6(y-1)$，解得 $y=1+Cx^6$。
+        由 $y(\sqrt3)=10$ 得 $C=1/3$。
+      \item 在横坐标为 $x>0$ 的点，$y'=2x^5$，法线的斜率为 $-1/(2x^5)$。
+        其纵截距为 $I_P=1+x^6/3+1/(2x^4)$，
+        对 $x$ 求导得到 $2(x^{10}-1)/x^5$，
+        在 $x=1$ 左侧为负、右侧为正，故 $P=(1,4/3)$。
+    \end{enumerate}
+
+  \item 在极坐标中，曲线满足 $r^2=\cos2\theta$，故
+    $D$ 由 $0\le\theta\le\pi/4$、$0\le r\le\sqrt{\cos2\theta}$ 描述。
+    于是
+    \[
+      \iint_D xy\,\mathrm dx\,\mathrm dy
+      =\frac18\int_0^{\pi/4}\sin2\theta\,\cos^2 2\theta\,\mathrm d\theta
+      =\frac1{48}.
+    \]
+
+  \item 特征值为 $1,3,b$，所以 $b=1$ 或 $b=3$。
+    重根必须对应二维特征空间。
+    \begin{enumerate}
+      \item $b=1$ 时，$(A-I)x=0$ 给出 $x_1+x_2=0$、$x_1+ax_2=0$，
+        要求两式相关，故 $a=1$。可取
+        \[
+          P=\begin{pmatrix}1&0&1\\-1&0&1\\0&1&1\end{pmatrix},
+          \qquad P^{-1}AP=\operatorname{diag}(1,1,3).
+        \]
+      \item $b=3$ 时，$(A-3I)x=0$ 给出 $x_1=x_2$、$x_1+ax_2=0$，
+        故 $a=-1$。可取
+        \[
+          P=\begin{pmatrix}1&0&1\\1&0&-1\\0&1&-1\end{pmatrix},
+          \qquad P^{-1}AP=\operatorname{diag}(3,3,1).
+        \]
+    \end{enumerate}
+\end{enumerate}
+\end{document}

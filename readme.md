@@ -27,7 +27,13 @@ yearly-paper/
     ├── 2017/main.tex
     ├── 2018/main.tex
     ├── 2019/main.tex
-    └── 2020/main.tex
+    ├── 2020/main.tex
+    ├── 2021/main.tex
+    ├── 2022/main.tex
+    ├── 2023/main.tex
+    ├── 2024/main.tex
+    ├── 2025/main.tex
+    └── 2026/main.tex
 ```
 
 数学一使用 `math-1`，数学二使用 `math-2`。试卷和做题本均采用这两级科目目录。
@@ -45,7 +51,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009、2010、2011、2012、2018、2019、2020 年的做题本，数学二已整理 2009–2020 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009、2010、2011、2012、2018、2019、2020 年的做题本，数学二已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -99,6 +105,19 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 | 2018 | 第 19 题采用 10 分，解答题合计 94 分。[同期题卷](https://edu.sina.com.cn/kaoyan/2017-12-24/doc-ifypxrpp3665822.shtml) · [考研帮题卷](https://cdn1.kybimg.com/ohr/2017/12/24/175523_5a3f798b8251d.pdf) |
 | 2019 | 第 6 题采用「极限等于零是相切且曲率相等的何种条件」的问法，第 19 题保留指数衰减及区间上限。[中国教育在线图文版](https://kaoyan.eol.cn/shiti/shuxue/201812/t20181224_1638327.shtml) · [第 6 题交叉核对题面](https://kmath.cn/math/Share_Paper.aspx?paperid=904&t=share) |
 | 2020 | 以扫描题面核对公式及分值，第 21 题在解析说明面积比适用的范围。[2020 年数学二扫描卷](https://images.eduego.com/Uploads/file/20231226/e2e44b3accc5cdd49dd39739e01c45ba.pdf) |
+
+## 2021–2026 年数学（二）来源
+
+每卷有 10 道选择题、6 道填空题和 6 道解答题，满分 150 分。题面和分值按以下版本交叉核对，解析按题号重新推导。
+
+| 年份 | 交叉核对来源与版本说明 |
+| --- | --- |
+| 2021 | 第 3 题表面积计入两个底面，第 10 题矩阵右下角采用 $-5$，第 14 题求一阶导数。[郑州工商学院存档](https://www.ztbu.edu.cn/uploadfile/files/2023/05/24/20230524103602360.pdf) · [新文道题解](https://oss.hbxinwendao.com/website/upfiles/2021/0912/20210912094405950.pdf) |
+| 2022 | 核对第 1、7 题选项，第 12 题保留隐式方程中的 $y^3$。[同期题卷及答案](https://images.eduego.com/Uploads/Ueditor/file/20220111/2022011116.pdf) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/9/26/B1/1B744E5956E50BF06607B2CC4A4_08C6ED3E_4FCA5.pdf) |
+| 2023 | 第 2、5、8 题按同期图版校对选项，第 12 题保留根号内的 $3-t^2$，第 21 题第二问保留二阶导数的绝对值。[中国教育在线同期图版](https://www.eol.cn/m/kaoyan/202212/t20221227_2263122.shtml) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/A/C2/D0/CF5ACDE51A289DB2016C0321764_EA19C3CF_5C0F5.pdf) |
+| 2024 | 第 18 题采用 $x^2y''+xy'-9y=0$。[中国教育在线同期图版](https://kaoyan.eol.cn/shiti/shuxue/202312/t20231226_2551145.shtml) · [天津仁爱学院存档](https://www.tjrac.edu.cn/sxjxb/info/1340/1482.htm) |
+| 2025 | 校对第 7 题四个极限的绝对值位置，第 22 题保留为同一解答题的两问。[完整题卷](https://images.eduego.com/Uploads/file/20250408/e1698c659b970657caf1f84289461d39.pdf) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/3/0D/19/B4D5520F03FC57305C10AE7A14F_A8C628A7_45CE3.pdf) |
+| 2026 | 第 6 题积分上限采用 $x^3$，第 7 题积分区域采用单位正方形，第 17 题内层积分下限采用 $|x|$，第 22 题 $\alpha_4$ 的末项采用 $+1$。[环球网校完整题解](https://oss-hqwx-video.hqwx.com/%E3%80%90%E5%AE%8C%E6%95%B4%E3%80%912026%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%88%E4%BA%8C%EF%BC%89%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90_b66a6384117a91413863746ed9bec2997330fdb1.pdf) · [掌上考研题卷](https://static.kaoyan.cn/file/question/2025/12/27/f2d851eb315f540c31acc1b434c494c0.pdf) |
 
 ## 新增试卷
 

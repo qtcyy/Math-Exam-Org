@@ -1,0 +1,194 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2025 年考研数学（二）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 由
+    $\displaystyle z+\ln z-\int_y^x\mathrm e^{-t^2}\,\mathrm dt=0$
+    定义隐函数 $z=z(x,y)$。求 $z_x+z_y$。（\qquad）
+    \choices[0.35em]
+      {$\dfrac{z}{z+1}(\mathrm e^{-x^2}-\mathrm e^{-y^2})$}
+      {$\dfrac{z}{z+1}(\mathrm e^{-x^2}+\mathrm e^{-y^2})$}
+      {$-\dfrac{z}{z+1}(\mathrm e^{-x^2}-\mathrm e^{-y^2})$}
+      {$-\dfrac{z}{z+1}(\mathrm e^{-x^2}+\mathrm e^{-y^2})$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 给出函数
+    \[
+      f(x)=\int_0^x\mathrm e^{t^2}\sin t\,\mathrm dt,\qquad
+      g(x)=\sin^2x\int_0^x\mathrm e^{t^2}\,\mathrm dt.
+    \]
+    关于两函数在原点附近的性质，正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.2em]
+      \item 两函数在 $x=0$ 都取得极值。
+      \item $f$ 在 $x=0$ 取得极值，$(0,0)$ 是 $g$ 的图形的拐点。
+      \item $f$ 在 $x=0$ 取得极值，且 $(0,0)$ 是 $f$ 的图形的拐点。
+      \item $(0,0)$ 是两函数图形的共同拐点。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} 对方程 $y''-2ay'+(a+2)y=0$，要求它的每个解都使
+    $\displaystyle\int_0^{+\infty}y(x)\,\mathrm dx$ 收敛。实数 $a$ 应取值于（\qquad）
+    \choices{$(-2,-1]$}{$(-\infty,-1]$}{$(-2,0)$}{$(-\infty,0)$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 在 $0$ 的某个去心邻域内，$f$、$g$ 均有定义且处处非零。
+    当 $x\to0$ 时，若 $f(x)$ 是 $g(x)$ 的高阶无穷小，必有（\qquad）
+    \choices{$f(x)+g(x)=o(g(x))$}{$f(x)g(x)=o(f^2(x))$}
+            {$f(x)=o(\mathrm e^{g(x)}-1)$}{$f(x)=o(g^2(x))$}
+  \end{practicequestion}
+
+  \begin{practicequestion} $f(x,y)$ 连续。将
+    $\displaystyle\int_{-2}^2\mathrm dx\int_{4-x^2}^{4}f(x,y)\,\mathrm dy$
+    改写为下列哪个积分？（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.6em]
+      \item $\displaystyle\int_0^4\left[\int_{-2}^{-\sqrt{4-y}}f(x,y)\,\mathrm dx
+                    +\int_{\sqrt{4-y}}^2 f(x,y)\,\mathrm dx\right]\mathrm dy$
+      \item $\displaystyle\int_0^4\left[\int_{-2}^{\sqrt{4-y}}f(x,y)\,\mathrm dx
+                    +\int_{\sqrt{4-y}}^2 f(x,y)\,\mathrm dx\right]\mathrm dy$
+      \item $\displaystyle\int_0^4\left[\int_{-2}^{-\sqrt{4-y}}f(x,y)\,\mathrm dx
+                    +\int_2^{\sqrt{4-y}} f(x,y)\,\mathrm dx\right]\mathrm dy$
+      \item $\displaystyle 2\int_0^4\mathrm dy\int_{\sqrt{4-y}}^2 f(x,y)\,\mathrm dx$
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} 质量均为 $1$ 的质点 $P,Q$ 分别在 $(0,0)$、$(0,1)$。
+    保持 $Q$ 固定，使 $P$ 沿 $x$ 轴正向移动至 $(l,0)$。
+    记引力常量为 $G$，克服 $Q$ 的引力需做功（\qquad）
+    \choices[0.4em]
+      {$\displaystyle\int_0^l\frac{G}{x^2+1}\,\mathrm dx$}
+      {$\displaystyle\int_0^l\frac{Gx}{(x^2+1)^{3/2}}\,\mathrm dx$}
+      {$\displaystyle\int_0^l\frac{G}{(x^2+1)^{3/2}}\,\mathrm dx$}
+      {$\displaystyle\int_0^l\frac{G(x+1)}{(x^2+1)^{3/2}}\,\mathrm dx$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $f$ 连续。若把下列每个极限的存在当作一个条件，单独足以推出
+    $f$ 在 $0$ 处可导的条件有几个？（\qquad）
+    \[
+      \begin{array}{ll}
+        \text{\textcircled{1}}\ \displaystyle\lim_{x\to0}\frac{|f(x)|-f(0)}{x},
+        &\text{\textcircled{2}}\ \displaystyle\lim_{x\to0}\frac{f(x)-|f(0)|}{x},\\[1em]
+        \text{\textcircled{3}}\ \displaystyle\lim_{x\to0}\frac{|f(x)|}{x},
+        &\text{\textcircled{4}}\ \displaystyle\lim_{x\to0}\frac{|f(x)-f(0)|}{x}.
+      \end{array}
+    \]
+    \choices{$1$}{$2$}{$3$}{$4$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 若矩阵 $\begin{pmatrix}1&2&0\\2&a&0\\0&0&b\end{pmatrix}$
+    的特征值中有一个为正、两个为负，则（\qquad）
+    \choices{$a>4,\ b>0$}{$a<4,\ b>0$}{$a>4,\ b<0$}{$a<4,\ b<0$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 哪个矩阵能通过有限次初等行变换化为
+    $\begin{pmatrix}1&1&0&1\\0&0&1&2\\0&0&0&0\end{pmatrix}$？（\qquad）
+    \choices[0.65em]
+      {$\begin{pmatrix}1&1&0&1\\1&2&1&3\\2&3&1&4\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&0&1\\1&1&2&5\\1&1&1&3\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0&1\\0&1&0&3\\0&1&0&0\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&2&3\\1&2&2&3\\2&3&4&6\end{pmatrix}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 三阶矩阵 $A,B$ 满足 $r(AB)=r(BA)+1$。下列结论成立的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.2em]
+      \item $(A+B)x=0$ 只有零解。
+      \item $Ax=0$、$Bx=0$ 都只有零解。
+      \item $Ax=0$、$Bx=0$ 无公共非零解。
+      \item $ABAx=0$、$BABx=0$ 有公共非零解。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} 若 $\displaystyle\int_1^{+\infty}\frac{a}{x(2x+a)}\,\mathrm dx=\ln2$，
+    则 $a=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 曲线 $y=\sqrt[3]{x^3-3x^2+1}$ 的渐近线方程为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $\displaystyle\lim_{n\to\infty}\frac{1}{n^2}
+    \left[\ln\frac1n+2\ln\frac2n+\cdots+(n-1)\ln\frac{n-1}{n}\right]=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $y=y(x)$ 由下列关系确定，求 $\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{t=0}=$\blank。
+    \[
+      \begin{cases}
+        x=\ln(1+2t),\\
+        \displaystyle 2t-\int_1^{y+t^2}\mathrm e^{-u^2}\,\mathrm du=0.
+      \end{cases}
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} $(2y-3x)\,\mathrm dx+(2x-5y)\,\mathrm dy=0$ 满足 $y(1)=1$ 的解为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$，
+    $\alpha_1,\alpha_2,\alpha_3$ 线性无关，且 $\alpha_1+\alpha_2=\alpha_3+\alpha_4$。
+    则 $Ax=\alpha_1+4\alpha_4$ 的通解为 $x=$\blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。解答应写出文字说明、证明过程或演算步骤。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）计算
+    $\displaystyle\int_0^1\frac{\mathrm dx}{(x+1)(x^2-2x+2)}$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $f$ 在 $0$ 处连续，且
+    \[
+      \lim_{x\to0}\frac{xf(x)-\mathrm e^{2\sin x}+1}
+                         {\ln(1+x)+\ln(1-x)}=-3.
+    \]
+    证明 $f$ 在 $0$ 处可导，并确定 $f'(0)$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）已知可微函数 $f(x,y)$ 满足 $f(0,0)=2$，且
+    \[
+      \mathrm df=-2x\mathrm e^{-y}\,\mathrm dx+
+           \mathrm e^{-y}(x^2-y-1)\,\mathrm dy.
+    \]
+    求出 $f(x,y)$，并求它的极值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $D=\{(x,y)\mid x^2+y^2\le4x,\ x^2+y^2\le4y\}$。
+    计算 $\displaystyle\iint_D(x-y)^2\,\mathrm dx\,\mathrm dy$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）函数 $f$ 在 $(a,b)$ 上可导。证明 $f'$ 在该区间严格递增
+    当且仅当对其中任意 $x_1<x_2<x_3$，都有
+    \[
+      \frac{f(x_2)-f(x_1)}{x_2-x_1}<\frac{f(x_3)-f(x_2)}{x_3-x_2}.
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）矩阵
+    $A=\begin{pmatrix}4&1&-2\\1&1&1\\-2&1&a\end{pmatrix}$ 与
+    $B=\operatorname{diag}(k,6,0)$ 合同。
+    \begin{enumerate}
+      \item 求 $a$ 的值和 $k$ 的取值范围。
+      \item 若存在正交矩阵 $Q$ 满足 $Q^{\mathsf T}AQ=B$，求 $k$ 并给出一个 $Q$。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}

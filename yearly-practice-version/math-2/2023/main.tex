@@ -1,0 +1,202 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2023 年考研数学（二）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 求曲线 $\displaystyle y=x\ln\left(\mathrm e+\frac1{x-1}\right)$ 的斜渐近线。（\qquad）
+    \choices[0.55em]{$y=x+\mathrm e$}{$y=x+\dfrac1{\mathrm e}$}{$y=x$}{$y=x-\dfrac1{\mathrm e}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设
+    \[
+      f(x)=\begin{cases}
+        \dfrac1{\sqrt{1+x^2}}, & x\le0,\\
+        (x+1)\cos x, & x>0.
+      \end{cases}
+    \]
+    以下哪个函数是 $f$ 的一个原函数？（\qquad）
+    \choices[0.75em]
+      {$\begin{cases}
+        \ln(\sqrt{1+x^2}-x), & x\le0,\\
+        (x+1)\cos x-\sin x, & x>0
+      \end{cases}$}
+      {$\begin{cases}
+        \ln(\sqrt{1+x^2}-x)+1, & x\le0,\\
+        (x+1)\cos x-\sin x, & x>0
+      \end{cases}$}
+      {$\begin{cases}
+        \ln(\sqrt{1+x^2}-x), & x\le0,\\
+        (x+1)\sin x+\cos x, & x>0
+      \end{cases}$}
+      {$\begin{cases}
+        \ln(\sqrt{1+x^2}+x)+1, & x\le0,\\
+        (x+1)\sin x+\cos x, & x>0
+      \end{cases}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 两个数列满足 $x_1=y_1=\dfrac12,\ x_{n+1}=\sin x_n,\ y_{n+1}=y_n^2$。
+    当 $n\to\infty$ 时，下列哪项成立？（\qquad）
+    \choices{$x_n$ 是 $y_n$ 的高阶无穷小}{$y_n$ 是 $x_n$ 的高阶无穷小}
+      {$x_n$ 与 $y_n$ 是等价无穷小}{$x_n$ 与 $y_n$ 同阶但不等价}
+  \end{practicequestion}
+
+  \begin{practicequestion} 若方程 $y''+ay'+by=0$ 的解在整个实轴上均有界，$a,b$ 满足（\qquad）
+    \choices{$a<0,\ b>0$}{$a>0,\ b>0$}{$a=0,\ b>0$}{$a=0,\ b<0$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 参数方程 $x=2t+|t|,\ y=|t|\sin t$ 确定函数 $y=f(x)$，则（\qquad）
+    \choices{$f$ 连续，$f'(0)$ 不存在}
+      {$f'(0)$ 不存在，$f$ 在 $0$ 处不连续}
+      {$f'$ 连续，$f''(0)$ 不存在}
+      {$f''(0)$ 存在，$f''$ 在 $0$ 处不连续}
+  \end{practicequestion}
+
+  \begin{practicequestion} 若 $\displaystyle f(\alpha)=\int_2^{+\infty}
+    \frac{\mathrm dx}{x(\ln x)^{\alpha+1}}$ 在 $\alpha=\alpha_0$ 处取得最小值，
+    则 $\alpha_0=$（\qquad）
+    \choices[0.55em]{$-\dfrac1{\ln(\ln2)}$}{$-\ln(\ln2)$}{$-\dfrac1{\ln2}$}{$\ln2$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 令 $f(x)=(x^2+a)\mathrm e^x$。若 $f$ 没有极值点，但其图像有拐点，
+    则 $a$ 属于（\qquad）
+    \choices{$[0,1)$}{$[1,+\infty)$}{$[1,2)$}{$[2,+\infty)$}
+  \end{practicequestion}
+
+  \begin{practicequestion} $A,B$ 为 $n$ 阶可逆矩阵，$E$ 为 $n$ 阶单位矩阵，并用 $M^*$ 表示 $M$ 的伴随矩阵。
+    则 $\begin{pmatrix}A&E\\O&B\end{pmatrix}^*=$（\qquad）
+    \choices[0.65em]
+      {$\begin{pmatrix}|A|B^*&-B^*A^*\\O&A^*B^*\end{pmatrix}$}
+      {$\begin{pmatrix}|A|B^*&-A^*B^*\\O&|B|A^*\end{pmatrix}$}
+      {$\begin{pmatrix}|B|A^*&-B^*A^*\\O&|A|B^*\end{pmatrix}$}
+      {$\begin{pmatrix}|B|A^*&-A^*B^*\\O&|A|B^*\end{pmatrix}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 求二次型 $f(x_1,x_2,x_3)=(x_1+x_2)^2+(x_1+x_3)^2-4(x_2-x_3)^2$ 的规范形。（\qquad）
+    \choices{$y_1^2+y_2^2$}{$y_1^2-y_2^2$}{$y_1^2+y_2^2-4y_3^2$}{$y_1^2+y_2^2-y_3^2$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设
+    \[
+      \alpha_1=\begin{pmatrix}1\\2\\3\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}2\\1\\1\end{pmatrix},\quad
+      \beta_1=\begin{pmatrix}2\\5\\9\end{pmatrix},\quad
+      \beta_2=\begin{pmatrix}1\\0\\1\end{pmatrix}.
+    \]
+    向量 $\gamma$ 既可由 $\alpha_1,\alpha_2$ 线性表示，又可由 $\beta_1,\beta_2$ 线性表示。
+    则 $\gamma=$（\qquad）
+    \choices[0.65em]
+      {$k\begin{pmatrix}3\\3\\4\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}3\\5\\10\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}-1\\1\\2\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}1\\5\\8\end{pmatrix},\ k\in\mathbb R$}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} 当 $x\to0$，$ax+bx^2+\ln(1+x)$ 与 $\mathrm e^{x^2}-\cos x$ 等价，则 $ab=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 曲线 $\displaystyle y=\int_{-\sqrt3}^x\sqrt{3-t^2}\,\mathrm dt$ 的弧长为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 若 $z=z(x,y)$ 由 $\mathrm e^z+xz=2x-y$ 确定，则
+    $\displaystyle\left.\frac{\partial^2z}{\partial x^2}\right|_{(1,1)}=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 曲线 $3x^3=y^5+2y^3$ 在横坐标为 $1$ 的点处，法线斜率为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 连续函数 $f$ 满足 $f(x+2)-f(x)=x$ 且 $\displaystyle\int_0^2f(x)\,\mathrm dx=0$。
+    则 $\displaystyle\int_1^3f(x)\,\mathrm dx=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设线性方程组
+    \[
+      \begin{cases}
+        ax_1+x_3=1,\\
+        x_1+ax_2+x_3=0,\\
+        x_1+2x_2+ax_3=0,\\
+        ax_1+bx_2=2
+      \end{cases}
+    \]
+    有解。若 $\begin{vmatrix}a&0&1\\1&a&1\\1&2&a\end{vmatrix}=4$，
+    则 $\begin{vmatrix}1&a&1\\1&2&a\\a&b&0\end{vmatrix}=$\blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写明推导、演算或证明过程。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）曲线 $L\colon y=y(x)\ (x>\mathrm e)$ 经过 $(\mathrm e^2,0)$。
+    曲线上每一点到 $y$ 轴的距离都等于该点处切线的纵截距。
+    \begin{enumerate}
+      \item 求 $y(x)$。
+      \item 在 $L$ 上选取一点，使其切线与两坐标轴围成的三角形面积最小。
+        求该点坐标及最小面积。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）求 $f(x,y)=x\mathrm e^{\cos y}+\dfrac{x^2}{2}$ 的极值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）已知区域
+    \[
+      D=\left\{(x,y): x\ge1,\quad 0\le y\le\frac1{x\sqrt{1+x^2}}\right\}.
+    \]
+    \begin{enumerate}
+      \item 求 $D$ 的面积。
+      \item 求 $D$ 绕 $x$ 轴旋转一周所得立体的体积。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）第一象限内的有界区域 $D$ 由曲线 $x^2+y^2-xy=1$、
+    $x^2+y^2-xy=2$ 和直线 $y=\sqrt3\,x,\ y=0$ 围成。计算
+    \[
+      \iint_D\frac{\mathrm dx\,\mathrm dy}{3x^2+y^2}.
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $f$ 在 $[-a,a]$ 上具有二阶连续导数。证明下述结论。
+    \begin{enumerate}
+      \item 若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使
+        \[
+          f''(\xi)=\frac{f(a)+f(-a)}{a^2}.
+        \]
+      \item 若 $f$ 在 $(-a,a)$ 内取得极值，则存在 $\eta\in(-a,a)$，使
+        \[
+          |f''(\eta)|\ge\frac{|f(a)-f(-a)|}{2a^2}.
+        \]
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）对任意 $x_1,x_2,x_3$，矩阵 $A$ 都满足
+    \[
+      A\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}
+        =\begin{pmatrix}x_1+x_2+x_3\\2x_1-x_2+x_3\\x_2-x_3\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 求 $A$。
+      \item 求可逆矩阵 $P$ 和对角矩阵 $\Lambda$，使得 $P^{-1}AP=\Lambda$。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}

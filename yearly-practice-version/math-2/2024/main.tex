@@ -1,0 +1,191 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2024 年考研数学（二）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 函数 $f(x)=|x|^{1/[(1-x)(x-2)]}$ 有几个第一类间断点？（\qquad）
+    \choices{$3$}{$2$}{$1$}{$0$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 参数方程 $x=1+t^3,\ y=\mathrm e^{t^2}$ 确定函数 $y=f(x)$，求
+    \[
+      \lim_{x\to+\infty}x\left[f\left(2+\frac2x\right)-f(2)\right].
+    \]
+    \choices[0.55em]{$2\mathrm e$}{$\dfrac{4\mathrm e}{3}$}{$\dfrac{2\mathrm e}{3}$}{$\dfrac{\mathrm e}{3}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $\displaystyle f(x)=\int_0^{\sin x}\sin(t^3)\,\mathrm dt$，
+    $\displaystyle g(x)=\int_0^x f(t)\,\mathrm dt$。二者的奇偶性分别是（\qquad）
+    \choices{奇、奇}{奇、偶}{偶、偶}{偶、奇}
+  \end{practicequestion}
+
+  \begin{practicequestion} 若数列 $\{a_n\}$ 发散且 $a_n\ne0$，下列哪个数列一定发散？（\qquad）
+    \choices[0.65em]
+      {$\left\{a_n+\dfrac1{a_n}\right\}$}
+      {$\left\{a_n-\dfrac1{a_n}\right\}$}
+      {$\left\{\mathrm e^{a_n}+\dfrac1{\mathrm e^{a_n}}\right\}$}
+      {$\left\{\mathrm e^{a_n}-\dfrac1{\mathrm e^{a_n}}\right\}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设
+    \[
+      f(x,y)=\begin{cases}
+        (x^2+y^2)\sin\dfrac1{xy}, & xy\ne0,\\
+        0, & xy=0.
+      \end{cases}
+    \]
+    在原点，$f_x$ 的连续性和 $f$ 的可微性满足（\qquad）
+    \choices{$f_x$ 连续，$f$ 可微}{$f_x$ 连续，$f$ 不可微}
+      {$f_x$ 不连续，$f$ 可微}{$f_x$ 不连续，$f$ 不可微}
+  \end{practicequestion}
+
+  \begin{practicequestion} 若 $f(x,y)$ 连续，将
+    $\displaystyle\int_{\pi/6}^{\pi/2}\mathrm dx\int_{\sin x}^{1}f(x,y)\,\mathrm dy$
+    改为先对 $x$ 积分，所得式子为（\qquad）
+    \choices[0.75em]
+      {$\displaystyle\int_{1/2}^{1}\mathrm dy\int_{\pi/6}^{\arcsin y}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_{1/2}^{1}\mathrm dy\int_{\arcsin y}^{\pi/2}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_0^{1/2}\mathrm dy\int_{\pi/6}^{\arcsin y}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_0^{1/2}\mathrm dy\int_{\arcsin y}^{\pi/2}f(x,y)\,\mathrm dx$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $f$ 是 $[0,+\infty)$ 上的非负连续函数。下列三个命题中有几个成立？（\qquad）
+    \begin{enumerate}[label=\protect\textcircled{\arabic*},leftmargin=*,itemsep=0.45em]
+      \item 若 $\displaystyle\int_0^{+\infty} f^2(x)\,\mathrm dx$ 收敛，则
+        $\displaystyle\int_0^{+\infty} f(x)\,\mathrm dx$ 收敛。
+      \item 若某个 $p>1$ 使 $\displaystyle\lim_{x\to+\infty}x^p f(x)$ 存在，则
+        $\displaystyle\int_0^{+\infty} f(x)\,\mathrm dx$ 收敛。
+      \item 若 $\displaystyle\int_0^{+\infty} f(x)\,\mathrm dx$ 收敛，则存在 $p>1$ 使
+        $\displaystyle\lim_{x\to+\infty}x^p f(x)$ 存在。
+    \end{enumerate}
+    \choices{$0$}{$1$}{$2$}{$3$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A$ 是三阶矩阵，且
+    \[
+      P=\begin{pmatrix}1&0&0\\0&1&0\\1&0&1\end{pmatrix},\qquad
+      P^{\mathsf T}AP^2=\begin{pmatrix}a+2c&0&c\\0&b&0\\2c&0&c\end{pmatrix}.
+    \]
+    则 $A=$（\qquad）
+    \choices[0.65em]
+      {$\begin{pmatrix}c&0&0\\0&a&0\\0&0&b\end{pmatrix}$}
+      {$\begin{pmatrix}b&0&0\\0&c&0\\0&0&a\end{pmatrix}$}
+      {$\begin{pmatrix}a&0&0\\0&b&0\\0&0&c\end{pmatrix}$}
+      {$\begin{pmatrix}c&0&0\\0&b&0\\0&0&a\end{pmatrix}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} $A$ 为四阶矩阵，$A^*$ 是其伴随矩阵。若 $A(A-A^*)=0$ 且 $A\ne A^*$，
+    问 $r(A)$ 的可能取值。（\qquad）
+    \choices{$0$ 或 $1$}{$1$ 或 $3$}{$2$ 或 $3$}{$1$ 或 $2$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 两个二阶矩阵 $A,B$ 满足 $AB=BA$。相对于 $B$ 可对角化的结论，
+    $A$ 有两个不同特征值是什么条件？（\qquad）
+    \choices{充分必要条件}{充分不必要条件}{必要不充分条件}{既不充分也不必要的条件}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} 抛物线 $y^2=x$ 在原点的曲率圆方程为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 求 $f(x,y)=2x^3-9x^2-6y^4+12x+24y$ 的极值点 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 微分方程 $\displaystyle y'=\frac1{(x+y)^2}$ 满足 $y(1)=0$ 的解为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 若 $f(x)=(\mathrm e^x+1)x^2$，则 $f^{(5)}(1)=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 某物体做直线运动，速度 $v(t)=t+k\sin(\pi t)$。若从 $t=0$ 到 $t=3$ 的平均速度为
+    $\dfrac52$，则 $k=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设
+    \[
+      \alpha_1=\begin{pmatrix}a\\1\\-1\\1\end{pmatrix},\qquad
+      \alpha_2=\begin{pmatrix}1\\1\\b\\a\end{pmatrix},\qquad
+      \alpha_3=\begin{pmatrix}1\\a\\-1\\1\end{pmatrix}.
+    \]
+    若三向量线性相关而任意两个线性无关，则 $ab=$\blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写明推导、演算或证明过程。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）在第一象限，曲线 $xy=\dfrac13,\ xy=3$ 和直线
+    $y=\dfrac{x}3,\ y=3x$ 围成有界区域 $D$。计算
+    \[
+      \iint_D(1+x-y)\,\mathrm dx\,\mathrm dy.
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）已知 $y(x)$ 满足 $x^2y''+xy'-9y=0$，且 $y(1)=2,\ y'(1)=6$。
+    \begin{enumerate}
+      \item 用 $x=\mathrm e^t$ 将方程化为常系数线性微分方程，求 $y(x)$。
+      \item 计算 $\displaystyle\int_1^2 y(x)\sqrt{4-x^2}\,\mathrm dx$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）对 $t>0$，曲线 $y=\sqrt{x}\,\mathrm e^{-x}$、
+    两条直线 $x=t,\ x=2t$ 及 $x$ 轴围成一个有界区域。该区域绕 $x$ 轴旋转一周所得
+    立体的体积为 $V(t)$，求其最大值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $f(u,v)$ 具有二阶连续偏导数，令 $g(x,y)=f(2x+y,3x-y)$。已知
+    \[
+      \frac{\partial^2g}{\partial x^2}
+      +\frac{\partial^2g}{\partial x\partial y}
+      -6\frac{\partial^2g}{\partial y^2}=1.
+    \]
+    \begin{enumerate}
+      \item 求 $\dfrac{\partial^2f}{\partial u\partial v}$。
+      \item 若 $f_u(u,0)=u\mathrm e^{-u}$ 且 $f(0,v)=\dfrac{v^2}{50}-1$，求 $f(u,v)$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $f(x)$ 二阶可导，且 $f'(0)=f'(1),\ |f''(x)|\le1$。证明下列两式。
+    \begin{enumerate}
+      \item 对 $0<x<1$，有
+        \[
+          \left|f(x)-f(0)(1-x)-f(1)x\right|\le\frac{x(1-x)}{2}.
+        \]
+      \item $\displaystyle\left|\int_0^1 f(x)\,\mathrm dx-\frac{f(0)+f(1)}2\right|\le\frac1{12}$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设
+    \[
+      A=\begin{pmatrix}0&1&a\\1&0&1\end{pmatrix},\qquad
+      B=\begin{pmatrix}1&1\\1&1\\b&2\end{pmatrix},\qquad
+      f(x_1,x_2,x_3)=x^{\mathsf T}BAx.
+    \]
+    $Ax=0$ 的解集是 $B^{\mathsf T}x=0$ 的解集的真子集。
+    \begin{enumerate}
+      \item 求 $a,b$。
+      \item 求一个正交变换 $x=Qy$，使 $f$ 化为标准形。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,375 @@
+% 题面与分值以中国教育在线同期图版为准，第 18 题的二阶导数项系数为 x^2，来源见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2024 年全国硕士研究生招生考试\\数学（二）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 函数 $f(x)=|x|^{1/[(1-x)(x-2)]}$ 有几个第一类间断点？（\qquad）
+    \choices{$3$}{$2$}{$1$}{$0$}
+
+  \item 参数方程 $x=1+t^3,\ y=\mathrm e^{t^2}$ 确定函数 $y=f(x)$，求
+    \[
+      \lim_{x\to+\infty}x\left[f\left(2+\frac2x\right)-f(2)\right].
+    \]
+    \choices[0.55em]{$2\mathrm e$}{$\dfrac{4\mathrm e}{3}$}{$\dfrac{2\mathrm e}{3}$}{$\dfrac{\mathrm e}{3}$}
+
+  \item 设 $\displaystyle f(x)=\int_0^{\sin x}\sin(t^3)\,\mathrm dt$，
+    $\displaystyle g(x)=\int_0^x f(t)\,\mathrm dt$。二者的奇偶性分别是（\qquad）
+    \choices{奇、奇}{奇、偶}{偶、偶}{偶、奇}
+
+  \Needspace{8\baselineskip}
+  \item 若数列 $\{a_n\}$ 发散且 $a_n\ne0$，下列哪个数列一定发散？（\qquad）
+    \choices[0.65em]
+      {$\left\{a_n+\dfrac1{a_n}\right\}$}
+      {$\left\{a_n-\dfrac1{a_n}\right\}$}
+      {$\left\{\mathrm e^{a_n}+\dfrac1{\mathrm e^{a_n}}\right\}$}
+      {$\left\{\mathrm e^{a_n}-\dfrac1{\mathrm e^{a_n}}\right\}$}
+
+  \Needspace{9\baselineskip}
+  \item 设
+    \[
+      f(x,y)=\begin{cases}
+        (x^2+y^2)\sin\dfrac1{xy}, & xy\ne0,\\
+        0, & xy=0.
+      \end{cases}
+    \]
+    在原点，$f_x$ 的连续性和 $f$ 的可微性满足（\qquad）
+    \choices{$f_x$ 连续，$f$ 可微}{$f_x$ 连续，$f$ 不可微}
+      {$f_x$ 不连续，$f$ 可微}{$f_x$ 不连续，$f$ 不可微}
+
+  \Needspace{8\baselineskip}
+  \item 若 $f(x,y)$ 连续，将
+    $\displaystyle\int_{\pi/6}^{\pi/2}\mathrm dx\int_{\sin x}^{1}f(x,y)\,\mathrm dy$
+    改为先对 $x$ 积分，所得式子为（\qquad）
+    \choices[0.75em]
+      {$\displaystyle\int_{1/2}^{1}\mathrm dy\int_{\pi/6}^{\arcsin y}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_{1/2}^{1}\mathrm dy\int_{\arcsin y}^{\pi/2}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_0^{1/2}\mathrm dy\int_{\pi/6}^{\arcsin y}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_0^{1/2}\mathrm dy\int_{\arcsin y}^{\pi/2}f(x,y)\,\mathrm dx$}
+
+  \Needspace{13\baselineskip}
+  \item 设 $f$ 是 $[0,+\infty)$ 上的非负连续函数。下列三个命题中有几个成立？（\qquad）
+    \begin{enumerate}[label=\protect\textcircled{\arabic*},leftmargin=*,itemsep=0.45em]
+      \item 若 $\displaystyle\int_0^{+\infty} f^2(x)\,\mathrm dx$ 收敛，则
+        $\displaystyle\int_0^{+\infty} f(x)\,\mathrm dx$ 收敛。
+      \item 若某个 $p>1$ 使 $\displaystyle\lim_{x\to+\infty}x^p f(x)$ 存在，则
+        $\displaystyle\int_0^{+\infty} f(x)\,\mathrm dx$ 收敛。
+      \item 若 $\displaystyle\int_0^{+\infty} f(x)\,\mathrm dx$ 收敛，则存在 $p>1$ 使
+        $\displaystyle\lim_{x\to+\infty}x^p f(x)$ 存在。
+    \end{enumerate}
+    \choices{$0$}{$1$}{$2$}{$3$}
+
+  \Needspace{14\baselineskip}
+  \item 设 $A$ 是三阶矩阵，且
+    \[
+      P=\begin{pmatrix}1&0&0\\0&1&0\\1&0&1\end{pmatrix},\qquad
+      P^{\mathsf T}AP^2=\begin{pmatrix}a+2c&0&c\\0&b&0\\2c&0&c\end{pmatrix}.
+    \]
+    则 $A=$（\qquad）
+    \choices[0.65em]
+      {$\begin{pmatrix}c&0&0\\0&a&0\\0&0&b\end{pmatrix}$}
+      {$\begin{pmatrix}b&0&0\\0&c&0\\0&0&a\end{pmatrix}$}
+      {$\begin{pmatrix}a&0&0\\0&b&0\\0&0&c\end{pmatrix}$}
+      {$\begin{pmatrix}c&0&0\\0&b&0\\0&0&a\end{pmatrix}$}
+
+  \item $A$ 为四阶矩阵，$A^*$ 是其伴随矩阵。若 $A(A-A^*)=0$ 且 $A\ne A^*$，
+    问 $r(A)$ 的可能取值。（\qquad）
+    \choices{$0$ 或 $1$}{$1$ 或 $3$}{$2$ 或 $3$}{$1$ 或 $2$}
+
+  \item 两个二阶矩阵 $A,B$ 满足 $AB=BA$。相对于 $B$ 可对角化的结论，
+    $A$ 有两个不同特征值是什么条件？（\qquad）
+    \choices{充分必要条件}{充分不必要条件}{必要不充分条件}{既不充分也不必要的条件}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item 抛物线 $y^2=x$ 在原点的曲率圆方程为 \blank。
+
+  \item 求 $f(x,y)=2x^3-9x^2-6y^4+12x+24y$ 的极值点 \blank。
+
+  \item 微分方程 $\displaystyle y'=\frac1{(x+y)^2}$ 满足 $y(1)=0$ 的解为 \blank。
+
+  \item 若 $f(x)=(\mathrm e^x+1)x^2$，则 $f^{(5)}(1)=$\blank。
+
+  \item 某物体做直线运动，速度 $v(t)=t+k\sin(\pi t)$。若从 $t=0$ 到 $t=3$ 的平均速度为
+    $\dfrac52$，则 $k=$\blank。
+
+  \Needspace{6\baselineskip}
+  \item 设
+    \[
+      \alpha_1=\begin{pmatrix}a\\1\\-1\\1\end{pmatrix},\qquad
+      \alpha_2=\begin{pmatrix}1\\1\\b\\a\end{pmatrix},\qquad
+      \alpha_3=\begin{pmatrix}1\\a\\-1\\1\end{pmatrix}.
+    \]
+    若三向量线性相关而任意两个线性无关，则 $ab=$\blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写明推导、演算或证明过程。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）在第一象限，曲线 $xy=\dfrac13,\ xy=3$ 和直线
+    $y=\dfrac{x}3,\ y=3x$ 围成有界区域 $D$。计算
+    \[
+      \iint_D(1+x-y)\,\mathrm dx\,\mathrm dy.
+    \]
+
+  \Needspace{7\baselineskip}
+  \item （12 分）已知 $y(x)$ 满足 $x^2y''+xy'-9y=0$，且 $y(1)=2,\ y'(1)=6$。
+    \begin{enumerate}
+      \item 用 $x=\mathrm e^t$ 将方程化为常系数线性微分方程，求 $y(x)$。
+      \item 计算 $\displaystyle\int_1^2 y(x)\sqrt{4-x^2}\,\mathrm dx$。
+    \end{enumerate}
+
+  \item （12 分）对 $t>0$，曲线 $y=\sqrt{x}\,\mathrm e^{-x}$、
+    两条直线 $x=t,\ x=2t$ 及 $x$ 轴围成一个有界区域。该区域绕 $x$ 轴旋转一周所得
+    立体的体积为 $V(t)$，求其最大值。
+
+  \Needspace{9\baselineskip}
+  \item （12 分）设 $f(u,v)$ 具有二阶连续偏导数，令 $g(x,y)=f(2x+y,3x-y)$。已知
+    \[
+      \frac{\partial^2g}{\partial x^2}
+      +\frac{\partial^2g}{\partial x\partial y}
+      -6\frac{\partial^2g}{\partial y^2}=1.
+    \]
+    \begin{enumerate}
+      \item 求 $\dfrac{\partial^2f}{\partial u\partial v}$。
+      \item 若 $f_u(u,0)=u\mathrm e^{-u}$ 且 $f(0,v)=\dfrac{v^2}{50}-1$，求 $f(u,v)$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item （12 分）设 $f(x)$ 二阶可导，且 $f'(0)=f'(1),\ |f''(x)|\le1$。证明下列两式。
+    \begin{enumerate}
+      \item 对 $0<x<1$，有
+        \[
+          \left|f(x)-f(0)(1-x)-f(1)x\right|\le\frac{x(1-x)}{2}.
+        \]
+      \item $\displaystyle\left|\int_0^1 f(x)\,\mathrm dx-\frac{f(0)+f(1)}2\right|\le\frac1{12}$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item （12 分）设
+    \[
+      A=\begin{pmatrix}0&1&a\\1&0&1\end{pmatrix},\qquad
+      B=\begin{pmatrix}1&1\\1&1\\b&2\end{pmatrix},\qquad
+      f(x_1,x_2,x_3)=x^{\mathsf T}BAx.
+    \]
+    $Ax=0$ 的解集是 $B^{\mathsf T}x=0$ 的解集的真子集。
+    \begin{enumerate}
+      \item 求 $a,b$。
+      \item 求一个正交变换 $x=Qy$，使 $f$ 化为标准形。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。} 只需检查 $0,1,2$。将 $f(x)$ 写成
+    $\exp\{\ln |x|/[(1-x)(x-2)]\}$。当 $x\to1$，分母等于
+    $(x-1)(2-x)$，指数趋于 $1$，故 $x=1$ 是可去间断点。
+    当 $x\to0$，指数趋于 $+\infty$。当 $x\to2^-$，指数也趋于 $+\infty$。
+    因此第一类间断点只有 $1$。
+
+  \item \textbf{B。} 当 $x=2$ 时 $t=1$，有
+    $\displaystyle f'(2)=\left.\frac{2t\mathrm e^{t^2}}{3t^2}\right|_{t=1}=\frac{2\mathrm e}{3}$。
+    令 $h=2/x$，所求极限为 $2f'(2)=4\mathrm e/3$。
+
+  \item \textbf{D。} $\sin(t^3)$ 是奇函数，因此
+    $F(u)=\int_0^u\sin(t^3)\,\mathrm dt$ 是偶函数。由于 $\sin x$ 为奇函数，
+    $f(x)=F(\sin x)$ 为偶函数。偶函数从 $0$ 积至 $x$ 所得的 $g(x)$ 是奇函数。
+
+  \item \textbf{D。} $s\mapsto\mathrm e^s-\mathrm e^{-s}$ 严格递增，由 $\mathbb R$ 映到
+    $\mathbb R$，且逆函数连续。若变换后的数列收敛，$\{a_n\}$ 也必收敛。
+    A 可取 $a_n$ 交替等于 $2$ 和 $1/2$ 作为反例。B、C 均可取 $a_n=(-1)^n$。
+
+  \item \textbf{C。} 两坐标轴上 $f$ 恒为零，故原点处两个偏导数均为零。
+    又 $|f(x,y)|\le x^2+y^2$，故 $f(x,y)=o(\sqrt{x^2+y^2})$，从而在原点可微。
+    取 $x=y=(2k\pi)^{-1/2}$，则
+    \[
+      f_x(x,y)=2x\sin\frac1{xy}-\frac{x^2+y^2}{x^2y}\cos\frac1{xy}
+      =-\frac2x\longrightarrow-\infty.
+    \]
+    因此 $f_x$ 在原点不连续。
+
+  \item \textbf{A。} 在 $[\pi/6,\pi/2]$ 上 $\sin x$ 递增，
+    所以 $\pi/6\le x\le\pi/2,\ \sin x\le y\le1$ 等价于
+    $1/2\le y\le1,\ \pi/6\le x\le\arcsin y$。
+
+  \item \textbf{B。} \textcircled{1} 可取 $f(x)=(1+x)^{-1}$，平方可积而 $f$ 的积分发散。
+    \textcircled{2} 若 $x^pf(x)$ 有有限极限，则对充分大的 $x$，有 $0\le f(x)\le Cx^{-p}$，
+    从而积分收敛。\textcircled{3} 取
+    $f(x)=[(x+\mathrm e)\ln^2(x+\mathrm e)]^{-1}$，其积分收敛，
+    但对每个 $p>1$，$x^pf(x)$ 都趋于 $+\infty$。故只有\textcircled{2}成立。
+
+  \item \textbf{C。} $P$ 可逆，所以等式唯一确定 $A$。令 $D=\operatorname{diag}(a,b,c)$，
+    直接计算 $P^{\mathsf T}DP^2$ 即得等式右侧，故 $A=D$。
+
+  \item \textbf{D。} 由 $A(A-A^*)=0$ 以及 $A\ne A^*$ 知 $A$ 奇异，且 $A\ne0$。
+    于是 $A^2=AA^*=(\det A)I=0$，所以 $\operatorname{im}A\subseteq\ker A$，
+    进而 $r(A)\le4-r(A)$。令 $E_{ij}$ 表示在 $(i,j)$ 处为 $1$、其余元素均为 $0$ 的矩阵，
+    $E_{12}$ 和 $E_{12}+E_{34}$ 分别给出 $r(A)=1$ 和 $2$ 的例子。
+    它们均满足 $A^2=0$，并且因秩小于 $3$，伴随矩阵为零。
+
+  \item \textbf{B。} 若 $A$ 有两个不同的特征值，它们的特征空间均为一维。
+    由 $AB=BA$ 可知 $B$ 保持这两个空间，故 $A$ 的两个线性无关的特征向量也都是
+    $B$ 的特征向量。反过来，取 $A=I_2,\ B=\operatorname{diag}(1,2)$，
+    则 $B$ 可对角化但 $A$ 无两个不同的特征值。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item $\boxed{(x-\tfrac12)^2+y^2=\tfrac14}$。取参数 $(x,y)=(t^2,t)$，
+    曲率在 $t=0$ 时为 $2$，法线沿 $x$ 轴，曲线向 $x$ 正侧弯曲。
+    所以半径为 $1/2$，圆心为 $(1/2,0)$。
+
+  \item $\boxed{(1,1)}$。由 $f_x=6(x-1)(x-2),\ f_y=24(1-y^3)$，
+    驻点为 $(1,1),(2,1)$。Hessian 矩阵为 $\operatorname{diag}(12x-18,-72y^2)$，
+    在前一驻点负定，在后一驻点不定。因此仅 $(1,1)$ 为极值点，是极大值点。
+
+  \item $\boxed{y-\arctan(x+y)=-\pi/4}$。令 $u=x+y$，
+    则 $u'=(1+u^2)/u^2$，分离变量积分得 $u-\arctan u=x+C$。
+    代入 $u(1)=1$ 得 $C=-\pi/4$，取过初值点的解支。
+
+  \item $\boxed{31\mathrm e}$。$x^2$ 的五阶导数为零，
+    莱布尼茨公式给出 $(x^2\mathrm e^x)^{(5)}=\mathrm e^x(x^2+10x+20)$。
+
+  \item $\boxed{3\pi/2}$。公式
+    $\displaystyle\frac13\int_0^3 (t+k\sin\pi t)\,\mathrm dt
+     =\frac32+\frac{2k}{3\pi}=\frac52$
+    给出所求。
+
+  \item $\boxed{-4}$。由两两线性无关，$\alpha_2=s\alpha_1+t\alpha_3$，且 $a\ne1$。
+    第三、四个分量给出 $b=-(s+t)=-a$。前两个分量相加得 $2=(a+1)(s+t)=a(a+1)$。
+    因此 $a=-2,\ b=2$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 区域 $D$ 关于 $y=x$ 对称，故由对称性 $\iint_D(x-y)\,\mathrm dx\,\mathrm dy=0$。
+    取 $u=xy,\ v=y/x$，第一象限内变换一一对应，且
+    \[
+      \left|\frac{\partial(u,v)}{\partial(x,y)}\right|
+      =\begin{vmatrix}y&x\\-y/x^2&1/x\end{vmatrix}=2v.
+    \]
+    因此所求积分即区域面积
+    $\displaystyle\int_{1/3}^3\int_{1/3}^3\frac1{2v}\,\mathrm du\,\mathrm dv
+      =\boxed{\frac83\ln3}$。
+
+  \item
+    \begin{enumerate}
+      \item 令 $Y(t)=y(\mathrm e^t)$，则 $Y'=xy'$、$Y''=x^2y''+xy'$。
+        因此 $Y''-9Y=0$，通解 $Y=C_1\mathrm e^{3t}+C_2\mathrm e^{-3t}$。
+        由 $Y(0)=2,\ Y'(0)=6$ 得 $C_1=2,\ C_2=0$，所以 $\boxed{y(x)=2x^3}$。
+      \item 令 $s=4-x^2$。所求积分
+        \[
+          \int_1^2 2x^3\sqrt{4-x^2}\,\mathrm dx
+          =\int_0^3(4-s)\sqrt{s}\,\mathrm ds
+          =\boxed{\frac{22\sqrt3}{5}}.
+        \]
+    \end{enumerate}
+
+  \item 圆盘法给出 $V(t)=\pi\int_t^{2t}x\mathrm e^{-2x}\,\mathrm dx$。
+    因此 $V'(t)=\pi t\mathrm e^{-2t}(4\mathrm e^{-2t}-1)$，
+    在 $0<t<\ln2$ 为正，在 $t>\ln2$ 为负。取 $t=\ln2$ 得
+    \[
+      V_{\max}=\left[-\frac\pi4(2x+1)\mathrm e^{-2x}\right]_{\ln2}^{2\ln2}
+        =\boxed{\frac\pi{16}\left(\ln2+\frac34\right)}.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 将原式的算子分解为
+        $(\partial_x+3\partial_y)(\partial_x-2\partial_y)$。
+        由链式法则，这两项在 $(u,v)$ 变量中分别为 $5\partial_u,5\partial_v$，
+        所以 $25f_{uv}=1$，即 $\boxed{f_{uv}=1/25}$。
+      \item 积分得 $f_u(u,v)=v/25+u\mathrm e^{-u}$。
+        再从 $0$ 对 $u$ 积分，加上 $f(0,v)$ 得
+        \[
+          \boxed{f(u,v)=\frac{uv}{25}-(u+1)\mathrm e^{-u}+\frac{v^2}{50}}.
+        \]
+    \end{enumerate}
+
+  \item 令 $h(t)=f(t)-f(0)(1-t)-f(1)t$。
+    \begin{enumerate}
+      \item 固定 $x\in(0,1)$，定义
+        $H(t)=h(t)-h(x)t(1-t)/[x(1-x)]$。由于 $H(0)=H(x)=H(1)=0$，
+        两次使用罗尔定理可得 $H''(\xi)=0$，其中 $\xi\in(0,1)$，即
+        \[
+          h(x)=-\frac{x(1-x)}2 f''(\xi).
+        \]
+        由 $|f''(\xi)|\le1$ 得证。
+      \item 注意 $\int_0^1[f(0)(1-x)+f(1)x]\,\mathrm dx=[f(0)+f(1)]/2$，故
+        \[
+          \left|\int_0^1 h(x)\,\mathrm dx\right|
+          \le\frac12\int_0^1 x(1-x)\,\mathrm dx=\frac1{12}.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $\ker A$ 由 $(-1,-a,1)^{\mathsf T}$ 张成。
+        将此向量代入 $B^{\mathsf T}x=0$，得到 $b-1-a=0,\ 1-a=0$，
+        即 $\boxed{a=1,\ b=2}$。此时 $r(B)=1<r(A)=2$，满足解集的真包含关系。
+      \item 记 $v=(1,1,2)^{\mathsf T}$，则 $BA=vv^{\mathsf T}$。
+        取 $v$ 方向及其正交补内的两条互相垂直的方向，归一化后可令
+        \[
+          Q=\begin{pmatrix}
+             1/\sqrt2 & 1/\sqrt3 & 1/\sqrt6\\
+            -1/\sqrt2 & 1/\sqrt3 & 1/\sqrt6\\
+             0 & -1/\sqrt3 & 2/\sqrt6
+          \end{pmatrix}.
+        \]
+        此时 $Q^{\mathsf T}v=(0,0,\sqrt6)^{\mathsf T}$，标准形为 $\boxed{6y_3^2}$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

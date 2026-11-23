@@ -1,0 +1,190 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2022 年考研数学（二）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} $\alpha(x),\beta(x)$ 是 $x\to0$ 时的非零无穷小量。
+    以下哪些命题成立？（\qquad）
+    \begin{enumerate}[label=\protect\textcircled{\arabic*},leftmargin=*,itemsep=0.35em]
+      \item $\alpha(x)\sim\beta(x)$ 蕴含 $\alpha^2(x)\sim\beta^2(x)$。
+      \item $\alpha^2(x)\sim\beta^2(x)$ 蕴含 $\alpha(x)\sim\beta(x)$。
+      \item $\alpha(x)\sim\beta(x)$ 蕴含 $\alpha(x)-\beta(x)=o(\alpha(x))$。
+      \item $\alpha(x)-\beta(x)=o(\alpha(x))$ 蕴含 $\alpha(x)\sim\beta(x)$。
+    \end{enumerate}
+    \choices{\textcircled{1}\,\textcircled{2}}
+            {\textcircled{1}\,\textcircled{4}}
+            {\textcircled{1}\,\textcircled{3}\,\textcircled{4}}
+            {\textcircled{2}\,\textcircled{3}\,\textcircled{4}}
+  \end{practicequestion}
+
+  \begin{practicequestion} $\displaystyle\int_0^2\mathrm dy\int_y^2\frac{y}{\sqrt{1+x^3}}\,\mathrm dx=$（\qquad）
+    \choices[0.45em]{$\dfrac{\sqrt2}{6}$}{$\dfrac13$}{$\dfrac{\sqrt2}{3}$}{$\dfrac23$}
+  \end{practicequestion}
+
+  \begin{practicequestion} $f$ 在 $x_0$ 处有二阶导数。哪一项正确？（\qquad）
+    \choices[0.5em]
+      {若 $f$ 在 $x_0$ 的某个邻域递增，则 $f'(x_0)>0$。}
+      {若 $f'(x_0)>0$，则 $f$ 在 $x_0$ 的某个邻域递增。}
+      {若 $f$ 在 $x_0$ 的某个邻域为凹函数，则 $f''(x_0)>0$。}
+      {若 $f''(x_0)>0$，则 $f$ 在 $x_0$ 的某个邻域为凹函数。}
+  \end{practicequestion}
+
+  \begin{practicequestion} $f(t)$ 连续，记 $F(x,y)=\displaystyle\int_0^{x-y}(x-y-t)f(t)\,\mathrm dt$。
+    下列哪组关系成立？（\qquad）
+    \choices[0.55em]
+      {$\dfrac{\partial F}{\partial x}=\dfrac{\partial F}{\partial y},\
+        \dfrac{\partial^2 F}{\partial x^2}=\dfrac{\partial^2 F}{\partial y^2}$}
+      {$\dfrac{\partial F}{\partial x}=\dfrac{\partial F}{\partial y},\
+        \dfrac{\partial^2 F}{\partial x^2}=-\dfrac{\partial^2 F}{\partial y^2}$}
+      {$\dfrac{\partial F}{\partial x}=-\dfrac{\partial F}{\partial y},\
+        \dfrac{\partial^2 F}{\partial x^2}=\dfrac{\partial^2 F}{\partial y^2}$}
+      {$\dfrac{\partial F}{\partial x}=-\dfrac{\partial F}{\partial y},\
+        \dfrac{\partial^2 F}{\partial x^2}=-\dfrac{\partial^2 F}{\partial y^2}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 求使反常积分 $\displaystyle\int_0^1\frac{\ln x}{x^p(1-x)^{1-p}}\,\mathrm dx$
+    收敛的常数 $p$ 的范围。（\qquad）
+    \choices{$(-1,1)$}{$(-1,2)$}{$(-\infty,1)$}{$(-\infty,2)$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 数列 $\{x_n\}$ 满足 $-\pi/2\le x_n\le\pi/2$。下列哪项成立？（\qquad）
+    \choices[0.5em]
+      {若 $\lim_{n\to\infty}\cos(\sin x_n)$ 存在，则 $\lim_{n\to\infty}x_n$ 存在。}
+      {若 $\lim_{n\to\infty}\sin(\cos x_n)$ 存在，则 $\lim_{n\to\infty}x_n$ 存在。}
+      {若 $\lim_{n\to\infty}\cos(\sin x_n)$ 存在，则 $\lim_{n\to\infty}\sin x_n$ 存在，
+       但 $\lim_{n\to\infty}x_n$ 未必存在。}
+      {若 $\lim_{n\to\infty}\sin(\cos x_n)$ 存在，则 $\lim_{n\to\infty}\cos x_n$ 存在，
+       但 $\lim_{n\to\infty}x_n$ 未必存在。}
+  \end{practicequestion}
+
+  \begin{practicequestion} 比较以下三个积分的大小。（\qquad）
+    \[
+      I_1=\int_0^1\frac{x}{2(1+\cos x)}\,\mathrm dx,\quad
+      I_2=\int_0^1\frac{\ln(1+x)}{1+\cos x}\,\mathrm dx,\quad
+      I_3=\int_0^1\frac{2x}{1+\sin x}\,\mathrm dx.
+    \]
+    \choices{$I_1<I_2<I_3$}{$I_2<I_3<I_1$}{$I_1<I_3<I_2$}{$I_2<I_1<I_3$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A$ 是三阶矩阵，$\Lambda=\operatorname{diag}(1,-1,0)$。
+    以下哪个条件与 $A$ 的特征值为 $1,-1,0$ 等价？（\qquad）
+    \choices[0.4em]
+      {有可逆矩阵 $P,Q$ 使 $A=P\Lambda Q$。}
+      {有可逆矩阵 $P$ 使 $A=P\Lambda P^{-1}$。}
+      {有正交矩阵 $Q$ 使 $A=Q\Lambda Q^{-1}$。}
+      {有可逆矩阵 $P$ 使 $A=P\Lambda P^{\mathsf T}$。}
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知
+    \[
+      A=\begin{pmatrix}1&1&1\\1&a&a^2\\1&b&b^2\end{pmatrix},
+      \qquad \boldsymbol b=\begin{pmatrix}1\\2\\4\end{pmatrix}.
+    \]
+    方程组 $Ax=\boldsymbol b$ 随 $a,b$ 变化可能有怎样的解？（\qquad）
+    \choices{无解}{有解}{无穷多解或无解}{唯一解或无解}
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知向量
+    \[
+      \alpha_1=\begin{pmatrix}\lambda\\1\\1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}1\\\lambda\\1\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}1\\1\\\lambda\end{pmatrix},\quad
+      \alpha_4=\begin{pmatrix}1\\\lambda\\\lambda^2\end{pmatrix}.
+    \]
+    若 $\alpha_1,\alpha_2,\alpha_3$ 与 $\alpha_1,\alpha_2,\alpha_4$ 等价，
+    求实数 $\lambda$ 的取值范围。（\qquad）
+    \choices{$\{0,1\}$}{$\mathbb R\setminus\{-2\}$}
+            {$\mathbb R\setminus\{-1,-2\}$}{$\mathbb R\setminus\{-1\}$}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} $\displaystyle\lim_{x\to0}\left(\frac{1+\mathrm e^x}{2}\right)^{\cot x}=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 隐函数 $y=y(x)$ 由 $x^2+xy+y^3=3$ 确定。则 $y''(1)=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $\displaystyle\int_0^1\frac{2x+3}{x^2-x+1}\,\mathrm dx=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 微分方程 $y'''-2y''+5y'=0$ 的通解为 $y=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 曲线 $r=\sin3\theta$（$0\le\theta\le\pi/3$）所围有界区域的面积为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 三阶矩阵 $A$ 交换第 2、3 行后，从第 1 列减去第 2 列，得到
+    $\begin{pmatrix}-2&1&-1\\1&-1&0\\-1&0&0\end{pmatrix}$。
+    则 $\operatorname{tr}(A^{-1})=$\blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。写出必要的说明、证明或演算步骤。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）$f$ 在 $x=1$ 处可导，且
+    \[
+      \lim_{x\to0}\frac{f(\mathrm e^{x^2})-3f(1+\sin^2x)}{x^2}=2.
+    \]
+    求 $f'(1)$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）$y=y(x)$ 满足 $2xy'-4y=2\ln x-1$ 和 $y(1)=1/4$。
+    求这条曲线在 $1\le x\le\mathrm e$ 上的弧长。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $D=\{(x,y)\mid y-2\le x\le\sqrt{4-y^2},\ 0\le y\le2\}$。
+    计算
+    \[
+      I=\iint_D\frac{(x-y)^2}{x^2+y^2}\,\mathrm dx\,\mathrm dy.
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）可微函数 $f(u,v)$ 满足
+    \[
+      \frac{\partial f}{\partial u}-\frac{\partial f}{\partial v}
+        =2(u-v)\mathrm e^{-(u+v)},\qquad
+      f(u,0)=u^2\mathrm e^{-u}.
+    \]
+    \begin{enumerate}
+      \item 令 $g(x,y)=f(x,y-x)$，求 $\partial g/\partial x$。
+      \item 求 $f$ 的表达式和极值。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $f$ 在 $\mathbb R$ 上有连续的二阶导数。
+    证明 $f''(x)\ge0$ 在 $\mathbb R$ 上恒成立，当且仅当每对不同的实数 $a,b$ 都满足
+    \[
+      f\left(\frac{a+b}{2}\right)\le
+        \frac{1}{b-a}\int_a^b f(x)\,\mathrm dx.
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设二次型 $f(x)=3x_1^2+4x_2^2+3x_3^2+2x_1x_3$。
+    \begin{enumerate}
+      \item 求一个正交变换 $x=Qy$，将 $f$ 化为标准形。
+      \item 证明 $\displaystyle\min_{x\ne0}\frac{f(x)}{x^{\mathsf T}x}=2$。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}
