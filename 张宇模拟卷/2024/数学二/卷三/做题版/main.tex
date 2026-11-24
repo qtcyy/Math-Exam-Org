@@ -1,0 +1,19 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\newlength{\draftspace}
+\newenvironment{paperquestion}{%
+  \item \begin{minipage}[t]{\linewidth}%
+}{%
+  \par\kern\draftspace
+  \end{minipage}%
+}
+\newcommand{\questionspace}[1]{\setlength{\draftspace}{#1}}
+
+\title{\papertitle\\做题版}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\input{../questions.tex}
+\end{document}

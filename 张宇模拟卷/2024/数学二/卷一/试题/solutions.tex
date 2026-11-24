@@ -1,0 +1,197 @@
+% 据《24张宇八套卷-数二.pdf》第 56--63 页核对并整理推导。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 分子和分母在 $x=0$ 附近分别为
+    \[
+      (1+a)x+\tfrac13x^3+O(x^5),\qquad
+      (1-b)x+\tfrac b6x^3+O(x^5).
+    \]
+    A 项的商趋于 $+\infty$，不属于第一类间断点。B、C、D 项的极限依次为
+    $2,1,0$，且原式在 $x=0$ 处均无定义，故都是可去间断点。
+
+  \item \textbf{B。} 用 $s(t)$ 表示甲相对乙的有向距离，则
+    $s'(t)=v_{\text{甲}}(t)-v_{\text{乙}}(t)$。由图中三块面积依次有
+    \[
+      s(0)=10,\qquad s(t_1)=-5,\qquad s(t_2)=15,\qquad s(t_3)=5.
+    \]
+    $s$ 在这三个时间段上依次严格递减、严格递增、严格递减，
+    所以在前两个时间段内各有一个零点，在第三段无零点。两人共相遇两次。
+
+  \item \textbf{C。} 当 $x\to+\infty$ 时，$x^b/x^a\to0$，
+    故 $1/(x^a+x^b)\sim x^{-a}$。由反常积分的比较判别法，收敛当且仅当 $a>1$。
+
+  \item \textbf{D。} 单变量函数 $f(x,y_0)$ 和 $f(x_0,y)$
+    分别在 $x=x_0$、$y=y_0$ 处取极大值。由二阶必要条件得 $a\le0$、$b\le0$。
+    例如 $f(x,y)=-x^4-y^4$ 在原点取极大值时两者都为零。
+
+  \item \textbf{A。} 令 $x=0$，得 $f(1)=0$。由于
+    $\lim_{t\to0}(1+t)^{1/t}=\mathrm e$，将被积函数在 $0$ 处连续延拓，
+    原等式在 $x=0$ 处求导得 $-f'(1)=\mathrm e$。故切线为 $y=-\mathrm e x+\mathrm e$。
+
+  \item \textbf{D。} 由于 $x$ 和 $x\mathrm e^{-2x}$ 都是解，
+    特征根 $0$ 和 $-2$ 的重数至少各为 $2$。最低阶的首一特征多项式为
+    $r^2(r+2)^2=r^4+4r^3+4r^2$，对应 D 项。
+
+  \item \textbf{B。} 积分区域可写为 $-\pi/2\le x\le\pi/2$、$\sin x\le y\le1$。
+    \begin{center}
+      \input{../figures/s07.tex}
+    \end{center}
+    交换积分次序后，利用 $|x|\sin^3x$ 为奇函数，得
+    \[
+      \int_{-\pi/2}^{\pi/2}|x|\int_{\sin x}^1y^2\,\mathrm dy\,\mathrm dx
+      =\frac13\int_{-\pi/2}^{\pi/2}|x|(1-\sin^3 x)\,\mathrm dx
+      =\frac{\pi^2}{12}.
+    \]
+
+  \item \textbf{C。} 令 $x=0$，沿第一行展开再计算三阶行列式，得
+    \[
+      f(0)=\begin{vmatrix}2&2&1\\2&0&-1\\-1&1&0\end{vmatrix}
+      =2+2+2=6.
+    \]
+
+  \item \textbf{C。} 令 $x_1=y_1+y_2$、$x_2=y_1-y_2$、$x_3=y_3$，则
+    \[
+      f=-2(y_1-y_3)^2+2(y_2-2y_3)^2-6y_3^2.
+    \]
+    取 $z_1=y_1-y_3$、$z_2=y_2-2y_3$、$z_3=y_3$。两次变换均可逆，
+    化出的标准形恰有一个正项，故正惯性指数为 $1$。
+
+  \item \textbf{A。} 以单位块 $E$ 为主元作分块消元，前两矩阵的秩分别为
+    $n+r(AA^{\mathsf T})$ 和 $n+r(A^{\mathsf T}AA^{\mathsf T})$。
+    第三矩阵的下半块行是 $A^{\mathsf T}A$ 乘以上半块行，且上半块行含 $E$，故 $r_3=n$。
+    由 $r(AA^{\mathsf T})=r(A)=r(A^{\mathsf T}A)$ 以及
+    \[
+      r(A)\ge r(A^{\mathsf T}AA^{\mathsf T})
+      \ge r\bigl((A^{\mathsf T}A)^2\bigr)
+      = r(A^{\mathsf T}A)
+    \]
+    可得 $r_1=r_2=n+r(A)\ge r_3$。最后一个等号来自 $A^{\mathsf T}A$ 的对称性。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\sqrt{2}(\mathrm e^{-1}-1)$。}
+    分子为 $(\mathrm e^{-1}-1)x+O(x^2)$，而 $x\to0^+$ 时
+    $\sqrt{1-\cos x}\sim x/\sqrt{2}$，两式相除即得。
+
+  \item \textbf{$\dfrac{1+\mathrm e^{-\pi/2}}2$。}
+    由 $f'(x)=\mathrm e^{-x}\cos x$ 知，$f$ 在 $[0,\pi/2]$ 上递增，
+    在 $[\pi/2,\pi]$ 上递减，故最大值为
+    \[
+      f(\pi/2)=\left.\tfrac12\mathrm e^{-t}(\sin t-\cos t)\right|_0^{\pi/2}
+      =\frac{1+\mathrm e^{-\pi/2}}2.
+    \]
+
+  \item \textbf{$\dfrac{5\pi}{2}$。} 令 $u=x-1$、$v=y-1$，则积分区域成为单位圆盘。
+    被积函数是 $u^2+v^2+2u+2v+2$，线性项因对称性积分为零。
+    改用极坐标，其余项的积分为
+    \[
+      2\pi\int_0^1(r^2+2)r\,\mathrm dr=\frac{5\pi}{2}.
+    \]
+
+  \item \textbf{$2$。} 记 $G(x)=\int_1^{\mathrm e^x}(1+t^3)^{-1}\,\mathrm dt$。
+    则 $G(0)=0$，$G'(x)=\mathrm e^x/(1+\mathrm e^{3x})$，故 $f'(0)=1/G'(0)=2$。
+
+  \item \textbf{$-1$。} 对 $x$ 积分得 $f(x,y)=x+2\sin x+g(y)$。
+    题设给出 $g(\sin x)=-\sin x$，故 $g(y)=-y$ 对 $y\in[-1,1]$ 成立。
+    因此在 $-1<y<1$ 时有 $g'(y)=-1$，在两端点处该偏导若存在，
+    也必等于区间内侧算出的单侧导数 $-1$。
+
+  \item 由于 $B^4=O$，有 $(E+B+B^2+B^3)(E-B)=E$。于是
+    \[
+      A^{-1}=E-B=\begin{pmatrix}1&-1&0&0\\0&1&-1&0\\0&0&1&-1\\0&0&0&1\end{pmatrix}.
+    \]
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item
+    \begin{enumerate}
+      \item 将 $\frac1n\sum_{k=1}^n \mathrm e^{-(kx/n)^2}$ 视为 $[0,1]$ 上的黎曼和，得
+        \[
+          f(x)=x\int_0^1\mathrm e^{-x^2u^2}\,\mathrm du
+          =\int_0^x\mathrm e^{-t^2}\,\mathrm dt.
+        \]
+        该等式对 $x=0$ 也成立。
+      \item $y'=2x\mathrm e^{x^2}f(x)+1$，从而
+        \[
+          y''=2(1+2x^2)\mathrm e^{x^2}f(x)+2x.
+        \]
+        当 $x\ne0$ 时，$f(x)$ 与 $x$ 同号，故 $y''$ 在原点左侧为负、右侧为正。
+        因 $y(0)=0$，唯一拐点为 $(0,0)$。
+    \end{enumerate}
+
+  \item 当 $0\le x\le\pi/2$ 时，按 $t=x$ 分段积分，得
+    \[
+      \begin{aligned}
+        F(x)&=\int_0^x(\sin x-\sin t)\,\mathrm dt+
+               \int_x^{\pi/2}(\sin t-\sin x)\,\mathrm dt\\
+            &=\bigl(2x-\tfrac{\pi}{2}\bigr)\sin x+2\cos x-1\\
+            &=1-\tfrac{\pi}{2}x+x^2+o(x^2).
+      \end{aligned}
+    \]
+    因而 $a=1$、$b=-\pi/2$、$c=1$。
+
+  \item
+    \begin{enumerate}
+      \item 把 $t$ 视为 $y$ 的函数，由原方程得 $\mathrm dt/\mathrm dy+t=\mathrm e^y$。
+        乘以积分因子 $\mathrm e^y$ 后积分，得 $t=\mathrm e^y/2+C\mathrm e^{-y}$。
+        初值给出 $C=-1/2$，故 $t=\sinh y$，即 $y=\ln(t+\sqrt{1+t^2})$。
+      \item 当 $t\ne0$ 时，有
+        \[
+          \frac{\mathrm dy}{\mathrm dx}
+          =\frac{1/\sqrt{1+t^2}}{t/\sqrt{1+t^2}}=\frac1t,\qquad
+          \frac{\mathrm d^2y}{\mathrm dx^2}
+          =\frac{-1/t^2}{t/\sqrt{1+t^2}}=-\frac{\sqrt{1+t^2}}{t^3}.
+        \]
+        在 $t=1$ 处取值，得 $-\sqrt2$。
+    \end{enumerate}
+
+  \item \textbf{原参考答案为 $a=3/2$，但原题条件不相容。}
+    设 $C=\iint_D f(x+y)\,\mathrm d\sigma+a$。换元得
+    \[
+      f(x)=x\int_0^{x^2}f(u)\,\mathrm du+C.
+    \]
+    $f(x)-C$ 是奇函数，$D$ 关于原点对称，面积为
+    $2\int_0^1(1-x^3)\,\mathrm dx=3/2$。故 $\iint_D f(x+y)\,\mathrm d\sigma=3C/2$，
+    即 $a=-C/2$。再由 $f(1)=0$ 和 $\int_0^1f(u)\,\mathrm du=3$，得 $C=-3$，
+    因而 $a=3/2$ 是必要值。
+
+    然而积分式使 $f$ 在 $[0,1]$ 上连续，且 $f(0)=-3<0$。
+    由 $f(1)=0$，设 $s\in(0,1]$ 为 $f$ 在该区间上的第一个零点。
+    由于 $s^2\le s$，在 $[0,s^2]$ 上 $f$ 积分为负，故
+    $f(s)=s\int_0^{s^2}f(u)\,\mathrm du-3<0$，矛盾。因此不存在满足全部题设的 $f$。
+
+  \item 依原解析，将题中 $x\to\infty$ 理解为 $|x|\to\infty$。
+    \begin{enumerate}
+      \item 令 $F(x)=f(x)-x$。$F(1)\le-1$ 且 $F(x)\to0$（$x\to+\infty$），
+        可取 $R>1$ 使 $F(R)>F(1)$。由拉格朗日中值定理，存在 $\xi\in(1,R)$
+        使 $F'(\xi)>0$，即 $f'(\xi)>1$。
+      \item 因 $f(x)\to+\infty$（$x\to-\infty$），可取 $L<1$ 使 $f(L)>f(1)$。
+        对 $[L,1]$ 用中值定理，得某 $\alpha<1$ 满足 $f'(\alpha)<0$。
+        对 $F$ 在 $[\xi,R_1]$ 用中值定理，其中 $R_1>\xi$ 足够大，使
+        $\bigl|[F(R_1)-F(\xi)]/(R_1-\xi)\bigr|<F'(\xi)$，于是存在 $\beta>\xi$，
+        使 $f'(\beta)<f'(\xi)$。再分别对 $f'$ 在 $[\alpha,\xi]$、$[\xi,\beta]$
+        用中值定理，得 $f''$ 在这两区间内分别取正值和负值。由 $f''$ 连续，存在
+        $\eta$ 使 $f''(\eta)=0$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 原矩阵取对称部分即得 $A=vv^{\mathsf T}$，其中 $v=(1,2,3)^{\mathsf T}$。
+        $A$ 在 $v$ 方向的特征值为 $v^{\mathsf T}v=14$，在 $v^\perp$ 上的特征值为零。
+        从 $v^\perp$ 取互相正交的 $(-2,1,0)^{\mathsf T}$、$(-3,-6,5)^{\mathsf T}$，
+        将它们和 $v$ 单位化，依次作为列向量组成
+        \[
+          Q=\begin{pmatrix}
+            -2/\sqrt5&-3/\sqrt{70}&1/\sqrt{14}\\
+             1/\sqrt5&-6/\sqrt{70}&2/\sqrt{14}\\
+             0&5/\sqrt{70}&3/\sqrt{14}
+          \end{pmatrix}.
+        \]
+        则 $Q^{\mathsf T}AQ=\operatorname{diag}(0,0,14)$，标准形为 $14y_3^2$。
+      \item $Q$ 保持向量的模，故 $g=14y_3^2/(y_1^2+y_2^2+y_3^2)\le14$。
+        取 $\boldsymbol y=(0,0,1)^{\mathsf T}$ 得到最大值 $14$，一个最大值点为
+        $(1,2,3)/\sqrt{14}$。
+    \end{enumerate}
+\end{enumerate}

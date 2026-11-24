@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1.55cm,y=0.63cm,>=Stealth]
+  \draw[->] (-0.46,0) -- (2.80,0) node[right] {$x$};
+  \draw[->] (0,-1.78) -- (0,2.94) node[above] {$y$};
+  \draw[densely dashed] ({ln(4)},0) -- ({ln(4)},{4-4*ln(4)});
+  \draw[thick] plot[domain=-0.40:2.50,samples=80] (\x,{exp(\x)-4*\x});
+  \node[below left] at (0,0) {$O$};
+  \node[above] at ({ln(4)},0) {$\ln(b/a)$};
+  \node[right] at (2.43,{exp(2.43)-4*2.43}) {$y=f(x)$};
+\end{tikzpicture}

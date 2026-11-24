@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=2.15]
+  \path[fill=black!10]
+    (0,0) plot[domain=0:1,samples=45] (\x,{\x*\x})
+          plot[domain=1:0,samples=45] ({\x*\x},\x) -- cycle;
+  \draw[->] (-0.12,0) -- (1.28,0) node[right] {$x$};
+  \draw[->] (0,-0.13) -- (0,1.22) node[above] {$y$};
+  \draw[dashed] (0,0) -- (1.13,1.13) node[right] {$y=x$};
+  \draw[thick] plot[domain=0:1,samples=45] (\x,{\x*\x});
+  \draw[thick] plot[domain=0:1,samples=45] ({\x*\x},\x);
+  \node[below left,inner sep=1pt] at (0,0) {$O$};
+  \node[above left,inner sep=1pt] at (0.24,0.60) {$y=\sqrt{x}$};
+  \node[below right,inner sep=1pt] at (0.66,0.45) {$y=x^2$};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1.95cm,y=1.30cm,>=Stealth]
+  \def\endx{1.48}
+  \fill[black!12] (0,0) -- plot[domain=0:\endx,samples=60] (\x,{exp(-\x)})
+    -- (\endx,0) -- cycle;
+  \draw[->] (-0.35,0) -- (2.38,0) node[right] {$x$};
+  \draw[->] (0,-1.12) -- (0,1.39) node[above] {$y$};
+  \draw (0,0) ellipse[x radius=0.37cm,y radius=1.30cm];
+  \draw (\endx,0) ellipse[x radius=0.15cm,y radius={1.30cm*exp(-\endx)}];
+  \draw[thick] plot[domain=-0.19:2.12,samples=64] (\x,{exp(-\x)});
+  \draw plot[domain=0:\endx,samples=64] (\x,{-exp(-\x)});
+  \node[below left] at (0,0) {$O$};
+  \fill (0,1) circle[radius=0.8pt] node[above right] {$A(0,1)$};
+  \fill (\endx,{exp(-\endx)}) circle[radius=0.8pt] node[above right] {$P(m,\mathrm e^{-m})$};
+\end{tikzpicture}

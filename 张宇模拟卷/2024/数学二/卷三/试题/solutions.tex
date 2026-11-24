@@ -1,0 +1,176 @@
+% 据《24张宇八套卷-数二.pdf》第 71--79 页核对，并按项目版式整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{B。} 当 $x\to+\infty$ 时，$y(x)-2x=\ln(1-\mathrm e^{-2x})\to0$，
+    所以 $y=2x$ 是斜渐近线。当 $x\to-\infty$ 时 $y(x)\to0$，此方向的渐近线为水平直线 $y=0$。
+
+  \item \textbf{D（原参考答案，需补充连续性）。} 由 $f'(-1)=1$，在 $-1$ 附近，
+    $f(x)$ 与 $x+1$ 同号。若 $f$ 在 $(-\infty,0)$ 连续，则由唯一零点可知
+    $f<0$ 于 $(-\infty,-1)$，$f>0$ 于 $(-1,0)$。由奇性，$f<0$ 于 $(0,1)$，
+    $f>0$ 于 $(1,+\infty)$，故积分函数在 $(-1,0)$、$(1,+\infty)$ 上严格递增。
+
+    仅按原题条件，无法从 $-1$ 附近的符号推出整个区间的符号。
+    例如当 $x\le-\tfrac12$ 时取 $f(x)=x+1$，当 $-\tfrac12<x<0$ 时取 $f(x)=-1$，
+    再奇延拓，便满足原题条件，但积分函数在 $(-\tfrac12,0)$ 上严格递减。
+
+  \item \textbf{A。} 当 $x\le0$ 时，$f(x)=x(x+1)$。当 $x>0$ 时，$f(x)$ 与 $\ln x$ 同号。
+    因而 $f$ 在 $(-1,0)$、$(0,1)$ 上为负，在 $(-\infty,-1)$、$(1,+\infty)$ 上为正。
+    积分最小时应包含全部负值区间并且不包含正值区间，故 $(a,b)=(-1,1)$。
+    \begin{center}
+      \input{../figures/s03.tex}
+    \end{center}
+
+  \item \textbf{B。} 由于 $0<\sin x<x$（$0<x<1$），$I_2<I_3=1$。
+    在 $I_1$ 中令 $x=\sin t$，得到
+    \[
+      I_1=\int_0^{\pi/2}\cos(\sin t)\,\mathrm dt
+         >\int_0^{\pi/2}\cos t\,\mathrm dt=1,
+    \]
+    其中用到 $0<\sin t<t$ 及余弦在 $[0,\pi/2]$ 上递减。因此 $I_2<I_3<I_1$。
+
+  \item \textbf{C。} 在 $0$ 附近，被积函数绝对值与 $x^{p-1}|\ln x|$ 等价。
+    令 $x=\mathrm e^{-t}$ 后，收敛条件化为 $\int_0^{+\infty}t\mathrm e^{-pt}\,\mathrm dt$
+    收敛，即 $p>0$。在 $+\infty$ 附近，被积函数与 $x^{p-2}\ln x$ 等价；
+    令 $x=\mathrm e^t$ 后，收敛条件化为 $\int_0^{+\infty}t\mathrm e^{-(1-p)t}\,\mathrm dt$
+    收敛，即 $p<1$。故完整的收敛范围是 $0<p<1$，A 和 D 只给出较弱的必要条件。
+
+  \item \textbf{D。} 将方程写成 $f'=(1-\ln x)f/x^2$。
+    因 $\bigl((\ln x)/x\bigr)'=(1-\ln x)/x^2$，解得
+    $f(x)=C\exp((\ln x)/x)$，由 $f(1)=1$ 可知 $C=1$。
+    $(\ln x)/x$ 在 $(0,\mathrm e)$ 上严格递增，在 $(\mathrm e,+\infty)$ 上严格递减，
+    所以最大值为 $f(\mathrm e)=\mathrm e^{1/\mathrm e}$。
+
+  \item \textbf{C。} 记 $g(t)=\int_1^t\ln s\,\mathrm ds=t\ln t-t+1$，
+    $F(x,t)=f(x,g(t))$。因为 $g(\mathrm e)=1$、$g'(\mathrm e)=1$，
+    所以 $F(0,\mathrm e)=0$ 且 $F_t'(0,\mathrm e)=f_y'(0,1)=1$。
+    应用隐函数定理可在 $(0,\mathrm e)$ 附近确定 $t=t(x)$，且
+    $t'(0)=-F_x'(0,\mathrm e)/F_t'(0,\mathrm e)=-f_x'(0,1)$。
+
+  \item \textbf{A。} 设 $c_1\boldsymbol\alpha_1+c_2\boldsymbol\alpha_2+c_3\boldsymbol\alpha_3=\boldsymbol0$。
+    第三、第一分量依次给出 $c_2=c_3$、$c_1=0$，第二、第四分量于是给出
+    $(k-3)c_2=(k+4)c_2=0$。因 $k-3$ 与 $k+4$ 不会同时为零，对任意 $k$ 都有
+    $c_1=c_2=c_3=0$，故三向量线性无关。
+
+  \item \textbf{C。} 可由同一可逆矩阵相似对角化的两个矩阵必定可交换。
+    A、B、D 中的矩阵对均不可交换。C 中若记第一矩阵为 $A$，第二矩阵恰为 $A-E$。
+    实对称矩阵 $A$ 可相似对角化，若 $P^{-1}AP=\Lambda$，
+    则 $P^{-1}(A-E)P=\Lambda-E$，故同一个 $P$ 也能将第二矩阵对角化。
+
+  \item \textbf{D。} 对 D 的左侧分块系数矩阵，第二个块行减去第一个块行左乘 $C$，变为
+    \[
+      \begin{pmatrix}AB&B\\O&-CB\end{pmatrix}.
+    \]
+    再交换两个块行并将第一个块行乘以 $-1$，即得 D 的右侧矩阵，所以两个齐次方程组同解。
+    取 $B=O$ 即可否定 A 和 B。
+    对 C，取 $A=O$、$B=C=E$，若 $\boldsymbol u\ne\boldsymbol0$，
+    则 $\boldsymbol x=(\boldsymbol u^{\mathsf T},-\boldsymbol u^{\mathsf T})^{\mathsf T}$
+    满足左侧方程组，却不满足右侧方程组。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$1-\dfrac1{\mathrm e}$。} 分子在 $x=0$ 处等于 $0$，其导数为
+    $\mathrm e^x-(\mathrm e+x)^{-1}$。由 $\sin x\sim x$，极限等于分子在 $0$ 处的导数
+    $1-\mathrm e^{-1}$。
+
+  \item \textbf{$\dfrac{3\sqrt2}{2}$。} 在 $(1,1)$ 附近可将曲线写为 $y=y(x)$。
+    由隐式求导得
+    \[
+      2x-y+(2y-x)y'=0,\qquad
+      2-2y'+2(y')^2+(2y-x)y''=0.
+    \]
+    将 $(x,y)=(1,1)$ 代入，依次得到 $y'=-1$、$y''=-6$。
+    曲率为 $|y''|/(1+(y')^2)^{3/2}=3\sqrt2/2$。
+
+  \item \textbf{$\mathrm e$。} 令 $t=\ln x$，则
+    $\displaystyle\int_1^{\mathrm e}f(\ln x)\frac{\mathrm dx}{x}
+      =\int_0^1 f(t)\,\mathrm dt=\mathrm e$。
+
+  \item \textbf{$-\pi(\mathrm e^\pi-\mathrm e^{1/\pi})$。}
+    在 $t>1$ 时，反向写内层积分后，积分区域为 $1\le x\le t^2$、$\sqrt x\le y\le t$。
+    交换积分次序得
+    \[
+      f(t)=-\int_1^t\!\mathrm dy\int_1^{y^2}\mathrm e^{x/y}\,\mathrm dx
+          =-\int_1^t y(\mathrm e^y-\mathrm e^{1/y})\,\mathrm dy.
+    \]
+    对上限求导并代入 $t=\pi$ 即得所求。
+
+  \item \textbf{$-\mathrm e\,\mathrm dx+\mathrm e\,\mathrm dy$。}
+    代入 $(x,y)=(0,0)$，因被积函数恒正，得 $z(0,0)=1$。
+    对隐式方程求全微分，有
+    $\cos(x-y)(\mathrm dx-\mathrm dy)+\mathrm e^{-z^2}\,\mathrm dz=0$。
+    在 $(0,0,1)$ 代入，便得 $\left.\mathrm dz\right|_{(0,0)}=-\mathrm e\,\mathrm dx+\mathrm e\,\mathrm dy$。
+
+  \item \textbf{$\dfrac12$。} 三个线性式的系数矩阵为
+    $C=\begin{pmatrix}1&-1&1\\0&1&-a\\1&0&a\end{pmatrix}$。
+    二次型矩阵是 $C^{\mathsf T}C$，因零空间相同而与 $C$ 同秩。
+    $C$ 的前两行线性无关，故其秩为 $2$ 等价于 $\det C=2a-1=0$，得 $a=1/2$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 固定 $x$ 后，$|x|y^3+y-1$ 关于 $y$ 严格递增，在 $y=0$ 时为 $-1$，
+    在 $y=1$ 时为 $|x|$。因此方程有唯一解 $0<y\le1$，且只有 $x=0$ 时才有 $y=1$。
+    故 $y=f(x)$ 在 $x=0$ 处取得极大值 $1$。
+
+  \item 原式分子、分母同除以 $\mathrm e^{x^2}$。分母 $x^b\mathrm e^{-x^2}\to0$，
+    而商有有限极限，所以分子也趋于 $0$。由分部积分及高斯积分，
+    \[
+      a=-\int_0^{+\infty}t^2\mathrm e^{-t^2}\,\mathrm dt
+       =-\tfrac12\int_0^{+\infty}\mathrm e^{-t^2}\,\mathrm dt
+       =-\frac{\sqrt\pi}{4}.
+    \]
+    此时用洛必达法则得
+    \[
+      \lim_{x\to+\infty}\frac{\int_0^x t^2\mathrm e^{-t^2}\,\mathrm dt+a}
+                                    {x^b\mathrm e^{-x^2}}
+      =\lim_{x\to+\infty}\frac{x^{1-b}}{b/x^2-2}.
+    \]
+    极限等于 $-1/2$ 当且仅当 $b=1$，故 $a=-\sqrt\pi/4$、$b=1$。
+
+  \item 由 $x=1-2y$ 与第二个约束，得 $z^2=4y-6y^2$，
+    所以 $0\le y\le2/3$，且区间中的每个 $y$ 都对应约束集中的点。
+    又 $u^2=1-y^2$ 在该区间上递减，故最大值为 $u=1$，在 $(1,0,0)$ 取得；
+    最小值为 $u=\sqrt5/3$，在 $(-1/3,2/3,0)$ 取得。
+
+  \item 按原题，$D$ 中存在 $x^2+y^2>2$ 的正面积区域，此时第一个根式无实值，
+    所以原式没有定义为实值积分。参考解所用的被积函数在 $r\le1$ 时取 $\sqrt{2-r^2}$，
+    在 $r>1$ 时取 $r$（$r=\sqrt{x^2+y^2}$）。
+    例如将第一个根式改为 $\sqrt{\max\{2-r^2,0\}}$，就能得到这一分段函数。
+
+    \begin{center}
+      \input{../figures/s20.tex}
+    \end{center}
+    对该分段函数积分。极坐标下，区域由 $|\theta|\le\pi/3$、$0\le r\le2\cos\theta$ 给出，
+    其中 $2\cos\theta\ge1$。由对称性和分区计算，
+    \[
+      \begin{aligned}
+        I
+        &=2\int_0^{\pi/3}\!\mathrm d\theta\int_0^1 r\sqrt{2-r^2}\,\mathrm dr
+          +2\int_0^{\pi/3}\!\mathrm d\theta\int_1^{2\cos\theta}r^2\,\mathrm dr\\
+        &=\frac{2\pi}{9}(2\sqrt2-1)
+           +\frac{16}{3}\left[\sin\theta-\frac{\sin^3\theta}{3}\right]_0^{\pi/3}
+           -\frac{2\pi}{9}
+         =2\sqrt3+\frac{4\pi}{9}(\sqrt2-1).
+      \end{aligned}
+    \]
+
+  \item 原题对 $\{b_n\}$ 的条件不相容。若 $0<b_n<\pi/4$ 对所有 $n$ 成立，
+    则由 $\tan b_n>b_n$，$\{b_n\}$ 严格递增且有上界，因而有极限
+    $b\in[b_0,\pi/4]$。对递推式取极限得 $b=\tan b$，而在
+    $(0,\pi/4]$ 上恒有 $\tan b>b$，矛盾。因此原题所要求的数列不存在。
+
+    参考答案 $0$ 来自形式上的夹逼：由 $a_n=2^{-2^n}$ 有 $a_n\to0$，
+    若存在满足题设且始终不小于 $b_0>0$ 的数列，便会有 $0<a_n/b_n\le a_n/b_0\to0$。
+    这一推导无法补足数列的存在性。
+
+  \item $A$ 对应特征值 $-3,0,3$ 的特征向量可分别取
+    $(1,1,-2)^{\mathsf T}$、$(1,1,1)^{\mathsf T}$、$(1,-1,0)^{\mathsf T}$，可直接代入验证。
+    由 $AB=A-B$ 得 $(A+E)B=A$。$A+E$ 可逆，故 $B=(A+E)^{-1}A$，
+    因而对 $A\boldsymbol v=\lambda\boldsymbol v$ 有
+    $(AB)\boldsymbol v=\lambda^2/(1+\lambda)\cdot\boldsymbol v$。将上述三个特征向量按列组成 $P$，得
+    \[
+      P=\begin{pmatrix}1&1&1\\1&1&-1\\-2&1&0\end{pmatrix},\qquad
+      P^{-1}(AB)P=\operatorname{diag}\!\left(-\frac92,0,\frac94\right).
+    \]
+\end{enumerate}

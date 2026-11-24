@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.05,>=Stealth]
+  \fill[black!22] (0,0) arc[start angle=180,end angle=90,radius=2]
+    -- (1,1) arc[start angle=90,end angle=180,radius=1] -- cycle;
+  \draw[->] (-0.30,0) -- (4.60,0) node[right] {$x$};
+  \draw[->] (0,-0.30) -- (0,2.50) node[above] {$y$};
+  \draw (0,0) arc[start angle=180,end angle=0,radius=2];
+  \draw (0,0) arc[start angle=180,end angle=0,radius=1];
+  \draw (0,0) -- (2.37,2.37) node[right] {$y=x$};
+  \draw[densely dashed] (2,0) -- (2,2);
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (2,0) {$2$};
+  \node[below] at (4,0) {$4$};
+  \node at (0.78,1.34) {$D$};
+\end{tikzpicture}

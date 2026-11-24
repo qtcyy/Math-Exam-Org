@@ -1,0 +1,219 @@
+% 对照《24张宇八套卷-数二.pdf》第 63--71 页，按题号整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{D。} 由 $(\arcsin x)'=(1-x^2)^{-1/2}=1+x^2/2+O(x^4)$，
+    从 $0$ 到 $x$ 积分得 $\arcsin x-x=x^3/6+O(x^5)$，
+    故 $a=1/6$、$b=3$。
+
+  \item \textbf{C。} 当 $t\ge0$ 时 $x=3t$，当 $t<0$ 时 $x=t$，
+    因而
+    \[
+      f(x)=\begin{cases}
+        \dfrac{x}{3}\tan\dfrac{x}{3},&x\ge0,\\[0.4em]
+        -x\tan x,&x<0.
+      \end{cases}
+    \]
+    原点两侧的差商都趋于 $0$，即 $f'(0)=0$。对两段分别求导，
+    $f'(x)$ 在 $x\to0^+$ 时为 $2x/9+O(x^3)$，
+    在 $x\to0^-$ 时为 $-2x+O(x^3)$。
+    因此 $f'$ 在原点连续，但 $f'$ 在原点的左右差商分别趋于 $-2$ 和 $2/9$，
+    所以 $f''(0)$ 不存在。
+
+  \item \textbf{A。} 新正方形的相邻顶点是旧正方形相邻边的中点，
+    故边长缩为原来的 $1/\sqrt2$，面积缩为原来的一半。
+    由 $a_1=1$ 得 $\displaystyle\sum_{k=1}^{n}a_k=2(1-2^{-n})$，极限为 $2$。
+    \begin{center}
+      \input{../figures/s03.tex}
+    \end{center}
+
+  \item \textbf{D。} 特征方程为 $r^2+ar+b=0$。若存在非零实根 $r$，
+    则 $\mathrm e^{rx}$ 不是周期函数。若是零重根，则解 $y=x$ 也无周期。
+    因此特征根必须为非实共轭的一对；它们的实部若非零，
+    对应的指数振荡解在一侧无界，仍无周期。故须 $a=0$、$b>0$。
+    此时所有解为正弦与余弦的线性组合，周期性成立。
+
+  \item \textbf{B。} 若 $F_y=x/y^2$，则在 $y>0$ 上
+    $F(x,y)=-x/y+\varphi(x)$，从而 $P=F_x=-1/y+\varphi'(x)$。
+    取 $\varphi(x)=x^3/3$ 得 B。A、C 的 $P_y$ 均不恒等于 $1/y^2$；
+    D 在 $x=0$ 处无定义，无法覆盖题设的半平面 $y>0$。
+
+  \item \textbf{B。} 设半径为 $r$、高为 $h$，则 $V=\pi r^2h$、
+    $S=2\pi rh+2\pi r^2$。用 $r'=2$、$h'=-3$ 对时间求导，得到
+    \[
+      4rh-3r^2=-100,\qquad 4h+2r=40.
+    \]
+    消去 $h$ 得 $(r-10)(r+2)=0$，故取正根 $r=10$，并求得 $h=5$，
+    单位均为厘米。
+
+  \item \textbf{C。} 因 $f''>0$，泰勒公式给出
+    $f(x)>f(0)+f'(0)x=-1+f'(0)x$（$x\ne0$）。
+    在 $[-1,1]$ 上积分，得到 $\int_{-1}^1 f(x)\,\mathrm dx>-2$。
+    取 $f(x)=x^2-1$ 或 $f(x)=6x^2-1$，积分可分别为负或正，
+    故 A、B 均非必然。
+
+  \item \textbf{C。} $A$ 与 $B$ 的列空间相同。
+    $A^{\mathsf T}\boldsymbol x=\boldsymbol0$ 和 $B^{\mathsf T}\boldsymbol x=\boldsymbol0$
+    都要求 $\boldsymbol x$ 与该列空间正交，故 \textcircled{2}、\textcircled{4} 成立。
+    设 $\boldsymbol e_i$ 为标准基向量，取
+    $A=(\boldsymbol e_1,\boldsymbol0,\boldsymbol0)$、
+    $B=(\boldsymbol0,\boldsymbol e_1,\boldsymbol0)$。
+    此时 $A\boldsymbol e_2=\boldsymbol0$，$B\boldsymbol e_2\ne\boldsymbol0$，
+    所以 \textcircled{1}、\textcircled{3} 均可不成立。
+
+  \item \textbf{原参考答案 B。按印刷题面，四个选项均不恒成立。}
+    第二个矩阵依次作分块行变换和列变换，得 $r_2=r(B)+r(ABC)$。
+    第三个矩阵作分块列变换，得 $r_3=r(B)+r(BA)$。
+    取
+    \[
+      B=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+      A=O,\quad C=\begin{pmatrix}0&0\\1&0\end{pmatrix},
+    \]
+    则 $r(AB)=r(BA)=0$，但 $r_1=2$、$r_2=r_3=1$，可排除 B、C。
+    若保持 $B$ 而取 $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$、$C=O$，
+    则 $r(AB)=0<r(BA)=1$，$r_1=r_2=1<r_3=2$，可排除 A、D。
+    第一矩阵若将 $CB$ 改成 $BC$，则可从第二块列减去第一块列右乘 $C$ 的结果，
+    得 $r_1=r(B)+r(AB)$，此时原参考答案 B 成立。
+
+  \item \textbf{A。} 令 $u=x_2+x_3$、$v=x_2-x_3$，配方得
+    \[
+      f=x_1u-\frac34(u^2-v^2)
+        =\frac13x_1^2+\frac34v^2-\frac34\left(u-\frac23x_1\right)^2.
+    \]
+    三个线性形式相互独立，将它们分别缩放即可得规范形 $z_1^2+z_2^2-z_3^2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\dfrac{\sqrt2\,\pi}{60}$。}
+    两条边界关于 $y=x$ 对称。取 $y=x^2$（$0\le x\le1$），其轴向坐标为
+    $s=(x+x^2)/\sqrt2$，距旋转轴的距离为 $\rho=(x-x^2)/\sqrt2$。
+    $s$ 随 $x$ 严格递增，垂直于旋转轴的截面为半径 $\rho$ 的圆盘，
+    故
+    \[
+      V=\pi\int \rho^2\,\mathrm ds
+        =\frac{\pi}{2\sqrt2}\int_0^1 (x-x^2)^2(1+2x)\,\mathrm dx
+        =\frac{\pi}{2\sqrt2}\left(\frac13-\frac35+\frac13\right)
+        =\frac{\sqrt2\,\pi}{60}.
+    \]
+    \begin{center}
+      \input{../figures/s11.tex}
+    \end{center}
+
+  \item \textbf{$-\dfrac{n!}{2^{n-2}(n-2)}$。}
+    在 $|x|<2$ 时，
+    \[
+      x^2\ln(2-x)=x^2\ln2+x^2\ln(1-x/2)
+        =x^2\ln2-\sum_{k=1}^\infty\frac{x^{k+2}}{k2^k}.
+    \]
+    $n\ge3$ 时，取 $x^n$ 的系数再乘以 $n!$ 即得。
+
+  \item \textbf{$0$。} 将对数和写成
+    \[
+      \frac1n\ln\frac{\prod_{i=1}^n(3n-2i)}{\prod_{i=1}^n(n+2i)}.
+    \]
+    两组因子分别为 $n,n+2,\ldots,3n-2$ 和 $n+2,n+4,\ldots,3n$，
+    相消后为 $\ln(1/3)/n$，故极限为 $0$。
+
+  \item \textbf{$\dfrac{y}{\sin x}+\dfrac{x}{\sin y}$。} 记 $u=\cos y-\cos x$，
+    则由链式法则得 $z_x=f'(u)\sin x+y$、$z_y=-f'(u)\sin y+x$。
+    在原式有定义处代入，含 $f'$ 的两项相消。
+
+  \item \textbf{$(\mathrm e-1)^2$。} 被积函数仅在 $0\le y\le1$、
+    $y\le x\le y+1$ 的平行四边形上非零，且等于 $\mathrm e^x$。
+    \begin{center}
+      \input{../figures/s15.tex}
+    \end{center}
+    交换积分次序后，原积分为
+    $\displaystyle\int_0^1\!\int_y^{y+1}\mathrm e^x\,\mathrm dx\,\mathrm dy
+       =(\mathrm e-1)\int_0^1\mathrm e^y\,\mathrm dy=(\mathrm e-1)^2$。
+
+  \item \textbf{$11$。} $B$ 的特征值为 $1,2,3$，故 $\det B=6$，$B^*=6B^{-1}$，
+    特征值为 $6,3,2$，其和为 $11$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 被积函数在 $t=0$ 处的极限为 $\mathrm e$，补定义后连续。
+    因此变上限积分的平均值满足
+    $\displaystyle\lim_{x\to0}\frac1x\int_0^x(1+t)^{1/t}\,\mathrm dt=\mathrm e$。
+    另一方面，
+    \[
+      \frac1x-\frac1{\sin x}=\frac{\sin x-x}{x\sin x}
+       =\frac{-x^3/6+o(x^3)}{x^2(1+o(1))}\longrightarrow0.
+    \]
+    相加得原极限为 $\mathrm e$。
+
+  \item \begin{enumerate}
+      \item 由已知条件，
+        \[
+          f_x=\mathrm e^{2x}(4y+2y^2+2x+1)
+             =\frac{\partial}{\partial x}\bigl[\mathrm e^{2x}(x+2y+y^2)\bigr].
+        \]
+        故 $f=\mathrm e^{2x}(x+2y+y^2)+g(y)$，代入 $f(0,y)=2y+y^2$ 得 $g(y)=0$。
+      \item 可将 $f$ 写为 $\mathrm e^{2x}(y+1)^2+g_0(x)$，其中
+        $g_0(x)=\mathrm e^{2x}(x-1)$。
+        $g_0'(x)=(2x-1)\mathrm e^{2x}$，只在 $x=1/2$ 处由负转正，
+        故 $f$ 的最小值为 $g_0(1/2)=-\mathrm e/2$，在 $(1/2,-1)$ 处取得。
+        又 $f_y=2\mathrm e^{2x}(y+1)$，$f_x$ 在 $y=-1$ 时等于 $g_0'$，
+        所以该点是唯一驻点，且没有极大值。
+    \end{enumerate}
+
+  \item 题设条件不能唯一确定曲线。常值函数 $y(x)=1/a$ 的弧长为 $x$，
+    面积为 $x/a$，已经满足题设。原参考解给出的
+    $y(x)=a^{-1}\cosh(ax)$ 也满足题设，并且可以在任意 $c\ge0$ 之后再离开常值。
+    具体地，对 $x\ge0$ 取
+    \[
+      y_c(x)=
+      \begin{cases}
+        1/a,&0\le x\le c,\\
+        a^{-1}\cosh(a(x-c)),&x>c.
+      \end{cases}
+    \]
+    两段在 $x=c$ 处函数值相同，且两侧导数均为 $0$，所以 $y_c$ 连续可导。
+    在常值段有 $\sqrt{1+(y_c')^2}=1=ay_c$；
+    在双曲余弦段也有
+    $\sqrt{1+(y_c')^2}=\sqrt{1+\sinh^2(a(x-c))}=\cosh(a(x-c))=ay_c$。
+    从 $0$ 到 $x$ 积分即验证弧长为 $aS$。取 $c=0$ 即得参考解中的曲线。
+
+  \item 由拉格朗日中值定理，
+    $\cos x_{n+1}=(\sin x_n-\sin 0)/x_n=\cos\xi_n$，
+    其中 $0<\xi_n<x_n<\pi/2$。$\cos x$ 在 $(0,\pi/2)$ 上严格递减，
+    故 $x_{n+1}=\xi_n<x_n$。数列有下界 $0$，所以存在极限 $L\ge0$。
+    在原式中取极限得 $L\cos L=\sin L$。令 $g(t)=t\cos t-\sin t$，
+    则 $g(0)=0$ 且 $g'(t)=-t\sin t<0$（$0<t<\pi/2$），
+    故在 $[0,\pi/2)$ 内唯一的根为 $0$，从而 $L=0$。
+
+  \item 令 $u=x+y$、$v=x$，则 $x=v$、$y=u-v$，雅可比行列式的绝对值为 $1$，
+    区域变为 $0\le v\le u\le1$。
+    \begin{center}
+      \input{../figures/s21.tex}
+    \end{center}
+    积分非负，可在变换后按 $v$ 先积分。对 $u>0$，在内层令
+    $v=u\sin^2\theta$，得到
+    \[
+      \int_0^u \frac{\mathrm dv}{\sqrt{v(u-v)}}
+        =2\int_0^{\pi/2}\mathrm d\theta=\pi.
+    \]
+    因而原积分为 $\pi\int_0^1\mathrm e^{-u}\,\mathrm du=\pi(1-\mathrm e^{-1})$。
+
+  \item \begin{enumerate}
+      \item 由 $B$ 的第三、四行为 $(0,1)$、$(1,0)$，
+        $C$ 的第一、二行分别是 $A$ 的第四、三行，即
+        $C=\begin{pmatrix}-1&0&1&2\\2&1&0&-1\end{pmatrix}$。
+        将两行相加可核对 $BC$ 的前两行也与 $A$ 相同。
+      \item 计算 $CB=\begin{pmatrix}1&0\\2&3\end{pmatrix}$。
+        令 $P=\begin{pmatrix}1&0\\-1&1\end{pmatrix}$，
+        则 $CB=P\operatorname{diag}(1,3)P^{-1}$，
+        故 $(CB)^9=\begin{pmatrix}1&0\\3^9-1&3^9\end{pmatrix}$。于是
+        \[
+          A^{10}=B(CB)^9 C
+          =\begin{pmatrix}
+            3^9&3^9&3^9&3^9\\
+            3^9&3^9&3^9&3^9\\
+            3^9+1&3^9&3^9-1&3^9-2\\
+            -1&0&1&2
+          \end{pmatrix}.
+        \]
+    \end{enumerate}
+\end{enumerate}

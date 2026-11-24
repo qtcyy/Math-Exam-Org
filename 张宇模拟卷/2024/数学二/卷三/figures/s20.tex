@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.7,>=Stealth]
+  \fill[gray!18] (0,0) -- (60:1) arc[start angle=60,end angle=-60,radius=1] -- cycle;
+  \fill[gray!38] (60:1) arc[start angle=120,end angle=-120,radius=1]
+    arc[start angle=-60,end angle=60,radius=1] -- cycle;
+  \draw (0,0) circle[radius=1];
+  \draw (1,0) circle[radius=1];
+  \draw (0,0) -- (60:1.25) (0,0) -- (-60:1.25);
+  \draw[->] (-1.25,0) -- (2.45,0) node[right] {$x$};
+  \draw[->] (0,-1.27) -- (0,1.33) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (1,0) {$1$};
+  \node at (0.64,0.25) {$D_1$};
+  \node at (1.46,0.28) {$D_2$};
+\end{tikzpicture}

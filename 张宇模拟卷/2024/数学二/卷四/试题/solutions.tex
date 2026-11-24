@@ -1,0 +1,196 @@
+% 据《24张宇八套卷-数二.pdf》第 79--86 页的卷四参考解析核对。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{B。} 只需考察 $x=-1,0,1,2$。在 $x=-1$ 与 $x=2$ 处，
+    分子趋于非零常数，分母趋于 $0$，所以函数在这两处无界。
+    当 $x\to1^+$ 时，令 $u=1/(x-1)$，则
+    $f(x)\sim-\mathrm e^u/(2\ln u)\to-\infty$。
+    当 $x\to0$ 时，$\ln|x-1|\sim -x$，故
+    $f(0^-)=\mathrm e^{-1}-1$，$f(0^+)=1-\mathrm e^{-1}$。
+    只有 $x=0$ 的两侧极限均为有限值，且互不相等，故它是唯一的第一类间断点。
+
+  \item \textbf{B。} 在 $x=0$ 附近，
+    \[
+      \sqrt{\frac{1+x}{1-x}}=\frac{1+x}{\sqrt{1-x^2}}
+      =(1+x)\bigl(1+\tfrac12 x^2+O(x^4)\bigr)
+      =1+x+\tfrac12 x^2+O(x^3).
+    \]
+    故二次泰勒多项式的三个系数分别为 $1,1,1/2$。
+
+  \item \textbf{D。} 若 $b\le0$，则 $f'(x)=a\mathrm e^x-b>0$，至多有一个零点。
+    若 $b>0$，则 $f$ 先减后增，唯一的最小值在 $x=\ln(b/a)$ 处取得，
+    为 $b[1-\ln(b/a)]$。又 $f(x)$ 在 $x\to\pm\infty$ 时均趋于 $+\infty$，
+    因而恰有两个零点当且仅当此最小值小于 $0$，
+    即 $b/a>\mathrm e$。下图示意有两个零点的情形。
+    \begin{center}
+      \input{../figures/s03.tex}
+    \end{center}
+
+  \item \textbf{A。} 由 $f>0$，有 $g(\frac12)<0<g(\frac32)$。
+    因 $f$ 严格递减，且两区间长度相等，
+    \[
+      -g\bigl(\tfrac12\bigr)=\int_{1/2}^1f(t)\,\mathrm dt
+      >\int_1^{3/2}f(t)\,\mathrm dt=g\bigl(\tfrac32\bigr).
+    \]
+    只有 A 满足这些条件。例如令 $k=2\ln2$，取 $f(t)=2k\mathrm e^{-k(t-1)}$，
+    即得所需的一对积分值。
+
+  \item \textbf{B。} 令 $t=\ln x$，原积分化为
+    $\displaystyle\int_{-\infty}^{\ln 2}\mathrm e^t |t|^{-a}\,\mathrm dt$。
+    当 $t\to-\infty$ 时，指数衰减使积分对任意实数 $a$ 均收敛。
+    在 $t=0$ 附近，被积函数等价于 $|t|^{-a}$，故积分收敛当且仅当 $a<1$。
+
+  \item \textbf{A。} 对任意 $t>1$，
+    $\ln t=\int_1^t u^{-1}\,\mathrm du>(t-1)/t$，故
+    $\ln t/(t-1)>1/t\ge2/(1+t^2)$。
+    令 $h(t)=\sqrt t-1/\sqrt t-\ln t$，则 $h(1)=0$，
+    $h'(t)=(\sqrt t-1)^2/(2t^{3/2})>0$。
+    因此 $\ln t<(t-1)/\sqrt t$。对三者在 $(1,x)$ 上积分即得 $I_1<I_2<I_3$。
+
+  \item \textbf{D。} 连续函数 $f$ 在 $D$ 上可取得最大值和最小值。
+    若最大值为正或最小值为负，相应取得点必在内部，此时 $f_x=f_y=0$，
+    与 $f=f_x+f_y$ 矛盾。于是 $f$ 在 $D$ 上恒为 $0$，边界上也取得最小值。
+
+  \item \textbf{D。} 由于 $\boldsymbol\alpha$ 非零且不是 $A$ 的特征向量，
+    $\boldsymbol\alpha$ 与 $A\boldsymbol\alpha$ 线性无关，故 $P$ 可逆。
+    又 $A^2\boldsymbol\alpha=2\boldsymbol\alpha-A\boldsymbol\alpha$，
+    从而
+    \[
+      AP=(A\boldsymbol\alpha,2\boldsymbol\alpha-A\boldsymbol\alpha)
+        =P\begin{pmatrix}0&2\\1&-1\end{pmatrix}.
+    \]
+    与 $AP=PB$ 比较即得 $B$。
+
+  \item \textbf{C。} $\boldsymbol\alpha_1,\boldsymbol\alpha_2$ 线性无关，
+    三个 $\boldsymbol\alpha_i$ 的分量和均为 $0$，所以它们张成平面
+    $x_1+x_2+x_3=0$。两个向量组等价时，各 $\boldsymbol\beta_i$ 也必须属于
+    该平面，故 $3+a+1=0$，$1+1+b=0$，即 $a=-4$，$b=-2$。
+    此时 $\boldsymbol\beta_1,\boldsymbol\beta_2$ 线性无关，确实也张成该平面。
+
+  \item \textbf{C。} $A$ 的特征值为 $-3,-2,3$，$B$ 的特征值为 $-3,3,k$。
+    由实对称矩阵的惯性定理，合同当且仅当正、负惯性指数分别相同，
+    因此 $k<0$。又两矩阵均可对角化，相似等价于特征值及其重数相同，
+    故还须 $k\ne-2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\dfrac{\sqrt3}{3}$。} 由原式得
+    $\theta^2=[(\arcsin x)^2-x^2]/[x^2(\arcsin x)^2]$。
+    因 $\arcsin x=x+\frac16x^3+o(x^3)$，分子等价于 $x^4/3$，分母等价于 $x^4$，
+    故 $\theta^2\to1/3$。取正平方根即得所求。
+
+  \item \textbf{$\dfrac{22}{15}$。} 积分区域关于 $y$ 轴对称，
+    其中 $xy$ 关于 $x$ 为奇函数，故只需保留被积函数中的 $y$。
+    \begin{center}
+      \input{../figures/s12.tex}
+    \end{center}
+    积分化为
+    \[
+      2\int_0^1\mathrm dx\int_{x^2}^{\sqrt{2-x^2}}y\,\mathrm dy
+      =\int_0^1(2-x^2-x^4)\,\mathrm dx=\frac{22}{15}.
+    \]
+
+  \item \textbf{$\dfrac{\mathrm e}{2}(\cos1+\sin1)-\dfrac12$。}
+    令 $t=\ln x$，则原积分等于
+    \[
+      \int_0^1\mathrm e^t\cos t\,\mathrm dt
+      =\left.\frac{\mathrm e^t}{2}(\cos t+\sin t)\right|_0^1
+      =\frac{\mathrm e}{2}(\cos1+\sin1)-\frac12.
+    \]
+
+  \item \textbf{$\mathrm e^{2/\mathrm e}$。} 由初值问题得
+    $y=\mathrm e^{-2x\ln x}$。由 $y'=-2(\ln x+1)y$ 知，
+    $y$ 在 $x=\mathrm e^{-1}$ 左侧递增、右侧递减，
+    故最大值为 $y(\mathrm e^{-1})=\mathrm e^{2/\mathrm e}$。
+
+  \item \textbf{$\sqrt2(\mathrm e-1)$。} 因 $r'(\theta)=r(\theta)=\mathrm e^\theta$，
+    由极坐标弧长公式可得
+    $s=\int_0^1\sqrt{r^2+(r')^2}\,\mathrm d\theta
+        =\sqrt2\int_0^1\mathrm e^\theta\,\mathrm d\theta=\sqrt2(\mathrm e-1)$。
+
+  \item \textbf{$y_1^2-y_2^2-y_3^2$。} 将求和式展开得
+    $f=x_1x_2+2x_1x_3+x_2x_3$。令 $u=x_1+x_3$、$v=x_1-x_3$，则
+    \[
+      f=ux_2+\frac{u^2-v^2}{2}
+       =\frac{(u+x_2)^2}{2}-\frac{x_2^2}{2}-\frac{v^2}{2}.
+    \]
+    将三个平方项中的线性式分别除以 $\sqrt2$ 作为新变量，即得规范形。
+    原参考解析的矩阵整体多乘了 $2$，其正、负惯性指数与原二次型相同。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由于分母趋于 $0$ 而题给极限有限，分子也趋于 $0$。
+    由 $f$ 连续且非负，得 $f(a)=\sqrt a$。因此
+    \[
+      f'(a)=\lim_{x\to a}\frac{f(x)-\sqrt a}{x-a}
+      =\lim_{x\to a}\frac{f^2(x)-a}{x^2-a^2}
+                     \frac{x+a}{f(x)+\sqrt a}=\sqrt a.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item $f'(x)=(1-a)a^x(1+x\ln a)$。当 $0<a<1$ 时，
+        $f'$ 在 $x=-1/\ln a$ 左侧为正、右侧为负，故
+        \[
+          \max_{x>0}f(x)=f(-1/\ln a)=\frac{1-a}{-\mathrm e\ln a}.
+        \]
+      \item 对任意 $0<y<1$，由第一问知
+        $xy^x(1-y)\le (1-y)/(-\mathrm e\ln y)$。
+        又 $\ln y<y-1$，因此 $(1-y)/(-\ln y)<1$，
+        从而 $xy^x(1-y)<1/\mathrm e$。
+    \end{enumerate}
+
+  \item 记 $P=(m(t),\mathrm e^{-m(t)})$。按垂直于 $x$ 轴的圆截面计算体积，
+    \[
+      V(t)=\pi\int_0^{m(t)}\mathrm e^{-2x}\,\mathrm dx.
+    \]
+    \begin{center}
+      \input{../figures/s19.tex}
+    \end{center}
+    因此 $\mathrm dV/\mathrm dt=\pi\mathrm e^{-2m(t)}m'(t)$。
+    题给时刻 $m(t)=1$，沿 $x$ 轴正向的速度为 $m'(t)=1$，
+    所求变化率为 $\pi/\mathrm e^2$。
+
+  \item 采用极坐标，原点外的区域满足
+    $\pi/4\le\theta\le\pi/2$、$2\cos\theta\le r\le4\cos\theta$。
+    \begin{center}
+      \input{../figures/s20.tex}
+    \end{center}
+    所以
+    \[
+      \iint_D(x^2+y^2)\,\mathrm d\sigma
+      =\int_{\pi/4}^{\pi/2}\!\!\mathrm d\theta
+           \int_{2\cos\theta}^{4\cos\theta}r^3\,\mathrm dr
+      =60\int_{\pi/4}^{\pi/2}\cos^4\theta\,\mathrm d\theta
+      =15\left(\frac{3\pi}{8}-1\right).
+    \]
+    最后一步使用 $\cos^4\theta=(3+4\cos2\theta+\cos4\theta)/8$。
+
+  \item 由题意 $f(0)=0$，故由中值定理和 $|f'|\le\mathrm e^{-1}$ 得
+    $|x_{n+1}|=|f(x_n)-f(0)|\le\mathrm e^{-1}|x_n|$。
+    逐次迭代得 $|x_n|\le\mathrm e^{1-n}|x_1|$，于是
+    \[
+      0\le\frac{|x_n|}{\mathrm e^{-n/2}}
+      \le |x_1|\mathrm e^{1-n/2}\longrightarrow0.
+    \]
+    所以 $x_n=o(\mathrm e^{-n/2})$。
+
+  \item
+    \begin{enumerate}
+      \item 相似矩阵的特征多项式相同。展开得
+        \[
+          |\lambda E-A^*|=(\lambda+1)(\lambda^2-9+2a),\qquad
+          |\lambda E-B|=(\lambda+1)^2(\lambda-1).
+        \]
+        比较系数得 $a=4$。
+      \item 由 $|A^*|=|B|=1$ 和三阶矩阵的恒等式 $|A^*|=|A|^2$，
+        结合 $|A|>0$ 得 $|A|=1$，从而 $A=(A^*)^{-1}$。
+        直接验证 $B^2=E$，由相似性得 $(A^*)^2=E$，
+        所以 $A=A^*$ 且 $A^2=E$。由于 $99$ 为奇数，得
+        \[
+          A^{99}=A^*=\begin{pmatrix}3&2&-2\\0&-1&0\\4&2&-3\end{pmatrix}.
+        \]
+    \end{enumerate}
+\end{enumerate}

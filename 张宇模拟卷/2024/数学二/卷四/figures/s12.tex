@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1.25cm,y=1.25cm,>=Stealth]
+  \fill[black!12] plot[domain=-1:1,samples=55] (\x,{sqrt(2-\x*\x)})
+    -- plot[domain=1:-1,samples=55] (\x,{\x*\x}) -- cycle;
+  \draw[->] (-1.44,0) -- (1.78,0) node[right] {$x$};
+  \draw[->] (0,-0.26) -- (0,1.77) node[above] {$y$};
+  \draw plot[domain=-1:1,samples=55] (\x,{sqrt(2-\x*\x)});
+  \draw plot[domain=-1:1,samples=55] (\x,{\x*\x});
+  \foreach \p in {-1,1} {
+    \draw (\p,0.05) -- (\p,-0.05) node[below] {$\p$};
+  }
+  \draw (-0.05,1) -- (0.05,1) node[below left] {$1$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thin] (0.66,{sqrt(2-0.66*0.66)}) -- (0.91,1.44)
+    node[right] {$y=\sqrt{2-x^2}$};
+  \draw[thin] (0.83,{0.83*0.83}) -- (1.06,0.55) node[right] {$y=x^2$};
+\end{tikzpicture}

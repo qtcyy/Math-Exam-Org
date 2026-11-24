@@ -1,0 +1,23 @@
+\begin{tikzpicture}[x=1.12cm,y=1.30cm,>=Stealth,font=\small]
+  \fill[gray!40] (0,0.55) .. controls (0.45,0.58) and (0.83,0.74) .. (1.2,0.96)
+    .. controls (0.87,1.23) and (0.43,1.32) .. (0,1.33) -- cycle;
+  \fill[gray!40] (1.2,0.96) .. controls (2.04,1.66) and (2.95,1.90) .. (3.5,1.19)
+    .. controls (2.71,0.57) and (1.87,0.42) .. (1.2,0.96) -- cycle;
+  \fill[gray!40] (3.5,1.19) .. controls (3.85,0.86) and (4.23,0.78) .. (4.7,0.77)
+    -- (4.7,1.45) .. controls (4.25,1.48) and (3.85,1.43) .. (3.5,1.19) -- cycle;
+  \draw[->] (-0.48,0) -- (5.18,0) node[right] {$t(\mathrm s)$};
+  \draw[->] (0,-0.37) -- (0,1.97) node[above] {$v(\mathrm{m/s})$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick] (0,0.55) .. controls (0.45,0.58) and (0.83,0.74) .. (1.2,0.96)
+    .. controls (2.04,1.66) and (2.95,1.90) .. (3.5,1.19)
+    .. controls (3.85,0.86) and (4.23,0.78) .. (4.7,0.77);
+  \draw[thick,dashed] (0,1.33) .. controls (0.43,1.32) and (0.87,1.23) .. (1.2,0.96)
+    .. controls (1.87,0.42) and (2.71,0.57) .. (3.5,1.19)
+    .. controls (3.85,1.43) and (4.25,1.48) .. (4.7,1.45);
+  \draw[dashed] (1.2,0.96) -- (1.2,0) node[below] {$t_1$};
+  \draw[dashed] (3.5,1.19) -- (3.5,0) node[below] {$t_2$};
+  \draw[dashed] (4.7,0.77) -- (4.7,0) node[below] {$t_3$};
+  \node at (0.48,1.56) {$15$};
+  \node at (2.48,1.82) {$20$};
+  \node at (4.30,1.65) {$10$};
+\end{tikzpicture}
