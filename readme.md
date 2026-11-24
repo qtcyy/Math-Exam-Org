@@ -20,7 +20,8 @@ yearly-paper/
 │   ├── 2018/main.tex
 │   ├── 2019/main.tex
 │   ├── 2020/main.tex
-│   └── 2021/main.tex
+│   ├── 2021/main.tex
+│   └── 2022/main.tex
 ├── math-2/
 │   ├── 2009/main.tex
 │   ├── 2010/main.tex
@@ -76,7 +77,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009–2021 年的做题本，数学二、数学三已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009–2022 年的做题本，数学二、数学三已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -129,6 +130,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2021 年数学（一）来源
 
 以西安外事学院存档核对题序和题面，用同期题解复核公式及分值。第 6 题采用“两两正交”，第 7 题 C 项右下块依据新文道同期题解和 Markdown 题面采用 $AA^{\mathsf T}$，第 21 题第二问按高校存档求正定矩阵。 [西安外事学院存档](https://edu.xaiu.edu.cn/__local/A/82/2F/B6321C9DAB14C18B56BADCD4A3F_F5BD7903_60505.pdf) · [新文道同期题解](https://oss.hbxinwendao.com/website/upfiles/2021/0912/20210912094342981.pdf) · [新东方解答题](https://file.xdf.cn/uploads/210102/1113_210102103626gMIVAkvD4AfOThoW.pdf)
+
+## 2022 年数学（一）来源
+
+以启航完整题卷核对题序、公式和分值，并与西安外事学院存档、新东方图版交叉核对。第 9 题采用样本 $X_1,\ldots,X_n$，第 21 题的三问按完整卷归在同一题下。答案逐题推导，第 19 题用全微分和三段坐标平面边界计算。 [启航完整题卷](https://jixun.iqihang.com/uploadfile/2022/0320/20220320053234117.pdf) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/5/09/6C/520748F56A9FEA39FF2D0848179_68F496B1_5CC4F.pdf) · [新东方试卷图版](https://kaoyan.xdf.cn/202310/13540287.html)
 
 ## 2009 年数学（二）来源
 
