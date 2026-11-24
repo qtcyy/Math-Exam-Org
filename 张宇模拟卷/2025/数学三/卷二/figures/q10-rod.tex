@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=3.7cm,y=3.7cm]
+  \draw[thick] (0,0) -- (1,0);
+  \foreach \x/\labeltext in {0/0,0.30/X,0.65/Y,1/a}{
+    \draw (\x,-0.034) -- (\x,0.034);
+    \node[below=3pt] at (\x,0) {$\labeltext$};
+  }
+  \node at (0.5,-0.27) {两次截取的位置};
+\end{tikzpicture}
+\qquad
+\begin{tikzpicture}[x=3.2cm,y=3.2cm]
+  \fill[gray!27] (0,0.5) -- (0.5,0.5) -- (0.5,1) -- cycle;
+  \draw[->] (-0.12,0) -- (1.16,0) node[right] {$x$};
+  \draw[->] (0,-0.11) -- (0,1.17) node[above] {$y$};
+  \draw (0,0) -- (1,1);
+  \draw (0,0.5) -- (0.5,1);
+  \draw[dashed] (0,1) -- (1,1) -- (1,0);
+  \draw[dashed] (0,0.5) -- (0.5,0.5) -- (0.5,0);
+  \draw (0.5,0.5) -- (0.5,1);
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (0,0.5) {$a/2$};
+  \node[left] at (0,1) {$a$};
+  \node[below] at (0.5,0) {$a/2$};
+  \node[below] at (1,0) {$a$};
+  \node at (0.55,-0.31) {能构成三角形的区域};
+\end{tikzpicture}
