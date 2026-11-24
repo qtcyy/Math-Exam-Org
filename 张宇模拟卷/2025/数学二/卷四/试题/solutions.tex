@@ -1,0 +1,172 @@
+% 据《【解析】25张宇四套卷数二.pdf》实际第 33--44 页（书内标第 35--46 页）整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 当 $x\to0^+$ 时，$\ln(1+t^2)\sim t^2$ 给出
+    $\int_0^x\ln(1+t^2)\,\mathrm dt\sim x^3/3$，故原点附近有界要求 $\alpha\le3$。
+    分部积分得
+    \[
+      \int_0^x\ln(1+t^2)\,\mathrm dt=x\ln(1+x^2)-2x+2\arctan x
+      \sim 2x\ln x\qquad(x\to+\infty).
+    \]
+    因而在无穷远处有界要求 $\alpha>1$。结合函数在 $(0,+\infty)$ 内的连续性，得 $1<\alpha\le3$。
+
+  \item \textbf{A。} 由拉格朗日中值定理，
+    $\sqrt{a+1}-\sqrt a=1/(2\sqrt\xi)$。分母有理化后得到
+    $\xi=(\sqrt{a+1}+\sqrt a)^2/4$，故 $\lim_{a\to0^+}(\xi-a)=1/4$。
+
+  \item \textbf{B。} 在 $0<x\le1$ 时，\textcircled{1} 的被积函数不超过 $x^{-1/2}$，
+    在 $x\ge1$ 时不超过 $x^{-3/2}$，故两端均可积。
+    \textcircled{2} 的被积函数不小于 $1/(1+\sqrt{x})$，
+    而后者在 $[1,+\infty)$ 上不小于 $1/(2\sqrt x)$，故 \textcircled{2} 发散。
+
+  \item \textbf{C。} 由递推式，$b_{n+1}=b_n-\sin b_n$，且 $0<b_1=\pi/2-1<1$。
+    若 $0<b_n<1$，则 $0<b_{n+1}<b_n$，故 $b_n$ 单调下降且有下界。
+    记其极限为 $b$，由 $b=b-\sin b$ 及 $0\le b<1$ 得 $b=0$。
+    又 $b_n=b_{n-1}-\sin b_{n-1}\sim b_{n-1}^3/6$，因此 $a=3$。
+
+  \item \textbf{B。} 若 $G'=g$，则
+    $u(x,y)=[f(x+y)+G(x+y)]+[f(x-y)-G(x-y)]$。
+    对每一项分别求关于 $x$ 和 $y$ 的二阶偏导，因内层一次导数的平方都是 $1$，
+    两个结果相同，均为 $f''(x+y)+f''(x-y)+g'(x+y)-g'(x-y)$。
+
+  \item \textbf{A。} 换元 $t=xs$ 得 $\bar f(x)=\int_0^1f(xs)\,\mathrm ds$。
+    若 $f$ 是奇函数，便有 $\bar f(-x)=-\bar f(x)$，故 \textcircled{1} 正确。
+    按原题的凹凸术语，取凹函数 $f(x)=x^2$，则 $\bar f(x)=x^2/3$ 仍是凹函数，
+    所以 \textcircled{2} 错误。取周期函数 $f(x)=\sin x$，则
+    $\bar f(x)=(1-\cos x)/x$。它趋于零却不恒为零，因而不会是周期函数，\textcircled{3} 也错误。
+
+  \item \textbf{D。} 由 $y=x/\ln x$ 得
+    $y'=(\ln x-1)/(\ln x)^2$，故
+    \[
+      f(x/y)=y'-y/x=-\frac1{(\ln x)^2}.
+    \]
+    因为 $x/y=\ln x$，且 $\ln x$ 在 $x>0,\ x\ne1$ 时可取任意非零值，所以 $f(s)=-1/s^2$（$s\ne0$）。
+
+  \item \textbf{B。} $AA^{\mathsf T}$ 的行和均为 $2$，故有特征值 $2$。
+    $A^{\mathsf T}A-E$ 不可逆，故 $A^{\mathsf T}A$ 有特征值 $1$。
+    $A^{\mathsf T}A$ 与 $AA^{\mathsf T}$ 的非零特征值相同，故由 $AA^{\mathsf T}$ 的迹为 $6$
+    得其第三个特征值为 $3$。于是 $A^{\mathsf T}A$ 的特征值为 $0,1,2,3$，
+    所求行列式为 $(0+1)(1+1)(2+1)(3+1)=24$。
+
+  \item \textbf{D。} 只需判断 $\alpha_3$ 能否由 $\alpha_1,\alpha_2,\alpha_4$ 线性表示。
+    系数行列式 $\det(\alpha_1,\alpha_2,\alpha_4)=(a+1)(a-1)^2$，
+    所以 $a\ne\pm1$ 时可表示。$a=1$ 时四个向量相同，仍可表示。
+    $a=-1$ 时，$\alpha_1,\alpha_2,\alpha_4$ 的第一、第二分量之和均为零，
+    而 $\alpha_3$ 的为 $2$，所以不能表示。故所求范围为 $a\ne-1$。
+
+  \item \textbf{C。} 由 $AB^{\mathsf T}=O$，$B^{\mathsf T}$ 的列空间包含于 $\ker A$。
+    两空间的维数均为 $3$，故相等。由于 $B^{\mathsf T}$ 满列秩，
+    $B^{\mathsf T}\boldsymbol y=\boldsymbol b$ 有唯一解。
+    $A^{\mathsf T}$ 的列空间与 $\ker A$ 正交，所以非零的 $\boldsymbol b$ 不在该列空间中。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$8\mathrm e$。} 由 $\mathrm dx/\mathrm dt=1/t$，得
+    $\mathrm dy/\mathrm dx=2t^2\mathrm e^{t^2}$，
+    进而 $\mathrm d^2y/\mathrm dx^2=4t^2(1+t^2)\mathrm e^{t^2}$，取 $t=1$ 即得结果。
+
+  \item \textbf{$y'''+y''-y'-y=0$。} $\mathrm e^{-x}$ 与 $x\mathrm e^{-x}$ 同为解，
+    故 $-1$ 是二重特征根。$\mathrm e^x$ 对应特征根 $1$，
+    因而特征多项式为 $(r+1)^2(r-1)=r^3+r^2-r-1$。
+
+  \item \textbf{$\ln3-\frac12$。} $y'=-2x/(1-x^2)$，
+    故在指定区间内 $\sqrt{1+(y')^2}=(1+x^2)/(1-x^2)$。弧长为
+    \[
+      \int_0^{1/2}\left(-1+\frac2{1-x^2}\right)\mathrm dx
+      =\left[-x+\ln\frac{1+x}{1-x}\right]_0^{1/2}=\ln3-\frac12.
+    \]
+
+  \item \textbf{$\dfrac1\pi$。} 用半径 $r$ 表示到分布中心的距离，
+    则半径 $2$ 千米的圆内人口数（单位为万人）为
+    \[
+      \int_0^2 \frac{a}{r^2+20}\,2\pi r\,\mathrm dr=\pi a\ln\frac65.
+    \]
+    与题给人口数比较得 $a=1/\pi$。
+
+  \item \textbf{$(-1,\sqrt2-1)$。} 由 $f_x=2(x+1)\mathrm e^y=0$，驻点的横坐标为 $-1$。
+    又 $f(-1,y)=(y^2-1)\mathrm e^y$，关于 $y$ 的导数为
+    $(y^2+2y-1)\mathrm e^y$，在 $y=-1-\sqrt2$ 处由正变负，在 $y=-1+\sqrt2$ 处由负变正。
+    由于 $f(x,y)=f(-1,y)+(x+1)^2\mathrm e^y$，前一个驻点为鞍点，后一个是极小值点。
+
+  \item \textbf{$0$。} $A^{\mathsf T}=-A$ 且 $A^*=|A|A^{-1}=A^{-1}$，
+    故 $(A^*)^{\mathsf T}=(A^{\mathsf T})^{-1}=-A^*$。
+    标量 $\boldsymbol x^{\mathsf T}A^*\boldsymbol x$ 等于其转置，也等于它的相反数，所以为零。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 令 $u=1/x$。当 $x\to+\infty$，即 $u\to0^+$ 时，
+    $1+\int_0^u\mathrm e^{t^2}\,\mathrm dt=1+u+O(u^3)$，
+    $1-\mathrm e^u=-u(1+u/2+O(u^2))$。于是
+    \[
+      y=-\frac1u\bigl(1+u+O(u^3)\bigr)\bigl(1-u/2+O(u^2)\bigr)
+      =-\frac1u-\frac12+O(u).
+    \]
+    故斜渐近线为 $y=-x-\frac12$。
+
+  \item 令 $u=y^2$，则 $u'+2u=2\cos x$，且 $u(0)=1$。
+    用积分因子 $\mathrm e^{2x}$ 解得
+    $u(x)=\frac15(\mathrm e^{-2x}+2\sin x+4\cos x)$，
+    在 $[0,\pi/2]$ 上为正。用圆盘法得
+    \[
+      V=\pi\int_0^{\pi/2}u(x)\,\mathrm dx
+      =\frac\pi5\left(\frac{1-\mathrm e^{-\pi}}2+2+4\right)
+      =\frac\pi{10}(13-\mathrm e^{-\pi}).
+    \]
+
+  \item
+    \begin{enumerate}
+      \item $f'(x)=-\sin x+a$。由 $f'(5\pi/4)=0$ 得 $a=-\sqrt2/2$，
+        且 $f''(5\pi/4)=\sqrt2/2>0$，符合极小值条件。
+      \item $f'$ 在 $(0,5\pi/4)$ 上为负，在 $(5\pi/4,7\pi/4)$ 上为正，
+        在 $(7\pi/4,2\pi)$ 上为负。因此最大值只需比较 $f(0)=1$ 与 $f(7\pi/4)<0$，
+        最小值则比较 $f(5\pi/4)$ 与 $f(2\pi)$。两者之差为
+        \[
+          f(2\pi)-f(5\pi/4)=1+\frac{\sqrt2}{2}-\frac{3\sqrt2\pi}{8}>0,
+        \]
+        最后一个不等式可由 $\pi<16/5$ 得到。故最大值为 $1$，最小值为
+        $-\frac{\sqrt2}{2}\left(1+\frac{5\pi}{4}\right)$。
+        $f''=-\cos x$ 在 $\pi/2$ 和 $3\pi/2$ 两侧均变号，故拐点为
+        \[
+          \left(\frac\pi2,-\frac{\sqrt2\pi}{4}\right),\qquad
+          \left(\frac{3\pi}{2},-\frac{3\sqrt2\pi}{4}\right).
+        \]
+    \end{enumerate}
+
+  \item 由 $f(1,y)=a$，有 $f_y(1,y)=0$。先对 $x$ 分部积分，再换序对 $y$ 分部积分，得
+    \[
+      \begin{aligned}
+        \iint_D xy f''_{yx}\,\mathrm dx\,\mathrm dy
+        &=-\int_0^1\!\mathrm dx\int_0^1 y f_y(x,y)\,\mathrm dy\\
+        &=-\int_0^1 f(x,1)\,\mathrm dx+\iint_D f(x,y)\,\mathrm dx\,\mathrm dy=b-a.
+      \end{aligned}
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 令 $u=x$、$v=x-y$，按链式法则，
+        \[
+          g_x(x,y)=f_u(u,v)+f_v(u,v)=\mathrm e^{\cos(x-y)}[1-x\sin(x-y)]+x.
+        \]
+      \item 等式右端关于 $x$ 的一个原函数为 $x\mathrm e^{\cos(x-y)}+x^2/2$，
+        故 $g(x,y)=x\mathrm e^{\cos(x-y)}+x^2/2+C(y)$。
+        令 $x=y$，由 $g(y,y)=f(y,0)=y\mathrm e+y^2/2$ 得 $C(y)=0$。
+        再由 $f(u,v)=g(u,u-v)$，得到 $f(x,y)=x\mathrm e^{\cos y}+x^2/2$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $\boldsymbol\alpha,\boldsymbol\beta$ 是彼此正交的单位向量，
+        取 $\boldsymbol\gamma=(1,-2,1)^{\mathsf T}/\sqrt6$，与两者均正交。
+        令 $Q=(\boldsymbol\alpha,\boldsymbol\beta,\boldsymbol\gamma)$，则 $Q$ 正交。
+        作 $\boldsymbol x=Q\boldsymbol y$，有
+        $\boldsymbol\alpha^{\mathsf T}\boldsymbol x=y_1$、
+        $\boldsymbol\beta^{\mathsf T}\boldsymbol x=y_2$，所以标准形为 $y_1^2+2y_2^2$。
+      \item 取实对称矩阵 $P=Q\operatorname{diag}(1,\sqrt2,0)Q^{\mathsf T}$，则
+        $P^2=Q\operatorname{diag}(1,2,0)Q^{\mathsf T}
+        =\boldsymbol\alpha\boldsymbol\alpha^{\mathsf T}+2\boldsymbol\beta\boldsymbol\beta^{\mathsf T}$，
+        从而 $\boldsymbol x^{\mathsf T}P^2\boldsymbol x=f(\boldsymbol x)$。
+    \end{enumerate}
+\end{enumerate}
