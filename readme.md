@@ -23,7 +23,8 @@ yearly-paper/
 │   ├── 2021/main.tex
 │   ├── 2022/main.tex
 │   ├── 2023/main.tex
-│   └── 2024/main.tex
+│   ├── 2024/main.tex
+│   └── 2025/main.tex
 ├── math-2/
 │   ├── 2009/main.tex
 │   ├── 2010/main.tex
@@ -79,7 +80,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009–2024 年的做题本，数学二、数学三已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009–2025 年的做题本，数学二、数学三已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -144,6 +145,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2024 年数学（一）来源
 
 以郑州工商学院存档和新东方图版核对题面和分值。第 2 题保留 $x,y\ge0$ 及曲面上侧取向，投影积分统一记为区域 $D$。第 5 题用 TikZ 重绘，突出三个平面的公共交线。第 19 题据西安外事学院存档核对 $f'(0)=f'(1)$、$|f''(x)|\le1$ 和两问的绝对值。 [郑州工商学院存档](https://gjb.ztbu.edu.cn/2024_09/10_16/content-64823.html) · [新东方图版](https://cfiles.xdf.cn/contentaudit/upload/file/bead439db1ea4371908a43fab72a206e.pdf) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/2/44/D5/335CC768F01FC88CDE7A9F247F4_7E8D3961_4C7E6.pdf)
+
+## 2025 年数学（一）来源
+
+交叉核对三份题卷。第 3 题采用西安外事学院存档的区间 $[0,+\infty)$，第 17–22 题的分值以掌上考研题卷为准。第 20 题由旋转轴与母线的夹角求得底面半径 $\sqrt{2/3}$，重新计算外向通量。第 21、22 题各保留两问，第 21 题的非零条件为 $2u-s-t\ne0$。 [郑州工商学院存档](https://gjb.ztbu.edu.cn/2025_09/02_17/content-64824.html) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/F/34/3C/E53427A7070AE155EC2FF88073B_9EAE259B_511D6.pdf) · [掌上考研题卷](https://static.kaoyan.cn/file/question/2024/12/22/133d026c1ceb3798d3f36569763a7a98.pdf)
 
 ## 2009 年数学（二）来源
 

@@ -1,0 +1,470 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2025 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 设
+    \[
+      f(x)=\int_0^x\mathrm e^{t^2}\sin t\,\mathrm dt,\qquad
+      g(x)=\left(\int_0^x\mathrm e^{t^2}\,\mathrm dt\right)\sin^2x.
+    \]
+    下列哪项正确？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.25em]
+      \item $x=0$ 是 $f$ 和 $g$ 的极值点。
+      \item $x=0$ 是 $f$ 的极值点，$(0,0)$ 是 $y=g(x)$ 的拐点。
+      \item $x=0$ 是 $f$ 的极值点，$(0,0)$ 是 $y=f(x)$ 的拐点。
+      \item $(0,0)$ 是 $y=f(x)$ 和 $y=g(x)$ 的拐点。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item 对于以下两个级数，下列哪项正确？（\qquad）
+    \[
+      \text{\textcircled{\scriptsize 1}}\ \sum_{n=1}^{\infty}\sin\frac{n^3\pi}{n^2+1},
+      \qquad
+      \text{\textcircled{\scriptsize 2}}\ \sum_{n=1}^{\infty}(-1)^n
+        \left(\frac{1}{\sqrt[3]{n^2}}-\tan\frac{1}{\sqrt[3]{n^2}}\right).
+    \]
+    \choices{\textcircled{\scriptsize 1}、\textcircled{\scriptsize 2}均条件收敛}{\textcircled{\scriptsize 1}条件收敛，\textcircled{\scriptsize 2}绝对收敛}
+            {\textcircled{\scriptsize 1}绝对收敛，\textcircled{\scriptsize 2}条件收敛}{\textcircled{\scriptsize 1}、\textcircled{\scriptsize 2}均绝对收敛}
+
+  \Needspace{13\baselineskip}
+  \item 设 $f$ 在 $[0,+\infty)$ 上可导。下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.35em]
+      \item 若 $\displaystyle\lim_{x\to+\infty}f(x)$ 存在，则 $\displaystyle\lim_{x\to+\infty}f'(x)$ 存在。
+      \item 若 $\displaystyle\lim_{x\to+\infty}f'(x)$ 存在，则 $\displaystyle\lim_{x\to+\infty}f(x)$ 存在。
+      \item 若 $\displaystyle\lim_{x\to+\infty}\frac{1}{x}\int_0^x f(t)\,\mathrm dt$ 存在，
+        则 $\displaystyle\lim_{x\to+\infty}f(x)$ 存在。
+      \item 若 $\displaystyle\lim_{x\to+\infty}f(x)$ 存在，
+        则 $\displaystyle\lim_{x\to+\infty}\frac{1}{x}\int_0^x f(t)\,\mathrm dt$ 存在。
+    \end{enumerate}
+
+  \Needspace{16\baselineskip}
+  \item 设 $f(x,y)$ 连续。积分
+    $\displaystyle\int_{-2}^2\mathrm dx\int_{4-x^2}^4 f(x,y)\,\mathrm dy$
+    等于下列哪一项？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.35em]
+      \item $\displaystyle\int_0^4
+        \left[\int_{-2}^{-\sqrt{4-y}} f(x,y)\,\mathrm dx+
+          \int_{\sqrt{4-y}}^2 f(x,y)\,\mathrm dx\right]\mathrm dy$
+      \item $\displaystyle\int_0^4
+        \left[\int_{-2}^{\sqrt{4-y}} f(x,y)\,\mathrm dx+
+          \int_{\sqrt{4-y}}^2 f(x,y)\,\mathrm dx\right]\mathrm dy$
+      \item $\displaystyle\int_0^4
+        \left[\int_{-2}^{-\sqrt{4-y}} f(x,y)\,\mathrm dx+
+          \int_2^{\sqrt{4-y}} f(x,y)\,\mathrm dx\right]\mathrm dy$
+      \item $\displaystyle 2\int_0^4\mathrm dy\int_{\sqrt{4-y}}^2 f(x,y)\,\mathrm dx$
+    \end{enumerate}
+
+  \Needspace{5\baselineskip}
+  \item 二次型 $x_1^2+2x_1x_2+2x_1x_3$ 的正惯性指数为（\qquad）
+    \choices{$0$}{$1$}{$2$}{$3$}
+
+  \Needspace{7\baselineskip}
+  \item 设 $\alpha_1,\alpha_2,\alpha_3,\alpha_4$ 为 $n$ 维列向量，
+    $\alpha_1,\alpha_2$ 线性无关，$\alpha_1,\alpha_2,\alpha_3$ 线性相关，
+    且 $\alpha_1+\alpha_2+\alpha_4=0$。在空间直角坐标系 $O$-$xyz$ 中，
+    方程组 $x\alpha_1+y\alpha_2+z\alpha_3=\alpha_4$ 所表示的图形是（\qquad）
+    \choices{过原点的平面}{过原点的直线}{不过原点的平面}{不过原点的直线}
+
+  \Needspace{10\baselineskip}
+  \item 设 $n$ 阶矩阵 $A,B,C$ 满足 $r(A)+r(B)+r(C)=r(ABC)+2n$。考虑以下结论。
+    \[
+      \begin{alignedat}{2}
+        &\text{\textcircled{\scriptsize 1}}\quad r(ABC)+n=r(AB)+r(C), &\qquad
+        &\text{\textcircled{\scriptsize 2}}\quad r(AB)+n=r(A)+r(B),\\
+        &\text{\textcircled{\scriptsize 3}}\quad r(A)=r(B)=r(C)=n, &&
+          \text{\textcircled{\scriptsize 4}}\quad r(AB)=r(BC)=n.
+      \end{alignedat}
+    \]
+    其中正确的是（\qquad）
+    \choices{\textcircled{\scriptsize 1}\textcircled{\scriptsize 2}}{\textcircled{\scriptsize 1}\textcircled{\scriptsize 3}}{\textcircled{\scriptsize 2}\textcircled{\scriptsize 4}}{\textcircled{\scriptsize 3}\textcircled{\scriptsize 4}}
+
+  \Needspace{6\baselineskip}
+  \item 设 $(X,Y)$ 服从二维正态分布 $N(0,0;1,1;\rho)$，其中 $-1<\rho<1$。
+    对满足 $a^2+b^2=1$ 的实数 $a,b$，$D(aX+bY)$ 的最大值为（\qquad）
+    \choices{$1$}{$2$}{$1+|\rho|$}{$1+\rho^2$}
+
+  \Needspace{7\baselineskip}
+  \item 从总体 $B(1,0.1)$ 抽取简单随机样本 $X_1,\ldots,X_{20}$，记
+    $T=\sum_{i=1}^{20}X_i$。用泊松分布近似二项分布，可得 $P\{T\le1\}\approx$（\qquad）
+    \choices{$1/\mathrm e^2$}{$2/\mathrm e^2$}{$3/\mathrm e^2$}{$4/\mathrm e^2$}
+
+  \Needspace{13\baselineskip}
+  \item 设 $X_1,\ldots,X_n$ 是来自正态总体 $N(\mu,2)$ 的简单随机样本，
+    $\bar X=\frac1n\sum_{i=1}^n X_i$，$z_\alpha$ 是标准正态分布的上侧 $\alpha$ 分位数。
+    检验 $H_0\colon\mu\le1$ 对 $H_1\colon\mu>1$ 时，显著性水平为 $\alpha$ 的拒绝域是（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.35em]
+      \item $\left\{(X_1,\ldots,X_n)\,\middle|\,\bar X>1+\dfrac{2}{n}z_\alpha\right\}$
+      \item $\left\{(X_1,\ldots,X_n)\,\middle|\,\bar X>1+\dfrac{\sqrt2}{n}z_\alpha\right\}$
+      \item $\left\{(X_1,\ldots,X_n)\,\middle|\,\bar X>1+\dfrac2{\sqrt n}z_\alpha\right\}$
+      \item $\left\{(X_1,\ldots,X_n)\,\middle|\,\bar X>1+\sqrt{\dfrac2n}\,z_\alpha\right\}$
+    \end{enumerate}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\lim_{x\to0^+}\frac{x^x-1}{\ln x\,\ln(1-x)}=$ \blank。
+
+  \Needspace{7\baselineskip}
+  \item 已知函数
+    $f(x)=\begin{cases}0,&0\le x<\tfrac12,\\x^2,&\tfrac12\le x\le1\end{cases}$
+    的傅里叶级数为 $\displaystyle\sum_{n=1}^{\infty}b_n\sin(n\pi x)$。
+    记该级数的和函数为 $S(x)$，则 $S(-\tfrac72)=$ \blank。
+
+  \item 已知 $u(x,y,z)=xy^2z^3$，$\boldsymbol n=(2,2,-1)$，则
+    $\displaystyle\left.\frac{\partial u}{\partial\boldsymbol n}\right|_{(1,1,1)}=$ \blank。
+
+  \Needspace{6\baselineskip}
+  \item 有向曲线 $L$ 是抛物线 $y=1-x^2$ 上从 $(1,0)$ 到 $(-1,0)$ 的一段弧，则
+    \[
+      \int_L (y+\cos x)\,\mathrm dx+(2x+\cos y)\,\mathrm dy=\blank.
+    \]
+
+  \item 设 $A=\begin{pmatrix}4&2&-3\\a&3&-4\\b&5&-7\end{pmatrix}$。
+    若 $A^2\boldsymbol x=0$ 与 $A\boldsymbol x=0$ 的解集不同，则 $a-b=$ \blank。
+
+  \item 随机事件 $A,B$ 独立，且 $P(A)=2P(B)$，$P(A\cup B)=5/8$。
+    已知 $A,B$ 至少发生一个，求其中恰有一个发生的条件概率，结果为 \blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）计算
+    \[
+      \int_0^1\frac{\mathrm dx}{(x+1)(x^2-2x+2)}.
+    \]
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设 $f(u)$ 在 $(0,+\infty)$ 内二阶可导，记 $g(x,y)=f(x/y)$。若
+    \[
+      x^2\frac{\partial^2g}{\partial x^2}
+      +xy\frac{\partial^2g}{\partial x\partial y}
+      +y^2\frac{\partial^2g}{\partial y^2}=1,\qquad
+      g(x,x)=1,\qquad \frac{\partial g}{\partial x}(x,x)=\frac2x,
+    \]
+    求 $f(u)$。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）设 $f$ 在 $(a,b)$ 内可导。证明 $f'$ 在 $(a,b)$ 内严格单调增加的
+    充要条件为，对任意 $a<x_1<x_2<x_3<b$，有
+    \[
+      \frac{f(x_2)-f(x_1)}{x_2-x_1}
+      <
+      \frac{f(x_3)-f(x_2)}{x_3-x_2}.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item （12 分）将直线
+    $\begin{cases}x=0,\\y=0\end{cases}$
+    绕直线 $\begin{cases}x=t,\\y=t,\\z=t\end{cases}$（$t$ 为参数）旋转一周，得到曲面 $\Sigma$。
+    取 $\Sigma$ 介于平面 $x+y+z=0$ 与 $x+y+z=1$ 之间的外侧为 $\Sigma_1$。计算
+    \[
+      \iint_{\Sigma_1}x\,\mathrm dy\,\mathrm dz
+      +(y+1)\,\mathrm dz\,\mathrm dx+(z+2)\,\mathrm dx\,\mathrm dy.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item （12 分）设 $A=\begin{pmatrix}0&-1&2\\-1&0&2\\-1&-1&a\end{pmatrix}$，
+    已知 $1$ 为 $A$ 的特征多项式的重根。
+    \begin{enumerate}
+      \item 求 $a$。
+      \item 求满足 $A\alpha=\alpha+\beta$、$A^2\alpha=\alpha+2\beta$ 的所有非零列向量 $\alpha,\beta$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item （12 分）损失事件发生时，设投保人的损失额为 $X$，保险公司的赔付额为 $Y$。
+    两者的关系和 $X$ 的概率密度分别为
+    \[
+      Y=\begin{cases}
+        0,&X\le100,\\
+        X-100,&X>100,
+      \end{cases}
+      \qquad
+      f(x)=\begin{cases}
+        \dfrac{2\cdot100^2}{(100+x)^3},&x>0,\\
+        0,&x\le0.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $P\{Y>0\}$ 和 $EY$。
+      \item 设一年内这类损失事件发生 $N$ 次，其中产生 $M$ 次理赔。
+        已知 $N$ 服从参数为 $8$ 的泊松分布，给定 $N=n$（$n\ge1$）时，
+        $M$ 服从二项分布 $B(n,p)$，其中 $p=P\{Y>0\}$。求 $M$ 的分布。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{B。} 由微积分基本定理，$f'(x)=\mathrm e^{x^2}\sin x$，
+    因而 $f'(0)=0$，$f''(0)=1>0$，$f$ 在 $x=0$ 处有极小值。
+    另一方面，$\int_0^x\mathrm e^{t^2}\,\mathrm dt=x+O(x^3)$，
+    $\sin^2x=x^2+O(x^4)$，故 $g$ 在零点的泰勒展开为 $x^3+O(x^5)$。
+    因为 $g$ 在零点附近解析，所以 $g''(x)=6x+O(x^3)$，过零时变号。
+    因此 $(0,0)$ 是 $y=g(x)$ 的拐点。
+
+  \Needspace{11\baselineskip}
+  \item \textbf{B。} 令 $\theta_n=n\pi/(n^2+1)$，则第一个级数的通项为
+    $\sin(n\pi-\theta_n)=(-1)^{n+1}\sin\theta_n$。
+    $\theta_n$ 从 $\pi/2$ 单调降至 $0$，故交错级数收敛。
+    由于 $\sin\theta_n\sim\pi/n$，绝对值级数发散，所以\textcircled{\scriptsize 1}条件收敛。
+    对\textcircled{\scriptsize 2}令 $u=n^{-2/3}$，则 $u-\tan u\sim-u^3/3$。
+    通项的绝对值与 $1/(3n^2)$ 等价，所以\textcircled{\scriptsize 2}绝对收敛。
+
+  \Needspace{12\baselineskip}
+  \item \textbf{D。} 对 D，分子 $\int_0^x f(t)\,\mathrm dt$ 与分母 $x$ 的导数之比为 $f(x)$。
+    由于分母趋于无穷，且导数之比有有限极限，平均值也趋于 $\lim_{x\to+\infty} f(x)$。
+    A 的反例为 $f(x)=\sin(x^2)/(1+x)$，函数趋于零，导数含有振幅趋于 $2$ 的振荡项
+    $2x\cos(x^2)/(1+x)$。B 取 $f(x)=x$，导数恒为 $1$，函数没有有限极限。
+    C 取 $f(x)=\cos x$，平均值 $\sin x/x$ 趋于零，函数本身没有极限。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{A。} 积分区域由 $-2\le x\le2$ 和 $4-x^2\le y\le4$ 给出。
+    固定 $y\in[0,4]$ 后，$x^2\ge4-y$，故横截面为
+    $[-2,-\sqrt{4-y}]$ 与 $[\sqrt{4-y},2]$ 两段。分别对 $x$ 积分并相加，再对 $y$ 积分，得到 A。
+
+  \Needspace{6\baselineskip}
+  \item \textbf{B。} 配方得
+    $x_1^2+2x_1x_2+2x_1x_3=(x_1+x_2+x_3)^2-(x_2+x_3)^2$。
+    取 $y_1=x_1+x_2+x_3$、$y_2=x_2+x_3$、$y_3=x_3$，该变换可逆。
+    标准形 $y_1^2-y_2^2$ 中，正平方项只有一个。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{D。} 设 $\alpha_3=p\alpha_1+q\alpha_2$，并代入 $\alpha_4=-\alpha_1-\alpha_2$。
+    由于 $\alpha_1,\alpha_2$ 线性无关，方程等价于 $x+pz=-1$、$y+qz=-1$。
+    解集为 $(-1,-1,0)+z(-p,-q,1)$，是一条不过原点的直线。
+
+  \Needspace{12\baselineskip}
+  \item \textbf{A。} 对 $AB$ 和 $(AB)C$ 分别应用 Sylvester 秩不等式，得
+    \[
+      r(AB)+n-r(A)-r(B)\ge0,\qquad
+      r(ABC)+n-r(AB)-r(C)\ge0.
+    \]
+    由题设，两式左端之和为零，因此两式均取等号，即\textcircled{\scriptsize 1}、\textcircled{\scriptsize 2}成立。
+    取 $A=0$，$B=C=I_n$，题设等式成立，但 $r(A)=r(AB)=0$，故\textcircled{\scriptsize 3}、\textcircled{\scriptsize 4}均非必然成立。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{C。} $D(aX+bY)=a^2+b^2+2ab\rho=1+2ab\rho$。
+    由 $2|ab|\le a^2+b^2=1$，方差至多为 $1+|\rho|$。
+    取 $|a|=|b|=1/\sqrt2$，并使 $ab\rho\ge0$，即可达到上界。
+
+  \item \textbf{C。} $T$ 服从 $B(20,0.1)$。以参数为 $20\cdot0.1=2$ 的泊松分布近似，
+    得 $P\{T\le1\}\approx \mathrm e^{-2}+2\mathrm e^{-2}=3\mathrm e^{-2}$。
+
+  \Needspace{9\baselineskip}
+  \item \textbf{D。} $\bar X\sim N(\mu,2/n)$。对任一固定阈值 $c$，
+    $P_\mu\{\bar X>c\}$ 随 $\mu$ 增大而增大，所以在 $H_0$ 下于 $\mu=1$ 处最大。
+    此时 $(\bar X-1)/\sqrt{2/n}$ 服从标准正态分布。
+    令它大于 $z_\alpha$ 时拒绝 $H_0$，即 $\bar X>1+\sqrt{2/n}\,z_\alpha$，
+    最大拒绝概率正好为 $\alpha$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{答案 $-1$。} 因 $x\ln x\to0$，可将极限写成
+    \[
+      \lim_{x\to0^+}
+      \frac{\mathrm e^{x\ln x}-1}{x\ln x}\cdot\frac{x}{\ln(1-x)}
+      =1\cdot(-1)=-1.
+    \]
+
+  \Needspace{7\baselineskip}
+  \item \textbf{答案 $\frac18$。} 各正弦项均以 $2$ 为周期，因此
+    $S(-7/2)=S(1/2)$。由傅里叶级数的收敛定理，此处取函数左右极限的平均值，
+    即 $S(1/2)=\frac12(0+\frac14)=\frac18$。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{答案 $1$。} 梯度在 $(1,1,1)$ 处为 $(1,2,3)$，
+    方向 $\boldsymbol n$ 的单位向量为 $(2,2,-1)/3$。
+    两者的内积为 $(2+4-3)/3=1$。
+
+  \Needspace{10\baselineskip}
+  \item \textbf{答案 $\frac43-2\sin1$。}
+    取 $x$ 为参数，沿 $L$ 从 $1$ 到 $-1$，有 $y=1-x^2$、$\mathrm dy=-2x\,\mathrm dx$。
+    积分化为
+    \[
+      \int_1^{-1}\bigl[1-5x^2+\cos x-2x\cos(1-x^2)\bigr]\,\mathrm dx.
+    \]
+    最后一项是奇函数，在对称区间上的积分为零。其余各项积分得
+    $[x-\frac53x^3+\sin x]_1^{-1}=\frac43-2\sin1$。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{答案 $-4$。} 若 $A$ 可逆，两个齐次方程组都只有零解。
+    由题设知 $A$ 不可逆，因而 $\det A=0$。按第一列展开得
+    $\det A=-4-a+b$，从而 $a-b=-4$。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{答案 $\frac45$。} 设 $p=P(B)$，由独立性得
+    $P(A\cap B)=2p^2$，于是 $3p-2p^2=5/8$。
+    该方程的两根为 $1/4$ 与 $5/4$，概率只能取 $p=1/4$。
+    此时 $P(A\cap B)=1/8$，在至少发生一个的条件下，恰好发生一个的概率为
+    \[
+      \frac{P(A\cup B)-P(A\cap B)}{P(A\cup B)}
+      =\frac{5/8-1/8}{5/8}=\frac45.
+    \]
+\end{enumerate}
+
+\Needspace{10\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 部分分式分解给出
+    \[
+      \frac{1}{(x+1)(x^2-2x+2)}
+      =\frac{1}{5(x+1)}-\frac{x-1}{5[(x-1)^2+1]}
+       +\frac{2}{5[(x-1)^2+1]}.
+    \]
+    因而
+    \[
+      \left[\frac15\ln(x+1)-\frac1{10}\ln[(x-1)^2+1]
+            +\frac25\arctan(x-1)\right]_0^1
+      =\boxed{\frac{3\ln2+\pi}{10}}.
+    \]
+
+  \Needspace{15\baselineskip}
+  \item 令 $u=x/y$。由链式法则，
+    \[
+      \begin{aligned}
+        g_{xx}&=\frac{f''(u)}{y^2},\\
+        g_{xy}&=-\frac{u f''(u)+f'(u)}{y^2},\\
+        g_{yy}&=\frac{u^2 f''(u)+2u f'(u)}{y^2}.
+      \end{aligned}
+    \]
+    代入得 $u^2f''(u)+uf'(u)=1$，即 $(uf'(u))'=1/u$。
+    又 $g(x,x)=f(1)=1$，$g_x(x,x)=f'(1)/x$，所以 $f'(1)=2$。
+    从 $1$ 到 $u$ 积分得 $uf'(u)=\ln u+2$，再用 $f(1)=1$ 得
+    \[
+      \boxed{f(u)=\tfrac12(\ln u)^2+2\ln u+1},\qquad u>0.
+    \]
+
+  \Needspace{12\baselineskip}
+  \item \textbf{必要性。} 若 $f'$ 严格增加，在 $[x_1,x_2]$ 与 $[x_2,x_3]$ 上分别应用
+    拉格朗日中值定理。两段割线斜率分别为 $f'(\xi_1)$ 与 $f'(\xi_2)$，
+    其中 $\xi_1\in(x_1,x_2)$、$\xi_2\in(x_2,x_3)$，故第一段斜率严格小于第二段。
+
+    \textbf{充分性。} 对 $a<u<w<v<b$，记 $s(p,q)=[f(q)-f(p)]/(q-p)$。
+    在三点 $u,u+h,w$ 上应用条件并令 $h\to0^+$，得到 $f'(u)\le s(u,w)$。
+    在 $w,v-h,v$ 上应用条件并令 $h\to0^+$，得到 $s(w,v)\le f'(v)$。
+    再在 $u,w,v$ 上应用条件，就有
+    \[
+      f'(u)\le s(u,w)<s(w,v)\le f'(v).
+    \]
+    $u,v$ 可任取，故 $f'$ 严格增加。
+
+  \Needspace{17\baselineskip}
+  \item 旋转得到以原点为顶点的双叶圆锥，题给两平面之间的部分位于
+    轴向单位向量 $\boldsymbol e=(1,1,1)/\sqrt3$ 一侧。
+    圆锥半顶角 $\theta$ 是 $\boldsymbol e$ 与 $z$ 轴正向的夹角，
+    所以 $\cos\theta=1/\sqrt3$，$\tan\theta=\sqrt2$。
+    补上平面 $x+y+z=1$ 内的底面圆盘 $\Sigma_0$，围成高度 $h=1/\sqrt3$、
+    底面半径 $R=h\tan\theta=\sqrt{2/3}$ 的实心圆锥。
+
+    令 $\boldsymbol F=(x,y+1,z+2)$，则 $\operatorname{div}\boldsymbol F=3$。
+    由高斯公式，总外向通量为 $3\cdot\frac13\pi R^2 h=2\pi/(3\sqrt3)$。
+    在 $\Sigma_0$ 上，外法向为 $\boldsymbol e$，且
+    $\boldsymbol F\cdot\boldsymbol e=(x+y+z+3)/\sqrt3=4/\sqrt3$。
+    扣除底面通量，得到所求积分
+    \[
+      \frac{2\pi}{3\sqrt3}-\frac4{\sqrt3}\cdot\frac{2\pi}{3}
+      =\boxed{-\frac{2\pi}{\sqrt3}}.
+    \]
+
+  \Needspace{19\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 特征多项式可分解为
+        \[
+          \det(\lambda I-A)
+          =(\lambda-1)\bigl[(\lambda+1)(\lambda-a)+4\bigr].
+        \]
+        要使 $1$ 为重根，第二个因子在 $\lambda=1$ 处也为零，
+        所以 $2(1-a)+4=0$，得 $\boxed{a=3}$。
+      \item 此时 $B=A-I=(1,1,1)^{\mathsf T}(-1,-1,2)$，故 $B^2=0$。
+        第一式等价于 $\beta=B\alpha$，而 $A^2=I+2B$，所以代入后第二式自动成立。
+        令 $\alpha=(s,t,u)^{\mathsf T}$，全部解为
+        \[
+          \boxed{\alpha=(s,t,u)^{\mathsf T},\qquad
+          \beta=(2u-s-t)(1,1,1)^{\mathsf T},\qquad 2u-s-t\ne0}.
+        \]
+        最后一个条件保证 $\beta$ 非零，同时也保证 $\alpha$ 非零。
+    \end{enumerate}
+
+  \Needspace{20\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $x\ge0$，积分得 $P\{X>x\}=100^2/(100+x)^2$。
+        所以 $P\{Y>0\}=P\{X>100\}=\boxed{\tfrac14}$。
+        利用非负随机变量的尾积分公式，
+        \[
+          EY=\int_0^\infty P\{Y>t\}\,\mathrm dt
+            =\int_0^\infty\frac{100^2}{(200+t)^2}\,\mathrm dt
+            =\boxed{50}.
+        \]
+      \item $N=0$ 时 $M=0$。令 $p=1/4$，对任意整数 $m\ge0$，用全概率公式得
+        \[
+          \begin{aligned}
+            P\{M=m\}
+            &=\sum_{n=m}^\infty
+              \frac{\mathrm e^{-8}8^n}{n!}\binom nm p^m(1-p)^{n-m}\\
+            &=\frac{\mathrm e^{-8}(8p)^m}{m!}
+              \sum_{k=0}^\infty\frac{[8(1-p)]^k}{k!}
+             =\frac{\mathrm e^{-2}2^m}{m!}.
+          \end{aligned}
+        \]
+        因此 $M$ 服从参数为 $2$ 的泊松分布。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
