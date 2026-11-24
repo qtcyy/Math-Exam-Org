@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.55,line cap=round]
+  \foreach \offset/\angle/\panel in {0/-30/a,3.5/30/b} {
+    \begin{scope}[xshift=\offset cm]
+      \pgfmathsetmacro{\height}{1+sin(\angle)}
+      \pgfmathsetmacro{\px}{cos(\angle)}
+      \fill[gray!20] (180-\angle:1) ++(0,1)
+        arc[start angle=180-\angle,end angle=360+\angle,radius=1] -- cycle;
+      \draw (0,1) circle[radius=1];
+      \draw (-1.15,0) -- (1.38,0);
+      \draw[gray] (-1,1) -- (1,1);
+      \draw (0,1) -- (\px,\height);
+      \draw[dashed] (-\px,\height) -- (1.26,\height);
+      \draw[<->] (1.25,0) -- node[right] {$x$} (1.25,\height);
+      \fill (0,1) circle[radius=0.85pt] node[above left] {$O$};
+      \fill (\px,\height) circle[radius=0.85pt] node[above right] {$P$};
+      \node[below] at (0,-0.06) {（\panel）};
+    \end{scope}
+  }
+\end{tikzpicture}
