@@ -19,7 +19,8 @@ yearly-paper/
 │   ├── 2017/main.tex
 │   ├── 2018/main.tex
 │   ├── 2019/main.tex
-│   └── 2020/main.tex
+│   ├── 2020/main.tex
+│   └── 2021/main.tex
 ├── math-2/
 │   ├── 2009/main.tex
 │   ├── 2010/main.tex
@@ -75,7 +76,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009–2020 年的做题本，数学二、数学三已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009–2021 年的做题本，数学二、数学三已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -124,6 +125,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2020 年数学（一）来源
 
 综合考后图文版与完整排版稿核对 23 道题，答案解析重新推导。第 2 题采用题库与 Markdown 排版稿的选项顺序，C 项的分母为 $\sqrt{|x|}$。第 8 题 C、D 两项采用 $0.2$，第 15 题按「求极值」整理，第 18 题保留环形投影范围及曲面的下侧取向。 [中国教育在线考后图文版](https://kaoyan.eol.cn/shiti/shuxue/201912/t20191222_1700487.shtml) · [排版稿 PDF](https://kernel-cdn.niconi.org/2023-02-11/1676109498-853434-2020.pdf) · [数学一历年题库](https://www.csgraduates.com/study_methods/math/math1/2020/) · [Markdown 排版稿](https://github.com/TsekaLuk/Kaoyan-Math1-Papers/blob/main/papers/2020%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%28%E4%B8%80%29%E7%9C%9F%E9%A2%98.md)
+
+## 2021 年数学（一）来源
+
+以西安外事学院存档核对题序和题面，用同期题解复核公式及分值。第 6 题采用“两两正交”，第 7 题 C 项右下块依据新文道同期题解和 Markdown 题面采用 $AA^{\mathsf T}$，第 21 题第二问按高校存档求正定矩阵。 [西安外事学院存档](https://edu.xaiu.edu.cn/__local/A/82/2F/B6321C9DAB14C18B56BADCD4A3F_F5BD7903_60505.pdf) · [新文道同期题解](https://oss.hbxinwendao.com/website/upfiles/2021/0912/20210912094342981.pdf) · [新东方解答题](https://file.xdf.cn/uploads/210102/1113_210102103626gMIVAkvD4AfOThoW.pdf)
 
 ## 2009 年数学（二）来源
 
