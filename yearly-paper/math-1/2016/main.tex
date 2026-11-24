@@ -1,0 +1,447 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2016 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 若反常积分 $\displaystyle\int_0^{+\infty}\frac{\mathrm{d}x}{x^a(1+x)^b}$
+    收敛，则下列哪项成立？（\qquad）
+    \choices{$a<1$ 且 $b>1$}{$a>1$ 且 $b>1$}
+            {$a<1$ 且 $a+b>1$}{$a>1$ 且 $a+b>1$}
+
+  \item 已知 $f(x)=\begin{cases}
+      2(x-1),&x<1,\\
+      \ln x,&x\ge1.
+    \end{cases}$
+    以下哪个函数是 $f$ 的一个原函数？（\qquad）
+    \choices[0.5em]
+      {$F(x)=\begin{cases}(x-1)^2,&x<1,\\x(\ln x-1),&x\ge1\end{cases}$}
+      {$F(x)=\begin{cases}(x-1)^2,&x<1,\\x(\ln x+1)-1,&x\ge1\end{cases}$}
+      {$F(x)=\begin{cases}(x-1)^2,&x<1,\\x(\ln x+1)+1,&x\ge1\end{cases}$}
+      {$F(x)=\begin{cases}(x-1)^2,&x<1,\\x(\ln x-1)+1,&x\ge1\end{cases}$}
+
+  \item 若 $(1+x^2)^2-\sqrt{1+x^2}$ 与 $(1+x^2)^2+\sqrt{1+x^2}$
+    都是微分方程 $y'+p(x)y=q(x)$ 的解，则 $q(x)=$（\qquad）
+    \choices{$3x(1+x^2)$}{$-3x(1+x^2)$}
+            {$\dfrac{x}{1+x^2}$}{$-\dfrac{x}{1+x^2}$}
+
+  \Needspace{10\baselineskip}
+  \item 定义函数
+    \[
+      f(x)=\begin{cases}
+        x,&x\le0,\\[0.2em]
+        \dfrac1n,&\dfrac1{n+1}<x\le\dfrac1n,\quad n=1,2,\ldots
+      \end{cases}
+    \]
+    则下列哪项成立？（\qquad）
+    \choices{$0$ 是 $f$ 的第一类间断点}{$0$ 是 $f$ 的第二类间断点}
+            {$f$ 在 $0$ 处连续但不可导}{$f$ 在 $0$ 处可导}
+
+  \item 已知可逆矩阵 $A$ 与 $B$ 相似。以下哪项结论错误？（\qquad）
+    \choices{$A^{\mathsf T}$ 与 $B^{\mathsf T}$ 相似}{$A^{-1}$ 与 $B^{-1}$ 相似}
+            {$A+A^{\mathsf T}$ 与 $B+B^{\mathsf T}$ 相似}{$A+A^{-1}$ 与 $B+B^{-1}$ 相似}
+
+  \item 二次型 $f(x_1,x_2,x_3)=x_1^2+x_2^2+x_3^2+4x_1x_2+4x_1x_3+4x_2x_3$。
+    在空间直角坐标系中，$f(x_1,x_2,x_3)=2$ 表示哪种二次曲面？（\qquad）
+    \choices{单叶双曲面}{双叶双曲面}{椭球面}{柱面}
+
+  \item 设 $X\sim N(\mu,\sigma^2)$，其中 $\sigma>0$。记
+    $p=P\{X\le\mu+\sigma^2\}$，则下列哪项成立？（\qquad）
+    \choices{$p$ 随 $\mu$ 增大而增大}{$p$ 随 $\sigma$ 增大而增大}
+            {$p$ 随 $\mu$ 增大而减小}{$p$ 随 $\sigma$ 增大而减小}
+
+  \item 试验 $E$ 的三个可能结果 $A_1,A_2,A_3$ 两两互斥，各以概率 $1/3$ 出现。
+    独立进行两次试验，分别用 $X$ 和 $Y$ 记结果 $A_1$ 和 $A_2$ 的出现次数。
+    求 $X$ 与 $Y$ 的相关系数。（\qquad）
+    \choices{$-\dfrac12$}{$-\dfrac13$}{$\dfrac13$}{$\dfrac12$}
+\end{enumerate}
+
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\lim_{x\to0}
+    \frac{\int_0^x t\ln(1+t\sin t)\,\mathrm{d}t}{1-\cos(x^2)}=\blank$。
+
+  \item 向量场 $\boldsymbol A(x,y,z)=(x+y+z)\boldsymbol i+xy\boldsymbol j+z\boldsymbol k$
+    的旋度 $\operatorname{rot}\boldsymbol A=\blank$。
+
+  \item 设 $f(u,v)$ 可微，$z=z(x,y)$ 由 $(x+1)z-y^2=x^2f(x-z,y)$
+    确定。则 $\left.\mathrm{d}z\right|_{(0,1)}=\blank$。
+
+  \item 已知 $f(x)=\arctan x-\dfrac{x}{1+ax^2}$，且 $f'''(0)=1$。
+    则 $a=\blank$。
+
+  \item $\begin{vmatrix}
+      \lambda&-1&0&0\\
+      0&\lambda&-1&0\\
+      0&0&\lambda&-1\\
+      4&3&2&\lambda+1
+    \end{vmatrix}=\blank$。
+
+  \item 从总体 $N(\mu,\sigma^2)$ 中抽取简单随机样本 $X_1,\ldots,X_n$，
+    样本均值 $\overline X=9.5$。已知 $\mu$ 的 $95\%$ 双侧置信区间上限为 $10.8$，
+    则该区间为 $\blank$。
+\end{enumerate}
+
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）平面区域 $D$ 在极坐标下由
+    $2\le r\le 2(1+\cos\theta)$、$-\pi/2\le\theta\le\pi/2$ 给出。
+    计算 $\displaystyle\iint_D x\,\mathrm{d}x\,\mathrm{d}y$。
+
+  \item （10 分）函数 $y(x)$ 满足 $y''+2y'+ky=0$，其中 $0<k<1$。
+    \begin{enumerate}
+      \item 证明 $\displaystyle\int_0^{+\infty}y(x)\,\mathrm{d}x$ 收敛。
+      \item 若 $y(0)=y'(0)=1$，求上述反常积分的值。
+    \end{enumerate}
+
+  \item （10 分）设 $f_x(x,y)=(2x+1)\mathrm{e}^{2x-y}$ 且 $f(0,y)=y+1$，
+    $L_t$ 为从 $(0,0)$ 到 $(1,t)$ 的光滑曲线。计算
+    \[
+      I(t)=\int_{L_t}\bigl(f_x(x,y)\,\mathrm{d}x+f_y(x,y)\,\mathrm{d}y\bigr),
+    \]
+    并求 $I(t)$ 的最小值。
+
+  \item （10 分）有界区域 $\Omega$ 由平面 $2x+y+2z=2$ 与三个坐标平面围成，
+    $\Sigma$ 取 $\Omega$ 整个表面的外侧。计算
+    \[
+      I=\iint_\Sigma (x^2+1)\,\mathrm{d}y\,\mathrm{d}z
+        -2y\,\mathrm{d}z\,\mathrm{d}x+3z\,\mathrm{d}x\,\mathrm{d}y.
+    \]
+
+  \item （10 分）函数 $f$ 可导，$f(0)=1$，且 $0<f'(x)<1/2$。
+    数列 $\{x_n\}$ 满足 $x_{n+1}=f(x_n)$（$n=1,2,\ldots$）。证明
+    \begin{enumerate}
+      \item 级数 $\displaystyle\sum_{n=1}^\infty(x_{n+1}-x_n)$ 绝对收敛。
+      \item $\displaystyle\lim_{n\to\infty}x_n$ 存在并严格介于 $0$ 和 $2$ 之间。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设
+    \[
+      A=\begin{pmatrix}1&-1&-1\\2&a&1\\-1&1&a\end{pmatrix},
+      \qquad
+      B=\begin{pmatrix}2&2\\1&a\\-a-1&-2\end{pmatrix}.
+    \]
+    分别确定方程 $AX=B$ 无解、恰有一个解和有无穷多个解时的 $a$ 的取值；
+    在有解时给出解。
+
+  \item （11 分）设 $A=\begin{pmatrix}0&-1&1\\2&-3&0\\0&0&0\end{pmatrix}$。
+    \begin{enumerate}
+      \item 计算 $A^{99}$。
+      \item 三阶矩阵 $B=(\alpha_1,\alpha_2,\alpha_3)$ 满足 $B^2=BA$。
+        记 $B^{100}=(\beta_1,\beta_2,\beta_3)$，把各 $\beta_j$
+        写成 $\alpha_1,\alpha_2,\alpha_3$ 的线性组合。
+    \end{enumerate}
+
+  \item （11 分）二维随机变量 $(X,Y)$ 在区域
+    $D=\{(x,y):0<x<1,\ x^2<y<\sqrt{x}\}$ 上均匀分布。令
+    $U=\begin{cases}1,&X\le Y,\\0,&X>Y.\end{cases}$
+    \begin{enumerate}
+      \item 写出 $(X,Y)$ 的联合概率密度。
+      \item 判断 $U$ 与 $X$ 是否独立，并说明理由。
+      \item 求 $Z=U+X$ 的分布函数 $F(z)$。
+    \end{enumerate}
+
+  \item （11 分）总体 $X$ 的密度为
+    \[
+      f(x;\theta)=\begin{cases}
+        \dfrac{3x^2}{\theta^3},&0<x<\theta,\\[0.3em]
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    其中 $\theta>0$ 为未知参数。取简单随机样本 $X_1,X_2,X_3$，
+    记 $T=\max\{X_1,X_2,X_3\}$。
+    \begin{enumerate}
+      \item 求 $T$ 的概率密度。
+      \item 确定常数 $a$，使 $aT$ 是 $\theta$ 的无偏估计量。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。} 把积分在 $x=1$ 处分开。$x\to0^+$ 时，被积函数与 $x^{-a}$ 等价，
+    积分收敛要求 $a<1$。$x\to+\infty$ 时，被积函数与 $x^{-(a+b)}$ 等价，
+    积分收敛要求 $a+b>1$。两端条件同时满足才收敛。
+
+  \item \textbf{D。} 右段原函数的一般形式为 $x(\ln x-1)+C$，
+    因此含 $x(\ln x+1)$ 的 B、C 两项求导后都多出 $2$。
+    左段在 $x=1$ 处的极限是 $0$，右段值为 $-1+C$，连续要求 $C=1$。
+    此时两段导数在拼接处都趋于 $0=f(1)$，所以 D 在 $x=1$ 处也满足 $F'=f$。
+
+  \item \textbf{A。} 两解之差 $h(x)=2\sqrt{1+x^2}$ 满足 $h'+p(x)h=0$，
+    故 $p(x)=-x/(1+x^2)$。两解的平均 $g(x)=(1+x^2)^2$ 仍满足原方程，于是
+    \[
+      q(x)=g'(x)+p(x)g(x)=4x(1+x^2)-x(1+x^2)=3x(1+x^2).
+    \]
+
+  \item \textbf{D。} $f(0)=0$，左差商恒为 $1$。
+    对 $1/(n+1)<x\le1/n$，右差商满足
+    \[
+      1\le \frac{f(x)-f(0)}{x}=\frac1{nx}<\frac{n+1}{n}.
+    \]
+    $x\to0^+$ 时 $n\to\infty$，夹逼得到右导数也为 $1$，所以 $f'(0)=1$。
+
+  \item \textbf{C。} 若 $B=P^{-1}AP$，则
+    $B^{\mathsf T}=P^{\mathsf T}A^{\mathsf T}(P^{\mathsf T})^{-1}$，
+    $B^{-1}=P^{-1}A^{-1}P$，且 $B+B^{-1}=P^{-1}(A+A^{-1})P$。
+    取 $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ 与 $P=\operatorname{diag}(1,2)$，
+    则 $B=\begin{pmatrix}1&2\\0&1\end{pmatrix}$。
+    这时 $A+A^{\mathsf T}$ 的行列式为 $3$，$B+B^{\mathsf T}$ 的行列式为 $0$，二者不相似。
+
+  \item \textbf{B。} 二次型的矩阵为 $2\boldsymbol e\boldsymbol e^{\mathsf T}-I$，
+    其中 $\boldsymbol e=(1,1,1)^{\mathsf T}$。
+    在 $\boldsymbol e$ 的方向上特征值为 $5$，在正交补上特征值为 $-1$。
+    正交变换后曲面方程为 $5u^2-v^2-w^2=2$，即
+    $u=\pm\sqrt{(2+v^2+w^2)/5}$，是双叶双曲面。
+
+  \item \textbf{B。} 记标准正态分布函数为 $\Phi$。标准化得
+    $p=\Phi((\mu+\sigma^2-\mu)/\sigma)=\Phi(\sigma)$。
+    $\Phi$ 严格递增，因此 $p$ 随 $\sigma$ 增大而增大，与 $\mu$ 无关。
+
+  \item \textbf{A。} 对第 $i$ 次试验，分别记 $I_i,J_i$ 为 $A_1,A_2$ 的示性变量。
+    同次试验中 $I_iJ_i=0$，所以 $\operatorname{Cov}(I_i,J_i)=-1/9$。
+    两次试验独立，故 $\operatorname{Cov}(X,Y)=-2/9$。
+    又因 $X,Y$ 都服从二项分布 $\mathrm{Bin}(2,1/3)$，方差均为 $4/9$，
+    相关系数为 $(-2/9)/(4/9)=-1/2$。
+\end{enumerate}
+
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$\dfrac12$。} 在 $t=0$ 附近，
+    $t\sin t=t^2+O(t^4)$，所以 $t\ln(1+t\sin t)=t^3+O(t^5)$。
+    积分后分子为 $x^4/4+O(x^6)$，分母为 $x^4/2+O(x^8)$，两者相除即得极限。
+
+  \item \textbf{$\boldsymbol j+(y-1)\boldsymbol k$。} 按旋度的三个分量计算，
+    \[
+      \nabla\times\boldsymbol A
+      =\bigl(\partial_y z-\partial_z(xy),\
+       \partial_z(x+y+z)-\partial_x z,\
+       \partial_x(xy)-\partial_y(x+y+z)\bigr)
+      =(0,1,y-1).
+    \]
+
+  \item \textbf{$-\mathrm{d}x+2\,\mathrm{d}y$。} 在 $(x,y)=(0,1)$ 处，原方程给出 $z=1$。
+    右端 $x^2f(x-z,y)$ 的全微分在该点为 $0$，左端的全微分为
+    $\mathrm{d}z+\mathrm{d}x-2\,\mathrm{d}y$，解出 $\mathrm{d}z$ 即得。
+
+  \item \textbf{$\dfrac12$。} 在 $x=0$ 附近，
+    $\arctan x=x-x^3/3+O(x^5)$，且
+    $x/(1+ax^2)=x-ax^3+O(x^5)$。
+    因此 $f'''(0)=6(a-1/3)=1$，得到 $a=1/2$。
+
+  \item \textbf{$\lambda^4+\lambda^3+2\lambda^2+3\lambda+4$。}
+    沿末行展开，四个代数余子式依次为 $1,\lambda,\lambda^2,\lambda^3$。
+    故行列式为 $4+3\lambda+2\lambda^2+(\lambda+1)\lambda^3$。
+
+  \item \textbf{$(8.2,\,10.8)$。} 正态总体均值的等尾双侧置信区间以 $\overline X$ 为中点。
+    半宽为 $10.8-9.5=1.3$，所以置信下限是 $9.5-1.3=8.2$。
+\end{enumerate}
+
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 换用极坐标，被积函数连同面积元变成 $r^2\cos\theta\,\mathrm{d}r\,\mathrm{d}\theta$。
+    利用关于极轴的对称性，得到
+    \[
+      \begin{aligned}
+        \iint_D x\,\mathrm{d}x\,\mathrm{d}y
+        &=2\int_0^{\pi/2}\int_2^{2(1+\cos\theta)}
+                r^2\cos\theta\,\mathrm{d}r\,\mathrm{d}\theta\\
+        &=\frac{16}{3}\int_0^{\pi/2}
+          (3\cos^2\theta+3\cos^3\theta+\cos^4\theta)\,\mathrm{d}\theta\\
+        &=\frac{16}{3}\left(3\cdot\frac{\pi}{4}
+           +3\cdot\frac23+\frac{3\pi}{16}\right)
+          =\boxed{5\pi+\frac{32}{3}}.
+      \end{aligned}
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 特征根 $\lambda_\pm=-1\pm\sqrt{1-k}$ 相异且都为负，
+        所以通解是两个衰减指数函数的线性组合。两项均绝对可积，故原积分绝对收敛。
+        同时 $y(x),y'(x)$ 都趋于 $0$。
+      \item 对微分方程在 $[0,R]$ 上积分，得到
+        \[
+          y'(R)-y'(0)+2[y(R)-y(0)]+k\int_0^R y(x)\,\mathrm{d}x=0.
+        \]
+        令 $R\to+\infty$ 并代入初值，得积分为 $\boxed{3/k}$。
+    \end{enumerate}
+
+  \item 因为 $\partial_x(x\mathrm{e}^{2x-y})=(2x+1)\mathrm{e}^{2x-y}$，
+    结合 $f(0,y)=y+1$ 得 $f(x,y)=x\mathrm{e}^{2x-y}+y+1$。
+    积分是 $f$ 的全微分沿曲线的积分，因此
+    \[
+      I(t)=f(1,t)-f(0,0)=\boxed{\mathrm{e}^{2-t}+t}.
+    \]
+    由 $I'(t)=1-\mathrm{e}^{2-t}$，知 $t<2$ 时递减，$t>2$ 时递增，
+    故在 $t=2$ 处达到最小值 $\boxed{3}$。
+
+  \item 用高斯公式，外侧通量等于 $\Omega$ 上散度 $2x-2+3=2x+1$ 的三重积分。
+    固定 $x\in[0,1]$，截面由 $y,z\ge0$ 且 $y+2z\le2(1-x)$ 给出，
+    是面积为 $\frac12\cdot 2(1-x)\cdot(1-x)=(1-x)^2$ 的三角形。
+    故
+    \[
+      I=\int_0^1(2x+1)(1-x)^2\,\mathrm{d}x
+        =\int_0^1(1-3x^2+2x^3)\,\mathrm{d}x=\boxed{\frac12}.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 由中值定理，$|f(u)-f(v)|\le\frac12|u-v|$。代入相邻两项并迭代，得
+        \[
+          |x_{n+1}-x_n|\le 2^{-(n-1)}|x_2-x_1|,\qquad n\ge1.
+        \]
+        右侧对应的几何级数收敛，故所给级数绝对收敛。
+      \item 因 $x_{N+1}=x_1+\sum_{n=1}^N(x_{n+1}-x_n)$，数列收敛，记极限为 $L$。
+        由连续性 $L=f(L)$。又 $f(0)=1$，故 $L\ne0$。
+        中值定理给出 $L-1=f(L)-f(0)=f'(\xi)L$，其中 $\xi$ 在 $0$ 与 $L$ 之间。
+        因 $0<f'(\xi)<1/2$，得 $L=1/(1-f'(\xi))\in(1,2)$，从而 $0<L<2$。
+    \end{enumerate}
+
+  \item 对增广矩阵用第一行消去其下方的两个元素，得
+    \[
+      (A\mid B)\ \longrightarrow\
+      \left(\begin{array}{rrr|rr}
+        1&-1&-1&2&2\\
+        0&a+2&3&-3&a-4\\
+        0&0&a-1&1-a&0
+      \end{array}\right).
+    \]
+    \begin{enumerate}
+      \item $a=-2$ 时，后两行给 $X$ 第三行第二列的值分别为 $-2$ 和 $0$，无解。
+      \item $a\ne-2,1$ 时，三个主元均非零，回代得唯一解
+        $\displaystyle X=\begin{pmatrix}1&3a/(a+2)\\0&(a-4)/(a+2)\\-1&0\end{pmatrix}$。
+      \item $a=1$ 时，第三行为零，第二行要求 $X$ 后两行之和为 $(-1,-1)$。
+        代入第一行得 $X$ 第一行为 $(1,1)$，故有无穷多解
+        $\displaystyle X=\begin{pmatrix}1&1\\-1-s&-1-t\\s&t\end{pmatrix}$，
+        其中 $s,t\in\mathbb R$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $A$ 的特征多项式为 $\lambda(\lambda+1)(\lambda+2)$。
+        对应特征值 $-1,-2,0$，取特征向量依次为
+        \[
+          (1,1,0)^{\mathsf T},\qquad
+          (1,2,0)^{\mathsf T},\qquad
+          (3,2,2)^{\mathsf T}.
+        \]
+        将它们作为列组成 $P$，则 $A=P\operatorname{diag}(-1,-2,0)P^{-1}$。
+        记 $d=2^{99}$，得到
+        \[
+          A^{99}=P\operatorname{diag}(-1,-d,0)P^{-1}
+          =\begin{pmatrix}
+            d-2&1-d&2-d/2\\
+            2d-2&1-2d&2-d\\
+            0&0&0
+          \end{pmatrix}.
+        \]
+      \item 由 $B^2=BA$ 归纳得 $B^m=BA^{m-1}$。事实上，
+        若等式对 $m$ 成立，则 $B^{m+1}=B(BA^{m-1})=BA^m$。
+        从 $B^{100}=BA^{99}$ 逐列读出
+        \[
+          \begin{aligned}
+            \beta_1&=(d-2)\alpha_1+(2d-2)\alpha_2,\\
+            \beta_2&=(1-d)\alpha_1+(1-2d)\alpha_2,\\
+            \beta_3&=(2-d/2)\alpha_1+(2-d)\alpha_2.
+          \end{aligned}
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 区域面积为 $\int_0^1(\sqrt{x}-x^2)\,\mathrm{d}x=1/3$，
+        故联合密度为 $f_{X,Y}(x,y)=3$（$(x,y)\in D$），在其余区域为 $0$。
+      \item 对 $0<x<1$，$Y$ 在给定 $X=x$ 时均匀分布于 $(x^2,\sqrt{x})$，所以
+        \[
+          P\{U=0\mid X=x\}=\frac{x-x^2}{\sqrt{x}-x^2}.
+        \]
+        该比值在 $(0,1)$ 上连续，趋近于左端点时趋于 $0$，在 $x=1/4$ 处为 $3/7$。
+        因此条件概率随 $x$ 变化，$U$ 与 $X$ 不独立。
+      \item 在 $U=0$ 时 $Z=X$，在 $U=1$ 时 $Z=1+X$。
+        对 $0\le v\le1$，按直线 $y=x$ 两侧的截面宽度积分，得
+        \[
+          \begin{aligned}
+            P\{X\le v,U=0\}&=3\int_0^v(x-x^2)\,\mathrm{d}x
+              =\tfrac32v^2-v^3,\\
+            P\{X\le v,U=1\}&=3\int_0^v(\sqrt{x}-x)\,\mathrm{d}x
+              =2v^{3/2}-\tfrac32v^2.
+          \end{aligned}
+        \]
+        第一式在 $v=1$ 时为 $1/2$。两部分合并得到
+        \[
+          F(z)=\begin{cases}
+            0,&z<0,\\
+            \frac32 z^2-z^3,&0\le z<1,\\
+            \frac12+2(z-1)^{3/2}-\frac32(z-1)^2,&1\le z<2,\\
+            1,&z\ge2.
+          \end{cases}
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $0<t<\theta$ 时，$P\{X\le t\}=t^3/\theta^3$。
+        由三个样本独立，$P\{T\le t\}=P\{X\le t\}^3=t^9/\theta^9$。
+        $T$ 的分布函数在该区间外分别为 $0$ 和 $1$，且在端点连续，故密度为
+        \[
+          f_T(t)=\begin{cases}
+            \dfrac{9t^8}{\theta^9},&0<t<\theta,\\
+            0,&\text{其他}.
+          \end{cases}
+        \]
+      \item $E(T)=\int_0^\theta t\cdot 9t^8/\theta^9\,\mathrm{d}t=9\theta/10$。
+        令 $aE(T)=\theta$，得 $\boxed{a=10/9}$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

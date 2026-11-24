@@ -1,0 +1,199 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+
+\title{2016 年考研数学（一）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 若反常积分 $\displaystyle\int_0^{+\infty}\frac{\mathrm{d}x}{x^a(1+x)^b}$
+    收敛，则下列哪项成立？（\qquad）
+    \choices{$a<1$ 且 $b>1$}{$a>1$ 且 $b>1$}
+            {$a<1$ 且 $a+b>1$}{$a>1$ 且 $a+b>1$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知 $f(x)=\begin{cases}
+      2(x-1),&x<1,\\
+      \ln x,&x\ge1.
+    \end{cases}$
+    以下哪个函数是 $f$ 的一个原函数？（\qquad）
+    \choices[0.5em]
+      {$F(x)=\begin{cases}(x-1)^2,&x<1,\\x(\ln x-1),&x\ge1\end{cases}$}
+      {$F(x)=\begin{cases}(x-1)^2,&x<1,\\x(\ln x+1)-1,&x\ge1\end{cases}$}
+      {$F(x)=\begin{cases}(x-1)^2,&x<1,\\x(\ln x+1)+1,&x\ge1\end{cases}$}
+      {$F(x)=\begin{cases}(x-1)^2,&x<1,\\x(\ln x-1)+1,&x\ge1\end{cases}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 若 $(1+x^2)^2-\sqrt{1+x^2}$ 与 $(1+x^2)^2+\sqrt{1+x^2}$
+    都是微分方程 $y'+p(x)y=q(x)$ 的解，则 $q(x)=$（\qquad）
+    \choices{$3x(1+x^2)$}{$-3x(1+x^2)$}
+            {$\dfrac{x}{1+x^2}$}{$-\dfrac{x}{1+x^2}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 定义函数
+    \[
+      f(x)=\begin{cases}
+        x,&x\le0,\\[0.2em]
+        \dfrac1n,&\dfrac1{n+1}<x\le\dfrac1n,\quad n=1,2,\ldots
+      \end{cases}
+    \]
+    则下列哪项成立？（\qquad）
+    \choices{$0$ 是 $f$ 的第一类间断点}{$0$ 是 $f$ 的第二类间断点}
+            {$f$ 在 $0$ 处连续但不可导}{$f$ 在 $0$ 处可导}
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知可逆矩阵 $A$ 与 $B$ 相似。以下哪项结论错误？（\qquad）
+    \choices{$A^{\mathsf T}$ 与 $B^{\mathsf T}$ 相似}{$A^{-1}$ 与 $B^{-1}$ 相似}
+            {$A+A^{\mathsf T}$ 与 $B+B^{\mathsf T}$ 相似}{$A+A^{-1}$ 与 $B+B^{-1}$ 相似}
+  \end{practicequestion}
+
+  \begin{practicequestion} 二次型 $f(x_1,x_2,x_3)=x_1^2+x_2^2+x_3^2+4x_1x_2+4x_1x_3+4x_2x_3$。
+    在空间直角坐标系中，$f(x_1,x_2,x_3)=2$ 表示哪种二次曲面？（\qquad）
+    \choices{单叶双曲面}{双叶双曲面}{椭球面}{柱面}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $X\sim N(\mu,\sigma^2)$，其中 $\sigma>0$。记
+    $p=P\{X\le\mu+\sigma^2\}$，则下列哪项成立？（\qquad）
+    \choices{$p$ 随 $\mu$ 增大而增大}{$p$ 随 $\sigma$ 增大而增大}
+            {$p$ 随 $\mu$ 增大而减小}{$p$ 随 $\sigma$ 增大而减小}
+  \end{practicequestion}
+
+  \begin{practicequestion} 试验 $E$ 的三个可能结果 $A_1,A_2,A_3$ 两两互斥，各以概率 $1/3$ 出现。
+    独立进行两次试验，分别用 $X$ 和 $Y$ 记结果 $A_1$ 和 $A_2$ 的出现次数。
+    求 $X$ 与 $Y$ 的相关系数。（\qquad）
+    \choices{$-\dfrac12$}{$-\dfrac13$}{$\dfrac13$}{$\dfrac12$}
+  \end{practicequestion}
+\end{enumerate}
+
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\setlength{\draftspace}{22mm}
+
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} $\displaystyle\lim_{x\to0}
+    \frac{\int_0^x t\ln(1+t\sin t)\,\mathrm{d}t}{1-\cos(x^2)}=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 向量场 $\boldsymbol A(x,y,z)=(x+y+z)\boldsymbol i+xy\boldsymbol j+z\boldsymbol k$
+    的旋度 $\operatorname{rot}\boldsymbol A=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $f(u,v)$ 可微，$z=z(x,y)$ 由 $(x+1)z-y^2=x^2f(x-z,y)$
+    确定。则 $\left.\mathrm{d}z\right|_{(0,1)}=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知 $f(x)=\arctan x-\dfrac{x}{1+ax^2}$，且 $f'''(0)=1$。
+    则 $a=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} $\begin{vmatrix}
+      \lambda&-1&0&0\\
+      0&\lambda&-1&0\\
+      0&0&\lambda&-1\\
+      4&3&2&\lambda+1
+    \end{vmatrix}=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 从总体 $N(\mu,\sigma^2)$ 中抽取简单随机样本 $X_1,\ldots,X_n$，
+    样本均值 $\overline X=9.5$。已知 $\mu$ 的 $95\%$ 双侧置信区间上限为 $10.8$，
+    则该区间为 $\blank$。
+  \end{practicequestion}
+\end{enumerate}
+
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\setlength{\draftspace}{65mm}
+
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）平面区域 $D$ 在极坐标下由
+    $2\le r\le 2(1+\cos\theta)$、$-\pi/2\le\theta\le\pi/2$ 给出。
+    计算 $\displaystyle\iint_D x\,\mathrm{d}x\,\mathrm{d}y$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）函数 $y(x)$ 满足 $y''+2y'+ky=0$，其中 $0<k<1$。
+    \begin{enumerate}
+      \item 证明 $\displaystyle\int_0^{+\infty}y(x)\,\mathrm{d}x$ 收敛。
+      \item 若 $y(0)=y'(0)=1$，求上述反常积分的值。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）设 $f_x(x,y)=(2x+1)\mathrm{e}^{2x-y}$ 且 $f(0,y)=y+1$，
+    $L_t$ 为从 $(0,0)$ 到 $(1,t)$ 的光滑曲线。计算
+    \[
+      I(t)=\int_{L_t}\bigl(f_x(x,y)\,\mathrm{d}x+f_y(x,y)\,\mathrm{d}y\bigr),
+    \]
+    并求 $I(t)$ 的最小值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）有界区域 $\Omega$ 由平面 $2x+y+2z=2$ 与三个坐标平面围成，
+    $\Sigma$ 取 $\Omega$ 整个表面的外侧。计算
+    \[
+      I=\iint_\Sigma (x^2+1)\,\mathrm{d}y\,\mathrm{d}z
+        -2y\,\mathrm{d}z\,\mathrm{d}x+3z\,\mathrm{d}x\,\mathrm{d}y.
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）函数 $f$ 可导，$f(0)=1$，且 $0<f'(x)<1/2$。
+    数列 $\{x_n\}$ 满足 $x_{n+1}=f(x_n)$（$n=1,2,\ldots$）。证明
+    \begin{enumerate}
+      \item 级数 $\displaystyle\sum_{n=1}^\infty(x_{n+1}-x_n)$ 绝对收敛。
+      \item $\displaystyle\lim_{n\to\infty}x_n$ 存在并严格介于 $0$ 和 $2$ 之间。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）设
+    \[
+      A=\begin{pmatrix}1&-1&-1\\2&a&1\\-1&1&a\end{pmatrix},
+      \qquad
+      B=\begin{pmatrix}2&2\\1&a\\-a-1&-2\end{pmatrix}.
+    \]
+    分别确定方程 $AX=B$ 无解、恰有一个解和有无穷多个解时的 $a$ 的取值；
+    在有解时给出解。
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）设 $A=\begin{pmatrix}0&-1&1\\2&-3&0\\0&0&0\end{pmatrix}$。
+    \begin{enumerate}
+      \item 计算 $A^{99}$。
+      \item 三阶矩阵 $B=(\alpha_1,\alpha_2,\alpha_3)$ 满足 $B^2=BA$。
+        记 $B^{100}=(\beta_1,\beta_2,\beta_3)$，把各 $\beta_j$
+        写成 $\alpha_1,\alpha_2,\alpha_3$ 的线性组合。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）二维随机变量 $(X,Y)$ 在区域
+    $D=\{(x,y):0<x<1,\ x^2<y<\sqrt{x}\}$ 上均匀分布。令
+    $U=\begin{cases}1,&X\le Y,\\0,&X>Y.\end{cases}$
+    \begin{enumerate}
+      \item 写出 $(X,Y)$ 的联合概率密度。
+      \item 判断 $U$ 与 $X$ 是否独立，并说明理由。
+      \item 求 $Z=U+X$ 的分布函数 $F(z)$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）总体 $X$ 的密度为
+    \[
+      f(x;\theta)=\begin{cases}
+        \dfrac{3x^2}{\theta^3},&0<x<\theta,\\[0.3em]
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    其中 $\theta>0$ 为未知参数。取简单随机样本 $X_1,X_2,X_3$，
+    记 $T=\max\{X_1,X_2,X_3\}$。
+    \begin{enumerate}
+      \item 求 $T$ 的概率密度。
+      \item 确定常数 $a$，使 $aT$ 是 $\theta$ 的无偏估计量。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}
