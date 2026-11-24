@@ -1,0 +1,389 @@
+% 据完整题卷图版录入，并与同期转载、参考答案核对，来源见 readme.md。
+% 第 2 题保留非齐次与齐次的两个条件，第 5 题 D 项采用 r>s。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2010 年全国硕士研究生入学统一考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 已知
+    $\displaystyle\lim_{x\to0}\left[\frac1x-\left(\frac1x-a\right)\mathrm e^x\right]=1$。
+    则 $a=$（\qquad）
+    \choices{$0$}{$1$}{$2$}{$3$}
+
+  \Needspace{8\baselineskip}
+  \item $y_1,y_2$ 是一阶非齐次线性微分方程 $y'+p(x)y=q(x)$ 的两个特解。
+    若 $\lambda y_1+\mu y_2$ 满足原方程，且 $\lambda y_1-\mu y_2$ 满足对应的齐次方程，
+    则（\qquad）
+    \choices[0.55em]
+      {$\lambda=\dfrac12,\ \mu=\dfrac12$}{$\lambda=-\dfrac12,\ \mu=-\dfrac12$}
+      {$\lambda=\dfrac23,\ \mu=\dfrac13$}{$\lambda=\dfrac23,\ \mu=\dfrac23$}
+
+  \Needspace{6\baselineskip}
+  \item 函数 $f,g$ 均有二阶导数，且 $g''(x)<0$。
+    已知 $g$ 在 $x_0$ 处取极值 $a$，下列哪项足以保证 $f(g(x))$ 在 $x_0$ 处取极大值？（\qquad）
+    \choices{$f'(a)<0$}{$f'(a)>0$}{$f''(a)<0$}{$f''(a)>0$}
+
+  \Needspace{5\baselineskip}
+  \item 记 $f(x)=(\ln x)^{10}$、$g(x)=x$、$h(x)=\mathrm e^{x/10}$。
+    对充分大的 $x$，三者的大小关系是（\qquad）
+    \choices{$g(x)<h(x)<f(x)$}{$h(x)<g(x)<f(x)$}
+            {$f(x)<g(x)<h(x)$}{$g(x)<f(x)<h(x)$}
+
+  \Needspace{6\baselineskip}
+  \item 向量组 I 的每个向量 $\alpha_1,\ldots,\alpha_r$ 都可由向量组 II
+    的向量 $\beta_1,\ldots,\beta_s$ 线性表示。下列判断正确的是（\qquad）
+    \choices{若 I 线性无关，则 $r\le s$}{若 I 线性相关，则 $r>s$}
+            {若 II 线性无关，则 $r\le s$}{若 II 线性相关，则 $r>s$}
+
+  \Needspace{13\baselineskip}
+  \item 四阶实对称矩阵 $A$ 满足 $A^2+A=O$，且 $r(A)=3$。
+    那么 $A$ 相似于（\qquad）
+    \choices[0.65em]
+      {$\begin{pmatrix}1&0&0&0\\0&1&0&0\\0&0&1&0\\0&0&0&0\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0&0\\0&1&0&0\\0&0&-1&0\\0&0&0&0\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&0\end{pmatrix}$}
+      {$\begin{pmatrix}-1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&0\end{pmatrix}$}
+
+  \Needspace{10\baselineskip}
+  \item 随机变量 $X$ 的分布函数是
+    \[
+      F(x)=\begin{cases}
+        0,&x<0,\\
+        \frac12,&0\le x<1,\\
+        1-\mathrm e^{-x},&x\ge1.
+      \end{cases}
+    \]
+    则 $P(X=1)=$（\qquad）
+    \choices{$0$}{$\dfrac12$}{$\dfrac12-\mathrm e^{-1}$}{$1-\mathrm e^{-1}$}
+
+  \Needspace{10\baselineskip}
+  \item 设 $f_1$ 是标准正态分布的密度，$f_2$ 是 $[-1,3]$ 上均匀分布的密度。
+    若下列函数也是概率密度，
+    \[
+      f(x)=\begin{cases}
+        af_1(x),&x\le0,\\
+        bf_2(x),&x>0,
+      \end{cases}\qquad a>0,\quad b>0,
+    \]
+    则 $a,b$ 满足（\qquad）
+    \choices{$2a+3b=4$}{$3a+2b=4$}{$a+b=1$}{$a+b=2$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 可导函数 $y=y(x)$ 由
+    $\displaystyle\int_0^{x+y}\mathrm e^{-t^2}\,\mathrm dt
+      =\int_0^x x\sin(t^2)\,\mathrm dt$
+    确定。则 $\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{x=0}=$\blank。
+
+  \item 在 $x\ge\mathrm e$ 上，$G$ 为曲线
+    $y=1/\sqrt{x(1+\ln^2x)}$ 下方且在 $x$ 轴上方的区域。
+    $G$ 绕 $x$ 轴旋转所得立体的体积是 \blank。
+
+  \item 某商品的收益为 $R(p)$，其中 $p$ 是价格，收益弹性为 $1+p^3$。若 $R(1)=1$，
+    则 $R(p)=$\blank。
+
+  \item 曲线 $y=x^3+ax^2+bx+1$ 的一个拐点为 $(-1,0)$，则 $b=$\blank。
+
+  \item 三阶矩阵 $A,B$ 满足 $|A|=3$、$|B|=2$、$|A^{-1}+B|=2$，则
+    $|A+B^{-1}|=$\blank。
+
+  \item 从正态总体 $N(\mu,\sigma^2)$（$\sigma>0$）抽得简单随机样本
+    $X_1,\ldots,X_n$。若 $\displaystyle T=\frac1n\sum_{i=1}^n X_i^2$，
+    则 $E(T)=$\blank。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求极限
+    $\displaystyle\lim_{x\to+\infty}\bigl(x^{1/x}-1\bigr)^{1/\ln x}$。
+
+  \item （10 分）区域 $D$ 由曲线 $x=\sqrt{1+y^2}$ 和直线
+    $x+\sqrt2\,y=0$、$x-\sqrt2\,y=0$ 围成。求
+    $\displaystyle\iint_D(x+y)^3\,\mathrm dx\,\mathrm dy$。
+
+  \item （10 分）在 $x^2+y^2+z^2=10$ 的约束下，求 $u=xy+2yz$ 的最大值和最小值。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）对正整数 $n$，完成下列两问。
+    \begin{enumerate}
+      \item 比较下列两个反常积分的大小，并说明理由。
+        \[
+          \int_0^1|\ln t|[\ln(1+t)]^n\,\mathrm dt,\qquad
+          \int_0^1t^n|\ln t|\,\mathrm dt.
+        \]
+      \item 以 $u_n$ 记第一个积分，求 $\displaystyle\lim_{n\to\infty}u_n$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （10 分）$f$ 在 $[0,3]$ 上连续、在 $(0,3)$ 内二阶可导，并且
+    \[
+      2f(0)=\int_0^2f(x)\,\mathrm dx=f(2)+f(3).
+    \]
+    \begin{enumerate}
+      \item 证明 $(0,2)$ 中存在一点 $\eta$，满足 $f(\eta)=f(0)$。
+      \item 证明 $(0,3)$ 中存在一点 $\xi$，满足 $f''(\xi)=0$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）给定
+    \[
+      A=\begin{pmatrix}\lambda&1&1\\0&\lambda-1&0\\1&1&\lambda\end{pmatrix},\qquad
+      b=\begin{pmatrix}a\\1\\1\end{pmatrix}.
+    \]
+    已知 $Ax=b$ 有两个不同的解。
+    \begin{enumerate}
+      \item 求 $\lambda,a$。
+      \item 写出方程组的通解。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）给定 $A=\begin{pmatrix}0&-1&4\\-1&3&a\\4&a&0\end{pmatrix}$。
+    设 $Q$ 是正交矩阵，$Q^{\mathsf T}AQ$ 为对角矩阵，
+    且 $Q$ 的第一列为 $\frac1{\sqrt6}(1,2,1)^{\mathsf T}$。求 $a$ 和 $Q$。
+
+  \Needspace{6\baselineskip}
+  \item （11 分）$(X,Y)$ 在 $\mathbb R^2$ 上的联合概率密度为
+    $f(x,y)=A\mathrm e^{-2x^2+2xy-y^2}$。求常数 $A$，以及给定 $X=x$ 时 $Y$ 的条件密度
+    $f_{Y\mid X}(y\mid x)$。
+
+  \Needspace{7\baselineskip}
+  \item （11 分）箱中有 $1$ 个红球、$2$ 个白球和 $3$ 个黑球，从中随机取出 $2$ 个球。
+    记 $X$ 为取到的红球数，$Y$ 为取到的白球数。
+    \begin{enumerate}
+      \item 求 $(X,Y)$ 的联合概率分布。
+      \item 求 $\operatorname{Cov}(X,Y)$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{C。}
+    括号内等于 $(1-\mathrm e^x)/x+a\mathrm e^x$，极限是 $a-1$。
+    由 $a-1=1$ 得 $a=2$。
+
+  \item \textbf{A。}
+    定义线性算子 $L[y]=y'+p(x)y$，则 $L[y_1]=L[y_2]=q$。
+    对题中的两个线性组合应用 $L$，分别得到
+    $(\lambda+\mu)q=q$、$(\lambda-\mu)q=0$。
+    由于 $q$ 不恒为零，解得 $\lambda=\mu=1/2$。
+
+  \item \textbf{B。}
+    由 $g$ 在 $x_0$ 处取极值得 $g'(x_0)=0$。所以 $(f\circ g)'(x_0)=0$，
+    且 $(f\circ g)''(x_0)=f'(a)g''(x_0)$。选项 B 使该二阶导数为负，故复合函数在此取极大值。
+
+  \item \textbf{C。}
+    令 $t=\ln x$，则 $(\ln x)^{10}/x=t^{10}\mathrm e^{-t}\to0$。
+    同样，$x/\mathrm e^{x/10}\to0$。两组比值对充分大的 $x$ 都不到 $1$，所以 $f(x)<g(x)<h(x)$。
+
+  \item \textbf{A。}
+    $\operatorname{span}(\alpha_1,\ldots,\alpha_r)$ 是
+    $\operatorname{span}(\beta_1,\ldots,\beta_s)$ 的子空间。
+    若 I 线性无关，左侧空间的维数是 $r$，右侧维数至多为 $s$，从而 $r\le s$。
+
+  \item \textbf{D。}
+    实对称矩阵 $A$ 可以正交对角化，且每个特征值满足 $\lambda^2+\lambda=0$。
+    秩为 $3$ 意味着恰有三个非零特征值，因此对角元可依次取 $-1,-1,-1,0$。
+
+  \item \textbf{C。}
+    $P(X=1)$ 是 $F$ 在 $1$ 处的跳跃大小，
+    $F(1)-F(1^-)=(1-\mathrm e^{-1})-1/2=1/2-\mathrm e^{-1}$。
+
+  \item \textbf{A。}
+    标准正态分布在非正半轴的概率为 $1/2$，而均匀分布在 $(0,3]$ 的概率为 $3/4$。
+    $f$ 在全轴上的积分为 $a/2+3b/4$，令它等于 $1$ 即得 $2a+3b=4$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$-1$。}
+    代入 $x=0$，右端为零，且左端的被积函数恒正，所以 $y(0)=0$。
+    将右端写成 $x\int_0^x\sin(t^2)\,\mathrm dt$，其在 $x=0$ 处的导数为零。
+    左端在该点的导数为 $1+y'(0)$，故 $y'(0)=-1$。
+
+  \item \textbf{$\pi^2/4$。}
+    用圆盘法，再令 $t=\ln x$，可得
+    \[
+      V=\pi\int_{\mathrm e}^{+\infty}\frac{\mathrm dx}{x(1+\ln^2x)}
+       =\pi\int_1^{+\infty}\frac{\mathrm dt}{1+t^2}
+       =\frac{\pi^2}{4}.
+    \]
+
+  \item \textbf{$p\,\mathrm e^{(p^3-1)/3}$。}
+    由收益弹性的定义，有 $pR'(p)/R(p)=1+p^3$。
+    即 $(\ln R)'=1/p+p^2$，从 $1$ 积分到 $p$ 得
+    $\ln R(p)=\ln p+(p^3-1)/3$。
+
+  \item \textbf{$3$。}
+    $y''=6x+2a$ 在 $x=-1$ 处为零，故 $a=3$。
+    再将 $(-1,0)$ 代入曲线方程，得到 $3-b=0$。
+
+  \item \textbf{$3$。}
+    $A+B^{-1}=A(A^{-1}+B)B^{-1}$，取行列式得 $3\cdot2/2=3$。
+
+  \item \textbf{$\mu^2+\sigma^2$。}
+    各 $X_i$ 的二阶原点矩均为 $E(X_i^2)=\operatorname{Var}(X_i)+[E(X_i)]^2$，
+    $E(T)$ 就是这些二阶矩的平均。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 记 $t=(\ln x)/x$。当 $x\to+\infty$ 时，$t\to0^+$，
+    故 $x^{1/x}-1=\mathrm e^t-1=t(1+o(1))$。
+    原式取对数后为
+    \[
+      \frac{\ln(x^{1/x}-1)}{\ln x}
+       =\frac{\ln\ln x-\ln x+o(1)}{\ln x}\longrightarrow-1.
+    \]
+    取指数后，所求极限为 $\mathrm e^{-1}$。
+
+  \item 两条直线与曲线的交点满足 $|y|=1$，故
+    $D=\{(x,y)\mid |y|\le1,\ \sqrt2|y|\le x\le\sqrt{1+y^2}\}$。
+    这个区域关于 $x$ 轴对称。展开 $(x+y)^3$ 后，含 $y$ 奇次幂的项在积分中相消。
+    剩下
+    \begin{align*}
+      \iint_D(x+y)^3\,\mathrm dx\,\mathrm dy
+       &=2\int_0^1\left[\frac{x^4}{4}+\frac32x^2y^2\right]_{x=\sqrt2y}^{x=\sqrt{1+y^2}}
+         \mathrm dy\\
+       &=2\int_0^1\left(\frac14+2y^2-\frac94y^4\right)\mathrm dy
+        =\frac{14}{15}.
+    \end{align*}
+
+  \item 将目标函数写成 $u=y(x+2z)$。由柯西不等式及 $2ab\le a^2+b^2$，
+    \[
+      |u|\le\sqrt5\,|y|\sqrt{x^2+z^2}
+       \le\frac{\sqrt5}{2}(x^2+y^2+z^2)=5\sqrt5.
+    \]
+    取 $(x,y,z)=(1,\sqrt5,2)$ 与 $(1,-\sqrt5,2)$ 分别达到上、下界，
+    所以最大值为 $5\sqrt5$，最小值为 $-5\sqrt5$。
+
+  \Needspace{8\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $0<t<1$，有 $0<\ln(1+t)<t$。取 $n$ 次幂后乘以 $|\ln t|$ 并积分，
+        第一个积分严格小于第二个。第二个积分收敛，因此第一个也收敛。
+      \item 由于 $t^{n+1}\ln t\to0$（$t\to0^+$），分部积分得
+        \[
+          \int_0^1t^n|\ln t|\,\mathrm dt=\frac1{(n+1)^2}.
+        \]
+        因而 $0<u_n<1/(n+1)^2$，由夹逼定理 $u_n\to0$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $f$ 在 $[0,2]$ 上的平均值为 $f(0)$。
+        若 $f$ 在该区间恒定，可任取 $\eta\in(0,2)$。
+        否则平均值严格介于最小值与最大值之间，由连续性可在 $(0,2)$ 内取到。
+      \item $f(2)+f(3)=2f(0)$，故介值定理给出 $c\in[2,3]$ 使 $f(c)=f(0)$。
+        由 $f(0)=f(\eta)=f(c)$，分别在 $[0,\eta]$、$[\eta,c]$ 上用罗尔定理，
+        得到两个不同的 $f'$ 的零点。再对这两点间的 $f'$ 用罗尔定理，即有
+        $f''(\xi)=0$，其中 $\xi\in(0,3)$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 方程组有两个不同的解，所以
+        $\det A=(\lambda-1)^2(\lambda+1)=0$。
+        $\lambda=1$ 时第二式为 $0=1$，故只可能 $\lambda=-1$。
+        此时 $x_2=-1/2$。第一式与第三式相加得 $2x_2=a+1$，故 $a=-2$。
+      \item 其余约束化为 $x_1-x_3=3/2$，所以通解为
+        $x=(3/2,-1/2,0)^{\mathsf T}+s(1,0,1)^{\mathsf T}$，$s\in\mathbb R$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item $(1,2,1)^{\mathsf T}$ 必为 $A$ 的特征向量。由
+    \[
+      A(1,2,1)^{\mathsf T}=(2,5+a,4+2a)^{\mathsf T}
+    \]
+    知特征值为 $2$，并得 $a=-1$。此时 $(1,-1,1)^{\mathsf T}$、
+    $(1,0,-1)^{\mathsf T}$ 分别对应特征值 $5,-4$，且与第一列两两正交。
+    各自单位化后可取
+    \[
+      Q=\begin{pmatrix}
+        1/\sqrt6&1/\sqrt3&1/\sqrt2\\
+        2/\sqrt6&-1/\sqrt3&0\\
+        1/\sqrt6&1/\sqrt3&-1/\sqrt2
+      \end{pmatrix},\qquad
+      Q^{\mathsf T}AQ=\operatorname{diag}(2,5,-4).
+    \]
+    其余解由交换后两列或分别改变它们的符号得到。
+
+  \Needspace{9\baselineskip}
+  \item 指数配方得 $-2x^2+2xy-y^2=-x^2-(y-x)^2$。
+    先对 $y$ 积分，边缘密度为 $f_X(x)=A\sqrt\pi\,\mathrm e^{-x^2}$。
+    再对 $x$ 在全轴积分，令结果 $A\pi=1$，得 $A=1/\pi$。
+    因此
+    \[
+      f_{Y\mid X}(y\mid x)=\frac{f(x,y)}{f_X(x)}
+       =\frac1{\sqrt\pi}\,\mathrm e^{-(y-x)^2},\qquad x,y\in\mathbb R.
+    \]
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 一共有 $\binom62=15$ 个等可能的取法。取到 $i$ 个红球和 $j$ 个白球时，
+        其余 $2-i-j$ 个都是黑球。于是
+        \[
+          P(X=i,Y=j)=\frac{\binom1i\binom2j\binom3{2-i-j}}{15}
+        \]
+        对可行的 $i,j$ 成立。用概率表表示为
+        \[
+          \begin{array}{c|ccc}
+            X\backslash Y&0&1&2\\ \hline
+            0&1/5&2/5&1/15\\
+            1&1/5&2/15&0
+          \end{array}
+        \]
+      \item 从表中得 $E(X)=1/3$、$E(Y)=2/3$、$E(XY)=2/15$，
+        故 $\operatorname{Cov}(X,Y)=2/15-(1/3)(2/3)=-4/45$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
