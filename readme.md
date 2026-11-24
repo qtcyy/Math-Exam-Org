@@ -12,6 +12,7 @@ yearly-paper/
 │   ├── 2010/main.tex
 │   ├── 2011/main.tex
 │   ├── 2012/main.tex
+│   ├── 2013/main.tex
 │   ├── 2018/main.tex
 │   ├── 2019/main.tex
 │   └── 2020/main.tex
@@ -51,7 +52,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009、2010、2011、2012、2018、2019、2020 年的做题本，数学二已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009–2013、2018–2020 年的做题本，数学二已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -68,6 +69,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2012 年数学（一）来源
 
 依据同期参考题解 PDF 的图文题面，与数学一历年题库交叉核对，解析重新推导。第 3 题保留分母中的绝对值，第 14 题使用条件概率 $P(AB\mid\overline C)$。第 20 题在 $a=1$ 时方程组无解，仅 $a=-1$ 时有无穷多解。 [中国考研网参考题解](https://www.chinakaoyan.com/up_files/FCK/File/news/2012/01/12/2012shuxueyishitidaan01.pdf) · [数学一历年题库](https://www.csgraduates.com/study_methods/math/math1/2012/)
+
+## 2013 年数学（一）来源
+
+综合海文版题解、完整题卷与历年题库核对题面，逐题重新推导解析。第 2 题 B 项采用 $x+y+z=0$，第 4 题 D 项采用 $I_4$。第 21 题第一个平方项的系数采用 $2$，第 22 题的密度采用 $x^2/9$。 [海文版题解](https://doc.kmf.com/ky_material/ef/f3/eff3b03c974dc2c918e3d3ba1ccda495.pdf) · [数学一历年题库](https://www.csgraduates.com/study_methods/math/math1/2013/)
 
 ## 2018 年数学（一）来源
 

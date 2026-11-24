@@ -1,0 +1,445 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2013 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 常数 $k,c$ 满足 $c\ne0$，且
+    $\displaystyle\lim_{x\to0}\frac{x-\arctan x}{x^k}=c$。求 $k,c$。（\qquad）
+    \choices{$k=2,\ c=-\dfrac12$}{$k=2,\ c=\dfrac12$}
+            {$k=3,\ c=-\dfrac13$}{$k=3,\ c=\dfrac13$}
+
+  \item 求曲面 $x^2+\cos(xy)+yz+x=0$ 在 $(0,1,-1)$ 处的切平面方程。（\qquad）
+    \choices{$x-y+z=-2$}{$x+y+z=0$}{$x-2y+z=-3$}{$x-y-z=0$}
+
+  \Needspace{9\baselineskip}
+  \item 对 $f(x)=\left|x-\frac12\right|$，记
+    $b_n=2\int_0^1 f(x)\sin(n\pi x)\,\mathrm dx$（$n=1,2,\ldots$），并令
+    $S(x)=\sum_{n=1}^{\infty}b_n\sin(n\pi x)$。则 $S\!\left(-\dfrac94\right)=$（\qquad）
+    \choices{$\dfrac34$}{$\dfrac14$}{$-\dfrac14$}{$-\dfrac34$}
+
+  \Needspace{13\baselineskip}
+  \item 取下列四条曲线，方向均为逆时针，
+    \[
+      \begin{aligned}
+        L_1&:\ x^2+y^2=1, & L_2&:\ x^2+y^2=2,\\
+        L_3&:\ x^2+2y^2=2, & L_4&:\ 2x^2+y^2=2.
+      \end{aligned}
+    \]
+    记
+    \[
+      I_i=\oint_{L_i}\left(y+\frac{y^3}{6}\right)\mathrm dx
+            +\left(2x-\frac{x^3}{3}\right)\mathrm dy,\qquad i=1,2,3,4.
+    \]
+    则 $\max\{I_1,I_2,I_3,I_4\}=$（\qquad）
+    \choices{$I_1$}{$I_2$}{$I_3$}{$I_4$}
+
+  \Needspace{9\baselineskip}
+  \item $A,B,C$ 均为 $n$ 阶矩阵，$AB=C$，且 $B$ 可逆。下列哪一项一定成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.3em]
+      \item $C$ 的行向量组与 $A$ 的行向量组等价。
+      \item $C$ 的列向量组与 $A$ 的列向量组等价。
+      \item $C$ 的行向量组与 $B$ 的行向量组等价。
+      \item $C$ 的列向量组与 $B$ 的列向量组等价。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item 下列两个矩阵相似的充要条件是什么？（\qquad）
+    \[
+      \begin{pmatrix}1&a&1\\a&b&a\\1&a&1\end{pmatrix},
+      \qquad
+      \begin{pmatrix}2&0&0\\0&b&0\\0&0&0\end{pmatrix}.
+    \]
+    \choices{$a=0,\ b=2$}{$a=0$，$b$ 任意}
+            {$a=2,\ b=0$}{$a=2$，$b$ 任意}
+
+  \Needspace{8\baselineskip}
+  \item $X_1\sim N(0,1)$、$X_2\sim N(0,2^2)$、$X_3\sim N(5,3^2)$。
+    令 $p_i=P\{-2\le X_i\le2\}$（$i=1,2,3$），比较 $p_1,p_2,p_3$ 的大小。（\qquad）
+    \choices{$p_1>p_2>p_3$}{$p_2>p_1>p_3$}
+            {$p_3>p_1>p_2$}{$p_1>p_3>p_2$}
+
+  \Needspace{7\baselineskip}
+  \item 设 $X\sim t(n)$、$Y\sim F(1,n)$。对给定的 $0<\alpha<0.5$，取常数 $c$ 使
+    $P\{X>c\}=\alpha$。那么 $P\{Y>c^2\}=$（\qquad）
+    \choices{$\alpha$}{$1-\alpha$}{$2\alpha$}{$1-2\alpha$}
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 方程 $y-x=\mathrm e^{x(1-y)}$ 确定了函数 $y=f(x)$。则
+    $\displaystyle\lim_{n\to\infty}n\left[f\!\left(\frac1n\right)-1\right]=\blank$。
+
+  \item 某二阶常系数非齐次线性微分方程有三个解
+    $y_1=\mathrm e^{3x}-x\mathrm e^{2x}$、$y_2=\mathrm e^x-x\mathrm e^{2x}$、
+    $y_3=-x\mathrm e^{2x}$。该方程的通解为 $y=\blank$。
+
+  \item 曲线的参数方程为 $x=\sin t$、$y=t\sin t+\cos t$。则
+    $\displaystyle\left.\frac{\mathrm d^2y}{\mathrm dx^2}\right|_{t=\pi/4}=\blank$。
+
+  \item $\displaystyle\int_1^{+\infty}\frac{\ln x}{(1+x)^2}\,\mathrm dx=\blank$。
+
+  \item 设 $A=(a_{ij})$ 为三阶非零矩阵，$A_{ij}$ 是 $a_{ij}$ 的代数余子式。
+    若 $a_{ij}+A_{ij}=0$（$i,j=1,2,3$），则 $|A|=\blank$。
+
+  \item $Y$ 服从参数为 $1$ 的指数分布，$a>0$。则 $P\{Y\le a+1\mid Y>a\}=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）给定 $f(x)=\int_1^x\frac{\ln(1+t)}{t}\,\mathrm dt$，求
+    $\displaystyle\int_0^1\frac{f(x)}{\sqrt{x}}\,\mathrm dx$。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）数列 $\{a_n\}$ 满足 $a_0=3$、$a_1=1$ 及
+    $a_{n-2}-n(n-1)a_n=0$（$n\ge2$）。记 $S(x)$ 为幂级数 $\sum_{n=0}^\infty a_nx^n$ 的和函数。
+    \begin{enumerate}
+      \item 证明 $S''(x)-S(x)=0$。
+      \item 求 $S(x)$。
+    \end{enumerate}
+
+  \item （10 分）求 $f(x,y)=\left(y+\dfrac{x^3}{3}\right)\mathrm e^{x+y}$ 的极值。
+
+  \Needspace{7\baselineskip}
+  \item （10 分）奇函数 $f$ 在 $[-1,1]$ 上二阶可导，且 $f(1)=1$。证明
+    \begin{enumerate}
+      \item 某个 $\xi\in(0,1)$ 满足 $f'(\xi)=1$。
+      \item 某个 $\eta\in(-1,1)$ 满足 $f''(\eta)+f'(\eta)=1$。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （10 分）过 $A(1,0,0)$、$B(0,1,1)$ 的直线 $L$ 绕 $z$ 轴旋转一周，生成曲面 $\Sigma$。
+    曲面 $\Sigma$ 与平面 $z=0$、$z=2$ 围成立体 $\Omega$。
+    \begin{enumerate}
+      \item 求 $\Sigma$ 的方程。
+      \item 求 $\Omega$ 的形心坐标。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）给定
+    $A=\begin{pmatrix}1&a\\1&0\end{pmatrix}$、
+    $B=\begin{pmatrix}0&1\\1&b\end{pmatrix}$。
+    求使 $AC-CA=B$ 有解的 $a,b$，并给出所有满足该式的矩阵 $C$。
+
+  \Needspace{13\baselineskip}
+  \item （11 分）设
+    \[
+      f(x_1,x_2,x_3)=2(a_1x_1+a_2x_2+a_3x_3)^2+(b_1x_1+b_2x_2+b_3x_3)^2,
+    \]
+    并记
+    $\alpha=\begin{pmatrix}a_1\\a_2\\a_3\end{pmatrix}$、
+    $\beta=\begin{pmatrix}b_1\\b_2\\b_3\end{pmatrix}$。
+    \begin{enumerate}
+      \item 证明 $f$ 的矩阵为 $2\alpha\alpha^{\mathsf T}+\beta\beta^{\mathsf T}$。
+      \item 若 $\alpha,\beta$ 为相互正交的单位向量，证明 $f$ 经正交变换后的标准形为
+        $2y_1^2+y_2^2$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item （11 分）随机变量 $X$ 的密度为 $f(x)$，随机变量 $Y$ 由 $X$ 如下确定：
+    \[
+      f(x)=\begin{cases}
+        \frac19x^2,&0<x<3,\\
+        0,&\text{其他},
+      \end{cases}
+      \qquad
+      Y=\begin{cases}
+        2,&X\le1,\\
+        X,&1<X<2,\\
+        1,&X\ge2.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $Y$ 的分布函数。
+      \item 求 $P\{X\le Y\}$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item （11 分）$X_1,\ldots,X_n$ 是来自总体 $X$ 的简单随机样本，总体的概率密度为
+    \[
+      f(x;\theta)=\begin{cases}
+        \dfrac{\theta^2}{x^3}\mathrm e^{-\theta/x},&x>0,\\
+        0,&x\le0,
+      \end{cases}
+    \]
+    其中 $\theta>0$ 未知。
+    \begin{enumerate}
+      \item 求 $\theta$ 的矩估计量。
+      \item 求 $\theta$ 的最大似然估计量。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{D。}
+    由 $\arctan x=x-\frac{x^3}{3}+o(x^3)$，分子是三阶无穷小，首项系数为 $\frac13$。
+    分母须与分子同阶才能得到有限非零的极限，故 $k=3$、$c=\frac13$。
+
+  \item \textbf{A。}
+    记等式左端为 $F(x,y,z)$。切平面的法向量为
+    \[
+      \left.\nabla F\right|_{(0,1,-1)}
+      =\left.(2x-y\sin(xy)+1,\ z-x\sin(xy),\ y)\right|_{(0,1,-1)}
+      =(1,-1,1).
+    \]
+    代入切点得到 $x-(y-1)+(z+1)=0$，即 $x-y+z=-2$。
+
+  \item \textbf{C。}
+    $b_n$ 是 $f$ 在 $[0,1]$ 上的傅里叶正弦系数。将 $f$ 先作奇延拓，再以 $2$ 为周期延拓，记作 $F$。
+    $S$ 在 $F$ 的连续点收敛于 $F$，所以
+    $S(-9/4)=F(-1/4)=-f(1/4)=-1/4$。
+
+  \item \textbf{D。}
+    设 $D_i$ 为 $L_i$ 的内部。格林公式给出
+    $I_i=\iint_{D_i}(1-x^2-y^2/2)\,\mathrm dx\,\mathrm dy$。
+    对半轴为 $a,b$ 的椭圆，以 $x=au,\ y=bv$ 将积分化到单位圆盘。
+    利用圆盘面积 $\pi$，以及 $u^2,v^2$ 的积分均为 $\pi/4$，得到
+    \[
+      I=\pi ab\left(1-\frac{a^2}{4}-\frac{b^2}{8}\right).
+    \]
+    依次代入 $(a,b)=(1,1),(\sqrt2,\sqrt2),(\sqrt2,1),(1,\sqrt2)$，
+    得 $I_1=5\pi/8$、$I_2=\pi/2$、$I_3=3\sqrt2\pi/8$、$I_4=\sqrt2\pi/2$，最大的是 $I_4$。
+
+  \item \textbf{B。}
+    $C=AB$ 表明 $C$ 的每一列都是 $A$ 的列向量的线性组合。
+    由 $A=CB^{-1}$ 可反向表示，因此两组列向量等价。
+
+  \item \textbf{B。}
+    将左侧矩阵记为 $M$。若相似，则 $2$ 是 $M$ 的特征值，而
+    $\det(2I-M)=-4a^2$，故 $a=0$。
+    此时取 $(1,0,1)^{\mathsf T}$、$(0,1,0)^{\mathsf T}$、$(1,0,-1)^{\mathsf T}$
+    为基，$M$ 在这组基下的矩阵恰为 $\operatorname{diag}(2,b,0)$，对任意 $b$ 均成立。
+
+  \item \textbf{A。}
+    标准化后，$p_1,p_2$ 分别是标准正态变量落在 $[-2,2]$、$[-1,1]$ 的概率，故 $p_1>p_2$。
+    设标准正态密度为 $\varphi$。由对称性，$p_3=\int_1^{7/3}\varphi(t)\,\mathrm dt$。
+    在该区间内 $\varphi(t)\le\varphi(1)$，在 $[-1,1]$ 内则 $\varphi(t)\ge\varphi(1)$，
+    因而 $p_3\le\frac43\varphi(1)<2\varphi(1)\le p_2$。
+
+  \item \textbf{C。}
+    $t(n)$ 分布关于 $0$ 对称，所以由 $\alpha<0.5$ 得 $c>0$。
+    又 $X^2\sim F(1,n)$，因此
+    $P\{Y>c^2\}=P\{X>c\}+P\{X<-c\}=2\alpha$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$1$。}
+    取 $x=0$ 得 $f(0)=1$。方程左、右两端之差对 $y$ 的偏导在 $(0,1)$ 处为 $1$，
+    所以 $f$ 在 $0$ 附近可导。隐式求导得
+    $f'(x)-1=\mathrm e^{x(1-f(x))}(1-f(x)-xf'(x))$，故 $f'(0)=1$。
+    题设极限是差商沿 $x=1/n$ 的极限，等于 $f'(0)$。
+
+  \item \textbf{$C_1\mathrm e^{3x}+C_2\mathrm e^x-x\mathrm e^{2x}$。}
+    $y_1-y_3=\mathrm e^{3x}$ 和 $y_2-y_3=\mathrm e^x$ 都解对应的齐次方程，且线性无关，
+    故构成二阶齐次方程的一组基本解。加上特解 $y_3$ 即得通解。
+
+  \item \textbf{$\sqrt2$。}
+    在 $t=\pi/4$ 附近，$x'(t)=\cos t\ne0$，而 $y'(t)=t\cos t$，
+    所以 $\mathrm dy/\mathrm dx=t$、$\mathrm d^2y/\mathrm dx^2=1/\cos t$。
+    代入 $t=\pi/4$ 即得答案。
+
+  \item \textbf{$\ln 2$。}
+    分部积分的边界项 $[-\ln x/(1+x)]_1^{+\infty}$ 为零，剩下
+    $\int_1^{+\infty}(1/x-1/(1+x))\,\mathrm dx=[\ln(x/(1+x))]_1^{+\infty}=\ln 2$。
+
+  \item \textbf{$-1$。}
+    伴随矩阵满足 $\operatorname{adj}A=-A^{\mathsf T}$，故
+    $AA^{\mathsf T}=-|A|I$。取一条非零行，设其行号为 $i$，则
+    $-|A|=\sum_{j=1}^3a_{ij}^2>0$。再对该矩阵等式取行列式，可得
+    $|A|^2=-|A|^3$，所以 $|A|=-1$。
+
+  \item \textbf{$1-\mathrm e^{-1}$。}
+    指数分布的尾概率为 $P\{Y>y\}=\mathrm e^{-y}$（$y\ge0$），所以
+    $P\{Y\le a+1\mid Y>a\}=1-\mathrm e^{-(a+1)}/\mathrm e^{-a}=1-\mathrm e^{-1}$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item $\ln(1+t)/t$ 在 $t\to0^+$ 时趋于 $1$，故 $f$ 在 $0$ 附近有界。
+    由于 $f(1)=0$，且 $\sqrt{x}f(x)$ 在 $x\to0^+$ 时趋于 $0$，分部积分后再令 $x=u^2$，得
+    \[
+      \int_0^1\frac{f(x)}{\sqrt x}\,\mathrm dx
+      =-2\int_0^1\frac{\ln(1+x)}{\sqrt x}\,\mathrm dx
+      =-4\int_0^1\ln(1+u^2)\,\mathrm du.
+    \]
+    对最后一个积分分部积分，有
+    \[
+      \int_0^1\ln(1+u^2)\,\mathrm du
+      =\ln2-2\int_0^1\left(1-\frac{1}{1+u^2}\right)\,\mathrm du
+      =\ln2-2+\frac{\pi}{2}.
+    \]
+    故原积分为 $8-2\pi-4\ln2$。
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 递推式可写为 $n!a_n=(n-2)!a_{n-2}$，故偶数阶的 $n!a_n$ 恒为 $3$，
+        奇数阶恒为 $1$。由 $|a_n|\le3/n!$ 知收敛半径为无穷大，可逐项求导：
+        \[
+          S''(x)=\sum_{n=2}^{\infty}n(n-1)a_nx^{n-2}
+                =\sum_{n=2}^{\infty}a_{n-2}x^{n-2}=S(x).
+        \]
+      \item 方程 $S''-S=0$ 的通解是 $S=C_1\mathrm e^x+C_2\mathrm e^{-x}$。
+        由 $S(0)=3$、$S'(0)=1$ 得 $C_1=2$、$C_2=1$，故 $S(x)=2\mathrm e^x+\mathrm e^{-x}$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item 令 $g=y+x^3/3$。由
+    $f_x=\mathrm e^{x+y}(x^2+g)$ 和 $f_y=\mathrm e^{x+y}(1+g)$，驻点须满足
+    $g=-1$、$x^2=1$，得 $(1,-4/3)$、$(-1,-2/3)$。
+    在这两点，海森矩阵为
+    \[
+      \mathrm e^{x+y}\begin{pmatrix}1+2x&1\\1&1\end{pmatrix},
+      \qquad \det H=2x\mathrm e^{2(x+y)}.
+    \]
+    当 $x=1$ 时矩阵正定，故在 $(1,-4/3)$ 处取得极小值 $-\mathrm e^{-1/3}$。
+    当 $x=-1$ 时行列式为负，该驻点为鞍点。全平面内只有这两个驻点，故无极大值。
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 由奇性得 $f(0)=0$。在 $[0,1]$ 上应用拉格朗日中值定理，存在
+        $\xi\in(0,1)$，使 $f'(\xi)=f(1)-f(0)=1$。
+      \item $f'$ 为偶函数，故 $f'(-\xi)=f'(\xi)=1$。
+        令 $H(x)=\mathrm e^x(f'(x)-1)$，则 $H(-\xi)=H(\xi)=0$。
+        在 $[-\xi,\xi]$ 上用罗尔定理，存在 $\eta\in(-\xi,\xi)\subset(-1,1)$，使
+        $0=H'(\eta)=\mathrm e^\eta(f''(\eta)+f'(\eta)-1)$，即得所证等式。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 直线 $L$ 在高度 $z$ 处的点是 $(1-z,z,z)$。旋转保持高度和到 $z$ 轴的距离，
+        因而 $\Sigma$ 的方程为 $x^2+y^2=(1-z)^2+z^2=2z^2-2z+1$。
+      \item 由旋转对称性，$\bar x=\bar y=0$。高度 $z$ 处的圆截面面积为
+        $\pi(2z^2-2z+1)$，所以
+        \[
+          \bar z=\frac{\int_0^2 z(2z^2-2z+1)\,\mathrm dz}
+                       {\int_0^2 (2z^2-2z+1)\,\mathrm dz}
+                =\frac{14/3}{10/3}=\frac75.
+        \]
+        形心为 $(0,0,7/5)$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item 写 $C=\begin{pmatrix}u&v\\w&s\end{pmatrix}$，直接计算
+    \[
+      AC-CA=\begin{pmatrix}
+        aw-v & v+a(s-u)\\
+        u-w-s & v-aw
+      \end{pmatrix}.
+    \]
+    由左上、右下两项得 $v=aw$、$b=0$。由左下项得 $u=w+s+1$。
+    代入右上项得到 $-a=1$，即 $a=-1$。反之，当 $a=-1,b=0$ 时，
+    下列矩阵全部满足题设，且 $w,s$ 可任取：
+    \[
+      C=\begin{pmatrix}w+s+1&-w\\w&s\end{pmatrix},
+      \qquad w,s\in\mathbb R.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 写 $x=(x_1,x_2,x_3)^{\mathsf T}$，则
+        \[
+          f=2(\alpha^{\mathsf T}x)^2+(\beta^{\mathsf T}x)^2
+            =x^{\mathsf T}(2\alpha\alpha^{\mathsf T}+\beta\beta^{\mathsf T})x.
+        \]
+        括号内是对称矩阵，故它是 $f$ 的矩阵。
+      \item 取与 $\alpha,\beta$ 均正交的单位向量 $\gamma$，
+        令 $Q=(\alpha,\beta,\gamma)$。$Q$ 为正交矩阵，作变换 $x=Qy$，
+        有 $\alpha^{\mathsf T}x=y_1$、$\beta^{\mathsf T}x=y_2$，故标准形为 $2y_1^2+y_2^2$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $Y$ 的取值在 $[1,2]$ 上。对 $1\le y<2$，
+        $\{Y\le y\}$ 由互斥事件 $\{X\ge2\}$ 和 $\{1<X\le y\}$ 构成。于是
+        \[
+          F_Y(y)=\begin{cases}
+            0,&y<1,\\[2pt]
+            \dfrac{19}{27}+\displaystyle\int_1^y\frac{x^2}{9}\,\mathrm dx
+              =\dfrac{y^3+18}{27},&1\le y<2,\\[4pt]
+            1,&y\ge2.
+          \end{cases}
+        \]
+      \item 在 $X\le1$ 时有 $X\le Y=2$，在 $1<X<2$ 时有 $X=Y$，在 $X\ge2$ 时有 $X>Y=1$。
+        因此 $P\{X\le Y\}=P\{X<2\}=\int_0^2 x^2/9\,\mathrm dx=8/27$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $u=\theta/x$，则
+        \[
+          E(X)=\int_0^\infty \frac{\theta^2}{x^2}\mathrm e^{-\theta/x}\,\mathrm dx
+              =\theta\int_0^\infty \mathrm e^{-u}\,\mathrm du=\theta.
+        \]
+        令总体一阶矩等于样本均值，得矩估计量 $\widehat\theta_{\mathrm M}=\overline X$。
+      \item 对样本观测值 $x_i>0$，对数似然为
+        \[
+          \ell(\theta)=2n\ln\theta-\theta\sum_{i=1}^n\frac{1}{x_i}-3\sum_{i=1}^n\ln x_i.
+        \]
+        令 $\ell'(\theta)=2n/\theta-\sum_{i=1}^n1/x_i=0$。由于
+        $\ell''(\theta)=-2n/\theta^2<0$，唯一的驻点给出最大值。
+        故最大似然估计量为 $\widehat\theta_{\mathrm{ML}}=2n/\sum_{i=1}^nX_i^{-1}$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
