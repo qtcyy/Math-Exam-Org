@@ -1,0 +1,214 @@
+% 据《【解析】25张宇四套卷数一.pdf》第 13--23 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 对于 \textcircled{1}，取 $f(x)=0$（$x\le0$）、
+    $f(x)=x\sin(1/x)$（$x>0$），则左导数为零，右导数不存在。
+    对于 \textcircled{2}，取 $f(x)=0$（$x\le0$）、$f(x)=x^2\sin(1/x)$（$x>0$），
+    则 $f'$ 左极限为零，右侧的 $f'(x)=2x\sin(1/x)-\cos(1/x)$ 无极限。
+    对于 \textcircled{3}，$f(x)=|x|$ 的左右导数都存在，但二者不相等。
+    对于 \textcircled{4}，利用 $f$ 在 $0$ 处连续，由拉格朗日中值定理，
+    $[f(x)-f(0)]/x=f'(\xi_x)$，其中 $\xi_x$ 介于 $0$ 与 $x$ 之间。
+    当 $x\to0$ 时，差商趋于 $\lim_{x\to0}f'(x)$。故只有 \textcircled{4} 正确。
+
+  \item \textbf{B。} 用积分因子 $\mathrm e^x$，得
+    \[
+      y(x)=\frac{C+\displaystyle\int_1^x\mathrm e^t(1+1/t)^t\,\mathrm dt}{\mathrm e^x}.
+    \]
+    当 $x\to+\infty$ 时，分子、分母均趋于无穷，由洛必达法则，
+    \[
+      \lim_{x\to+\infty}y(x)=\lim_{x\to+\infty}(1+1/x)^x=\mathrm e.
+    \]
+
+  \item \textbf{B。} 若 $\sum b_n$ 收敛，记 $S_n=\sum_{k=1}^n b_k$，$S_0=0$。
+    由题设 $a_{n+1}-S_n\le a_n-S_{n-1}$，且 $a_n\ge0$（$n\ge2$）、$\{S_n\}$ 有界，
+    故 $\{a_n-S_{n-1}\}$ 单调有下界，从而收敛。因此 $\{a_n\}$ 收敛。
+    反过来，$a_n=1/n$、$b_n=1$ 满足题设，但 $\sum b_n$ 发散。
+
+  \item \textbf{A。} 由 $\cos x=1-x^2/2+O(x^4)$，
+    $1/\cos y=1+y^2/2+O(y^4)$，相乘得 $1-x^2/2+y^2/2+O((x^2+y^2)^2)$。
+    因此 $a=1,\ b=-1/2,\ c=1/2$。
+
+  \item \textbf{D。} $\det A=6+abc=0$，且二阶子式
+    $\begin{vmatrix}2&0\\c&3\end{vmatrix}=6\ne0$，所以 $r(A)=2$，$r(A^*)=1$。
+    $A^*$ 至少有两个零特征值，其迹为三个对角代数余子式之和 $6+3+2=11$，
+    因此非零特征值为 $11$。
+
+  \item \textbf{B。} 由 $A^2-A=2E$，特征值只能取 $2$ 或 $-1$。
+    三个特征值的乘积为 $2$，故恰有一个 $2$ 和两个 $-1$。
+    由于 $A$ 实对称，正、负惯性指数分别为 $1$、$2$，符号差为 $-1$。
+
+  \item \textbf{D。} $A^{\mathsf T}=-A$，因此
+    $\boldsymbol\alpha^{\mathsf T}A\boldsymbol\alpha
+     =-\boldsymbol\alpha^{\mathsf T}A\boldsymbol\alpha=0$。
+    $\boldsymbol\alpha$ 与 $A\boldsymbol\alpha$ 都非零且正交，故 $P$ 可逆。
+    设 $A=\begin{pmatrix}0&a\\-a&0\end{pmatrix}$，则 $\det(A+E)=1+a^2>0$。
+    将未知向量分为两个块 $\boldsymbol u,\boldsymbol v$。A 的方程只要求
+    $\boldsymbol u+P\boldsymbol v=\boldsymbol0$，有非零解。
+    B、D 均可先由第一块方程唯一确定一个未知块，再由第二块方程唯一确定另一块，
+    所以 B 只有零解，D 有唯一解。C 的第一块方程为
+    $\boldsymbol0=\boldsymbol\alpha$，无解。
+
+  \item \textbf{C。} 记标准正态分布函数为 $\Phi$。对 $Y$ 的取值分类，
+    \[
+      F_Z(z)=\begin{cases}
+        \tfrac12\Phi(z),&z<0,\\
+        \tfrac12+\tfrac12\Phi(z),&z\ge0.
+      \end{cases}
+    \]
+    因此只有 $z=0$ 处有跳跃，跳跃量为 $1/2$。
+
+  \item \textbf{D。} 设 $I_i,J_i$ 分别为第 $i$ 次试验中 $A,B$ 发生的指示变量。
+    同一次试验中 $I_iJ_i=0$，故 $\operatorname{Cov}(I_i,J_i)=-1/18$。
+    不同试验之间独立，所以 $\operatorname{Cov}(X,Y)=-1/9$。又
+    $D(X)=2\cdot\frac16\cdot\frac56=\frac5{18}$，
+    $D(Y)=2\cdot\frac13\cdot\frac23=\frac49$，得
+    \[
+      \rho_{XY}=\frac{-1/9}{\sqrt{(5/18)(4/9)}}=-\frac{\sqrt{10}}{10}.
+    \]
+
+  \item \textbf{C。} 从左端量起，第一次截取的位置 $X$ 在 $(0,a)$ 上均匀，
+    给定 $X=x$ 后，第二次截取的位置 $Y$ 在剩下的 $(x,a)$ 上均匀。
+    三段长度为 $x,y-x,a-y$，能构成三角形当且仅当三段都短于 $a/2$，
+    即 $0<x<a/2$ 且 $a/2<y<a/2+x$。
+    \begin{center}
+      \input{../figures/s10.tex}
+    \end{center}
+    因此所求概率为
+    \[
+      \frac1a\int_0^{a/2}\frac{x}{a-x}\,\mathrm dx=\ln2-\frac12.
+    \]
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$2$。} 由 $t^{-1/2}$ 在 $[1,\infty)$ 上递减，
+    \[
+      \int_1^{n+1}t^{-1/2}\,\mathrm dt
+      \le\sum_{k=1}^n k^{-1/2}\le 1+\int_1^n t^{-1/2}\,\mathrm dt.
+    \]
+    三边除以 $\sqrt n$，左右两边均趋于 $2$，从而原极限为 $2$。
+
+  \item \textbf{$-10!$。} 在 $|x|<1$ 时，
+    $f(x)=\dfrac{x+x^2}{1+x^3}=(x+x^2)\sum_{k=0}^\infty(-1)^kx^{3k}$。
+    $x^{10}$ 项只由 $x$ 与 $k=3$ 的项相乘得到，系数为 $-1$，故 $f^{(10)}(0)=-10!$。
+
+  \item \textbf{$\frac{7\pi}{4}$。} 通量场三个分量对相应坐标的偏导分别为
+    $1,3y^2,0$，故由高斯公式，原积分为
+    \[
+      \iiint_\Omega(1+3y^2)\,\mathrm dV
+      =\pi+3\int_0^{2\pi}\sin^2\phi\,\mathrm d\phi\int_0^1 r^3\,\mathrm dr
+      =\frac{7\pi}{4}.
+    \]
+
+  \item \textbf{$\frac{\pi}{\sqrt2}$。} 有界部分的投影为 $D=\{x\ge0,\ y\ge0,\ x+y\le1\}$，
+    曲面上、下两片关于 $xOy$ 平面对称。在 $xy>0$ 处，由 $z^2=2xy$ 得
+    $z_x=y/z,\ z_y=x/z$，因此面积元为
+    $\dfrac{x+y}{\sqrt{2xy}}\,\mathrm dx\,\mathrm dy$。
+    \begin{center}
+      \input{../figures/s14.tex}
+    \end{center}
+    令 $x=st,\ y=s(1-t)$，则 $0<s<1,\ 0<t<1$，雅可比绝对值为 $s$。故面积为
+    \[
+      2\iint_D\frac{x+y}{\sqrt{2xy}}\,\mathrm dx\,\mathrm dy
+      =\sqrt2\int_0^1 s\,\mathrm ds\int_0^1\frac{\mathrm dt}{\sqrt{t(1-t)}}
+      =\frac{\pi}{\sqrt2},
+    \]
+    最后一步可令 $t=\sin^2 u$。
+
+  \item 令 $N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$，则 $N^2=O$，
+    $A^n=E+nN$，$B^n=(-1)^n(E-nN)$。因此
+    \[
+      \boxed{A^n-B^n=\begin{pmatrix}
+        1-(-1)^n & n[1+(-1)^n]\\
+        0 & 1-(-1)^n
+      \end{pmatrix}}.
+    \]
+
+  \item \textbf{$18$。} 每次观测独立，且成功事件 $\{X>2\}$ 的概率为 $p=1/9$。
+    两次成功所需的总观测次数等于首次成功的等待次数与首次成功后再次成功的等待次数之和。
+    两个等待次数均服从参数为 $p$、取值从 $1$ 开始的几何分布，故 $E(Y)=2/p=18$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 因为 $\sin t/t$ 在 $t=0$ 处可连续延拓，且延拓值为 $1$，
+    所以 $\dfrac1x\int_0^x \dfrac{\sin t}{t}\,\mathrm dt\to1$。
+    另一部分可写成
+    \[
+      \frac1x-\frac1{\ln(1+x)}
+      =\frac{\ln(1+x)-x}{x\ln(1+x)}
+      \longrightarrow-\frac12.
+    \]
+    这里使用了 $\ln(1+x)=x-x^2/2+o(x^2)$。故原极限为 $1/2$。
+
+  \item
+    \begin{enumerate}
+      \item 固定 $n$，将对应的函数记为 $f_n$。令 $u=x-t$，题设成为
+        $\displaystyle\int_0^x f_n(u)\mathrm e^{-u/n}\,\mathrm du=\mathrm e^{-x/n}\sin x$。
+        两边求导并约掉 $\mathrm e^{-x/n}$，得 $f_n(x)=\cos x-\dfrac1n\sin x$。
+      \item $f_n(\pi/2)=-1/n$。利用 $\sum_{n=1}^\infty z^n/n=-\ln(1-z)$（$|z|<1$），得
+        \[
+          \sum_{n=1}^{\infty}\frac{f_n(\pi/2)}{4^{n+1}}
+          =-\frac14\sum_{n=1}^\infty\frac{(1/4)^n}{n}
+          =\frac14\ln\frac34.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 对任意 $t\in(0,1)$，分别在 $[0,t]$ 和 $[t,1]$ 上应用拉格朗日中值定理，
+        得 $f'(\xi_1)=f(t)/t$，$f'(\xi_2)=-f(t)/(1-t)$，其中 $\xi_1<t<\xi_2$。
+        $f''<0$ 使 $f'$ 严格递减，故 $f(t)/t>-f(t)/(1-t)$，即 $f(t)>0$，从而 $M>0$。
+      \item 取 $t$ 为最大值点，此时 $t\in(0,1)$。由上述两式和 $f'$ 的递减性，
+        \[
+          \int_0^1|f''(x)|\,\mathrm dx
+          =f'(0)-f'(1)\ge f'(\xi_1)-f'(\xi_2)
+          =\frac{M}{t(1-t)}\ge4M.
+        \]
+    \end{enumerate}
+
+  \item 令 $x=\cos t-1,\ y=\sin t$，其中 $-\pi/2\le t\le\pi/2$。
+    在区间内部，$\sqrt{1-y^2}=\cos t$，$\mathrm dy=\cos t\,\mathrm dt$，
+    $\mathrm dx=-y\,\mathrm dt$。代入后，分母与 $\mathrm dy$ 中的因子约掉，
+    被积式在两端也可连续延拓。利用 $x^2+y^2+2x=0$，得到
+    \[
+      \begin{aligned}
+        I&=-\int_{-\pi/2}^{\pi/2}
+           \bigl[(x^2+y^2+2x)f(x)+x^2+y^2\bigr]\,\mathrm dt\\
+         &=2\int_{-\pi/2}^{\pi/2}(\cos t-1)\,\mathrm dt=4-2\pi.
+      \end{aligned}
+    \]
+
+  \item 记 $C$ 为题设的过渡矩阵，$B=(\beta_1,\beta_2,\beta_3)$，$A=(\alpha_1,\alpha_2,\alpha_3)$，
+    则 $A=BC$。
+    \begin{enumerate}
+      \item 由 $\alpha_1=\beta_2$、$\alpha_2=-\beta_1+\beta_3$，得 $a=b=1$。
+      \item 设 $\xi$ 在基（II）下的坐标为 $\boldsymbol u$。由 $BC\boldsymbol u=B(1,0,2)^{\mathsf T}$，
+        得
+        \[
+          C\boldsymbol u=(1,0,2)^{\mathsf T},\qquad
+          \boldsymbol u=(3/2,1/2,3/2)^{\mathsf T}.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 由密度得 $E(X)=2\theta/3$，$E(X^2)=\theta^2/2$，故 $D(X)=\theta^2/18$。
+        令总体一阶矩等于样本一阶矩 $\bar X$，得
+        \[
+          \widehat\theta_1=\tfrac32\bar X,\qquad
+          D(\widehat\theta_1)=\tfrac94D(\bar X)=\frac{\theta^2}{8n}.
+        \]
+      \item 记 $X_{(n)}=\max\{X_1,\ldots,X_n\}$。当 $\theta<X_{(n)}$ 时似然为零，
+        当 $\theta\ge X_{(n)}$ 时，似然为 $2^n\theta^{-2n}\prod_{i=1}^n X_i$，
+        随 $\theta$ 递减。故 $\widehat\theta_2=X_{(n)}$。
+        在 $0<x\le\theta$ 时，$F_X(x)=(x/\theta)^2$，
+        由样本独立性 $F_{X_{(n)}}(x)=(x/\theta)^{2n}$。
+        对其密度积分，得
+        \[
+          E(X_{(n)})=\frac{2n\theta}{2n+1},\qquad
+          E(X_{(n)}^2)=\frac{n\theta^2}{n+1},\qquad
+          D(\widehat\theta_2)=\frac{n\theta^2}{(n+1)(2n+1)^2}.
+        \]
+    \end{enumerate}
+\end{enumerate}
