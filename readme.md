@@ -24,7 +24,8 @@ yearly-paper/
 │   ├── 2022/main.tex
 │   ├── 2023/main.tex
 │   ├── 2024/main.tex
-│   └── 2025/main.tex
+│   ├── 2025/main.tex
+│   └── 2026/main.tex
 ├── math-2/
 │   ├── 2009/main.tex
 │   ├── 2010/main.tex
@@ -80,7 +81,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009–2025 年的做题本，数学二、数学三已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一、数学二、数学三均已整理 2009–2026 年的做题本。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -149,6 +150,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2025 年数学（一）来源
 
 交叉核对三份题卷。第 3 题采用西安外事学院存档的区间 $[0,+\infty)$，第 17–22 题的分值以掌上考研题卷为准。第 20 题由旋转轴与母线的夹角求得底面半径 $\sqrt{2/3}$，重新计算外向通量。第 21、22 题各保留两问，第 21 题的非零条件为 $2u-s-t\ne0$。 [郑州工商学院存档](https://gjb.ztbu.edu.cn/2025_09/02_17/content-64824.html) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/F/34/3C/E53427A7070AE155EC2FF88073B_9EAE259B_511D6.pdf) · [掌上考研题卷](https://static.kaoyan.cn/file/question/2024/12/22/133d026c1ceb3798d3f36569763a7a98.pdf)
+
+## 2026 年数学（一）来源
+
+以启航题卷为底本，与新东方图版及掌上考研题卷交叉核对。第 3 题差商的区间为 $[-1,1)$，第 4 题 A、B 项保留柱坐标体积元中的 $r$。第 19 题保留 $y\cos^4 y$，按半椭圆区域的面积计算曲线积分。第 21 题 $\alpha_4$ 末项采用 $+1$，与 $\alpha_4=\alpha_1-\alpha_2$ 一致。 [启航题卷](https://19654776.s21i.faiusr.com/61/ABUIABA9GAAgwaiiygYorNXS4Ac.pdf) · [新东方图版](https://mtoutiao.xdf.cn/kaoyan/202512/15055489.html) · [掌上考研题卷](https://static.kaoyan.cn/file/question/2025/12/27/f3a552ec0d163308d2ac28dc7a10bbd0.pdf)
 
 ## 2009 年数学（二）来源
 

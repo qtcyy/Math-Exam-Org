@@ -1,0 +1,459 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2026 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 函数 $z=z(x,y)$ 由方程 $x-az=\mathrm e^{y+az}$ 确定，其中 $a$ 为非零常数。
+    下列哪项成立？（\qquad）
+    \choices[0.4em]
+      {$\dfrac{\partial z}{\partial x}-\dfrac{\partial z}{\partial y}=\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}-\dfrac{\partial z}{\partial y}=-\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=-\dfrac1a$}
+
+  \Needspace{8\baselineskip}
+  \item 幂级数 $\displaystyle\sum_{n=1}^{\infty}
+    \left(\frac{3+(-1)^n}{4}\right)^n x^{2n}$ 的收敛域为（\qquad）
+    \choices{$[-2,2]$}{$[-1,1]$}{$(-2,2)$}{$(-1,1)$}
+
+  \Needspace{14\baselineskip}
+  \item 设 $f$ 在 $[-1,1]$ 上有定义。下列哪项正确？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.35em]
+      \item 若 $f$ 在 $(-1,0)$ 内单调递减、在 $(0,1)$ 内单调递增，则 $f(0)$ 是极小值。
+      \item 若 $f(0)$ 是极小值，则 $f$ 在 $(-1,0)$ 内单调递减、在 $(0,1)$ 内单调递增。
+      \item 若 $f$ 的图形在 $[-1,1]$ 上是凹的，则 $\dfrac{f(x)-f(1)}{x-1}$ 在 $[-1,1)$ 上单调递增。
+      \item 若 $\dfrac{f(x)-f(1)}{x-1}$ 在 $[-1,1)$ 上单调递增，则 $f$ 的图形在 $[-1,1]$ 上是凹的。
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item 设 $\Omega$ 是曲面 $z=\sqrt{4-x^2-y^2}$ 和 $z=\sqrt{x^2+y^2}$ 围成的有界闭区域，
+    函数 $f(u)$ 连续。$\displaystyle\iiint_\Omega f(x^2+y^2+z^2)\,\mathrm dV$
+    可以写成（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.35em]
+      \item $\displaystyle\int_0^{2\pi}\mathrm d\theta\int_0^2\mathrm dr
+        \int_r^{\sqrt{4-r^2}} f(r^2+z^2)r\,\mathrm dz$
+      \item $\displaystyle\int_0^{2\pi}\mathrm d\theta\int_0^{\sqrt2}\mathrm dr
+        \int_0^{\sqrt{4-r^2}}f(r^2+z^2)r\,\mathrm dz$
+      \item $\displaystyle\int_0^{2\pi}\mathrm d\theta\int_0^{\pi/4}\mathrm d\varphi
+        \int_0^2 f(r^2)r^2\sin\varphi\,\mathrm dr$
+      \item $\displaystyle\int_0^{2\pi}\mathrm d\theta\int_0^{\pi/2}\mathrm d\varphi
+        \int_0^2 f(r^2)r^2\sin\varphi\,\mathrm dr$
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item 对单位矩阵进行若干次两行互换所得的矩阵称为置换矩阵。
+    若 $A$ 是 $n$ 阶置换矩阵，$A^*$ 是它的伴随矩阵，则（\qquad）
+    \choices{$A^*$ 是置换矩阵}{$A^{-1}$ 是置换矩阵}
+            {$A^{-1}=A^*$}{$A^{-1}=-A^*$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $A,B$ 为 $n$ 阶矩阵，$\beta$ 为 $n$ 维列向量。
+    $A$ 的每一列都可由 $B$ 的列向量线性表出。下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),nosep]
+      \item 若 $Ax=\beta$ 有解，则 $Bx=\beta$ 有解。
+      \item 若 $A^{\mathsf T}x=\beta$ 有解，则 $B^{\mathsf T}x=\beta$ 有解。
+      \item 若 $Bx=\beta$ 有解，则 $Ax=\beta$ 有解。
+      \item 若 $B^{\mathsf T}x=\beta$ 有解，则 $A^{\mathsf T}x=\beta$ 有解。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item 设二次型 $f(x_1,x_2,x_3)=a(x_1^2+x_2^2+x_3^2)+4x_1x_2+4x_1x_3+4x_2x_3$。
+    若方程 $f(x_1,x_2,x_3)=-1$ 表示圆柱面，则（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.25em]
+      \item $a=-4$，且 $f$ 的规范形为 $-y_1^2-y_2^2-y_3^2$。
+      \item $a=-4$，且 $f$ 在正交变换下的标准形为 $-6y_1^2-6y_2^2$。
+      \item $a=2$，且 $f$ 的规范形为 $-y_1^2-y_2^2-y_3^2$。
+      \item $a=2$，且 $f$ 在正交变换下的标准形为 $-6y_1^2-6y_2^2$。
+    \end{enumerate}
+
+  \Needspace{6\baselineskip}
+  \item 设 $X\sim N(1,2)$，$f(t)=E[(X+t)^2]$。$f$ 的最小值点与最小值依次为（\qquad）
+    \choices{$1,\ 2$}{$1,\ 4$}{$-1,\ 2$}{$-1,\ 4$}
+
+  \Needspace{7\baselineskip}
+  \item 连续型随机变量 $X$ 的分布函数为 $F(x)$，
+    随机变量 $Y$ 的分布函数为 $F(ay+b)$。
+    已知 $EX=\mu$、$DX=\sigma^2$（$\sigma>0$），且 $EY=0$、$DY=1$，则（\qquad）
+    \choices{$a=\sigma,\ b=\mu$}{$a=\sigma,\ b=-\mu$}
+            {$a=1/\sigma,\ b=\mu$}{$a=1/\sigma,\ b=-\mu$}
+
+  \Needspace{10\baselineskip}
+  \item 设随机变量 $X$ 的分布律为
+    $P\{X=k\}=\dfrac{1}{2^{k+1}}+\dfrac{1}{3^k}$（$k=1,2,\ldots$）。
+    对任意正整数 $m,n$，下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),nosep]
+      \item $P\{X>m+n\mid X>m\}=P\{X>m\}$。
+      \item $P\{X>m+n\mid X>m\}=P\{X>n\}$。
+      \item $P\{X>m+n\mid X>m\}>P\{X>m\}$。
+      \item $P\{X>m+n\mid X>m\}>P\{X>n\}$。
+    \end{enumerate}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item 设 $\boldsymbol v_1=(0,x,z)$、$\boldsymbol v_2=(y,0,1)$，
+    $\boldsymbol F(x,y,z)=\boldsymbol v_1\times\boldsymbol v_2$，
+    则 $\operatorname{div}\boldsymbol F=$ \blank。
+
+  \item $\displaystyle\lim_{x\to0}\left(\frac1x-\frac{\ln(1+x)}{x\sin x}\right)=$ \blank。
+
+  \Needspace{6\baselineskip}
+  \item 函数 $y=y(x)$ 由参数方程
+    $\begin{cases}x=2\sin^2t,\\ y=t+\cos t\end{cases}$（$0<t<\frac\pi2$）确定，
+    则 $\displaystyle\left.\frac{\mathrm d^2y}{\mathrm dx^2}\right|_{t=\pi/4}=$ \blank。
+
+  \item $\displaystyle\int_1^{+\infty}\frac{\ln(1+x)}{x^2}\,\mathrm dx=$ \blank。
+
+  \Needspace{7\baselineskip}
+  \item 设 $A=\begin{pmatrix}1&0&0\\2&a&2\\0&2&a\end{pmatrix}$，
+    $B=\begin{pmatrix}a&-1&-1\\-1&2&1\\-1&-1&a\end{pmatrix}$。
+    记 $m(X)$ 为矩阵 $X$ 的实特征值中的最大值。若 $m(A)<m(B)$，
+    则 $a$ 的取值范围是 \blank。
+
+  \item 设 $X$ 与 $Y$ 分别服从参数为 $1$ 与 $3$ 的泊松分布，且 $X$ 与 $X-Y$ 相互独立，
+    则 $E(XY)=$ \blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求函数 $f(x,y)=(2x^2-y^2)\mathrm e^x$ 的极值。
+
+  \Needspace{10\baselineskip}
+  \item （12 分）设 $f(u)$ 在 $(0,+\infty)$ 内具有三阶连续导数，且存在可微函数 $F(x,y)$，使得
+    \[
+      \mathrm dF(x,y)=\frac{f(xy)}{x^2y}\,\mathrm dx+
+          \frac{f''(xy)}{xy^2}\,\mathrm dy,\qquad xy>0.
+    \]
+    \begin{enumerate}
+      \item 证明存在常数 $C$，使 $\dfrac{f''(u)}u-\dfrac{f(u)}u=C$。
+      \item 若 $f(1)=1$、$f'(1)=-1$、$f''(1)=0$，求 $f(u)$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设 $L$ 为椭圆 $x^2+3y^2=1$ 上沿逆时针方向从
+    $A(-\frac12,-\frac12)$ 到 $B(\frac12,\frac12)$ 的弧。计算
+    \[
+      I=\int_L(\mathrm e^{x^2}\sin x-2xy)\,\mathrm dx+
+                (6x-x^2-y\cos^4 y)\,\mathrm dy.
+    \]
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设可导函数 $f$ 严格单调递增，且
+    $\displaystyle\int_{-1}^1 f(x)\,\mathrm dx=0$。
+    记 $\displaystyle a=\int_0^1 f(x)\,\mathrm dx$。
+    \begin{enumerate}
+      \item 证明 $a>0$。
+      \item 设 $F(x)=a(1-x^2)+\displaystyle\int_1^x f(t)\,\mathrm dt$。
+        证明存在 $\xi\in(-1,1)$，使 $F''(\xi)=0$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item （12 分）设
+    \[
+      \alpha_1=\begin{pmatrix}1\\0\\-1\\-1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}1\\-1\\0\\-2\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}0\\-1\\1\\-1\end{pmatrix},\quad
+      \alpha_4=\begin{pmatrix}0\\1\\-1\\1\end{pmatrix}.
+    \]
+    记 $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$，$G=(\alpha_1,\alpha_2)$。
+    \begin{enumerate}
+      \item 证明 $\alpha_1,\alpha_2$ 是该向量组的一个极大线性无关组。
+      \item 求满足 $A=GH$ 的矩阵 $H$，并求 $A^{10}$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item （12 分）某种元件的寿命服从均值为 $\theta$ 的指数分布，其中 $\theta$ 未知。
+    同时对 $n$ 个这种元件进行寿命试验，直到第 $k$ 个元件失效时停止，$1\le k\le n$。
+    \begin{enumerate}
+      \item 当 $k=1$ 时，记失效元件的寿命为 $T$。求 $T$ 的概率密度。
+        若 $\widehat\theta=aT$，求使 $E(\widehat\theta)=\theta$ 的 $a$，并求 $D(\widehat\theta)$。
+      \item 设失效元件的寿命观测值为 $t_1\le t_2\le\cdots\le t_k$，似然函数为
+        \[
+          L(\theta)=\theta^{-k}\exp\left[-\frac{1}{\theta}
+              \left(\sum_{i=1}^k t_i+(n-k)t_k\right)\right].
+        \]
+        求 $\theta$ 的最大似然估计值。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{A。} 记 $q=\mathrm e^{y+az}>0$。原方程分别对 $x,y$ 求偏导，得到
+    $1-az_x=aqz_x$、$-az_y=q(1+az_y)$。因此
+    \[
+      z_x-z_y=\frac{1}{a(1+q)}+\frac{q}{a(1+q)}=\frac1a.
+    \]
+
+  \Needspace{7\baselineskip}
+  \item \textbf{D。} 当 $|x|<1$ 时，各项绝对值不超过 $|x|^{2n}$，故级数绝对收敛。
+    当 $|x|\ge1$ 时，偶数 $n$ 对应的项等于 $x^{2n}$，不趋于零，故级数发散。
+
+  \Needspace{14\baselineskip}
+  \item \textbf{C。} 题中图形是凹的，指任一弦位于图形上方。取 $-1\le x_1<x_2<1$，
+    比较 $f(x_2)$ 与连接 $(x_1,f(x_1))$、$(1,f(1))$ 的弦在 $x_2$ 处的值，得
+    \[
+      f(x_2)\le
+      \frac{1-x_2}{1-x_1}f(x_1)+\frac{x_2-x_1}{1-x_1}f(1),
+      \qquad
+      \frac{f(x_1)-f(1)}{x_1-1}\le\frac{f(x_2)-f(1)}{x_2-1}.
+    \]
+    A 可取 $f(x)=|x|$（$x\ne0$）且 $f(0)=2$，两侧单调性成立，$f(0)$ 却是极大值。
+    B 可取 $f(x)=x^2(1-x)$，零点是极小值，但 $f'(x)$ 在 $2/3<x<1$ 时为负。
+    D 可取 $f(x)=(x-1)x^3$，差商 $x^3$ 严格递增，但 $f''(x)<0$ 在 $(0,1/2)$ 上成立，
+    图形不满足题中的凹性。
+
+  \Needspace{9\baselineskip}
+  \item \textbf{C。} 用球坐标，令 $r=\sqrt{x^2+y^2+z^2}$，$\varphi$ 为与 $z$ 轴正向的夹角。
+    半球面给出 $r=2$，锥面给出 $\varphi=\pi/4$。有界区域满足
+    $0\le r\le2$、$0\le\varphi\le\pi/4$、$0\le\theta\le2\pi$。
+    被积函数是 $f(r^2)$，体积元为 $r^2\sin\varphi\,\mathrm dr\,\mathrm d\varphi\,\mathrm d\theta$。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{B。} $A^{-1}$ 由原行互换按相反顺序执行得到，仍是置换矩阵。
+    伴随矩阵满足 $A^*=(\det A)A^{-1}$。取 $A=I_n$ 时 $\det A=1$，
+    取一次行互换所得矩阵时 $\det A=-1$，因此 A、C、D 都不能对所有置换矩阵成立。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{A。} 列空间满足 $\operatorname{Col}(A)\subseteq\operatorname{Col}(B)$。
+    若 $Ax=\beta$ 有解，则 $\beta$ 属于 $A$ 的列空间，因而也属于 $B$ 的列空间，
+    所以 $Bx=\beta$ 有解。列空间的包含关系并不能推出逆命题或转置后的两条命题。
+
+  \Needspace{11\baselineskip}
+  \item \textbf{B。} 二次型矩阵为 $(a-2)I_3+2J$，其中 $J$ 的各元素均为 $1$。
+    $J$ 在 $(1,1,1)^{\mathsf T}$ 的方向上特征值为 $3$，在其正交补上为 $0$。
+    因而二次型在正交变换下化为
+    \[
+      (a-2)(y_1^2+y_2^2)+(a+4)y_3^2.
+    \]
+    圆柱面要求轴向系数为零，另外两个系数相等且为负，才能与右端 $-1$ 围成圆形截面。
+    所以 $a=-4$，标准形为 $-6y_1^2-6y_2^2$。
+
+  \item \textbf{C。} $E[(X+t)^2]=D(X+t)+[E(X+t)]^2=2+(1+t)^2$，
+    在 $t=-1$ 时取得最小值 $2$。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{A。} $F(ay+b)$ 要成为分布函数，必须有 $a>0$。
+    $a=0$ 时它是常数，$a<0$ 时它在无穷远处的极限与分布函数的要求相反。
+    由 $P\{aY+b\le x\}=F(x)$ 知 $aY+b$ 与 $X$ 同分布。
+    比较均值、方差，得 $b=\mu$、$a^2=\sigma^2$，因而 $a=\sigma$。
+
+  \Needspace{10\baselineskip}
+  \item \textbf{D。} 分别对两个等比数列求尾和，得
+    $S(j)=P\{X>j\}=\tfrac12(2^{-j}+3^{-j})$。于是
+    \[
+      S(m+n)-S(m)S(n)
+      =\tfrac14(2^{-m}-3^{-m})(2^{-n}-3^{-n})>0.
+    \]
+    两边除以 $S(m)>0$，即得 $P\{X>m+n\mid X>m\}>P\{X>n\}$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{答案 $1+z$。} 叉积为 $(x,yz,-xy)$，所以
+    $\operatorname{div}\boldsymbol F=\partial_x x+\partial_y(yz)+\partial_z(-xy)=1+z$。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{答案 $\frac12$。} 通分得
+    $\dfrac{\sin x-\ln(1+x)}{x\sin x}$。分子为 $\frac12x^2+O(x^3)$，
+    分母为 $x^2+O(x^4)$，故极限为 $\frac12$。
+
+  \Needspace{9\baselineskip}
+  \item \textbf{答案 $-\frac{\sqrt2}{8}$。} 对参数 $t$ 求导，
+    $x'=2\sin 2t$、$x''=4\cos 2t$、$y''=-\cos t$。利用
+    \[
+      \frac{\mathrm d^2y}{\mathrm dx^2}
+       =\frac{y''x'-y'x''}{(x')^3},
+    \]
+    在 $t=\pi/4$ 处有 $x'=2$、$x''=0$，因此结果为 $-\cos(\pi/4)/4=-\sqrt2/8$。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{答案 $2\ln2$。} 分部积分得
+    \[
+      \int_1^\infty\frac{\ln(1+x)}{x^2}\,\mathrm dx
+      =\left[-\frac{\ln(1+x)}x\right]_1^\infty+
+        \int_1^\infty\left(\frac1x-\frac1{x+1}\right)\mathrm dx
+      =\ln2+\ln2.
+    \]
+
+  \Needspace{11\baselineskip}
+  \item \textbf{答案 $(-\infty,0)$。} 两个特征多项式分别为
+    \[
+      \det(\lambda I-A)=(\lambda-1)[(\lambda-a)^2-4],\qquad
+      \det(\lambda I-B)=(\lambda-2)[(\lambda-a)^2-1].
+    \]
+    因而 $m(A)=\max\{1,a+2\}$，$m(B)=\max\{2,a+1\}$。
+    当 $a<0$ 时，$m(A)<2=m(B)$。当 $a\ge0$ 时，
+    $m(A)=a+2$ 同时不小于 $2$ 与 $a+1$，严格不等式不成立。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{答案 $4$。} 由独立性，
+    $0=\operatorname{Cov}(X,X-Y)=D(X)-\operatorname{Cov}(X,Y)$，
+    所以 $\operatorname{Cov}(X,Y)=1$，进而 $E(XY)=1+EX\,EY=4$。
+\end{enumerate}
+
+\Needspace{10\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 由 $f_x=(2x^2+4x-y^2)\mathrm e^x$、$f_y=-2y\mathrm e^x$，
+    得驻点 $(0,0)$、$(-2,0)$。在这两点均有 $f_{xy}=0$，
+    而 Hessian 矩阵的对角元分别为 $(4,-2)$ 与 $(-4\mathrm e^{-2},-2\mathrm e^{-2})$。
+    因此 $(0,0)$ 是鞍点，$(-2,0)$ 是严格极大值点，极大值为 $\boxed{8\mathrm e^{-2}}$。
+    函数无极小值。
+
+  \Needspace{18\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $u=xy$。全微分的两个系数具有连续的一阶偏导数，所以 $F_{xy}=F_{yx}$。
+        由于 $F_x=f(u)/(xu)$、$F_y=f''(u)/(yu)$，有
+        \[
+          F_{xy}=\left.\frac{\mathrm d}{\mathrm du}\frac{f(u)}u\right|_{u=xy},\qquad
+          F_{yx}=\left.\frac{\mathrm d}{\mathrm du}\frac{f''(u)}u\right|_{u=xy}.
+        \]
+        差值的导数在 $(0,+\infty)$ 上处处为零，故存在常数 $C$ 使
+        $(f''(u)-f(u))/u=C$。
+      \item 代入 $u=1$ 得 $C=-1$，即 $f''-f=-u$。
+        通解为 $f(u)=u+c_1\mathrm e^{u-1}+c_2\mathrm e^{1-u}$。
+        由 $f(1)=1$、$f'(1)=-1$ 得 $c_1+c_2=0$、$c_1-c_2=-2$，
+        因而
+        \[
+          \boxed{f(u)=u-\mathrm e^{u-1}+\mathrm e^{1-u}}.
+        \]
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item 用线段 $L_0$ 从 $B$ 回到 $A$。$L+L_0$ 是半个椭圆区域的正向边界，
+    因为 $AB$ 经过椭圆中心。记原积分的两个系数为 $P,Q$，则 $Q_x-P_y=6$。
+    由格林公式，
+    \[
+      \oint_{L+L_0}P\,\mathrm dx+Q\,\mathrm dy
+      =6\cdot\frac{\pi}{2\sqrt3}=\sqrt3\,\pi.
+    \]
+    在 $L_0$ 上，$y=x$，$x$ 从 $1/2$ 变到 $-1/2$，故
+    \[
+      \int_{L_0}P\,\mathrm dx+Q\,\mathrm dy
+        =\int_{1/2}^{-1/2}(-3x^2)\,\mathrm dx=\frac14.
+    \]
+    这里 $\mathrm e^{x^2}\sin x$、$6x$、$-x\cos^4x$ 都是奇函数，积分为零。
+    所求 $I=\boxed{\sqrt3\,\pi-\tfrac14}$。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $0\le x\le1$，严格单调性给出 $f(x)>f(x-1)$。
+        两边积分得 $a>\int_{-1}^0 f(t)\,\mathrm dt=-a$，故 $a>0$。
+      \item 由题设，
+        \[
+          F(-1)=-\int_{-1}^1 f(t)\,\mathrm dt=0,\qquad
+          F(0)=a-\int_0^1f(t)\,\mathrm dt=0,\qquad F(1)=0.
+        \]
+        分别在 $[-1,0]$、$[0,1]$ 上用罗尔定理，得两点
+        $\xi_1\in(-1,0)$、$\xi_2\in(0,1)$，满足 $F'(\xi_1)=F'(\xi_2)=0$。
+        再对 $F'$ 在 $[\xi_1,\xi_2]$ 上用罗尔定理，即得所需的 $\xi$。
+    \end{enumerate}
+
+  \Needspace{19\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 从前两行可见 $\alpha_1,\alpha_2$ 线性无关。
+        直接核对得 $\alpha_3=\alpha_2-\alpha_1$、$\alpha_4=\alpha_1-\alpha_2$，
+        所以它们构成一个极大线性无关组。
+      \item 由上述线性表示与系数的唯一性，
+        \[
+          H=\begin{pmatrix}1&0&-1&1\\0&1&1&-1\end{pmatrix},\qquad
+          HG=\begin{pmatrix}1&-1\\0&1\end{pmatrix}.
+        \]
+        $HG-I_2$ 的平方为零，故 $(HG)^9=I_2+9(HG-I_2)$。于是
+        \[
+          A^{10}=G(HG)^9H
+          =\boxed{\begin{pmatrix}
+            1&-8&-9&9\\
+            0&-1&-1&1\\
+            -1&9&10&-10\\
+            -1&7&8&-8
+          \end{pmatrix}}.
+        \]
+    \end{enumerate}
+
+  \Needspace{20\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 设 $X_1,\ldots,X_n$ 为独立的元件寿命，$T=\min\{X_1,\ldots,X_n\}$。
+        当 $t\ge0$ 时，$P(T>t)=\prod_{i=1}^nP(X_i>t)=\mathrm e^{-nt/\theta}$，
+        故
+        \[
+          f_T(t)=\begin{cases}
+            \dfrac n\theta\mathrm e^{-nt/\theta},&t>0,\\
+            0,&t\le0.
+          \end{cases}
+        \]
+        由 $ET=\theta/n$、$D(T)=(\theta/n)^2$，得 $\boxed{a=n}$、
+        $\boxed{D(\widehat\theta)=\theta^2}$。
+      \item 记 $S=\sum_{i=1}^k t_i+(n-k)t_k$。对指数寿命样本，$S>0$ 几乎必然成立。
+        对数似然的导数为
+        \[
+          \frac{\mathrm d}{\mathrm d\theta}\ln L(\theta)
+           =-\frac{k}{\theta}+\frac{S}{\theta^2}
+           =\frac{S-k\theta}{\theta^2}.
+        \]
+        它在 $\theta=S/k$ 左侧为正，右侧为负，故最大似然估计值为
+        \[
+          \boxed{\widehat\theta=\frac1k\left[\sum_{i=1}^k t_i+(n-k)t_k\right]}.
+        \]
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
