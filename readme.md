@@ -100,7 +100,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 2018 年数学（一）来源
 
-按公开题面整理全卷 23 题，解析重新推导。第 17 题保留曲面的前侧取向以及 $y^3+2$ 对应的 $\mathrm{d}z\,\mathrm{d}x$。 [Markdown 题面](https://github.com/TsekaLuk/Kaoyan-Math1-Papers/blob/main/papers/2018%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%28%E4%B8%80%29%E7%9C%9F%E9%A2%98.md) · [数学一历年题库](https://www.csgraduates.com/study_methods/math/math1/2018/)
+按公开题面整理全卷 23 题，解析重新推导。第 3、7、8 题的选项沿用文都完整版和 Markdown 题面。第 17 题参照高教社参考解析，采用曲面前侧及 $(y^3+2)\,\mathrm{d}z\,\mathrm{d}x$。 [文都完整版](https://www.wendu.com/uploadfile/2018/0104/20180104035039693.pdf) · [Markdown 题面](https://github.com/TsekaLuk/Kaoyan-Math1-Papers/blob/main/papers/2018%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%28%E4%B8%80%29%E7%9C%9F%E9%A2%98.md) · [高教社参考解析](https://oss0.changxianggu.com/book/chapter/269_9787040659313.pdf)
 
 ## 2019 年数学（一）来源
 
