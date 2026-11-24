@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1.02cm,y=0.46cm]
+  \fill[black!10] (0,0)
+    plot[domain=0:360,samples=100] ({1-cos(\x)},{\x*pi/180-sin(\x)})
+    -- cycle;
+  \draw[->] (-0.25,0) -- (2.65,0) node[right] {$x$};
+  \draw[->] (0,-0.38) -- (0,7.05) node[above] {$y$};
+  \draw[dashed] (0,pi) -- (2.25,pi) node[right] {$y=\pi$};
+  \draw plot[domain=0:360,samples=100] ({1-cos(\x)},{\x*pi/180-sin(\x)});
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (0,{2*pi}) {$2\pi$};
+  \node at (0.9,4.45) {$D$};
+\end{tikzpicture}

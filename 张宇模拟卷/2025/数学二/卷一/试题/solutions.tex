@@ -1,0 +1,188 @@
+% 据《【解析】25张宇四套卷数二.pdf》第 1--11 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{D。} 由 $x/\sin x\to1$，题设给出 $f(x)/\sin x\to0$，
+    故 $f(x)/x=[f(x)/\sin x](\sin x/x)\to0$。
+    取 $f(x)=x^4$（$x\ne0$）、$f(0)=1$，仍满足题设，
+    但 $f(0)\ne0$，$f'(0)$ 不存在，且 $f(x)/x^3\to0$，故 A、B、C 均不能推出。
+
+  \item \textbf{B。} 简记 $\alpha=\alpha(x)$、$\beta=\beta(x)$。由 $\ln(1+\alpha)\sim\alpha$，
+    $\ln(1+\alpha)/\beta\to1$ 等价于 $\alpha/\beta\to1$。
+    对前者取指数、或对极限为 $\mathrm e$ 的幂式取对数，分别得到 \textcircled{1}、\textcircled{2}。
+    在 \textcircled{3} 中，$\alpha-\beta=o(\alpha)$ 给出 $\alpha/\beta\to1$，从而
+    \[
+      \frac{1-\cos\alpha}{\alpha\beta}
+      =\frac{1-\cos\alpha}{\alpha^2}\frac{\alpha}{\beta}\longrightarrow\frac12.
+    \]
+    对于 \textcircled{4}，取 $\alpha=x$、$\beta=-x$，极限成立，
+    但 $(\alpha-\beta)/\beta=-2$，故该命题为假。
+
+  \item \textbf{B。} 对于 \textcircled{1}，取 $f(x)=0$（$x\le0$）、
+    $f(x)=x\sin(1/x)$（$x>0$），则左导数为零，右导数不存在。
+    对于 \textcircled{2}，取 $f(x)=0$（$x\le0$）、$f(x)=x^2\sin(1/x)$（$x>0$），
+    则 $f'$ 左极限为零，右侧的 $f'(x)=2x\sin(1/x)-\cos(1/x)$ 无极限。
+    对于 \textcircled{3}，$f(x)=|x|$ 的左右导数都存在，但二者不相等。
+    对于 \textcircled{4}，由 $f$ 在 $0$ 处连续及拉格朗日中值定理，
+    $[f(x)-f(0)]/x=f'(\xi_x)$，其中 $\xi_x$ 介于 $0$ 与 $x$ 之间。
+    当 $x\to0$ 时，差商趋于 $\lim_{x\to0} f'(x)$。故只有 \textcircled{4} 正确。
+
+  \item \textbf{C。} 令 $\xi_k=(2k-1)/(2n)$，它是第 $k$ 个小区间的中点，
+    且 $(k-\frac12+n)/n^2=(\xi_k+1)/n$。
+    原式是 $(x+1)f(x)$ 在 $[0,1]$ 上的中点黎曼和的极限，等于
+    $\int_0^1(x+1)f(x)\,\mathrm dx$。
+
+  \item \textbf{C。} 在 $I_1$ 的后半段换元 $x=\pi+t$，得
+    \[
+      I_1=\int_0^\pi \sin t\left(\frac1t-\frac1{\pi+t}\right)\mathrm dt>0.
+    \]
+    在 $I_2$ 中令 $x=2\pi-t$，有 $I_2=-I_1$。又
+    $1/[x(2\pi-x)]=(1/x+1/(2\pi-x))/(2\pi)$，故 $I_3=(I_1+I_2)/(2\pi)=0$。
+    所以 $I_2<I_3<I_1$。
+
+  \item \textbf{A。} 在右半平面 $x>0$ 上，
+    $\mathrm d\arctan(y/x)=(x\,\mathrm dy-y\,\mathrm dx)/(x^2+y^2)$。
+    因此 $f(x,y)=\arctan(y/x)+C$。由 $f(1,1)=\pi/4$ 得 $C=0$，故 $f(\sqrt3,0)=0$。
+
+  \item \textbf{B。} 由牛顿第二定律 $mv'(t)=-kv(t)=-kx'(t)$，
+    结合 $x(0)=0$ 得 $x(t)=m[v(0)-v(t)]/k$。
+    由 $v(t)=v(0)\mathrm e^{-kt/m}\to0$，知总位移为 $mv(0)/k$。
+    当位移为其一半时，$v(t)=v(0)/2$。
+
+  \item \textbf{A。} $A^*\ne O$ 意味着 $A$ 至少有一个非零的 $n-1$ 阶子式。
+    又 $AB=O$，所以 $B$ 的列空间包含于 $A$ 的零空间，
+    得 $r(B)\le n-r(A)\le1$。因 $B\ne O$，只可能有 $r(B)=1$。
+
+  \item \textbf{C。} 在实数范围内，由 $\boldsymbol v^{\mathsf T}A^{\mathsf T}A\boldsymbol v
+    =\|A\boldsymbol v\|^2$，得 $\ker(A^{\mathsf T}A)=\ker A$。
+    将未知向量分块为 $(\boldsymbol u^{\mathsf T},\boldsymbol v^{\mathsf T})^{\mathsf T}$，
+    C 中两个方程组均等价于 $A\boldsymbol u=A\boldsymbol v=\boldsymbol0$。
+    A、B 取 $A=O$ 时都有非零解。
+    对于 D，取 $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$，此时 $A^2=O$ 而 $AA^{\mathsf T}A=A$。
+    取 $\boldsymbol u=(0,1)^{\mathsf T}$、$\boldsymbol v=\boldsymbol0$，
+    它满足右侧方程组，却不满足左侧方程组。
+
+  \item \textbf{D。} 若 $A^{-1}$ 与 $B^{-1}$ 相似，则对 $P^{-1}A^{-1}P=B^{-1}$ 两边取逆，
+    得 $P^{-1}AP=B$。相似的矩阵可以同时奇异，所以 D 不是必要条件。
+    特征多项式相同与各阶主子式之和分别相等是等价条件，
+    而 $E_2$ 与 $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ 已说明这两项均无法保证相似。
+    当 $n\ge3$ 时，零矩阵与 $\operatorname{diag}(1,0,\ldots,0)$ 的伴随矩阵均为零，
+    原矩阵的秩不同，因此 A 也不能作为一般的充分条件。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\frac13$。} 令 $u=x+y$，有 $u'=1+u^2$、$u(0)=0$，
+    因此在原点附近 $u=\tan x$。由 $y=\tan x-x=x^3/3+o(x^3)$ 得所求极限。
+
+  \item \textbf{$\dfrac12-\dfrac{\sqrt3\pi}{12}$。} 由于
+    $(\sqrt{1-x^2})'=-x/\sqrt{1-x^2}$，分部积分得
+    \[
+      -\left.\sqrt{1-x^2}\arcsin x\right|_0^{1/2}+
+      \int_0^{1/2}\mathrm dx=\frac12-\frac{\sqrt3\pi}{12}.
+    \]
+
+  \item \textbf{$-\mathrm dx$。} 当 $x=y=0$ 时，由方程得 $z=0$。
+    在该点对方程取全微分，$\mathrm d(\mathrm e^z)=\mathrm dz$，
+    而 $\mathrm d(xy\cos z)=0$，因此 $\mathrm dz+\mathrm dx=0$。
+
+  \item \textbf{$3(-1)^{n-1}(n-2)(n-2)!$（$n\ge2$）。}
+    写成 $f(x)=3(1+x)\ln x$。由莱布尼茨公式和对数的高阶导数，
+    \[
+      \begin{aligned}
+        f^{(n)}(1)
+        &=3\left[2(-1)^{n-1}(n-1)!+n(-1)^{n-2}(n-2)!\right]\\
+        &=3(-1)^{n-1}(n-2)!\,[2(n-1)-n].
+      \end{aligned}
+    \]
+    原参考答案在化简时漏掉了 $n-2$。特别地，直接求导也有 $f''(1)=0$。
+
+  \item \textbf{$\dfrac1{6\mathrm e}$。} 积分区域由 $0\le x\le1$、$x^3\le y\le x$ 给出，
+    换序后为 $0\le y\le1$、$y\le x\le y^{1/3}$。于是
+    \[
+      \int_0^1\!\mathrm e^{-y^2}\left(\int_y^{y^{1/3}}x^2\,\mathrm dx\right)\mathrm dy
+      =\frac13\int_0^1(y-y^3)\mathrm e^{-y^2}\,\mathrm dy
+      =\left.\frac{y^2\mathrm e^{-y^2}}6\right|_0^1=\frac1{6\mathrm e}.
+    \]
+
+  \Needspace{8\baselineskip}
+  \item \textbf{$8$。} $M_{32}=-A_{32}$，$M_{34}=-A_{34}$。所求为
+    $A_{31}-A_{32}+A_{33}-A_{34}$，即用 $(1,-1,1,-1)$ 替换第三行后所得的行列式。
+    第一行减去第三行的两倍，第四行减去第三行，再按第四行展开，得
+    \[
+      \begin{vmatrix}0&1&0&5\\0&1&-1&0\\1&-1&1&-1\\0&2&0&2\end{vmatrix}
+      =10-2=8.
+    \]
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由拉格朗日中值定理，存在介于 $x$ 与 $\ln(1+x)$ 之间的 $\xi_x$，使
+    \[
+      f(x)-f[\ln(1+x)]=f'(\xi_x)\bigl[x-\ln(1+x)\bigr].
+    \]
+    由于 $\xi_x/x\to1$，且 $f'(0)=0$，有
+    $f'(\xi_x)=f''(0)\xi_x+o(\xi_x)=f''(0)x+o(x)$。
+    又 $x-\ln(1+x)=x^2/2+o(x^2)$，所以分子等于 $\frac12f''(0)x^3+o(x^3)$。
+    题设极限为非零的 $f''(0)$，比较阶数与系数得 $b=3$、$a=1/2$。
+
+  \item
+    \begin{enumerate}
+      \item 交换积分次序，得
+        \[
+          g(1)=-\int_0^1\!\mathrm dx\int_x^1\sin(t^2)\,\mathrm dt
+          =-\int_0^1 t\sin(t^2)\,\mathrm dt=\frac{\cos1-1}{2}.
+        \]
+      \item 对 $g(x)$ 和 $h(x)=x^2$ 在 $[0,1]$ 上应用柯西中值定理。
+        存在 $\xi\in(0,1)$，使
+        $\dfrac{f(\xi)}{2\xi}=\dfrac{g(1)-g(0)}{1-0}=\dfrac{\cos1-1}{2}$，
+        代回 $f(\xi)$ 的定义即得所证等式。
+    \end{enumerate}
+
+  \item 相切条件给出 $y(0)=0$、$y'(0)=1$，因而 $\theta(0)=\pi/4$。
+    由 $\theta'=y'$ 得 $\theta=y+\pi/4$。取过原点的曲线分支，
+    $\theta\in(-\pi/2,\pi/2)$ 且 $y'=\tan\theta$，于是
+    \[
+      \frac{\mathrm d}{\mathrm dx}\sin\theta
+      =\cos\theta\,\theta'=\cos\theta\tan\theta=\sin\theta.
+    \]
+    结合初值有 $\sin\theta=\mathrm e^x/\sqrt2$，从而
+    $y(x)=\arcsin(\mathrm e^x/\sqrt2)-\pi/4$，定义于 $x<\ln\sqrt2$。
+
+  \item
+    \begin{enumerate}
+      \item 设 $s=\mathrm e^x-\mathrm e^y>0$，由链式法则
+        $z_x+z_y=(\mathrm e^x-\mathrm e^y)f'(s)=sf'(s)=1$。
+        $s$ 可取任意正数，故 $f(s)=\ln s+C$。由 $f(1)=0$ 得 $f(x)=\ln x$（$x>0$）。
+      \item 对单独定义的 $u(x,y)$ 在 $\mathbb R^2$ 上求极值。令 $t=(x^2+y^2)/2\ge0$，
+        则 $f(u)/u=t\mathrm e^{-t}$。其导数为 $(1-t)\mathrm e^{-t}$，
+        所以在 $0\le t\le1$ 上递增，在 $t\ge1$ 上递减。
+        因此 $(0,0)$ 处取得极小值 $0$，圆 $x^2+y^2=2$ 上取得极大值 $1/\mathrm e$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item 令 $t$ 换成 $2\pi-t$，$x$ 不变而 $y$ 变为 $2\pi-y$，故 $D$ 关于 $y=\pi$ 对称，
+    有 $\iint_D y\,\mathrm d\sigma=\pi\operatorname{Area}(D)$。
+    \begin{center}
+      \input{../figures/s21.tex}
+    \end{center}
+    因 $\mathrm dy=(1-\cos t)\,\mathrm dt$，取沿 $y$ 轴方向变化的水平截线可得
+    \[
+      \begin{aligned}
+        \operatorname{Area}(D)&=\int_0^{2\pi}(1-\cos t)^2\,\mathrm dt=3\pi,\\
+        \iint_D x\,\mathrm d\sigma&=\frac12\int_0^{2\pi}(1-\cos t)^3\,\mathrm dt=\frac{5\pi}{2}.
+      \end{aligned}
+    \]
+    故所求为 $3\pi^2+\frac{5\pi}{2}$。
+
+  \item
+    \begin{enumerate}
+      \item 配成平方和
+        $f=(x_1+x_2)^2+(x_2+x_3)^2+(x_1+ax_3)^2$。
+        若 $f=0$，则各项均为零。前两项得 $x_1=x_3=-x_2$，
+        第三项得 $(1+a)x_3=0$。因解非零，必须有 $a=-1$，且
+        $\boldsymbol x=k(1,-1,1)^{\mathsf T}$（$k\ne0$）。
+      \item 当 $a=-1$ 时，二次型非负，且零空间的维数为 $1$，故秩为 $2$。
+        两个非零特征值均为正，因此规范形为 $y_1^2+y_2^2$。
+    \end{enumerate}
+\end{enumerate}
