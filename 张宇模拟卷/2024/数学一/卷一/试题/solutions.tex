@@ -1,0 +1,177 @@
+% 据《24张宇八套卷-数一.pdf》第 65--72 页核对并整理推导。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 分子和分母在 $x=0$ 附近分别为
+    \[
+      (1+a)x+\tfrac13x^3+O(x^5),\qquad
+      (1-b)x+\tfrac b6x^3+O(x^5).
+    \]
+    A 项的商趋于 $+\infty$，不属于第一类间断点。B、C、D 项的极限依次为
+    $2,1,0$，且原式在 $x=0$ 处均无定义，故都是可去间断点。
+
+  \item \textbf{B。} 用 $s(t)$ 表示甲相对乙的有向距离，则
+    $s'(t)=v_{\text{甲}}(t)-v_{\text{乙}}(t)$。由图中三块面积依次有
+    \[
+      s(0)=10,\qquad s(t_1)=-5,\qquad s(t_2)=15,\qquad s(t_3)=5.
+    \]
+    $s$ 在这三个时间段上依次严格递减、严格递增、严格递减，
+    所以在前两个时间段内各有一个零点，在第三段无零点。两人共相遇两次。
+
+  \item \textbf{C。} 沿 $x$ 轴的差商 $|h|/h$ 左、右极限分别为 $-1,1$，故 $f_x'(0,0)$ 不存在。
+    沿 $y$ 轴的差商 $h|h|/h=|h|$ 趋于 $0$，故 $f_y'(0,0)=0$。
+
+  \item \textbf{D。} 设 $D$ 为 $L$ 围成的区域。由格林公式，
+    \[
+      \oint_L (2y^3-3y)\,\mathrm dx-x^3\,\mathrm dy
+      =\iint_D (3-3x^2-6y^2)\,\mathrm dx\,\mathrm dy.
+    \]
+    包含被积函数的全部正值区域，并舍去负值区域，积分取得最大。
+    因此可取 $D=\{(x,y)\mid x^2+2y^2\le1\}$，边界为 $x^2+2y^2=1$。
+
+  \item \textbf{C。} 令 $x=0$，沿第一行展开再计算三阶行列式，得
+    \[
+      f(0)=\begin{vmatrix}2&2&1\\2&0&-1\\-1&1&0\end{vmatrix}
+      =2+2+2=6.
+    \]
+
+  \item \textbf{D。} 令 $x_1=y_1+y_2,\ x_2=y_1-y_2,\ x_3=y_3$，则
+    \[
+      f=-2(y_1-y_3)^2+2(y_2-2y_3)^2-6y_3^2.
+    \]
+    令 $z_1=y_1-y_3,\ z_2=y_2-2y_3,\ z_3=y_3$。两次变换均可逆，
+    方程化为 $z_2^2=z_1^2+3z_3^2$，故为锥面。
+
+  \item \textbf{A。} 以单位块 $E$ 为主元作分块消元，前两矩阵的秩分别为
+    $n+r(AA^{\mathsf T})$ 和 $n+r(A^{\mathsf T}AA^{\mathsf T})$。
+    第三矩阵的下半块行恰是 $A^{\mathsf T}A$ 乘以上半块行，且上半块行含 $E$，故 $r_3=n$。
+    由 $r(AA^{\mathsf T})=r(A)=r(A^{\mathsf T}A)$ 以及
+    \[
+      r(A)\ge r(A^{\mathsf T}AA^{\mathsf T})
+      \ge r\bigl((A^{\mathsf T}A)^2\bigr)
+      = r(A^{\mathsf T}A)
+    \]
+    可得 $r_1=r_2=n+r(A)\ge r_3$。最后一个等号来自 $A^{\mathsf T}A$ 的对称性。
+
+  \item \textbf{A。} $A\cap BC=\varnothing$，且 $P(BC)=P(B)P(C)=\frac14$，故
+    $\frac12=P(A)/(P(A)+\frac14)$，解得 $P(A)=\frac14$。
+
+  \item \textbf{D。} 在 $X_1=1$ 时 $Y=X_2$，在 $X_1=0$ 时 $Y=-X_2$。
+    独立性保证这两个条件分布均为 $N(0,1)$，所以 $Y$ 的分布函数为 $\Phi(y)$。
+
+  \item \textbf{原参考答案为 B。} 原假设成立时，
+    \[
+      \alpha_1-\alpha_2=P_{H_0}(1<|\overline X|\le2)\ge0.
+    \]
+    该概率为正时才有 $\alpha_1>\alpha_2$。原题未限制总体分布，
+    例如当 $H_0$ 下 $X$ 恒为零时，两显著性水平均为零。
+    因而按题面只能保证 $\alpha_1\ge\alpha_2$，严格不等号需要附加条件。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\sqrt{66}$。} 在指定点的梯度为
+    $\nabla u(1,1,-2)=(1,1,8)$。取单位方向向量与梯度同向时，方向导数最大，等于梯度的模。
+
+  \item \textbf{$-\dfrac{\mathrm e-1}{4}$。} 由于区间长为 $1$，平均值等于积分。
+    将内积分换向后，交换积分次序得
+    \[
+      \int_0^1 f(x)\,\mathrm dx
+      =-\int_0^1\frac{\mathrm e^{t^2}}{t}
+         \left(\int_0^t x\,\mathrm dx\right)\mathrm dt
+      =-\frac12\int_0^1t\mathrm e^{t^2}\,\mathrm dt
+      =-\frac{\mathrm e-1}{4}.
+    \]
+
+  \item \textbf{$y'-2y=2x-2x^2$。} 两个特解之差 $\mathrm e^{2x}$ 满足对应的齐次方程。
+    将方程写成 $y'+p(x)y=q(x)$，代入此差可知 $p(x)=-2$。再代入特解 $y=x^2$ 求得右端。
+
+  \item \textbf{$\dfrac12$。} 曲面写成 $z=1-x+y$，取朝上的面积向量
+    $(1,-1,1)\,\mathrm dx\,\mathrm dy$。与题中向量场作点积，$f(xz)$ 消去，剩下
+    $x-y+z=1$。投影三角形的顶点为 $(0,0),(1,0),(0,-1)$，所求积分等于其面积 $\frac12$。
+
+  \item \textbf{$(0,1,0),\ (2,0,1)$。} 任一向量 $(x,y,z)$ 可写成
+    $y(0,1,0)+z(2,0,1)$，且这两个向量线性无关。
+
+  \item \textbf{$\dfrac14$。} 均匀选取切分点后等可能地留下任一子区间，故 $E(X)=\frac12$。
+    给定 $X=x$，第二次切分后留下的长度的条件平均值为 $x/2$，由全期望公式，
+    $E(Y)=\frac12E(X)=\frac14$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item
+    \begin{enumerate}
+      \item 将等式乘以 $\mathrm e^{2x}$ 并对 $x$ 积分，有
+        $f(x,y)=\mathrm e^{2x}(x+2y+y^2)+C(y)$。由 $f(0,y)=2y+y^2$ 得 $C(y)=0$。
+      \item 由 $f_y=2\mathrm e^{2x}(1+y)$ 得 $y=-1$，再代入 $f_x=0$ 得 $x=\frac12$。
+        唯一驻点为 $(\frac12,-1)$，其 Hessian 矩阵为 $2\mathrm e E_2$，正定，
+        因此极小值为 $-\mathrm e/2$，无极大值。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 在 $0<x<1$ 上方程等价于
+        $a_n'+(-n/x+2/(1-x))a_n=0$。用积分因子可知
+        $a_n(x)=C_n x^n(1-x)^2$，初值得 $C_n=1$。
+        在两端点，原方程分别给出 $-na_n(0)=0,\ 2a_n(1)=0$，故该公式适用整个 $[0,1]$。
+      \item 对 $0\le x<1$，由等比级数有
+        $\sum_{n=1}^{\infty}x^n(1-x)^2=x(1-x)$；在 $x=1$ 时各项均为 $0$，仍满足同一和式。
+        部分和的余项为 $x^{N+1}(1-x)$，在 $x=(N+1)/(N+2)$ 处取得最大值，
+        且此值不超过 $1/(N+2)$，
+        故级数在 $[0,1]$ 上处处收敛，且一致收敛。
+    \end{enumerate}
+
+  \item 由 $z=2y+1$ 得 $\mathrm dz=2\,\mathrm dy$。将曲线投影为正向圆
+    $\partial D$，其中 $D=\{(x,y)\mid x^2+(y-1)^2\le1\}$。由格林公式，
+    \[
+      I=\oint_{\partial D} y(2y+1)\,\mathrm dx+x(4y-1)\,\mathrm dy
+      =\iint_D [(4y-1)-(4y+1)]\,\mathrm dx\,\mathrm dy=-2\pi.
+    \]
+
+  \item 按原参考解析，题设的 $x\to\infty$ 指 $|x|\to\infty$。
+    \begin{enumerate}
+      \item 令 $g(x)=f(x)-x$，则 $g(1)\le-1$ 且 $\lim_{x\to+\infty}g(x)=0$。
+        取 $b>1$ 使 $g(b)>g(1)$。由拉格朗日中值定理，存在 $\xi\in(1,b)$
+        使 $g'(\xi)>0$，即 $f'(\xi)>1$。
+      \item 当 $t\to+\infty$ 时，$f(t+1)-f(t)\to1$；
+        当 $t\to-\infty$ 时，$f(t+1)-f(t)\to-1$。
+        对充分靠右和靠左的区间 $[t,t+1]$ 应用中值定理，可得 $a<\xi<c$，
+        使得 $f'(a)<f'(\xi)$ 且 $f'(c)<f'(\xi)$。
+        因为 $f'$ 在 $[a,c]$ 上连续，其最大值一定在内点 $\eta$ 取得，从而 $f''(\eta)=0$。
+    \end{enumerate}
+    若仅取 $x\to+\infty$，则第（2）问的结论不能保证。
+    例如 $f(x)=x-\mathrm e^{1-x}$ 满足右端极限和 $f(1)=0$，但 $f''(x)=-\mathrm e^{1-x}<0$。
+
+  \item
+    \begin{enumerate}
+      \item 将题中矩阵与其转置取平均，得二次型的对称矩阵
+        $A=\boldsymbol v\boldsymbol v^{\mathsf T}$，其中 $\boldsymbol v=(1,2,3)^{\mathsf T}$。
+        其特征值为 $0,0,14$。取垂直于 $\boldsymbol v$ 的两个正交单位向量作前两列，
+        并取 $\boldsymbol v/\sqrt{14}$ 作第三列，例如
+        \[
+          Q=\begin{pmatrix}
+            -\dfrac2{\sqrt5}&-\dfrac3{\sqrt{70}}&\dfrac1{\sqrt{14}}\\[0.4em]
+             \dfrac1{\sqrt5}&-\dfrac6{\sqrt{70}}&\dfrac2{\sqrt{14}}\\[0.4em]
+             0&\dfrac5{\sqrt{70}}&\dfrac3{\sqrt{14}}
+          \end{pmatrix}.
+        \]
+        因此 $Q^{\mathsf T}AQ=\operatorname{diag}(0,0,14)$，标准形为 $14y_3^2$。
+      \item 正交变换保持向量的模，故
+        $g=14y_3^2/(y_1^2+y_2^2+y_3^2)\le14$。取 $\boldsymbol y=(0,0,1)^{\mathsf T}$，
+        得最大值 $14$，一个最大值点为 $(1,2,3)/\sqrt{14}$。
+    \end{enumerate}
+
+  \item 在样本值均非负时，似然为 $2^{-8}\theta^{-5}$ 乘以约束
+    $\theta\ge\max\{x_1/2,x_2/2,y_1/4,y_2/4,y_3/4\}$ 的指示函数。
+    在可行区间似然递减，故最大似然估计量为
+    \[
+      \hat\theta=\max\left\{\frac{X_1}{2},\frac{X_2}{2},
+                   \frac{Y_1}{4},\frac{Y_2}{4},\frac{Y_3}{4}\right\}.
+    \]
+    这五个缩放后的变量独立且均服从 $U[0,\theta]$，所以当 $0<t<\theta$ 时，
+    $P(\hat\theta\le t)=(t/\theta)^5$，相应密度为 $5t^4/\theta^5$。
+    积分得 $E(\hat\theta)=5\theta/6$、$E(\hat\theta^2)=5\theta^2/7$，因此
+    \[
+      D(\hat\theta)=\left(\frac57-\frac{25}{36}\right)\theta^2=\frac5{252}\theta^2.
+    \]
+\end{enumerate}

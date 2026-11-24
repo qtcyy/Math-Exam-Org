@@ -1,0 +1,201 @@
+% 据《24张宇八套卷-数一.pdf》第 81--89 页核对，并按项目版式整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 当 $x\le0$ 时，$f(x)=x(x+1)$，其符号由 $x=-1,0$ 两个零点分隔。
+    当 $x>0$ 时，$f(x)$ 与 $\ln x$ 同号。因此 $f$ 在 $(-1,0)$ 和 $(0,1)$ 上为负，
+    在 $(-\infty,-1)$ 和 $(1,+\infty)$ 上为正。积分要取最小值，应包含全部负值区间且不包含正值区间，
+    故 $(a,b)=(-1,1)$。
+    \begin{center}
+      \input{../figures/s01.tex}
+    \end{center}
+
+  \item \textbf{D（原参考答案，需补充连续性）。} 由 $f'(-1)=1$，在 $-1$ 附近，
+    $f(x)$ 与 $x+1$ 同号。若 $f$ 在 $(-\infty,0)$ 连续，则由唯一零点知，
+    $f$ 在 $(-\infty,-1)$ 上为负，在 $(-1,0)$ 上为正。由奇性，$f$ 在 $(0,1)$ 上为负，
+    在 $(1,+\infty)$ 上为正。于是积分函数在 $(-1,0)$ 和 $(1,+\infty)$ 上严格递增。
+
+    按原题条件，仅凭 $-1$ 处可导无法得到整个区间上的符号。
+    例如在 $x\le-\tfrac12$ 时取 $f(x)=x+1$，在 $-\tfrac12<x<0$ 时取 $f(x)=-1$，
+    再奇延拓，则满足原题条件，但积分函数在 $(-\tfrac12,0)$ 上严格递减。
+
+  \item \textbf{A。} 记 $D$ 为 $L$ 围成的圆盘。由格林公式，
+    \[
+      I=2\iint_D(x+y-2)\,\mathrm dx\,\mathrm dy,\qquad
+      J=2\iint_D(x+y)\,\mathrm dx\,\mathrm dy,\qquad
+      K=2\iint_D(y-x)\,\mathrm dx\,\mathrm dy.
+    \]
+    圆盘面积为 $\pi/2$，其形心是 $(1/2,1/2)$，故 $I=-\pi$，$J=\pi$，$K=0$，
+    从而 $I<K<J$。
+
+  \item \textbf{C。} 因 $\cos n\pi=(-1)^n$ 且 $\ln(1+n^{-1/2})$ 单调趋于 $0$，
+    由莱布尼茨判别法，$\sum_{n=1}^{\infty}a_n$ 收敛。
+    又 $a_n^2=\ln^2(1+n^{-1/2})\sim n^{-1}$，由极限比较判别法，
+    $\sum_{n=1}^{\infty}a_n^2$ 发散。
+
+  \item \textbf{A。} 设 $c_1\boldsymbol\alpha_1+c_2\boldsymbol\alpha_2+c_3\boldsymbol\alpha_3=\boldsymbol0$。
+    第三、第一分量依次给出 $c_2=c_3$、$c_1=0$，第二、第四分量于是给出
+    $(k-3)c_2=(k+4)c_2=0$。因 $k-3$ 与 $k+4$ 不会同时为零，对任意 $k$ 都有
+    $c_1=c_2=c_3=0$，故三向量线性无关。
+
+  \item \textbf{C。} 若 $A,B$ 能被同一可逆矩阵相似对角化，则 $AB=BA$。
+    A、B、D 三个选项的矩阵对均不满足这一条件。
+    C 中若记第一矩阵为 $A$，第二矩阵恰为 $A-E$。
+    实对称矩阵 $A$ 可相似对角化，若 $P^{-1}AP=\Lambda$，则
+    $P^{-1}(A-E)P=\Lambda-E$，所以同一个 $P$ 也能将第二矩阵对角化。
+
+  \item \textbf{B（原参考答案）。} 逐列写出后一组向量在基
+    $(\boldsymbol\beta_1,2\boldsymbol\beta_2,3\boldsymbol\beta_3)$ 下的坐标，有
+    \[
+      (\boldsymbol\beta_1-\boldsymbol\beta_2,\,
+       \boldsymbol\beta_2-\boldsymbol\beta_3,\,
+       \boldsymbol\beta_3-\boldsymbol\beta_1)
+      = (\boldsymbol\beta_1,2\boldsymbol\beta_2,3\boldsymbol\beta_3)
+        \begin{pmatrix}1&0&-1\\-\frac12&\frac12&0\\0&-\frac13&\frac13\end{pmatrix}.
+    \]
+    后一组三个向量之和为零，线性相关。B 是题意所求的坐标矩阵，
+    题目所称的两个基之间的可逆过渡矩阵不存在。
+
+  \item \textbf{B。} 当 $X<0$ 时，$Y=0$。当 $X\ge0$ 时，$Y=2X$。
+    所以 $P\{Y>1\}=P\{X>1/2\}=1-\Phi(1/2)$。
+
+  \item \textbf{D。} 由密度得 $P(X>x)=\mathrm e^{-x^2/(2\theta)}$（$x>0$），
+    从而 $E(X)=\sqrt{\pi\theta/2}$，且 $X^2/(2\theta)$ 服从参数为 $1$ 的指数分布，
+    所以 $E(X^2)=2\theta$。一阶矩估计量是 $\hat\theta_m=2\overline X^2/\pi$，并且
+    $E(\hat\theta_m)=\theta+2D(\overline X)/\pi>\theta$。
+    对数似然函数除与 $\theta$ 无关的常数外为
+    $-n\ln\theta-(\sum_{i=1}^nx_i^2)/(2\theta)$，其导数在
+    $\theta=(\sum_{i=1}^nx_i^2)/(2n)$ 处由正变负。
+    故 $\hat\theta_L=(\sum_{i=1}^nX_i^2)/(2n)$，有 $E(\hat\theta_L)=\theta$。
+
+  \item \textbf{B。} 已知总体标准差为 $2$，样本容量为 $9$，
+    所以关于 $\mu$ 的双侧等尾置信区间是
+    $\left(\overline X-\tfrac23 z_{0.025},\overline X+\tfrac23 z_{0.025}\right)$。
+    长度是常数 $\tfrac43 z_{0.025}$，其期望等于自身。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$0$。} 令 $r=\sqrt{x^2+y^2}$。由可微性，
+    $f(x,y)=x-y+o(r)$，故分子 $-x+y+f(x,y)=o(r)$，而分母 $\mathrm e^r-1\sim r$，
+    所以极限为 $0$。
+
+  \item \textbf{$\dfrac{\sqrt2\pi}{4}$。} 由 $z=\sqrt{1-x^2-y^2}=x$ 知 $x\ge0$，
+    交线满足 $2x^2+y^2=1$。按题给方向取
+    $x=z=\sin t/\sqrt2$，$y=\cos t$，$0\le t\le\pi$。
+    代入得
+    \[
+      \int_L (x+y-z)\,\mathrm dx+|y|\,\mathrm dz
+        =\frac1{\sqrt2}\int_0^\pi(\cos t+|\cos t|)\cos t\,\mathrm dt
+        =\sqrt2\int_0^{\pi/2}\cos^2t\,\mathrm dt
+        =\frac{\sqrt2\pi}{4}.
+    \]
+    原参考答案误取了 $x\le0$ 的半椭圆，导致结果符号相反。
+
+  \item \textbf{$\mathrm e$。} 令 $t=\ln x$，则
+    $\displaystyle\int_1^{\mathrm e}f(\ln x)\frac{\mathrm dx}{x}
+      =\int_0^1f(t)\,\mathrm dt=\mathrm e$。
+
+  \item \textbf{$\dfrac34$。} 在高度 $z\in[0,1]$ 处，$\Omega$ 的水平截面积是 $\pi z^2$，故
+    $\bar z=\left(\int_0^1\pi z^3\,\mathrm dz\right)/
+      \left(\int_0^1\pi z^2\,\mathrm dz\right)=3/4$。
+
+  \item \textbf{$\dfrac12$。} 三个线性式的系数矩阵为
+    $C=\begin{pmatrix}1&-1&1\\0&1&-a\\1&0&a\end{pmatrix}$。
+    二次型的矩阵为 $C^{\mathsf T}C$，与 $C$ 有相同的秩，因其零空间相同。
+    $C$ 的前两行线性无关，故秩为 $2$ 等价于 $\det C=2a-1=0$，从而 $a=1/2$。
+
+  \item \textbf{$-\dfrac{\sqrt3}{3}$。} $N_1\sim B(n,1/4)$，$N_2\sim B(n,1/2)$，
+    且 $N_1+N_2\sim B(n,3/4)$。由方差公式，
+    \[
+      \operatorname{Cov}(N_1,N_2)
+      =\tfrac12\bigl(D(N_1+N_2)-D(N_1)-D(N_2)\bigr)=-\frac n8.
+    \]
+    由于 $D(N_1)=3n/16$、$D(N_2)=n/4$，故相关系数为 $-1/\sqrt3=-\sqrt3/3$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 对任意固定的 $x$，左端 $|x|y^3+y-1$ 关于 $y$ 严格递增，
+    在 $y=0$ 时为 $-1$，在 $y=1$ 时为 $|x|$，所以方程有唯一解 $0<y\le1$。
+    当 $x\ne0$ 时 $|x|>0$，故 $y<1$。当 $x=0$ 时 $y=1$。
+    因此 $f(x)$ 在 $x=0$ 取得极大值 $1$。
+
+  \item
+    \begin{enumerate}
+      \item 作 $2\pi$ 周期延拓。由偶性，正弦系数全为零。余弦系数为
+        \[
+          a_0=\frac2\pi\int_0^\pi x\,\mathrm dx=\pi,\qquad
+          a_n=\frac2\pi\int_0^\pi x\cos(nx)\,\mathrm dx
+              =\frac{2[(-1)^n-1]}{\pi n^2}\quad(n\ge1).
+        \]
+        延拓函数连续且分段光滑，傅里叶级数收敛到函数值。因此
+        \[
+          |x|=\frac\pi2-\frac4\pi\sum_{n=1}^{\infty}
+            \frac{\cos((2n-1)x)}{(2n-1)^2},\qquad -\pi\le x\le\pi.
+        \]
+      \item 取 $x=0$，得 $\displaystyle\sum_{n=1}^{\infty}(2n-1)^{-2}=\pi^2/8$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 两个微分方程相减，得 $f'(x)+f(x)=-1$，
+        即 $(\mathrm e^x f(x))'=-\mathrm e^x$。结合 $f(0)=0$，得
+        $f(x)=\mathrm e^{-x}-1$，它也满足第一个方程。
+      \item 令 $u_n=n^{-a}\ln n$。当 $a>0$ 时，$u_n\to0^+$，
+        且 $-f(u_n)=1-\mathrm e^{-u_n}\sim u_n$，故原级数与
+        $\sum_{n=2}^{\infty}(\ln n)/n^a$ 同敛散。若 $0<a\le1$，通项对充分大的 $n$
+        不小于 $1/n$，级数发散。若 $a>1$，取 $0<\varepsilon<a-1$，
+        由 $\ln n=o(n^\varepsilon)$ 与 $a-\varepsilon>1$ 知级数收敛。
+        所求范围是 $a>1$。
+    \end{enumerate}
+
+  \item 记 $D=\{(x,y):x^{2/3}+y^{2/3}\le1\}$，将柱面的上、下底补齐构成闭曲面。
+    向量场 $(xyz+x,xyz+y,x^2+y^2+z)$ 的散度为 $yz+xz+3$，
+    前两项在柱体内因对称性积分为零。由高斯公式，闭曲面的外向通量为 $6|D|$。
+    两个底面的外向通量之和为
+    $\iint_D[(x^2+y^2+2)-(x^2+y^2)]\,\mathrm dx\,\mathrm dy=2|D|$，所以 $I=4|D|$。
+    由四象限对称性，令 $x=\sin^3t$ 可得
+    \[
+      |D|=4\int_0^1(1-x^{2/3})^{3/2}\,\mathrm dx
+          =12\int_0^{\pi/2}\sin^2t\cos^4t\,\mathrm dt
+          =12\left(\frac{3\pi}{16}-\frac{5\pi}{32}\right)
+          =\frac{3\pi}{8}.
+    \]
+    因此 $I=3\pi/2$。
+
+  \item
+    \begin{enumerate}
+      \item 题设给出 $A^2\boldsymbol\xi\ne\boldsymbol0$ 和 $A^3\boldsymbol\xi=\boldsymbol0$。
+        若 $c_1\boldsymbol\xi+c_2A\boldsymbol\xi+c_3A^2\boldsymbol\xi=\boldsymbol0$，
+        左乘 $A^2$ 得 $c_1A^2\boldsymbol\xi=\boldsymbol0$，故 $c_1=0$；
+        再对剩下的等式左乘 $A$ 得 $c_2=0$，最后有 $c_3=0$。于是 $P$ 的三列线性无关，$P$ 可逆。
+      \item 由 $AP=(A\boldsymbol\xi,A^2\boldsymbol\xi,\boldsymbol0)$ 得
+        \[
+          P^{-1}AP=\begin{pmatrix}0&0&0\\1&0&0\\0&1&0\end{pmatrix}.
+        \]
+        此矩阵的唯一特征值是 $0$，其秩为 $2$，故 $0$ 的特征子空间仅为一维。
+        因此 $A$ 无法相似对角化。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 在 $X=-1,0,1$ 时，$Z$ 分别等于 $-Y,0,Y$。由独立性和全概率公式，
+        \[
+          F_Z(z)=\begin{cases}
+            p\mathrm e^z,&z<0,\\
+            1-(1-2p)\mathrm e^{-z},&z\ge0.
+          \end{cases}
+        \]
+        因而 $P(Z=0)=p$，连续部分的密度为
+        $p\mathrm e^z$（$z<0$）和 $(1-2p)\mathrm e^{-z}$（$z>0$）。
+        由第 (2) 问，$p=1/3$，所以 $Z$ 是混合型随机变量，没有普通概率密度。
+        原参考答案列出的分段密度只包含连续部分。
+      \item 由 $X$ 与 $Y$ 独立且 $D(Y)=1$，
+        \[
+          \operatorname{Cov}(Y,Z)
+           =E(XY^2)-E(Y)E(XY)=E(X)D(Y)=1-3p.
+        \]
+        令其为零，得 $p=1/3$。此时 $P(|Z|>2)$ 和 $P(Y\le1)$ 均为正，
+        但因为 $|Z|\le Y$，两个事件不能同时发生，故 $Y$ 与 $Z$ 不独立。
+    \end{enumerate}
+\end{enumerate}

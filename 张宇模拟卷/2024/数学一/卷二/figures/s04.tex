@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.82]
+  \draw[->] (-1.55,0) -- (2.1,0) node[right] {$x$};
+  \draw[->] (0,-1.2) -- (0,1.65) node[above] {$y$};
+  \coordinate (A) at (1.25,1.03);
+  \coordinate (B) at (-0.95,-0.9);
+  \draw[densely dashed] (A) -- (1.25,0) node[below] {$x_A$};
+  \draw[densely dashed] (B) -- (-0.95,0) node[above left,inner sep=1pt] {$x_B$};
+  \draw[thick,postaction={decorate},
+        decoration={markings,mark=at position 0.62 with {\arrow{Stealth}}}]
+        (A) .. controls (0.10,0.98) and (-0.65,0.37) .. (B);
+  \node[right] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below right,inner sep=1pt] at (0,0) {$O$};
+\end{tikzpicture}
