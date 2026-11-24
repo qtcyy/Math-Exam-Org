@@ -1,0 +1,175 @@
+% 据解析分册（数学二）卷（八）第 88--100 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{B。} \textcircled{1} 可取反例 $f(x)=|x|^{2/3}$，它满足给定极限，但在原点不可导。
+    对 \textcircled{2}，由 $f(x)/x^2\to0$ 和连续性得 $f(0)=0$，
+    所以 $[f(x)-f(0)]/x=x[f(x)/x^2]\to0$，即 $f'(0)=0$。
+    对 \textcircled{3}，常函数 $f(x)=1$ 可导，但不满足所给极限。故只有 \textcircled{2} 正确。
+
+  \item \textbf{C。} 令 $F=\mathrm e^{z+1}+xy+yz+zx$，在 $(1,1,-1)$ 处有 $F=0$，
+    且 $F_z=\mathrm e^{z+1}+x+y=3$，故由隐函数定理可确定 $z=z(x,y)$。
+    取 $z=-1$ 时，原方程变为 $(x-1)(y-1)=0$。
+    固定 $y=1$ 可取任意邻近的 $x$，固定 $x=1$ 也可取任意邻近的 $y$，
+    因而其余两个方向均无法在该点附近唯一确定。
+
+  \item \textbf{A。} 令 $h(x)=\sin(x^2)/x$，则 $h(x)\to0$，
+    但 $h'(x)=2\cos(x^2)-\sin(x^2)/x^2$ 没有极限。
+    分别取 $f=1+h$ 和 $f=x+h$，可否定 \textcircled{1} 和 \textcircled{2}。
+    对 \textcircled{3}，取 $f=x+\sqrt x$，虽有 $f(x)/x\to1$，但 $f(x)-x$ 无有限极限，
+    所以斜渐近线不存在。
+    对 \textcircled{4}，若斜渐近线为 $y=x+b$，则 $f(x)=x+b+o(1)$，从而 $f(x)/x\to1$。
+    故只有一个命题正确。
+
+  \item \textbf{C。} 由 $f'>0$、$g'<0$ 知 $f\circ g$ 严格递减，对 $-1\le x\le0$ 有
+    $f(g(x))>f(g(x+1))$，积分即得 (C)。
+    取 $f(x)=x+2$、$g(x)=3-x$，则 $f(x)g(x)=6+x-x^2$ 在 $[-1,1]$ 上为正，
+    且其左半区间积分比右半区间积分少 $1$，可同时排除 (A) 和 (B)。
+    取 $f(x)=x$、$g(x)=-x$，则 (D) 左、右两边分别为 $-1/2$ 和 $1/2$。
+
+  \item \textbf{B。} 由递推式，
+    \[
+      a_{n+1}-3=\frac{(a_n-3)^2}{a_n-2}.
+    \]
+    因 $a_1>2$，有 $a_n\ge3$（$n\ge2$）。又对这些 $n$ 有
+    $a_{n+1}-a_n=-(a_n-3)/(a_n-2)\le0$，故数列收敛。
+    设极限为 $\ell\ge3$，代入递推式得 $(\ell-3)/(\ell-2)=0$，所以 $\ell=3$。
+
+  \item \textbf{D。} 由 $\sin x/x\to1$，得 $[x-f(x)]/x\to1$，从而 $f(x)/x\to0$。
+    即 $f(x)=o(x)$，且这一极限不限制 $f(0)$ 的取值。
+
+  \item \textbf{D。} 用 $x=r\cos\theta$、$y=r\sin\theta$ 参数化。由于 $r'=r$，
+    在 $\theta=\pi$ 时有 $x'(\pi)=y'(\pi)=-\sqrt2\,\mathrm e^\pi$，故切线斜率为 $1$。
+    切点为 $(-\sqrt2\,\mathrm e^\pi,0)$，得到 $y=x+\sqrt2\,\mathrm e^\pi$。
+
+  \item \textbf{A。} 设 $A$ 的两行为 $u,v$，则矩阵等式前两行给出
+    $u+v=(1,1,1)$、$u+2v=(1,2,1)$。
+    相减得 $v=(0,1,0)$，再得 $u=(1,0,1)$。第三行与第一行相同，故此解满足全部条件。
+
+  \item \textbf{A。} $\alpha_1,\alpha_2,\alpha_3$ 线性无关，可作为基。
+    所求三个向量在这组基下构成的列坐标矩阵为
+    \[
+      \begin{pmatrix}1&0&\lambda_1\\0&\lambda_1&0\\\lambda_2&-\lambda_2&1\end{pmatrix},
+      \qquad \det=\lambda_1(1-\lambda_1\lambda_2).
+    \]
+    所求条件就是该行列式为零。
+
+  \item \textbf{C。} 由 $(A-2E)(A+E)=O$ 知，对任意向量 $v$，
+    \[
+      v=\frac13(A+E)v-\frac13(A-2E)v,
+    \]
+    其中第一项在 $\ker(A-2E)$ 内，第二项在 $\ker(A+E)$ 内。
+    两个空间的交只有零向量，因此可从它们的基拼成一组特征向量基，故 $A$ 可相似对角化。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$a^2$。} 将原式写为
+    $\displaystyle x\frac{f(x)-f(a)}{x-a}\bigg/\frac{\ln x-\ln a}{x-a}$，
+    三个部分分别趋于 $a$、$1$、$1/a$，故极限为 $a^2$。
+
+  \item \textbf{$y'''-4y''+4y'=3\mathrm e^{3x}$。} 两个特解之差为 $x\mathrm e^{2x}+2$，
+    是对应齐次方程的解。故其特征多项式含零根和二重根 $2$，三阶时正是
+    $\lambda(\lambda-2)^2$。将特解 $y=\mathrm e^{3x}-1$ 代入左端，得右端 $3\mathrm e^{3x}$。
+
+  \item \textbf{$[\sqrt2-2,\sqrt2]$。} 在给定区间上，
+    $f'(x)=1/(1-\sin x)>0$。由
+    $1/(1-\sin t)=(1+\sin t)/\cos^2 t$，积分得
+    $f(x)=\tan x+\sec x-1$。代入 $x=\pm\pi/4$ 得两个端点值。
+
+  \item \textbf{$\ln2$。} 将被积函数写为
+    $(a-1)/(x-3)+2/[(x-3)(x-1)]$。第二项可积，第一项只在 $a=1$ 时积分收敛。
+    此时 $b=[\ln(x-3)-\ln(x-1)]_5^{+\infty}=\ln2$。
+
+  \item \textbf{$-\mathrm e^4$。} 令 $w=yz$，则 $xw-\ln w=-2$，在 $x=0$ 时有 $w=\mathrm e^2$。
+    因 $x-1/w$ 在该点非零，局部可将 $w$ 写成仅依赖 $x$ 的函数。
+    求导得 $w'(x)=w^2/(1-xw)$，故 $w'(0)=\mathrm e^4$。
+    由 $z=w(x)/y$，有 $z_{xy}=-w'(x)/y^2$，在 $(0,1)$ 处即为 $-\mathrm e^4$。
+
+  \item \textbf{$(x_1,x_2,x_3)=(k,-k,0)$，$k\in\mathbb R$。}
+    题给二次型可写成 $(x_1+x_2)^2-a(x_1-x_2)^2+2x_3^2$。
+    这三个线性变量构成可逆变换，秩为 $2$ 要求 $a=0$。
+    此时二次型为零当且仅当 $x_1+x_2=0$ 且 $x_3=0$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由 $\mathrm e^{x^2}\sin x=x+O(x^3)$，原极限等价于
+    $\lim_{x\to0}(f(x)+1)/x=1$。
+    由 $f$ 在 $0$ 处连续，得 $f(0)=-1$，再由导数定义得 $f'(0)=1$。
+    所求切线为 $y=x-1$。
+
+  \item 记 $H=y+x^3/3$。由 $f_x=\mathrm e^{x+y}(H+x^2)$、
+    $f_y=\mathrm e^{x+y}(H+1)$，驻点须满足 $H=-1$、$x^2=1$，
+    因而只有 $\left(1,-4/3\right)$ 与 $\left(-1,-2/3\right)$。
+    在驻点，二阶导数矩阵为
+    $\mathrm e^{x+y}\begin{pmatrix}1+2x&1\\1&1\end{pmatrix}$，
+    行列式为 $2x\mathrm e^{2(x+y)}$。
+    在 $x=1$ 处行列式及 $f_{xx}$ 均为正，故 $\left(1,-4/3\right)$ 为极小值点，
+    极小值为 $-\mathrm e^{-1/3}$。在 $x=-1$ 处行列式为负，是鞍点。函数无极大值。
+
+  \item
+    \begin{enumerate}
+      \item 由周期性，$f$ 与其一阶偏导数在 $D$ 的相对两边取值相同。
+        分别对 $x$、$y$ 分部积分，例如
+        \[
+          \int_{-1}^1 f f_{xx}\,\mathrm dx
+          =[f f_x]_{-1}^{1}-\int_{-1}^1 f_x^2\,\mathrm dx
+          =-\int_{-1}^1 f_x^2\,\mathrm dx .
+        \]
+        对 $f f_{yy}$ 同理，故 $I=-\iint_D(f_x^2+f_y^2)\,\mathrm d\sigma=-a$。
+      \item 若 $I\ge0$，则 $a=0$。由连续性及非负性，$f_x^2+f_y^2$ 在 $D$ 上恒为零。
+        由周期性推广到全平面，得 $\mathrm df=f_x\,\mathrm dx+f_y\,\mathrm dy=0$。
+    \end{enumerate}
+
+  \item 当 $x>0$，$\mathrm e^{ax}\to0$，故 $y=x/(1+x^2)$。
+    当 $x<0$，$\mathrm e^{ax}\to+\infty$，故 $y=0$。而 $x=0$ 时 $y=0$。
+    曲线与直线在 $x=0,1$ 相交，围成的区域在 $0\le x\le1$，直线在下方。
+    \begin{enumerate}
+      \item 面积
+        $\displaystyle S=\int_0^1\left(\frac{x}{1+x^2}-\frac x2\right)\,\mathrm dx
+        =\frac12\ln2-\frac14$。
+      \item 用圆柱壳法，得到
+        \[
+          V=2\pi\int_0^1\left(\frac{x^2}{1+x^2}-\frac{x^2}{2}\right)\,\mathrm dx
+           =2\pi\left(1-\frac\pi4-\frac16\right)=\frac{5\pi}{3}-\frac{\pi^2}{2}.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 过 $P=(x,y)$ 的法线可写为 $X-x+y'(Y-y)=0$，所以 $Q=(x+yy',0)$，
+        得 $|PQ|=y\sqrt{1+(y')^2}$。按原卷凹凸约定，$y''\ge0$，又曲率半径有限，故 $y''>0$。
+        将曲率半径等于 $|PQ|$ 写为 $yy''=1+(y')^2$。
+        因此
+        \[
+          \left(\frac{1+(y')^2}{y^2}\right)'=\frac{2y'}{y^3}\bigl(yy''-1-(y')^2\bigr)=0.
+        \]
+        由 $y(0)=1$、$y'(0)=0$ 得该比值恒为 $1$，再代回得 $y''=y$。
+        用初值解得 $y(x)=(\mathrm e^x+\mathrm e^{-x})/2$。
+      \item $f''(x)=y'(x)=(\mathrm e^x-\mathrm e^{-x})/2$，
+        它在 $x=0$ 两侧由负变正。因 $f(0)=0$，故拐点为 $(0,0)$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 由题给列向量表达式可得
+        $A=\begin{pmatrix}1&2\\1&-1\\2&a\end{pmatrix}$、
+        $B=\begin{pmatrix}1&2&3\\b&-2&-3\end{pmatrix}$。
+        $r(A)=2$，故 $\dim\ker A^{\mathsf T}=1$。由 $\ker A^{\mathsf T}\subsetneq\ker B$，
+        且 $B$ 第一行非零，知 $r(B)=1$，所以 $B$ 第二行是第一行的相反数，得 $b=-1$。
+        此时列向量 $(1,2,3)^{\mathsf T}$ 与 $\ker A^{\mathsf T}$ 正交，故属于 $A$ 的列空间。
+        令 $A(s,t)^{\mathsf T}=(1,2,3)^{\mathsf T}$，由前两行得 $s=5/3$、$t=-1/3$，
+        代入第三行得 $a=1$。
+      \item 代入得 $BA=\begin{pmatrix}9&3\\-9&-3\end{pmatrix}$，
+        故 $f=9x_1^2-6x_1x_2-3x_2^2$，对应的对称矩阵为
+        $M=\tfrac12(BA+(BA)^{\mathsf T})=\begin{pmatrix}9&-3\\-3&-3\end{pmatrix}$。
+        其特征值为 $3+3\sqrt5$、$3-3\sqrt5$。令 $d=\sqrt5-2$，取
+        \[
+          Q=\frac1{\sqrt{1+d^2}}\begin{pmatrix}1&d\\-d&1\end{pmatrix}.
+        \]
+        两列是对应的单位正交特征向量。作 $\boldsymbol x=Q\boldsymbol y$，
+        标准形为 $(3+3\sqrt5)y_1^2+(3-3\sqrt5)y_2^2$。
+    \end{enumerate}
+\end{enumerate}
