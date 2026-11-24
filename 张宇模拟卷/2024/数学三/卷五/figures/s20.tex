@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1.35cm,y=1.35cm,>=Stealth,font=\small]
+  \fill[gray!17] (0,0) arc[start angle=180,end angle=90,radius=1]
+    arc[start angle=0,end angle=-90,radius=1] -- cycle;
+  \draw[->] (-0.24,0) -- (2.36,0) node[right] {$x$};
+  \draw[->] (0,-0.20) -- (0,2.30) node[above] {$y$};
+  \draw[dashed] (2,0) arc[start angle=0,end angle=90,radius=1];
+  \draw[dashed] (1,1) arc[start angle=0,end angle=90,radius=1];
+  \draw[thick] (0,0) arc[start angle=180,end angle=90,radius=1];
+  \draw[thick] (1,1) arc[start angle=0,end angle=-90,radius=1];
+  \draw[dashed] (0,1) node[left] {$1$} -- (1,1) -- (1,0) node[below] {$1$};
+  \draw (0,0) -- (1.53,1.53) node[above right] {$y=x$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}

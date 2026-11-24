@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1.22cm,y=1.22cm,>=Stealth,font=\small]
+  \fill[gray!20] (0,0) -- (0,2)
+    plot[domain=90:45,samples=40] ({2*cos(\x)/(1+cos(\x)^2)},{2*sin(\x)/(1+cos(\x)^2)}) -- cycle;
+  \draw[->] (-0.35,0) -- (1.65,0) node[right] {$x$};
+  \draw[->] (0,-0.3) -- (0,2.30) node[above] {$y$};
+  \draw[thick] (0,0) -- (1.18,1.18) node[above right] {$y=x$};
+  \draw[thick] plot[domain=90:45,samples=40]
+    ({2*cos(\x)/(1+cos(\x)^2)},{2*sin(\x)/(1+cos(\x)^2)});
+  \node[left,inner sep=2pt] at (0,2) {$2$};
+  \node[below left] at (0,0) {$O$};
+  \node at (0.27,1.18) {$D$};
+\end{tikzpicture}

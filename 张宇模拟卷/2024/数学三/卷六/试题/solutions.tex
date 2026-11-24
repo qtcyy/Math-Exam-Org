@@ -1,0 +1,198 @@
+% 据《24张宇八套卷-数三.pdf》第 112--119 页核对并整理推导。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{B。} $f(0)=0$，左差商 $(\cos x-1)/x$ 趋于 $0$，
+    右差商 $\ln x$ 趋于 $-\infty$，故在 $0$ 处不可导。
+    又在原点两侧充分近处均有 $f(x)<0$，故 $0$ 是严格极大值点。
+
+  \item \textbf{A。} $\sum_{n\ge1}a_n z^n$ 在 $z=1$ 处条件收敛，故收敛半径为 $1$。
+    逐项求导后乘以 $z$，$\sum_{n\ge1}na_nz^n$ 的收敛半径仍为 $1$。
+    取 $z=2-\sqrt2\in(0,1)$，级数绝对收敛。
+
+  \item \textbf{A。} 扫描中 $x^2$ 项的分母缺笔，按原解析的 $f_x'=\mathrm e^{\cos y}+x$ 复原。
+    题目所列两点均为驻点。Hessian 矩阵的 $xx$ 项为 $1$，$xy$ 项为
+    $-\mathrm e^{\cos y}\sin y$，$yy$ 项为 $x\mathrm e^{\cos y}(\sin^2y-\cos y)$。
+    在 $(-\mathrm e,2\pi)$ 处此矩阵为 $\operatorname{diag}(1,\mathrm e^2)$，正定，故为严格极小值点。
+    在 $(-1/\mathrm e,3\pi)$ 处为 $\operatorname{diag}(1,-\mathrm e^{-2})$，
+    不定，故为鞍点。
+
+  \item \textbf{C。} 由 $f$ 严格递增、$g$ 严格递减可知，当 $0<x\le1$ 时
+    $f[g(-x)]>f[g(x)]$。对 $[-1,0]$ 上的积分作换元 $x\mapsto-x$，
+    即得 C。取 $f(x)=\mathrm e^x$、$g(x)=\mathrm e^{-x}$ 时，A、B 的两侧都为 $1$。
+    取 $f(x)=x$、$g(x)=-x$ 时，D 的左、右两侧分别为 $-1/2$ 和 $1/2$。
+
+  \item \textbf{D。} 对 D 作矩阵乘法，前两列依次为
+    $(1,1,0)^{\mathsf T}$ 和 $(1,-1,1)^{\mathsf T}$，第三列为
+    \[
+      \begin{pmatrix}
+        \frac12+\frac23-\frac16\\
+        \frac12-\frac23+\frac16\\
+        \frac23+\frac26
+      \end{pmatrix}
+      =\begin{pmatrix}1\\0\\1\end{pmatrix},
+    \]
+    故 $BC=A$。A 中乘积的 $(1,1)$ 元为 $1-1/\sqrt{12}$。
+    B、C 中的矩阵乘积的 $(3,1)$ 元均为 $1/\sqrt3$，与 $A$ 不符。
+
+  \item \textbf{C。} 实对称矩阵可正交对角化，故有 $3$ 个相互正交的实特征向量。
+    反过来，将这 $3$ 个相互正交的实特征向量单位化后组成正交矩阵 $Q$，
+    得 $A=Q\Lambda Q^{\mathsf T}$，其中 $\Lambda$ 为实对角矩阵。
+    由此 $A^{\mathsf T}=A$，所以是充分必要条件。
+
+  \item \textbf{B。} 展开并配方得
+    \[
+      f=x_1^2+x_2^2+x_3^2+x_1x_2+x_2x_3
+       =\left(x_1+\frac{x_2}{2}\right)^2+
+        \left(x_3+\frac{x_2}{2}\right)^2+\frac{x_2^2}{2}.
+    \]
+    三个平方项中的线性形式相互独立，经可逆线性变换即为 $y_1^2+y_2^2+y_3^2$。
+
+  \item \textbf{D。} 令 $I_i$ 为第 $i$ 个盒子没有红球的示性变量。
+    两个红球都避开指定盒子的概率为 $(2/3)^2$，故
+    $E(X)=\sum_{i=1}^3 E(I_i)=3\cdot4/9=4/3$。
+
+  \item \textbf{A。} 令 $V=X_2$，则 $X_1=YV$。从 $(y,v)$ 到 $(x_1,x_2)$ 的雅可比行列式的
+    绝对值为 $|v|$，故
+    \[
+      f_Y(y)=\frac1{2\pi}\int_{-\infty}^{+\infty}|v|\mathrm e^{-(1+y^2)v^2/2}\,\mathrm dv
+      =\frac1{\pi(1+y^2)}.
+    \]
+    该式与原参考答案 A 一致。原扫描中选项 D 的分式字迹缺失。
+
+  \item \textbf{B。} 由 $E(\overline X)=0$ 可得
+    $E(\overline X^2)=D(\overline X)=\sigma^2/n$，
+    且 $E(S^2)=\sigma^2$，故 $E(n\overline X^2+S^2)=2\sigma^2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\mathrm e^{1/2}$。} 取对数，由 $\ln(1+u)\sim u$（$u\to0$）得
+    \[
+      \lim_{x\to0}\csc x\ln\frac{1+\mathrm e^x}{2}
+      =\lim_{x\to0}\frac{\mathrm e^x-1}{2\sin x}=\frac12.
+    \]
+    由指数函数的连续性，原极限为 $\mathrm e^{1/2}$。
+
+  \item \textbf{$(\mathrm e,1-4/\mathrm e)$。} 按原解析的导数式，复原分母为 $\mathrm e^2$。
+    对 $x>0$，有 $y''=2(1-\ln x)/x^2$，在 $x=\mathrm e$ 左正右负。
+    因而拐点横坐标为 $\mathrm e$，对应纵坐标为 $1-4/\mathrm e$。
+
+  \item \textbf{$1$。} 作换元 $u=1-x$，得
+    $-\int_0^1\ln u\,\mathrm du=-[u\ln u-u]_0^1=1$，
+    其中 $\lim_{u\to0^+}u\ln u=0$。
+
+  \item \textbf{$[-1,1]$。} 当 $x\ne0$ 时，相邻项绝对值之比趋于 $x^2$，
+    所以 $|x|<1$ 时绝对收敛（含 $x=0$），$|x|>1$ 时发散。
+    在 $x=1$ 和 $x=-1$ 处均为交错级数，且项的绝对值单调递减到 $0$，所以两端点均收敛。
+
+  \item \textbf{$-\dfrac83$。} $\det A=3$、$\det B=1$，故
+    $A^*=3A^{-1}$、$B^*=B^{-1}$，从而
+    \[
+      \det(A^{-1}B^*-A^*B^{-1})=\det(-2A^{-1}B^{-1})
+      =(-2)^3\frac13=-\frac83.
+    \]
+
+  \item \textbf{$1-\mathrm e^{-1}$。} 由给定密度知 $X_i>0$ 几乎必然成立，
+    所以 $Y>0$ 几乎必然成立。在该事件上，$(X_1-1)Y\le0$ 等价于 $X_1\le1$。
+    因此所求为 $\int_0^1\mathrm e^{-x}\,\mathrm dx=1-\mathrm e^{-1}$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由链式法则和微积分基本定理，
+    \[
+      z_{xy}=af''(x+ay),\qquad
+      z_{yy}=2y\mathrm e^{y^2}+a^2f''(x+ay).
+    \]
+    题设要求 $(a+a^2)f''(x+ay)$ 对任意 $f$ 恒为 $0$，故 $a+a^2=0$。
+    反过来这两个值都使等式成立，因而 $a=0$ 或 $a=-1$。
+
+  \item 曲线在 $x\ge0$ 的实数定义域是各段
+    $[2k\pi,(2k+1)\pi]$（$k=0,1,2,\ldots$）。
+    第 $k$ 段旋转体的体积为
+    \[
+      V_k=\pi\int_{2k\pi}^{(2k+1)\pi}\mathrm e^{-x}\sin x\,\mathrm dx
+      =\pi\mathrm e^{-2k\pi}\int_0^\pi\mathrm e^{-u}\sin u\,\mathrm du
+      =\frac{\pi}{2}(1+\mathrm e^{-\pi})\mathrm e^{-2k\pi}.
+    \]
+    对等比数列求和，得
+    \[
+      V=\sum_{k=0}^\infty V_k
+       =\frac{\pi(1+\mathrm e^{-\pi})}{2(1-\mathrm e^{-2\pi})}
+       =\frac{\pi}{2(1-\mathrm e^{-\pi})}.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 用极坐标，区域为 $\pi/4\le\theta\le\pi/2$、$0\le r\le2/(1+\cos^2\theta)$。
+        \begin{center}
+          \input{../figures/s19.tex}
+        \end{center}
+        对给定 $\theta$，令 $c=\cos\theta$，则 $x\le2c/(1+c^2)<1$，故权函数
+        $1/\sqrt{1-x^2}$ 在 $D$ 上连续且为正。
+        当 $\theta<\pi/2$，先对 $r$ 积分可得
+        \[
+          \int_0^{2/(1+c^2)}\frac{r}{\sqrt{1-c^2r^2}}\,\mathrm dr
+          =\frac{1}{c^2}\left(1-\frac{1-c^2}{1+c^2}\right)=\frac{2}{1+c^2}.
+        \]
+        $\theta=\pi/2$ 时右端也给出正确值 $2$。再令 $u=\tan\theta$，则
+        \[
+          J=\iint_D\frac{1}{\sqrt{1-x^2}}\,\mathrm d\sigma
+          =\int_1^{+\infty}\frac{2}{u^2+2}\,\mathrm du
+          =\sqrt2\left(\frac\pi2-\arctan\frac1{\sqrt2}\right).
+        \]
+      \item $D$ 紧致，故 $|f|$ 在某点 $(\xi,\eta)\in D$ 取得最大值。
+        由积分的三角不等式，$a\le |f(\xi,\eta)|J$。由于 $0<J<\pi/\sqrt2$，
+        所以 $|f(\xi,\eta)|\ge a/J>\sqrt2a/\pi$，所证不等式成立。
+    \end{enumerate}
+
+  \item 令 $u=nx$，由高斯积分得
+    $a_n=n^{-1}\int_0^\infty\mathrm e^{-u^2}\,\mathrm du=\sqrt\pi/(2n)$。
+    故
+    \[
+      (-1)^na_na_{n+2}=\frac{\pi}{8}(-1)^n
+      \left(\frac1n-\frac1{n+2}\right).
+    \]
+    累加前 $N$ 项，括号内除首尾各两项外互相抵消，
+    因为 $(-1)^{n+2}=(-1)^n$。令 $N\to\infty$ 得
+    $\displaystyle\sum_{n=1}^\infty(-1)^na_na_{n+2}=\frac{\pi}{8}(-1+1/2)=-\frac{\pi}{16}$。
+
+  \item \begin{enumerate}
+      \item 由 $P^{\mathsf T}AP=B=B^{\mathsf T}$ 及 $P$ 可逆，知 $A=A^{\mathsf T}$，
+        故 $a=2$。由 $\det B=(\det P)^2\det A$ 和 $\det A=-16$，得
+        $2b-4<0$，因此正整数 $b=1$。这时两个二次型可分别写为
+        \[
+          \boldsymbol x^{\mathsf T}A\boldsymbol x=(2x_1+x_2)^2-(2x_2)^2,\qquad
+          \boldsymbol y^{\mathsf T}B\boldsymbol y=2(y_1+y_2)^2-y_2^2.
+        \]
+        令 $2x_1+x_2=\sqrt2(y_1+y_2)$、$2x_2=y_2$，
+        则 $\boldsymbol x=P\boldsymbol y$，可取
+        \[
+          P=\begin{pmatrix}\dfrac{\sqrt2}{2}&\dfrac{2\sqrt2-1}{4}\\[0.4em]
+                            0&\dfrac12\end{pmatrix}.
+        \]
+      \item 不存在。若 $Q$ 正交，则 $Q^{\mathsf T}AQ=Q^{-1}AQ$ 与 $A$ 相似，
+        具有相同的行列式，但 $\det A=-16$、$\det B=-2$。
+    \end{enumerate}
+
+  \item \begin{enumerate}
+      \item 令 $G(t)=1-F(t)$，则 $G'(t)=-(2t/\theta^2)G(t)$，$G(0)=1$。
+        解得 $F(t)=1-\mathrm e^{-t^2/\theta^2}$（$t\ge0$）。
+        因而寿命的概率密度在 $t>0$ 时为
+        $f(t;\theta)=(2t/\theta^2)\mathrm e^{-t^2/\theta^2}$，其余为 $0$。
+        在观测值 $t_i>0$ 时，记 $S=\sum_{i=1}^n t_i^2$，则对数似然为
+        \[
+          \ell(\theta)=\sum_{i=1}^n\ln(2t_i)-2n\ln\theta-\frac{S}{\theta^2},
+          \qquad
+          \ell'(\theta)=\frac{2(S-n\theta^2)}{\theta^3}.
+        \]
+        导数先正后负，故最大似然估计值为 $\widehat\theta=\sqrt{S/n}$。
+      \item $Q'(\theta)=\theta\ln\theta-\theta+1$，其在 $\theta=1$ 处取最小值 $0$，
+        因为 $Q''(\theta)=\ln\theta$ 在 $1$ 的两侧由负变正。故 $Q$ 在
+        $(0,+\infty)$ 上严格递增。由最大似然估计的不变性，
+        \[
+          \widehat Q=Q(\widehat\theta)
+            =\frac{S}{n}\left(\frac14\ln\frac{S}{n}-\frac34\right)+\sqrt{\frac{S}{n}}.
+        \]
+    \end{enumerate}
+\end{enumerate}
