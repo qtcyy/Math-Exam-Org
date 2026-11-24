@@ -1,0 +1,280 @@
+\section*{一、选择题}
+\begin{enumerate}
+\item \textbf{答案：C。}
+当 $x\to0^+$ 时，$(x+2)e^{1/x}\to+\infty$，所以 $x=0$ 为铅直渐近线。
+设斜渐近线为 $y=ax+b$。当 $x\to\pm\infty$ 时，
+\[
+\frac{(x+2)e^{1/x}}{x}\to1,\qquad
+(x+2)e^{1/x}-x=x(e^{1/x}-1)+2e^{1/x}\to3.
+\]
+故两端的斜渐近线均为 $y=x+3$，曲线共有两条渐近线。
+
+\item \textbf{答案：B。}
+在 $x=0$ 的右侧，$|\ln(1+x)|=\ln(1+x)$，因此
+\[
+F'_+(0)=\lim_{x\to0^+}\left[\frac{f(x)-f(0)}x-
+f(x)\frac{\ln(1+x)}x\right]=f'(0)-f(0).
+\]
+在左侧，$|\ln(1+x)|=-\ln(1+x)$，同理得 $F'_-(0)=f'(0)+f(0)$。
+左右导数相等当且仅当 $f(0)=0$，此时 $F'(0)=f'(0)$。
+
+\item \textbf{答案：D。}
+由弹性函数的定义，
+\[
+\frac{E[f(x)+g(x)]}{Ex}
+=\frac{x[f'(x)+g'(x)]}{f(x)+g(x)}
+=\frac{f(x)\eta_1+g(x)\eta_2}{f(x)+g(x)}.
+\]
+
+\item \textbf{答案：D。}
+令 $v=e^{xy}+z-t$，原方程化为 $\displaystyle\int_{e^{xy}}^z\varphi(v)\,dv=xyz$。
+分别对 $x,y$ 求偏导，得
+\[
+z_x=\frac{y[z+e^{xy}\varphi(e^{xy})]}{\varphi(z)-xy},\qquad
+z_y=\frac{x[z+e^{xy}\varphi(e^{xy})]}{\varphi(z)-xy}.
+\]
+由链式法则，
+\[
+u_x=2xf'_1+y(z+xz_x)f'_3,\qquad
+u_y=2yf'_2+x(z+yz_y)f'_3.
+\]
+由上式 $xz_x=yz_y$，故 $xu_x-yu_y=2x^2f'_1-2y^2f'_2$。
+
+\item \textbf{答案：A。}
+将 $A$ 作初等行变换：
+\[
+A\longrightarrow
+\begin{pmatrix}1&0&1\\0&4&4\\0&4&4\end{pmatrix}
+\longrightarrow
+\begin{pmatrix}1&0&1\\0&1&1\\0&0&0\end{pmatrix}.
+\]
+故 $r(A)=2$，$Ax=0$ 的通解为 $k(1,1,-1)^{\mathrm T}$（$k$ 为任意常数），
+零空间的维数为 $3-2=1$。
+又 $r(A^{\mathrm T})=r(A)=2$，故 $A^{\mathrm T}$ 的零空间维数同样为 $1$。
+
+\item \textbf{答案：D。}
+由 $A^*=-2A$，取行列式得 $|A|^2=-8|A|$。
+若 $|A|=0$，由于 $A\ne O$，$r(A)$ 只能为 $1$ 或 $2$。当 $r(A)=1$ 时 $r(A^*)=0$，
+当 $r(A)=2$ 时 $r(A^*)=1$，均与 $r(A^*)=r(A)$ 矛盾。
+故 $|A|=-8$。又 $AA^*=-2A^2=|A|I=-8I$，所以 $A^2=4I$，$A^{10}=4^5I$。
+
+\item \textbf{答案：C。}
+由题设知 $(A-B)^2=O$，故 $2r(A-B)\le3$。又因 $A\ne B$，得 $r(A-B)=1$。
+若 $\lambda$ 为 $A-B$ 的特征值，则 $\lambda^2=0$，所以其全部特征值均为 $0$，迹为 $0$。
+若 $A-B$ 可相似对角化，其对角形为零矩阵，推出 $A=B$，矛盾。因此 (C) 错误。
+
+\item \textbf{答案：C。}
+正态总体样本方差满足 $9S_1^2/\sigma^2\sim\chi^2(9)$，故 (C) 正确。
+$\sqrt{10}\,\overline X/\sigma\sim N(0,1)$，且 $\overline X$ 与 $S_1^2$ 独立，因此
+$\sqrt{10}\,\overline X/S_1\sim t(9)$。
+又 $S_2^2\ge\overline X^2$，故 $\sqrt{10}\,\overline X/S_2$ 几乎处处有界。
+最后，$\sum_{i=1}^{10}(X_i/\sigma)^2=10S_2^2/\sigma^2\sim\chi^2(10)$。
+
+\item \textbf{答案：A。}
+将 $G(a,b)$ 展开，对 $a,b$ 分别求偏导并令其为零，得
+\[
+a+bEX=EY,\qquad aEX+bE(X^2)=E(XY).
+\]
+解得 $b=\operatorname{Cov}(X,Y)/DX$，$a=EY-bEX$。代回可得
+\[
+\begin{aligned}
+G(a,b)&=E\{[(Y-EY)-b(X-EX)]^2\}\\
+&=DY-2b\operatorname{Cov}(X,Y)+b^2DX\\
+&=DY-\frac{\operatorname{Cov}^2(X,Y)}{DX}=(1-\rho_{XY}^2)DY.
+\end{aligned}
+\]
+
+\item \textbf{答案：B。}
+$M$ 个取值为 $r+1$ 的观测各贡献 $\theta^r$，其余观测各贡献
+$\theta^{x_i-1}(1-\theta)$，故似然函数为
+\[
+L(\theta)=\theta^{\sum_{i=1}^n x_i-n}(1-\theta)^{n-M}.
+\]
+在内部极大点，有
+\[
+\frac{d\ln L}{d\theta}=\frac{\sum_{i=1}^n x_i-n}{\theta}
+-\frac{n-M}{1-\theta}=0,
+\qquad
+\widehat\theta=\frac{\sum_{i=1}^n x_i-n}{\sum_{i=1}^n x_i-M}.
+\]
+这里沿用原卷对内部估计值的约定。若所有观测均为 $1$，或所有观测均为 $r+1$，
+似然上确界分别在 $\theta\to0^+$、$\theta\to1^-$ 取得极限，在题设的开区间内无最大值。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[start=11]
+\item \textbf{答案：}$e^{1/2}$。
+由 $e^x-1=x+\tfrac12x^2+o(x^2)$、$\sin x=x+o(x^2)$，得到
+\[
+\frac{e^x-1}{\sin x}=1+\frac{x}{2}+o(x).
+\]
+对原式取对数，利用 $\ln(1+t)\sim t$ 及 $\cot x\sim1/x$，得对数极限为 $\tfrac12$，还原即得答案。
+
+\item \textbf{答案：}$0$。
+记所求积分为 $I$。令 $t=\pi-x$，得 $I=\int_0^\pi f(1-\cos t)\,dt$，于是
+\[
+2I=\int_0^\pi [f(1+\cos x)+f(1-\cos x)]\,dx=0.
+\]
+
+\item \textbf{答案：}$\ln(e^x+\sqrt{e^{2x}-1})+\arcsin(e^{-x})+C$。
+在 $x>0$ 时，将根式写为 $(e^x-1)/\sqrt{e^{2x}-1}$，原式化为
+\[
+\int\frac{e^x}{\sqrt{e^{2x}-1}}\,dx
++\int\frac{-e^{-x}}{\sqrt{1-e^{-2x}}}\,dx.
+\]
+第一项令 $t=e^x$，得 $\ln(t+\sqrt{t^2-1})+C_1$。
+第二项令 $u=e^{-x}$，得 $\arcsin u+C_2$，代回即得答案。
+
+\item \textbf{答案：}$\dfrac{a}{Q+b}-k$。
+设总收益为 $R(Q)$，则 $R'(Q)=MR$ 且 $R(0)=0$。于是
+\[
+R(Q)=\int_0^Q\left[\frac{ab}{(s+b)^2}-k\right]ds
+=-\frac{ab}{Q+b}+a-kQ=\frac{aQ}{Q+b}-kQ.
+\]
+由 $R=PQ$ 得 $P=a/(Q+b)-k$。
+
+\item \textbf{答案：}$x=k(1,1,1)^{\mathrm T}$，$k$ 为任意常数。
+由每行元素之和为零，得 $A(1,1,1)^{\mathrm T}=0$。
+又 $r(A)=2$，所以解空间维数为 $1$，该非零向量张成全部解。
+
+\item \textbf{答案：}$1$。
+由分布知 $DX=DY=\tfrac14$。由
+$D(X+Y)=DX+DY+2\operatorname{Cov}(X,Y)=1$
+得 $\operatorname{Cov}(X,Y)=\tfrac14$，因此 $\rho=\operatorname{Cov}(X,Y)/\sqrt{DX\cdot DY}=1$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[start=17]
+\item
+一阶偏导为
+\[
+f_x=3x^2-2xy-y,\qquad f_y=2y-x-x^2.\tag*{（2 分）}
+\]
+令 $f_x=f_y=0$，由 $y=(x+x^2)/2$ 代入得 $x(2x-1)(x-1)=0$。
+故驻点为 $(0,0)$、$(1,1)$、$\left(\frac12,\frac38\right)$。 \hfill（4 分）
+\[
+A=f_{xx}=6x-2y,\quad B=f_{xy}=-2x-1,\quad C=f_{yy}=2.\tag*{（7 分）}
+\]
+在 $(0,0)$ 处，$AC-B^2=-1<0$，该点不是极值点。 \hfill（8 分）
+
+在 $(1,1)$ 处，$AC-B^2=-1<0$，该点不是极值点。 \hfill（9 分）
+
+在 $\left(\frac12,\frac38\right)$ 处，$A=\frac94>0$，$AC-B^2=\frac12>0$，
+故该点为极小值点，极小值为 $-\frac1{64}$。 \hfill（10 分）
+
+\item
+当 $x\ne0$ 时，令 $u=x^2t$，则
+\[
+f(x)=\frac1{x^2}\int_0^{x^3}g(u)\,du.\tag*{（2 分）}
+\]
+求导得
+\[
+f'(x)=3g(x^3)-\frac{2}{x^3}\int_0^{x^3}g(u)\,du.\tag*{（4 分）}
+\]
+当 $x=0$ 时，$f(0)=0$。由洛必达法则和 $g$ 的连续性，
+\[
+f'(0)=\lim_{x\to0}\frac{f(x)}x
+=\lim_{x\to0}\frac{\int_0^{x^3}g(u)\,du}{x^3}
+=g(0)=0.\tag*{（7 分）}
+\]
+于是
+\[
+f'(x)=
+\begin{cases}
+3g(x^3)-\dfrac{2}{x^3}\displaystyle\int_0^{x^3}g(u)\,du,&x\ne0,\\
+0,&x=0.
+\end{cases}\tag*{（8 分）}
+\]
+由上面积分商的极限，$\lim_{x\to0}f'(x)=3g(0)-2g(0)=0=f'(0)$，
+所以 $f'$ 在 $x=0$ 处连续。 \hfill（12 分）
+
+\item
+取 $a\le x_1<x_2\le b$、$t\in(0,1)$，令 $x_t=tx_1+(1-t)x_2$。
+由拉格朗日中值定理，存在 $\xi_1\in(x_1,x_t)$、$\xi_2\in(x_t,x_2)$，使得
+\[
+f(x_t)-f(x_1)=f'(\xi_1)(x_t-x_1),\qquad
+f(x_2)-f(x_t)=f'(\xi_2)(x_2-x_t).\tag*{（4 分）}
+\]
+由 $f'$ 单调递增且 $\xi_1<\xi_2$，得 $f'(\xi_1)\le f'(\xi_2)$。 \hfill（6 分）
+
+由 $x_t-x_1=(1-t)(x_2-x_1)$、$x_2-x_t=t(x_2-x_1)$，得
+\[
+\begin{aligned}
+&t[f(x_t)-f(x_1)]-(1-t)[f(x_2)-f(x_t)]\\
+&\qquad=t(1-t)(x_2-x_1)[f'(\xi_1)-f'(\xi_2)]\le0.
+\end{aligned}\tag*{（10 分）}
+\]
+故 $f(tx_1+(1-t)x_2)\le tf(x_1)+(1-t)f(x_2)$，由原卷采用的定义，
+曲线在 $[a,b]$ 上是凹的。 \hfill（12 分）
+
+\item
+按 $y$ 的正负将积分区域分成两部分：
+\[
+\begin{aligned}
+D_1&=\{(x,y)\mid -y\le x\le\pi+y,\ -\pi/2\le y\le0\},\\
+D_2&=\{(x,y)\mid y\le x\le\pi-y,\ 0\le y\le\pi/2\}.
+\end{aligned}\tag*{（2 分）}
+\]
+将积分写成两部分积分之和，再化为累次积分，
+\begin{align*}
+\iint_D \sin(x+y)\,dx\,dy
+ &=\iint_{D_1}\sin(x+y)\,dx\,dy+\iint_{D_2}\sin(x+y)\,dx\,dy\tag*{（4 分）}\\
+ &=\int_{-\pi/2}^0dy\int_{-y}^{\pi+y}\sin(x+y)\,dx
+   +\int_0^{\pi/2}dy\int_y^{\pi-y}\sin(x+y)\,dx\tag*{（7 分）}\\
+ &=\int_{-\pi/2}^0 [1-\cos(\pi+2y)]\,dy
+   +\int_0^{\pi/2}(1+\cos 2y)\,dy\tag*{（10 分）}\\
+ &=\frac{\pi}{2}+\frac{\pi}{2}=\pi.\tag*{（12 分）}
+\end{align*}
+
+\item
+\begin{enumerate}
+\item 对列向量组成的矩阵作初等行变换：
+\[
+(\alpha_1,\alpha_2,\alpha_3)=
+\begin{pmatrix}2&-1&0\\2&-3&-4\\-1&2&3\end{pmatrix}
+\longrightarrow
+\begin{pmatrix}1&0&1\\0&1&2\\0&0&0\end{pmatrix}.\tag*{（2 分）}
+\]
+故 $\alpha_1,\alpha_2$ 为所求的一个极大线性无关组。 \hfill（3 分）
+
+\item 令 $B=(\alpha_1,\alpha_2)$。由 $\alpha_3=\alpha_1+2\alpha_2$，有
+\[
+A=BC,\qquad C=\begin{pmatrix}1&0&1\\0&1&2\end{pmatrix}.\tag*{（5 分）}
+\]
+由矩阵乘法结合律，$A^n=B(CB)^{n-1}C$。 \hfill（7 分）
+\[
+CB=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
+(CB)^{n-1}=\begin{pmatrix}1&n-1\\0&1\end{pmatrix}.\tag*{（9 分）}
+\]
+因此
+\[
+A^n=\begin{pmatrix}2&2n-3&4n-4\\2&2n-5&4n-8\\-1&3-n&5-2n\end{pmatrix}.
+\tag*{（12 分）}
+\]
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item 由概率总和为 $1$，有 $\sum_{k=1}^\infty(2^{-k-1}+a3^{-k})=\tfrac12+\tfrac a2=1$，
+故 $a=1$。 \hfill（2 分）
+
+\item 由几何级数求导，当 $|p|<1$ 时，
+$\sum_{k=1}^\infty kp^{k-1}=1/(1-p)^2$。
+两边乘以 $p$ 后再求导并乘以 $p$，得
+$\sum_{k=1}^\infty k^2p^k=p(1+p)/(1-p)^3$。因此
+\begin{align*}
+EX&=\frac12\sum_{k=1}^\infty k\left(\frac12\right)^k
++\sum_{k=1}^\infty k\left(\frac13\right)^k=1+\frac34=\frac74,\tag*{（4 分）}\\
+E(X^2)&=\frac12\sum_{k=1}^\infty k^2\left(\frac12\right)^k
++\sum_{k=1}^\infty k^2\left(\frac13\right)^k=3+\frac32=\frac92,\tag*{（6 分）}\\
+DX&=E(X^2)-(EX)^2=\frac92-\frac{49}{16}=\frac{23}{16}.\tag*{（7 分）}
+\end{align*}
+
+\item 用总期望从分子扣除未进入条件事件的各项，得
+\begin{align*}
+E(X\mid X>1)&=\frac{EX-P\{X=1\}}{P\{X>1\}}=\frac{14}{5},\tag*{（9 分）}\\
+E(X\mid X>2)&=\frac{EX-P\{X=1\}-2P\{X=2\}}{P\{X>2\}}=\frac{50}{13}.
+\end{align*}
+因此 $E(X\mid X>1)<E(X\mid X>2)$。 \hfill（12 分）
+\end{enumerate}
+\end{enumerate}
