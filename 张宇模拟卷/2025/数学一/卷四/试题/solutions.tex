@@ -1,0 +1,183 @@
+% 据《【解析】25张宇四套卷数一.pdf》实际第 36--47 页（书内标第 37--48 页）整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 令 $F(x)=\int_1^x(\sin t)/t\,\mathrm dt-3\ln x$（$x>0$）。
+    由于 $F'(x)=(\sin x-3)/x<0$ 且 $F(1)=0$，所以 $F(x)>0$ 当且仅当 $0<x<1$。
+
+  \item \textbf{B。} 若 $G'=g$，则
+    $u(x,y)=[f(x+y)+G(x+y)]+[f(x-y)-G(x-y)]$。
+    对每一项分别求关于 $x$ 和 $y$ 的二阶偏导，因内层一次导数的平方都是 $1$，
+    两个结果相同，均为
+    $f''(x+y)+f''(x-y)+g'(x+y)-g'(x-y)$。
+
+  \item \textbf{A。} 由 $0\le c_n-a_n\le b_n-a_n$ 且 $\sum (b_n-a_n)$ 收敛，
+    比较判别法给出 $\sum(c_n-a_n)$ 收敛，再加上 $\sum a_n$ 得 $\sum c_n$ 收敛。
+    取 $a_n=b_n=c_n=(-1)^n/\sqrt n$ 时，$\sum a_nc_n=\sum 1/n$ 发散。
+    改取 $a_n=b_n=c_n=(-1)^n/n$ 时，$\sum a_nc_n=\sum 1/n^2$ 收敛。
+    因此 C、D 均非必然结论。
+
+  \item \textbf{D。} 将曲面方程改写为 $x^2+y^2+(z-\frac12)^2=\frac14$，故积分的分母恒为 $1$。
+    由 $x,y$ 对称性，$2x^2+z^2$ 的面积分等于 $x^2+y^2+z^2=z$ 的面积分。
+    球面上 $z$ 的平均值为球心高度 $1/2$，因此原积分为 $\frac12\cdot4\pi(\frac12)^2=\pi/2$。
+
+  \item \textbf{B。} $AA^{\mathsf T}$ 的行和均为 $2$，故有特征值 $2$。
+    $A^{\mathsf T}A-E$ 不可逆，故 $A^{\mathsf T}A$ 有特征值 $1$。
+    若 $A^{\mathsf T}A\boldsymbol v=\boldsymbol v$ 且 $\boldsymbol v\ne\boldsymbol0$，
+    则 $A\boldsymbol v\ne\boldsymbol0$，且 $AA^{\mathsf T}(A\boldsymbol v)=A\boldsymbol v$，
+    所以 $1$ 也是 $AA^{\mathsf T}$ 的特征值。
+    由迹为 $6$ 得第三个特征值为 $3$。
+    $A^{\mathsf T}A$ 与 $AA^{\mathsf T}$ 的非零特征值相同，前者多一个零特征值。
+    因此 $|A^{\mathsf T}A+E|=(1+1)(2+1)(3+1)(0+1)=24$。
+
+  \item \textbf{C。} 只需判断 $\alpha_3$ 是否属于 $\alpha_1,\alpha_2,\alpha_4$ 的张成空间。
+    系数行列式 $\det(\alpha_1,\alpha_2,\alpha_4)=(a+1)(a-1)^2$，
+    故 $a\ne\pm1$ 时可表示。$a=1$ 时四个向量相等，仍可表示。
+    $a=-1$ 时，$\alpha_1,\alpha_2,\alpha_4$ 的第一、第二分量之和均为零，
+    而 $\alpha_3$ 的为 $2$，故不能表示。所求为 $a\ne-1$。
+
+  \item \textbf{C。} 由 $AB^{\mathsf T}=O$，$B^{\mathsf T}$ 的列空间包含于 $\ker A$。
+    两空间的维数均为 $3$，所以相等。又 $B^{\mathsf T}$ 满列秩，故
+    $B^{\mathsf T}\boldsymbol y=\boldsymbol b$ 有唯一解。
+    $A^{\mathsf T}$ 的列空间与 $\ker A$ 正交，所以非零的 $\boldsymbol b$ 不在该列空间中。
+
+  \item \textbf{D。} 因 $x>2t$，两个条件概率分子所对应的事件都包含于 $\{X>t\}$，因此
+    \[
+      p_1=\mathrm e^{-\sqrt{\lambda x}},\quad
+      p_2=\mathrm e^{\sqrt{\lambda t}-\sqrt{\lambda(x+t)}},\quad
+      p_3=\mathrm e^{\sqrt{\lambda t}-\sqrt{\lambda(x-t)}}.
+    \]
+    显然 $p_3>p_2$。由 $\sqrt{x+t}<\sqrt x+\sqrt t$ 得 $p_2>p_1$。
+
+  \item \textbf{D。} 两组样本独立，且其均值同分布、方差同分布，相关分布均连续，
+    故 A、B 的概率均为 $1/2$。
+    由正态样本的均值与样本方差独立，以及样本方差的卡方分布，有
+    \[
+      \frac{\sqrt n(\bar X-\bar Y)}{\sqrt{S_X^2+S_Y^2}}\sim t(2n-2).
+    \]
+    $n\ge2$ 保证自由度大于 $1$，所以期望存在且为 $0$，C 正确。
+    样本方差的期望等于总体方差，故 $E(S_X^2+S_Y^2)=2+2=4$，D 错误。
+
+  \item \textbf{C。} 在原假设成立时拒绝原假设，称为犯第一类错误。
+    本题的显著性水平 $\alpha$ 对应这一错误的概率。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$8\mathrm e$。} 由 $\mathrm dx/\mathrm dt=1/t$，有
+    $\mathrm dy/\mathrm dx=2t^2\mathrm e^{t^2}$，
+    于是 $\mathrm d^2y/\mathrm dx^2=4t^2(1+t^2)\mathrm e^{t^2}$。代入 $t=1$ 得 $8\mathrm e$。
+
+  \item \textbf{$y'''+y''-y'-y=0$。} 由 $\mathrm e^{-x}$、$x\mathrm e^{-x}$ 同为解，
+    $-1$ 至少是二重特征根，$\mathrm e^x$ 对应特征根 $1$。
+    所以首一特征多项式是 $(r+1)^2(r-1)=r^3+r^2-r-1$。
+
+  \item \textbf{$\dfrac{2\sqrt2-1}{18}$。} 积分区域为 $0\le x\le y\le z\le1$。
+    先对 $x$ 积分，再对 $y$ 积分，有
+    \[
+      \int_0^1\left(\int_0^z y^2\,\mathrm dy\right)\sqrt{1+z^4}\,\mathrm dz
+      =\frac13\int_0^1 z^3\sqrt{1+z^4}\,\mathrm dz=\frac{2\sqrt2-1}{18}.
+    \]
+
+  \item \textbf{$x-z+1=0$。} 曲线参数式为 $(t,0,f(t,0))$，
+    在 $t=0$ 处的切向量为 $(1,0,-1)$，这就是法平面的法向量。
+    代入平面经过点 $(0,0,1)$ 得所求方程。
+
+  \item \textbf{$0$。} $A^{\mathsf T}=-A$ 且 $A^*=|A|A^{-1}=A^{-1}$，所以
+    $(A^*)^{\mathsf T}=(A^{\mathsf T})^{-1}=-A^{-1}=-A^*$。
+    标量 $\boldsymbol x^{\mathsf T}A^*\boldsymbol x$ 等于其转置，也等于它的相反数，故为零。
+
+  \item \textbf{$\frac12$。} 记 $q=P(ABC)$、$s=P(AB)+P(AC)+P(BC)$。
+    由容斥公式，三者均不发生的概率为 $1-3a+s-q$。令其等于 $q$，得 $2q=1-3a+s$。
+    与 $2q=s-\frac12$ 比较，得 $a=\frac12$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由傅里叶余弦系数公式，$a_0=0$。对 $k\ge1$，分部积分给出
+    \[
+      a_k=\frac2\pi\int_0^\pi\left(\frac\pi2-x\right)\cos(kx)\,\mathrm dx
+      =\frac{2[1-(-1)^k]}{\pi k^2}.
+    \]
+    故 $a_{2n-1}=4/[\pi(2n-1)^2]$。利用 $\ln(1+t)\sim t$（$t\to0$），有
+    \[
+      \lim_{n\to\infty}n^2\ln(1+a_{2n-1})
+      =\lim_{n\to\infty}\frac{4n^2}{\pi(2n-1)^2}=\frac1\pi.
+    \]
+
+  \item 令 $u=y^2$，则 $u'+2u=2\cos x$，且 $u(0)=1$。
+    用积分因子 $\mathrm e^{2x}$ 解得
+    $u(x)=\frac15(\mathrm e^{-2x}+2\sin x+4\cos x)$。
+    在 $[0,\pi/2]$ 上 $u(x)>0$，故所求体积为
+    \[
+      V=\pi\int_0^{\pi/2}u(x)\,\mathrm dx
+      =\frac\pi5\left(\frac{1-\mathrm e^{-\pi}}2+2+4\right)
+      =\frac{\pi}{10}(13-\mathrm e^{-\pi}).
+    \]
+
+  \item 旋转得到的锥面满足 $z=\sqrt{x^2+y^2}$、$0\le z\le1$。
+    补上取上侧的顶圆盘 $\Sigma_0=\{(x,y,1):x^2+y^2\le1\}$，
+    得到围成圆锥体 $\Omega$ 的闭曲面。由高斯公式及关于 $x=0$ 的对称性，
+    \[
+      \iint_{\Sigma\cup\Sigma_0}x^2\,\mathrm dy\,\mathrm dz+(z^2-2z)\,\mathrm dx\,\mathrm dy
+      =\iiint_\Omega(2x+2z-2)\,\mathrm dV
+      =2\pi\int_0^1(z-1)z^2\,\mathrm dz=-\frac\pi6.
+    \]
+    在顶圆盘上 $\mathrm dz=0,\ z^2-2z=-1$，通量为 $-\pi$。
+    减去顶圆盘的通量，得原积分为 $5\pi/6$。
+
+  \item 记等式右侧的线积分为常数 $a$，则 $f(x,y)=x^2-y^2+a$。
+    在 $L$ 上 $x^2+y^2=1$，代入线积分，取
+    $P=y(x^2-y^2+a)$、$Q=x(x^2-y^2+a)$。补上由 $B$ 到 $A$ 的直径 $L_0$，
+    闭曲线 $L+L_0$ 按顺时针方向围住上半圆盘 $D$。
+    \begin{center}
+      \input{../figures/s20.tex}
+    \end{center}
+    $L_0$ 上 $y=0$ 且 $\mathrm dy=0$，补上的积分为零。由格林公式，
+    \[
+      a=-\iint_D(Q_x-P_y)\,\mathrm dx\,\mathrm dy
+      =-2\iint_D(x^2+y^2)\,\mathrm dx\,\mathrm dy
+      =-2\pi\int_0^1 r^3\,\mathrm dr=-\frac\pi2.
+    \]
+    因此 $f(x,y)=x^2-y^2-\frac\pi2$。
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $\boldsymbol\alpha,\boldsymbol\beta$ 是彼此正交的单位向量，
+        取 $\boldsymbol\gamma=(1,-2,1)^{\mathsf T}/\sqrt6$，与两者均正交。
+        令 $Q=(\boldsymbol\alpha,\boldsymbol\beta,\boldsymbol\gamma)$，则 $Q$ 正交。
+        作 $\boldsymbol x=Q\boldsymbol y$，有
+        $\boldsymbol\alpha^{\mathsf T}\boldsymbol x=y_1$、
+        $\boldsymbol\beta^{\mathsf T}\boldsymbol x=y_2$，所以标准形为 $y_1^2+2y_2^2$。
+      \item 取 $P=Q\operatorname{diag}(1,\sqrt2,0)Q^{\mathsf T}$，它是实对称矩阵，且
+        $P^2=Q\operatorname{diag}(1,2,0)Q^{\mathsf T}
+        =\boldsymbol\alpha\boldsymbol\alpha^{\mathsf T}
+        +2\boldsymbol\beta\boldsymbol\beta^{\mathsf T}$。
+        因此 $\|P\boldsymbol x\|^2=\boldsymbol x^{\mathsf T}P^2\boldsymbol x=f(\boldsymbol x)$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $X$ 在 $-1$、$1$ 各有概率质量 $1/4$，剩余 $1/2$ 均匀分布于 $(-1,1)$。
+        因此
+        \[
+          F_X(x)=\begin{cases}0,&x<-1,\\(x+2)/4,&-1\le x<1,\\1,&x\ge1.\end{cases}
+        \]
+      \item 记 $G(v)=F_Y(v)$，它在 $v\le0$ 时为零，在 $v>0$ 时为 $1-\mathrm e^{-v}$。
+        对 $X$ 的两个点质量与区间上的连续部分分别计算，得
+        \[
+          F_Z(z)=\frac14G(z+1)+\frac14G(z-1)+\frac14\int_{-1}^1 G(z-x)\,\mathrm dx.
+        \]
+        当 $z<-1$ 时三项均为零。当 $-1\le z<1$ 时，仅第一项和积分中 $-1\le x\le z$ 的部分有贡献，
+        相加为 $(1+z)/4$。当 $z\ge1$ 时，整个区间积分均可用 $G(z-x)=1-\mathrm e^{x-z}$ 计算，
+        加上两个点质量的贡献后为 $1-\frac12\mathrm e^{1-z}$。综上，
+        \[
+          F_Z(z)=\begin{cases}
+            0,&z<-1,\\
+            (1+z)/4,&-1\le z<1,\\
+            1-\frac12\mathrm e^{1-z},&z\ge1.
+          \end{cases}
+        \]
+    \end{enumerate}
+\end{enumerate}

@@ -1,0 +1,18 @@
+\input{../../../../../yearly-paper/math-1/preamble.tex}
+\usepackage{enumitem,needspace,esint,tikz}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+\setlist[enumerate,1]{label=(\arabic*),labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\newcommand{\papertitle}{2025 张宇考研数学预测 4 套卷\\数学（一）· 卷四}
