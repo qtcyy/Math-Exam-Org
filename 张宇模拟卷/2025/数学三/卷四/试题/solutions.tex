@@ -1,0 +1,207 @@
+% 据《【解析】25张宇四套卷数三.pdf》印刷页第 37--48 页整理（PDF 第 43--54 页）。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{B。} 当 $x\to0^+$ 时，$\ln(1+t^2)\sim t^2$ 给出
+    $\int_0^x\ln(1+t^2)\,\mathrm dt\sim x^3/3$，故靠近原点有界要求 $\alpha\le3$。
+    当 $x\to+\infty$ 时，由分部积分，
+    \[
+      \int_0^x\ln(1+t^2)\,\mathrm dt
+      =x\ln(1+x^2)-2x+2\arctan x\sim 2x\ln x.
+    \]
+    因而无穷远处有界要求 $\alpha>1$。再由 $f$ 在 $(0,+\infty)$ 内连续，得到 $1<\alpha\le3$。
+
+  \item \textbf{B。} 设 $G'=g$，则 $u=(f+G)(x+y)+(f-G)(x-y)$。由链式法则，
+    \[
+      u_{xx}=u_{yy}=(f+G)''(x+y)+(f-G)''(x-y),
+    \]
+    而 $u_{xy}=(f+G)''(x+y)-(f-G)''(x-y)$。
+    例如取 $f(t)=t^2$、$g=0$，有 $u_{xx}=u_{yy}=4$ 和 $u_{xy}=0$，排除 A、C、D。
+
+  \item \textbf{A。} 由 $0\le c_n-a_n\le b_n-a_n$ 且 $\sum(b_n-a_n)$ 收敛，
+    比较判别法给出 $\sum(c_n-a_n)$ 收敛，因而 $\sum c_n$ 收敛。
+    取 $a_n=b_n=c_n=(-1)^n/\sqrt n$ 时，$\sum a_nc_n=\sum 1/n$ 发散。
+    取三者均为 $(-1)^n/n$ 时，$\sum a_nc_n=\sum 1/n^2$ 收敛，故 C、D 均不一定成立。
+
+  \item \textbf{C。} 由题设 $b_{n+1}=b_n-\sin b_n$，且 $0<b_1=\pi/2-1<1$。
+    对 $0<b_n<1$ 有 $0<b_n-\sin b_n<b_n$，故 $\{b_n\}$ 单调递减且有下界。
+    设极限为 $L\in[0,b_1]$，由 $L=L-\sin L$ 得 $L=0$。
+    因 $b_n=b_{n-1}-\sin b_{n-1}\sim b_{n-1}^3/6$，所求指数为 $a=3$。
+
+  \item \textbf{B。} 由各行元素之和均为 $2$，有
+    $AA^{\mathsf T}(1,1,1)^{\mathsf T}=2(1,1,1)^{\mathsf T}$。
+    由 $A^{\mathsf T}A-E$ 不可逆，$1$ 是 $A^{\mathsf T}A$ 的特征值，
+    也是 $AA^{\mathsf T}$ 的特征值。这两个实对称矩阵的非零特征值相同，重数也相同。
+    由特征值之和为 $6$，$AA^{\mathsf T}$ 的第三个特征值为 $3$，故 $A^{\mathsf T}A$ 的特征值为 $0,1,2,3$。
+    因此 $|A^{\mathsf T}A+E|=1\cdot2\cdot3\cdot4=24$。
+
+  \item \textbf{C。} 只需考察 $\boldsymbol\alpha_3$ 是否可由
+    $\boldsymbol\alpha_1,\boldsymbol\alpha_2,\boldsymbol\alpha_4$ 线性表示。由
+    \[
+      \det(\boldsymbol\alpha_1,\boldsymbol\alpha_2,\boldsymbol\alpha_4)
+      =\begin{vmatrix}a&1&1\\1&a&a\\1&1&a\end{vmatrix}=(a+1)(a-1)^2
+    \]
+    可知 $a\ne\pm1$ 时一定可表示。$a=1$ 时四个向量相同，也可表示。
+    $a=-1$ 时，$\boldsymbol\alpha_1,\boldsymbol\alpha_2,\boldsymbol\alpha_4$ 的前两分量之和均为零，
+    而 $\boldsymbol\alpha_3$ 的前两分量之和为 $2$，故不可表示。
+
+  \item \textbf{D。} 由 $AP=P\operatorname{diag}(1,-1,1)$，$P$ 的第一、三列应属于特征值 $1$，
+    第二列应属于特征值 $-1$。A、B、C 的三列都满足这一顺序且线性无关。
+    D 的第一列混合了不同特征值的特征向量，第二列又属于特征值 $1$，故不符合要求。
+
+  \item \textbf{C。} 设 $\Phi$ 为标准正态分布函数。按 $Y$ 的取值分类并利用独立性，得到
+    \[
+      F_Z(z)=\frac12P\{0\le z\}+\frac12P\{X\le z\}
+      =\begin{cases}
+        \tfrac12\Phi(z),&z<0,\\
+        \tfrac12[1+\Phi(z)],&z\ge0.
+      \end{cases}
+    \]
+    $z=0$ 是唯一的间断点，跳跃量为 $1/2$。
+
+  \Needspace{10\baselineskip}
+  \item \textbf{D。} $\overline X-\overline Y\sim N(0,4/n)$，由对称性可知 A 正确。
+    $S_X^2,S_Y^2$ 独立同分布且连续，故 $P\{S_X^2\le S_Y^2\}=1/2$，B 正确。
+    两组正态样本的样本均值与样本方差相互独立，且
+    \[
+      \frac{(n-1)(S_X^2+S_Y^2)}2\sim\chi^2(2n-2),\qquad
+      \frac{\sqrt n(\overline X-\overline Y)}{\sqrt{S_X^2+S_Y^2}}\sim t(2n-2).
+    \]
+    因 $2n-2\ge2$，该 $t$ 分布的期望为零，所以 C 正确。
+    $E(S_X^2)=E(S_Y^2)=2$，故 $E(S_X^2+S_Y^2)=4$，D 错误。
+
+  \item \textbf{A。} 记 $p=P(ABC)$、$q=P(AB)+P(AC)+P(BC)$。
+    由容斥公式及补事件，有 $p=P(\overline A\,\overline B\,\overline C)=1-3a+q-p$。
+    故 $2p=1-3a+q$，再由 $2p=q-1/2$，得 $a=1/2$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{答案为 $2$。} 以 $B(x)$ 表示幂的底数。由题设，$\ln B(x)/x\to 1/2$，
+    故 $\ln B(x)\to0$，即 $B(x)\to1$。而
+    $B(x)=a-1+x/2+O(x^2)$，所以 $a=2$。
+    代回可得 $\ln B(x)=x/2+O(x^2)$，原极限确为 $\sqrt{\mathrm e}$。
+
+  \item \textbf{答案为 $y'''+y''-y'-y=0$。}
+    $\mathrm e^{-x}$ 和 $x\mathrm e^{-x}$ 对应至少二重特征根 $-1$，$\mathrm e^x$ 对应特征根 $1$。
+    因方程为三阶，特征多项式为 $(r+1)^2(r-1)=r^3+r^2-r-1$。
+
+  \item \textbf{答案为 $\dfrac{\sqrt2-1}{3}$。}
+    积分区域为 $0\le x\le1$、$0\le y\le\sqrt x$。交换积分次序得
+    \[
+      \int_0^1\mathrm dx\int_0^{\sqrt x}\frac{xy}{\sqrt{1+x^3}}\,\mathrm dy
+      =\int_0^1\frac{x^2}{2\sqrt{1+x^3}}\,\mathrm dx
+      =\left[\frac{\sqrt{1+x^3}}3\right]_0^1=\frac{\sqrt2-1}3.
+    \]
+
+  \item \textbf{答案为 $-\mathrm dx$。}
+    令 $F(x,y,z)=\mathrm e^z+xy\cos z+x-1$。在 $(x,y)=(0,0)$ 处，$z=0$。
+    此时 $(F_x,F_y,F_z)=(1,0,1)$，故由 $\mathrm dF=0$ 得 $\mathrm dz|_{(0,0)}=-\mathrm dx$。
+
+  \item \textbf{答案为 $0$。}
+    由 $A^{\mathsf T}=-A$ 及 $|A|=1$，有 $A^*=A^{-1}$，
+    且 $(A^{-1})^{\mathsf T}=(A^{\mathsf T})^{-1}=-A^{-1}$。
+    因此 $\boldsymbol x^{\mathsf T}A^*\boldsymbol x$ 取转置后等于其相反数，故为零。
+
+  \Needspace{9\baselineskip}
+  \item \textbf{答案为 $\dfrac{9-\sqrt{11}}{14}$。}
+    经验分布函数在 $0,1,2,3$ 处各跳跃 $1/4$，故四个样本值恰为这四个数。
+    似然函数为 $L(\theta)=2\theta^5(1-\theta)(1-2\theta)$。令
+    \[
+      \frac{\mathrm d}{\mathrm d\theta}\ln L(\theta)
+      =\frac5\theta-\frac1{1-\theta}-\frac2{1-2\theta}=0,
+    \]
+    得 $14\theta^2-18\theta+5=0$。两根中只有 $(9-\sqrt{11})/14$ 落在 $(0,1/2)$。
+    对数似然严格凹，且在区间两端均趋于 $-\infty$，因此该点是唯一最大值点。
+\end{enumerate}
+
+\Needspace{10\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 令 $u=1/x$，当 $x\to+\infty$ 时 $u\to0^+$。
+    由 $\mathrm e^{t^2}=1+O(t^2)$，有 $\int_0^u\mathrm e^{t^2}\,\mathrm dt=u+O(u^3)$。
+    又 $1-\mathrm e^u=-u(1+u/2+O(u^2))$，故
+    \[
+      y=-\frac1u(1+u+O(u^3))\bigl(1-u/2+O(u^2)\bigr)
+       =-\frac1u-\frac12+O(u).
+    \]
+    因此 $y-(-x-1/2)\to0$，斜渐近线为 $y=-x-1/2$。
+
+  \Needspace{11\baselineskip}
+  \item 令 $z=y^2$，则 $z'+2z=2\cos x$，且 $z(0)=1$。
+    乘以积分因子 $\mathrm e^{2x}$ 后积分，得到
+    \[
+      z(x)=\frac15\mathrm e^{-2x}+\frac25(\sin x+2\cos x).
+    \]
+    在 $[0,\pi/2]$ 上 $z(x)>0$，结合 $y(0)=1$ 可知曲线始终在 $x$ 轴上方。
+    因此旋转体的体积为
+    \[
+      V=\pi\int_0^{\pi/2}z(x)\,\mathrm dx
+       =\frac\pi5\left[\frac{1-\mathrm e^{-\pi}}2+2+4\right]
+       =\frac\pi{10}(13-\mathrm e^{-\pi}).
+    \]
+
+  \Needspace{10\baselineskip}
+  \item 在原点附近逐项积分，得
+    \[
+      \sum_{n=0}^{\infty}\frac{a_n(2^{n+1}-1)}{n+1}x^{n+1}
+      =\mathrm e^x-1=\sum_{n=0}^{\infty}\frac{x^{n+1}}{(n+1)!}.
+    \]
+    比较系数，$a_n=1/[(2^{n+1}-1)n!]$。由 $2^n\le2^{n+1}-1<2^{n+1}$（$n\ge1$），
+    取 $n$ 次方根并取倒数，由夹逼定理得
+    \[
+      \lim_{n\to\infty}(n!a_n)^{1/n}=\frac12.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item 由于 $f(1,y)=a$，有 $f_y(1,y)=0$。混合偏导连续，可先对 $x$ 分部积分。
+    \[
+      \int_0^1 x f''_{yx}(x,y)\,\mathrm dx
+      =\bigl[x f_y(x,y)\bigr]_0^1-\int_0^1 f_y(x,y)\,\mathrm dx
+      =-\int_0^1 f_y(x,y)\,\mathrm dx.
+    \]
+    再交换积分次序并对 $y$ 分部积分。由 $f(x,1)=a$，得
+    \[
+      \iint_D xy f''_{yx}(x,y)\,\mathrm dx\,\mathrm dy
+      =-\int_0^1\left(f(x,1)-\int_0^1 f(x,y)\,\mathrm dy\right)\mathrm dx=b-a.
+    \]
+
+  \Needspace{12\baselineskip}
+  \item \begin{enumerate}
+      \item $\boldsymbol\alpha$、$\boldsymbol\beta$ 是相互正交的单位向量。
+        取 $\boldsymbol\gamma=(1,-2,1)^{\mathsf T}/\sqrt6$，它也为单位向量，且与二者均正交。
+        于是取正交矩阵 $Q=(\boldsymbol\alpha,\boldsymbol\beta,\boldsymbol\gamma)$，
+        令 $\boldsymbol x=Q\boldsymbol y$，便有
+        $\boldsymbol\alpha^{\mathsf T}\boldsymbol x=y_1$、$\boldsymbol\beta^{\mathsf T}\boldsymbol x=y_2$。
+        因此标准形为 $y_1^2+2y_2^2$。
+      \item 令 $P=Q\operatorname{diag}(1,\sqrt2,0)Q^{\mathsf T}$，即
+        \[
+          P=\boldsymbol\alpha\boldsymbol\alpha^{\mathsf T}
+            +\sqrt2\,\boldsymbol\beta\boldsymbol\beta^{\mathsf T}
+           =\frac16\begin{pmatrix}
+               3+2\sqrt2&2\sqrt2&-3+2\sqrt2\\
+               2\sqrt2&2\sqrt2&2\sqrt2\\
+               -3+2\sqrt2&2\sqrt2&3+2\sqrt2
+             \end{pmatrix}.
+        \]
+        $P$ 为实对称矩阵，且 $P^{\mathsf T}P=Q\operatorname{diag}(1,2,0)Q^{\mathsf T}$，
+        故 $(P\boldsymbol x)^{\mathsf T}(P\boldsymbol x)=f(\boldsymbol x)$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item \begin{enumerate}
+      \item 设取到的点的坐标为 $U\sim U(0,2)$，则 $X=\min\{U,2-U\}$。
+        当 $0\le x<1$ 时有
+        $F_X(x)=1-P\{x<U<2-x\}=x$。
+        $x<0$ 时 $F_X(x)=0$，$x\ge1$ 时 $F_X(x)=1$，故
+        \[
+          f_X(x)=\begin{cases}1,&0<x<1,\\0,&\text{其他}\end{cases}
+        \]
+      \item 由 $X$ 的概率密度直接计算，
+        \[
+          E(Y)=\int_0^1|3x-1|\,\mathrm dx
+          =\int_0^{1/3}(1-3x)\,\mathrm dx+\int_{1/3}^1(3x-1)\,\mathrm dx
+          =\frac16+\frac23=\frac56.
+        \]
+    \end{enumerate}
+\end{enumerate}
