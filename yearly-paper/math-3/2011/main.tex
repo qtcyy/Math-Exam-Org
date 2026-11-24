@@ -1,0 +1,415 @@
+% 题面据新东方完整图版，并与同期转载、高校存档和历年题库核对。
+% 第 19 题采用 10 分，与解答题共 94 分一致。其余版本差异见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2011 年全国硕士研究生入学统一考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0$ 时，$3\sin x-\sin 3x$ 与 $cx^k$ 等价，则（\qquad）
+    \choices{$k=1,\ c=4$}{$k=1,\ c=-4$}{$k=3,\ c=4$}{$k=3,\ c=-4$}
+
+  \Needspace{7\baselineskip}
+  \item 函数 $f$ 在 $0$ 处可导且 $f(0)=0$。则
+    $\displaystyle\lim_{x\to0}\frac{x^2f(x)-2f(x^3)}{x^3}=$（\qquad）
+    \choices{$-2f'(0)$}{$-f'(0)$}{$f'(0)$}{$0$}
+
+  \Needspace{13\baselineskip}
+  \item 对数列 $\{u_n\}$，下列关于级数收敛性的结论正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.55em]
+      \item 若 $\displaystyle\sum_{n=1}^{\infty}u_n$ 收敛，则
+        $\displaystyle\sum_{n=1}^{\infty}(u_{2n-1}+u_{2n})$ 收敛。
+      \item 若 $\displaystyle\sum_{n=1}^{\infty}(u_{2n-1}+u_{2n})$ 收敛，则
+        $\displaystyle\sum_{n=1}^{\infty}u_n$ 收敛。
+      \item 若 $\displaystyle\sum_{n=1}^{\infty}u_n$ 收敛，则
+        $\displaystyle\sum_{n=1}^{\infty}(u_{2n-1}-u_{2n})$ 收敛。
+      \item 若 $\displaystyle\sum_{n=1}^{\infty}(u_{2n-1}-u_{2n})$ 收敛，则
+        $\displaystyle\sum_{n=1}^{\infty}u_n$ 收敛。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item 设
+    \[
+      I=\int_0^{\pi/4}\ln(\sin x)\,\mathrm dx,\qquad
+      J=\int_0^{\pi/4}\ln(\cot x)\,\mathrm dx,\qquad
+      K=\int_0^{\pi/4}\ln(\cos x)\,\mathrm dx.
+    \]
+    三者的大小关系是（\qquad）
+    \choices{$I<J<K$}{$I<K<J$}{$J<I<K$}{$K<J<I$}
+
+  \Needspace{10\baselineskip}
+  \item 将三阶矩阵 $A$ 的第二列加到第一列得到 $B$，随后互换 $B$ 的第二、三行得到单位矩阵。
+    记
+    \[
+      P_1=\begin{pmatrix}1&0&0\\1&1&0\\0&0&1\end{pmatrix},\qquad
+      P_2=\begin{pmatrix}1&0&0\\0&0&1\\0&1&0\end{pmatrix}.
+    \]
+    则 $A=$（\qquad）
+    \choices{$P_1P_2$}{$P_1^{-1}P_2$}{$P_2P_1$}{$P_2P_1^{-1}$}
+
+  \Needspace{9\baselineskip}
+  \item 非齐次线性方程组 $Ax=\beta$ 的系数矩阵为 $4\times3$ 矩阵 $A$，
+    并有三个线性无关的解 $\eta_1,\eta_2,\eta_3$。以 $k_1,k_2$ 表示任意常数，
+    下列哪项给出方程组的通解？（\qquad）
+    \choices[0.45em]
+      {$\dfrac{\eta_2+\eta_3}{2}+k_1(\eta_2-\eta_1)$}
+      {$\dfrac{\eta_2-\eta_3}{2}+k_1(\eta_2-\eta_1)$}
+      {$\dfrac{\eta_2+\eta_3}{2}+k_1(\eta_2-\eta_1)+k_2(\eta_3-\eta_1)$}
+      {$\dfrac{\eta_2-\eta_3}{2}+k_1(\eta_2-\eta_1)+k_2(\eta_3-\eta_1)$}
+
+  \Needspace{7\baselineskip}
+  \item $f_1,f_2$ 是分布函数 $F_1,F_2$ 的连续密度。
+    下列哪项一定是概率密度？（\qquad）
+    \choices{$f_1(x)f_2(x)$}{$2f_2(x)F_1(x)$}
+            {$f_1(x)F_2(x)$}{$f_1(x)F_2(x)+f_2(x)F_1(x)$}
+
+  \Needspace{9\baselineskip}
+  \item 总体 $X$ 服从参数 $\lambda>0$ 的泊松分布，从中抽取简单随机样本
+    $X_1,\ldots,X_n$（$n\ge2$）。定义
+    \[
+      T_1=\frac1n\sum_{i=1}^nX_i,\qquad
+      T_2=\frac1{n-1}\sum_{i=1}^{n-1}X_i+\frac1nX_n.
+    \]
+    比较两者的期望和方差。（\qquad）
+    \choices{$ET_1>ET_2,\ DT_1>DT_2$}{$ET_1>ET_2,\ DT_1<DT_2$}
+            {$ET_1<ET_2,\ DT_1>DT_2$}{$ET_1<ET_2,\ DT_1<DT_2$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 若 $\displaystyle f(x)=\lim_{t\to0}x(1+3t)^{x/t}$，则 $f'(x)=$\blank。
+
+  \item 对函数 $z=(1+x/y)^{x/y}$，求在 $(1,1)$ 处的全微分
+    $\left.\mathrm dz\right|_{(1,1)}=$\blank。
+
+  \item 曲线 $\tan(x+y+\pi/4)=\mathrm e^y$ 在 $(0,0)$ 处的切线方程是 \blank。
+
+  \item 将曲线 $y=\sqrt{x^2-1}$、直线 $x=2$ 与 $x$ 轴围成的区域绕 $x$ 轴旋转一周，
+    所得旋转体的体积是 \blank。
+
+  \item 二次型 $f(x_1,x_2,x_3)=x^{\mathsf T}Ax$ 的秩为 $1$，矩阵 $A$ 的每一行元素之和均为 $3$。
+    则该二次型经正交变换 $x=Qy$ 得到的标准形是 \blank。
+
+  \item 若 $(X,Y)\sim N(\mu,\mu;\sigma^2,\sigma^2;0)$，则 $E(XY^2)=$\blank。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求极限
+    $\displaystyle\lim_{x\to0}\frac{\sqrt{1+2\sin x}-x-1}{x\ln(1+x)}$。
+
+  \item （10 分）$f(u,v)$ 具有连续的二阶偏导数，并在 $(1,1)$ 处取极值 $2$。
+    若 $z=f(x+y,f(x,y))$，求 $\left.\dfrac{\partial^2z}{\partial x\,\partial y}\right|_{(1,1)}$。
+
+  \item （10 分）求不定积分
+    $\displaystyle\int\frac{\arcsin\sqrt{x}+\ln x}{\sqrt{x}}\,\mathrm dx$。
+
+  \item （10 分）证明方程 $4\arctan x-x+\dfrac{4\pi}{3}-\sqrt3=0$ 恰有两个实根。
+
+  \Needspace{9\baselineskip}
+  \item （10 分）设 $f$ 在 $[0,1]$ 上有连续导数，且 $f(0)=1$。
+    对 $0<t\le1$，令 $D_t=\{(x,y)\mid 0\le x\le t,\ 0\le y\le t-x\}$。
+    已知每个这样的 $t$ 都满足
+    \[
+      \iint_{D_t}f'(x+y)\,\mathrm dx\,\mathrm dy
+        =\iint_{D_t}f(t)\,\mathrm dx\,\mathrm dy.
+    \]
+    求 $f(x)$。
+
+  \Needspace{9\baselineskip}
+  \item （11 分）向量组
+    \[
+      \alpha_1=(1,0,1)^{\mathsf T},\quad
+      \alpha_2=(0,1,1)^{\mathsf T},\quad
+      \alpha_3=(1,3,5)^{\mathsf T}
+    \]
+    不能由向量组
+    \[
+      \beta_1=(1,1,1)^{\mathsf T},\quad
+      \beta_2=(1,2,3)^{\mathsf T},\quad
+      \beta_3=(3,4,a)^{\mathsf T}
+    \]
+    线性表示。
+    \begin{enumerate}
+      \item 求 $a$。
+      \item 把 $\beta_1,\beta_2,\beta_3$ 分别写成 $\alpha_1,\alpha_2,\alpha_3$ 的线性组合。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）三阶实对称矩阵 $A$ 的秩为 $2$，并满足
+    \[
+      A\begin{pmatrix}1&1\\0&0\\-1&1\end{pmatrix}
+        =\begin{pmatrix}-1&1\\0&0\\1&1\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 求 $A$ 的全部特征值和对应的特征向量。
+      \item 确定矩阵 $A$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item （11 分）随机变量 $X,Y$ 的分布分别为
+    \[
+      \begin{array}{c|cc}
+        X & 0 & 1\\ \hline
+        P & 1/3 & 2/3
+      \end{array}
+      \qquad
+      \begin{array}{c|ccc}
+        Y & -1 & 0 & 1\\ \hline
+        P & 1/3 & 1/3 & 1/3
+      \end{array}
+    \]
+    并且 $P(X^2=Y^2)=1$。
+    \begin{enumerate}
+      \item 求 $(X,Y)$ 的联合分布。
+      \item 求 $Z=XY$ 的分布。
+      \item 求 $X$ 与 $Y$ 的相关系数 $\rho_{XY}$。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （11 分）二维随机变量 $(X,Y)$ 在区域 $G$ 上服从均匀分布。
+    $G$ 由直线 $x-y=0$、$x+y=2$ 和 $y=0$ 围成。
+    \begin{enumerate}
+      \item 求 $X$ 的边缘概率密度 $f_X(x)$。
+      \item 求在给定 $Y=y$ 时 $X$ 的条件概率密度 $f_{X\mid Y}(x\mid y)$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{C。}
+    由 $\sin x=x-x^3/6+O(x^5)$ 和 $\sin 3x=3x-27x^3/6+O(x^5)$，
+    得 $3\sin x-\sin 3x=4x^3+O(x^5)$，所以 $k=3,c=4$。
+
+  \item \textbf{B。}
+    原极限拆为 $\displaystyle\lim_{x\to0}\bigl(f(x)/x-2f(x^3)/x^3\bigr)$。
+    两个差商都趋于 $f'(0)$，结果为 $-f'(0)$。
+
+  \item \textbf{A。}
+    若 $S_m=\sum_{j=1}^m u_j$，按相邻两项相加后的第 $n$ 个部分和是 $S_{2n}$。
+    原级数收敛时该子列也收敛。取 $u_n=(-1)^n$ 可排除 B，
+    取 $u_n=(-1)^n/n$ 可排除 C，取 $u_n=1$ 可排除 D。
+
+  \item \textbf{B。}
+    在 $(0,\pi/4)$ 内，$0<\sin x<\cos x<1$，而 $\cot x>1$。
+    取对数再积分得到 $I<K<0<J$。其中 $\ln(\sin x)$ 与 $\ln(\cot x)$
+    在 $0$ 附近只有对数型奇性，反常积分均收敛。
+
+  \item \textbf{D。}
+    列变换给出 $B=AP_1$，行变换给出 $P_2B=I$。
+    由 $P_2^{-1}=P_2$，解得 $A=P_2P_1^{-1}$。
+
+  \item \textbf{C。}
+    $\eta_2-\eta_1$、$\eta_3-\eta_1$ 都属于 $\ker A$，且由三个原向量线性无关可知
+    这两个差向量也线性无关。因为 $\beta\ne0$，$A$ 的秩至少为 $1$，
+    所以 $\ker A$ 恰为二维，上述两个差向量构成其一组基。
+    加上特解 $(\eta_2+\eta_3)/2$ 即得通解。
+
+  \item \textbf{D。}
+    $F_1F_2$ 的导数为 $f_1F_2+f_2F_1$，处处非负。
+    $F_1F_2$ 的两端极限为 $0,1$，所以该导数在全轴上积分为 $1$。
+
+  \item \textbf{D。}
+    每个 $X_i$ 的期望和方差均为 $\lambda$，且各样本独立。因此
+    \[
+      ET_1=\lambda,\qquad ET_2=\lambda(1+1/n),\qquad
+      DT_1=\frac\lambda n,\qquad DT_2=\frac\lambda{n-1}+\frac\lambda{n^2}.
+    \]
+    可见 $ET_1<ET_2$ 且 $DT_1<DT_2$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$(1+3x)\mathrm e^{3x}$。}
+    $\ln(1+3t)/t\to3$，故 $f(x)=x\mathrm e^{3x}$，
+    再使用乘积求导公式。
+
+  \item \textbf{$(1+2\ln2)(\mathrm dx-\mathrm dy)$。}
+    令 $u=x/y$，则 $z=\exp(u\ln(1+u))$。
+    点 $(1,1)$ 处 $u=1$、$z=2$，并有 $\mathrm du=\mathrm dx-\mathrm dy$。
+    因此 $\mathrm dz=2(\ln2+1/2)\,\mathrm du$，得到所求全微分。
+
+  \item \textbf{$y=-2x$。}
+    对两边隐式求导得
+    $\sec^2(x+y+\pi/4)(1+y')=\mathrm e^y y'$。
+    在原点 $2(1+y')=y'$，故切线斜率为 $-2$。
+
+  \item \textbf{$4\pi/3$。}
+    有界区域在 $1\le x\le2$ 上，横截面圆盘的半径为 $\sqrt{x^2-1}$。
+    所以 $V=\pi\int_1^2(x^2-1)\,\mathrm dx=4\pi/3$。
+
+  \item \textbf{$3y_1^2$。}
+    二次型矩阵 $A$ 满足 $A(1,1,1)^{\mathsf T}=3(1,1,1)^{\mathsf T}$。
+    由于 $A$ 为实对称矩阵且秩为 $1$，其另外两个特征值均为零，故正交标准形可写为 $3y_1^2$。
+
+  \item \textbf{$\mu(\mu^2+\sigma^2)$。}
+    $(X,Y)$ 联合正态且不相关，故 $X,Y$ 独立。
+    由 $E(X)=\mu$、$E(Y^2)=\sigma^2+\mu^2$，相乘即得。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 将分子有理化，
+    \[
+      \sqrt{1+2\sin x}-1-x
+        =\frac{2(\sin x-x)-x^2}{\sqrt{1+2\sin x}+1+x}.
+    \]
+    其中 $\sin x-x=O(x^3)$，分式的分母趋于 $2$。
+    又 $x\ln(1+x)\sim x^2$，故原极限为 $-1/2$。
+
+  \item 记 $p=(1,1)$，$q=(2,2)$，以及 $u=x+y$、$v=f(x,y)$。
+    $v(p)=2$，且由极值条件 $v_x(p)=v_y(p)=0$。
+    先求 $z_x=f_u(u,v)+f_v(u,v)v_x$，再对 $y$ 求导。
+    在 $p$ 处含 $v_x$ 或 $v_y$ 的项都为零，留下
+    \[
+      z_{xy}(p)=f_{uu}(q)+f_v(q)f_{uv}(p)
+        =f_{uu}(2,2)+f_v(2,2)f_{uv}(1,1).
+    \]
+
+  \item 在 $0<x<1$ 上令 $t=\sqrt{x}$，原式化为
+    $2\int(\arcsin t+2\ln t)\,\mathrm dt$。
+    分部积分得 $\int\arcsin t\,\mathrm dt=t\arcsin t+\sqrt{1-t^2}+C$，
+    而 $\int\ln t\,\mathrm dt=t\ln t-t+C$。回代可得
+    \[
+      2\sqrt{x}\,(\arcsin\sqrt{x}+\ln x-2)+2\sqrt{1-x}+C.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item 记方程左端为 $g(x)$，有 $g'(x)=(3-x^2)/(1+x^2)$。
+    故 $g$ 在 $(-\infty,-\sqrt3)$ 与 $(\sqrt3,+\infty)$ 上严格递减，
+    在 $(-\sqrt3,\sqrt3)$ 上严格递增。
+    由于 $\arctan(-\sqrt3)=-\pi/3$，有 $g(-\sqrt3)=0$，
+    所以在 $x\le\sqrt3$ 一侧恰有这一个零点。
+    又 $g(\sqrt3)>0$，$g(x)\to-\infty$（$x\to+\infty$），
+    故由连续性和严格单调性，右侧 $(\sqrt3,+\infty)$ 恰有一个零点。
+
+  \Needspace{10\baselineskip}
+  \item 左侧二重积分先对 $y$ 积分，得到
+    $\int_0^t[f(t)-f(x)]\,\mathrm dx$。
+    右侧由三角形面积得到 $t^2f(t)/2$，故
+    \[
+      tf(t)-\int_0^t f(x)\,\mathrm dx=\tfrac12 t^2 f(t).
+    \]
+    对 $t$ 求导后除以 $t>0$ 得 $(2-t)f'(t)=2f(t)$，
+    等价于 $\bigl[(2-t)^2 f(t)\bigr]'=0$。
+    用 $f(0)=1$ 确定常数为 $4$，故
+    $f(x)=4/(2-x)^2$（$0\le x\le1$）。
+    此解使积分关系的两边导数相等，且两边在 $t=0$ 均为零，因而满足原式。
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 若 $\beta_1,\beta_2,\beta_3$ 线性无关，就能张成 $\mathbb R^3$，
+        与题设矛盾。由于 $\beta_1,\beta_2$ 线性无关，$\beta_3$ 必为它们的线性组合。
+        前两个分量给出 $\beta_3=2\beta_1+\beta_2$，其第三个分量给出 $a=5$。
+      \item 由 $c_1\alpha_1+c_2\alpha_2+c_3\alpha_3=(u,v,w)^{\mathsf T}$ 得
+        $c_3=w-u-v$、$c_1=u-c_3$、$c_2=v-3c_3$。代入得
+        \[
+          \begin{aligned}
+            \beta_1&=2\alpha_1+4\alpha_2-\alpha_3,\\
+            \beta_2&=\alpha_1+2\alpha_2,\\
+            \beta_3&=5\alpha_1+10\alpha_2-2\alpha_3.
+          \end{aligned}
+        \]
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 从题给矩阵等式按列读出
+        $u_-=(1,0,-1)^{\mathsf T}$、$u_+=(1,0,1)^{\mathsf T}$ 分别对应特征值 $-1,1$。
+        秩为 $2$ 给出第三个特征值 $0$。由于 $A$ 实对称，零特征空间与前两个方向正交，
+        由 $u_0=(0,1,0)^{\mathsf T}$ 张成。各特征值的全部特征向量为相应向量的非零倍数。
+      \item 用归一化的 $u_+,u_-$ 重建矩阵，
+        \[
+          A=\tfrac12(u_+u_+^{\mathsf T}-u_-u_-^{\mathsf T})
+            =\begin{pmatrix}0&0&1\\0&0&0\\1&0&0\end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $X^2=Y^2$ 几乎必然成立。$Y=0$ 时 $X=0$，
+        而 $Y=\pm1$ 时 $X=1$，因此
+        \[
+          \begin{array}{c|ccc}
+            X\backslash Y&-1&0&1\\ \hline
+            0&0&1/3&0\\
+            1&1/3&0&1/3
+          \end{array}
+        \]
+      \item 由这三个可能的取值对可见 $Z=Y$ 几乎必然成立，
+        故 $Z$ 取 $-1,0,1$ 的概率均为 $1/3$。
+      \item $E(XY)=E(Z)=0$，$E(Y)=0$，由此 $\operatorname{Cov}(X,Y)=0$。
+        两个方差都为正，故 $\rho_{XY}=0$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item 三角形 $G$ 的三个顶点为 $(0,0),(2,0),(1,1)$，面积为 $1$，
+    因此联合密度在 $G$ 内为 $1$，其余为 $0$。
+    \begin{enumerate}
+      \item 沿 $y$ 积分时，上界为 $\min(x,2-x)$，下界为 $0$，故
+        \[
+          f_X(x)=\begin{cases}
+            x,&0<x<1,\\
+            2-x,&1\le x<2,\\
+            0,&\text{其他}.
+          \end{cases}
+        \]
+      \item 固定 $0<y<1$，沿 $x$ 的截线范围为 $y<x<2-y$，
+        因而 $f_Y(y)=2-2y$。联合密度除以边缘密度得到
+        \[
+          f_{X\mid Y}(x\mid y)=\begin{cases}
+            \dfrac1{2-2y},&y<x<2-y,\\
+            0,&\text{其他},
+          \end{cases}\qquad 0<y<1.
+        \]
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
