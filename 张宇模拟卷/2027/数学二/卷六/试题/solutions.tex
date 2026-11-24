@@ -1,0 +1,174 @@
+% 据解析分册（数学二）卷（六）第 60--72 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{B。} 令 $H(t)=\int_1^t(\sin x/x)\,\mathrm dx$，将被积函数在 $x=0$ 处连续延拓为 $1$。
+    原极限是 $H$ 在 $[0,1]$ 上的黎曼和极限。分部积分得
+    \[
+      \int_0^1 H(t)\,\mathrm dt=[tH(t)]_0^1-\int_0^1\sin t\,\mathrm dt=\cos1-1,
+    \]
+    其中边界项为零。
+
+  \item \textbf{D。} 令 $h=f-g$，则 $h(x_0)=0$ 且 $h'(x_0)<0$。
+    由导数定义，$x$ 充分接近 $x_0$ 且 $x\ne x_0$ 时，$h(x)/(x-x_0)<0$。
+    因此左侧 $h(x)>0$，右侧 $h(x)<0$。
+
+  \item \textbf{C。} 非齐次方程的任意两个解之差是齐次方程的解，因此需所有齐次解和一个非齐次特解均有界。
+    齐次方程的特征多项式为 $\lambda^2+a\lambda+1$。
+    $a<0$ 时有实部为正的根，产生无界解。$a=0$ 时是两个互异的纯虚根，
+    $a>0$ 时两根实部均为负，齐次解均有界。
+    当 $b\ge0$ 且 $a\ge0$ 时，$b$ 不是特征根，非齐次特解为
+    $(A_1x+A_0)\mathrm e^{bx}$，其中 $A_1=1/(b^2+ab+1)\ne0$，故无界。
+    当 $b<0$ 时，特解可写为多项式乘 $\mathrm e^{bx}$，即使有重根也有界。
+
+  \item \textbf{D。} 记题给微分式为 $P\,\mathrm dx+Q\,\mathrm dy$，令 $R=x^2+y^2$。
+    当 $a=b=-1$ 时，直接求导可验证它是 $u=(x-y)/R$ 的全微分。
+    一般情形与这一全微分相比，额外的两项为
+    $(a+1)x^2R^{-2}\,\mathrm dx-(b+1)y^2R^{-2}\,\mathrm dy$。
+    因此条件 $P_y=Q_x$ 要求 $-4(a+1)x^2y=4(b+1)xy^2$，
+    对所有 $xy\ne0$ 的点成立只能有 $a=b=-1$。
+
+  \item \textbf{A。} 令 $H(x)=f(x)/x^2$，则
+    $H'(x)=[xf'(x)-2f(x)]/x^3<0$，故 $H(x)<H(a)$（$a<x<b$）。
+    两边乘以正数 $a^2x^2$，得 $a^2f(x)<x^2f(a)$。
+
+  \item \textbf{B。} 由 $f'(0)=0$，点 $(0,0)$ 是 $F$ 的驻点。
+    该点的二阶偏导数为 $F_{xx}=-2f(0)$、$F_{xy}=0$、$F_{yy}=f''(0)$。
+    当 $f(0)<0$ 且 $f''(0)>0$ 时，二阶导数矩阵正定，故取严格极小值。
+
+  \item \textbf{A。} 当 $x\to0^+$ 时，$\ln(1+t^2)\sim t^2$，
+    故分子等价于 $x^3/3$，有界要求 $\alpha\le3$。
+    当 $x\to+\infty$ 时，分部积分得
+    \[
+      \int_0^x\ln(1+t^2)\,\mathrm dt=x\ln(1+x^2)-2x+2\arctan x\sim2x\ln x.
+    \]
+    因此在无穷远处有界要求 $\alpha>1$。结合函数在 $(0,+\infty)$ 上连续，得 $1<\alpha\le3$。
+
+  \item \textbf{C。} 若 $AB$ 满秩，则 $A,B$ 均可逆，$BA$ 也满秩，矛盾。
+    因此 $r(BA)<r(AB)\le2$，即 $r(BA)\le1$。
+    因 $ABA=A(BA)$、$BAB=(BA)B$，两者的秩都不超过 $1$，
+    把两组方程的系数矩阵上下拼接后秩至多为 $2$，故 \textcircled{2} 成立。
+    对 \textcircled{1}，取反例
+    \[
+      A=\operatorname{diag}(1,2,0),\qquad B=\begin{pmatrix}1&-1&0\\0&0&1\\0&0&0\end{pmatrix}.
+    \]
+    此时 $r(AB)=2$、$r(BA)=1$，且 $AB\boldsymbol{x}=\boldsymbol0$ 要求 $x_1=x_2,\ x_3=0$，
+    $BA\boldsymbol{x}=\boldsymbol0$ 要求 $x_1=2x_2$，所以公共解只有零解。
+
+  \item \textbf{C。} 若两个矩阵能被同一个 $P$ 相似对角化，它们必须可交换。
+    直接计算可知 (A)、(B)、(D) 中两矩阵均不可交换。
+    (C) 中第二个矩阵等于第一个矩阵减去 $E$，而第一个矩阵为实对称矩阵，
+    所以取其一组正交特征向量作为 $P$ 的列，即可同时对角化两矩阵。
+
+  \item \textbf{B。} 存在 $B\ne C$ 使 $A(B-C)=O$，等价于 $A$ 的零空间含非零向量。
+    反过来，可将该向量放入 $B-C$ 的一列，其余列取零，即可构造所需矩阵。
+    计算得 $\det A=4(a-1)(a-7)$，故条件等价于 $a=1$ 或 $a=7$。
+
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$1$。} 通分得 $\dfrac{x^2+2(x-\sin x)}{x\sin x}$。
+    分子为 $x^2+O(x^3)$，分母等价于 $x^2$。
+
+  \item \textbf{$\sqrt x-1$。} 等式两边求导，由 $g(f(x))=x$ 得
+    $xf'(x)=\sqrt x/2$。于是 $f(x)=\sqrt x+C$。
+    当 $x=4$ 时右端为零，而反函数 $g$ 在积分区间内部为正，故 $f(4)=1$，得 $C=-1$。
+
+  \item \textbf{$8\mathrm e$。} 因 $\mathrm dx/\mathrm dt=1/t$，
+    有 $\dfrac{\mathrm dy}{\mathrm dx}=2t^2\mathrm e^{t^2}$，进而
+    $\dfrac{\mathrm d^2y}{\mathrm dx^2}=4t^2(1+t^2)\mathrm e^{t^2}$。
+    取 $t=1$ 即得结果。
+
+  \item \textbf{$1/\pi$。} 由题设，距中心 $r$ 处的人口密度为 $a/(r^2+20)$。
+    使用极坐标，半径 $2$ 内的总人口数为
+    $2\pi a\int_0^2 r/(r^2+20)\,\mathrm dr=\pi a\ln(6/5)$。
+    与题给人口数相等，得 $a=1/\pi$。
+
+  \item \textbf{$\ln3-\dfrac12$。} 由 $y'=-2x/(1-x^2)$，得
+    $\sqrt{1+(y')^2}=(1+x^2)/(1-x^2)$。于是弧长为
+    \[
+      \int_0^{1/2}\frac{1+x^2}{1-x^2}\,\mathrm dx
+      =\left[-x+\ln\frac{1+x}{1-x}\right]_0^{1/2}=\ln3-\frac12.
+    \]
+
+  \item \textbf{$1/2$。} 记 $M=\begin{pmatrix}1&-1&1\\0&1&-a\\1&0&a\end{pmatrix}$，
+    则二次型矩阵为 $M^{\mathsf T}M$，与 $M$ 零空间相同，故秩相同。
+    $M$ 的左上角二阶子式为 $1$，故秩至少为 $2$。秩恰为 $2$ 要求
+    $\det M=2a-1=0$，得 $a=1/2$。
+
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 令 $s=1/x$，当 $x\to+\infty$ 时 $s\to0^+$。由泰勒公式，
+    $1+\int_0^s\mathrm e^{t^2}\,\mathrm dt=1+s+O(s^3)$，
+    $1-\mathrm e^s=-s(1+s/2+O(s^2))$。所以
+    \[
+      y=-\frac{1}{s}\frac{1+s+O(s^3)}{1+s/2+O(s^2)}
+       =-\frac1s-\frac12+O(s)=-x-\frac12+O(x^{-1}).
+    \]
+    故斜渐近线为 $y=-x-\dfrac12$。
+
+  \item 按原卷凹凸约定，凸曲线满足 $y''\le0$，故曲率条件为
+    $-y''/(1+(y')^2)^{3/2}=y/(2-y^2)^{3/2}$。
+    两边乘 $y'$，可写成
+    \[
+      \frac{\mathrm d}{\mathrm dx}(1+(y')^2)^{-1/2}
+      =\frac{\mathrm d}{\mathrm dx}(2-y^2)^{-1/2}.
+    \]
+    由 $y(0)=0$、$y'(0)=1$，两原函数之差为零，故 $(y')^2=1-y^2$。
+    在初始点附近 $y'>0$，于是 $(\arcsin y)'=1$，得 $y=\sin x$。
+    若 $y'$ 有第一个零点，则在此前仍有 $y=\sin x$，该零点只能在 $x=\pi/2>1$。
+    所以在整个 $[0,1]$ 上，曲线为 $y=\sin x$。
+
+  \item 在包含 $x=0$ 的正值区间，由 $f'=2\sqrt f$ 得 $(\sqrt f)'=1$，
+    结合 $f(0)=1$，得到 $\sqrt{f(x)}=x+1$（$x>-1$），且 $f(-1)=0$。
+    若把 $f$ 定义在整个实轴上，则由 $f'\ge0$、$f\ge0$ 知 $f(x)=0$（$x\le-1$）。
+    在包含初值 $y=1$ 的区间 $0<y<2$，有
+    \[
+      \left(\frac{g(y)}{y-2}\right)'=\frac1y,
+      \qquad g(y)=(y-2)\ln y,
+    \]
+    并可连续延伸到 $y=2$。
+    按参考解析所取的区域，在 $1\le y\le2$ 内，旋转轴右侧的曲线满足
+    $x+1=\sqrt{(2-y)\ln y}$。以此为圆盘半径，得到
+    \[
+      V=\pi\int_1^2 (2-y)\ln y\,\mathrm dy
+       =\pi\left(2\ln2-\frac54\right).
+    \]
+
+  \item 作正交变换 $u=(x+y)/\sqrt2$、$v=(x-y)/\sqrt2$。
+    变换不改变单位圆盘和面积元，被积函数变为 $\sqrt2\,|u|$。
+    再取极坐标 $u=r\cos\theta$、$v=r\sin\theta$，得
+    \[
+      \iint_{x^2+y^2\le1}|x+y|\,\mathrm dx\,\mathrm dy
+      =\sqrt2\int_0^1 r^2\,\mathrm dr\int_0^{2\pi}|\cos\theta|\,\mathrm d\theta
+      =\frac{4\sqrt2}{3}.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 由链式法则，
+        \[
+          g_x=f_u(x,x-y)+f_v(x,x-y)
+          =\mathrm e^{\cos(x-y)}[1-x\sin(x-y)]+x.
+        \]
+      \item 右端是 $x\mathrm e^{\cos(x-y)}+x^2/2$ 对 $x$ 的偏导数，故
+        $g(x,y)=x\mathrm e^{\cos(x-y)}+x^2/2+C(y)$。
+        用 $g(y,y)=f(y,0)=\mathrm ey+y^2/2$ 得 $C(y)=0$。
+        因此 $f(x,y)=g(x,x-y)=x\mathrm e^{\cos y}+x^2/2$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 相似矩阵行列式相同，$\det A^*=9-2a=\det B=1$，故 $a=4$。
+      \item 由 $\det A^*=(\det A)^2=1$ 及 $|A|>0$，得 $\det A=1$，故 $AA^*=E$。
+        直接计算有 $B^2=E$，由相似性得 $(A^*)^2=E$，于是 $A=(A^*)^{-1}=A^*$、$A^2=E$。
+        因 $99$ 为奇数，
+        \[
+          A^{99}=A=\begin{pmatrix}3&2&-2\\0&-1&0\\4&2&-3\end{pmatrix}.
+        \]
+    \end{enumerate}
+\end{enumerate}
