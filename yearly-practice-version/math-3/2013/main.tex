@@ -1,0 +1,194 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2013 年考研数学（三）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 当 $x\to0$ 时，用 $o(x)$ 表示比 $x$ 高阶的无穷小量。下列式子中错误的是（\qquad）
+    \choices{$x\cdot o(x^2)=o(x^3)$}{$o(x)\cdot o(x^2)=o(x^3)$}
+            {$o(x^2)+o(x^2)=o(x^2)$}{$o(x)+o(x^2)=o(x^2)$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 函数 $\displaystyle f(x)=\frac{|x|^x-1}{x(x+1)\ln|x|}$ 的可去间断点的个数为（\qquad）
+    \choices{$0$}{$1$}{$2$}{$3$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $D_k$ 是圆域 $D=\{(x,y)\mid x^2+y^2\le1\}$ 在第 $k$ 象限的部分，记
+    \[
+      I_k=\iint_{D_k}(y-x)\,\mathrm dx\,\mathrm dy,\qquad k=1,2,3,4.
+    \]
+    则（\qquad）
+    \choices{$I_1>0$}{$I_2>0$}{$I_3>0$}{$I_4>0$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $\{a_n\}$ 为正项数列。下列选项正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.65em]
+      \item 若 $a_n>a_{n+1}$，则 $\displaystyle\sum_{n=1}^\infty(-1)^{n-1}a_n$ 收敛。
+      \item 若 $\displaystyle\sum_{n=1}^\infty(-1)^{n-1}a_n$ 收敛，则 $a_n>a_{n+1}$。
+      \item 若 $\displaystyle\sum_{n=1}^\infty a_n$ 收敛，则存在常数 $p>1$，使 $\displaystyle\lim_{n\to\infty}n^pa_n$ 存在。
+      \item 若存在常数 $p>1$，使 $\displaystyle\lim_{n\to\infty}n^pa_n$ 存在，则 $\displaystyle\sum_{n=1}^\infty a_n$ 收敛。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A,B,C$ 均为 $n$ 阶矩阵。若 $AB=C$，且 $B$ 可逆，则（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.45em]
+      \item 矩阵 $C$ 的行向量组与矩阵 $A$ 的行向量组等价。
+      \item 矩阵 $C$ 的列向量组与矩阵 $A$ 的列向量组等价。
+      \item 矩阵 $C$ 的行向量组与矩阵 $B$ 的行向量组等价。
+      \item 矩阵 $C$ 的列向量组与矩阵 $B$ 的列向量组等价。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} 矩阵
+    $\begin{pmatrix}1&a&1\\a&b&a\\1&a&1\end{pmatrix}$
+    与 $\begin{pmatrix}2&0&0\\0&b&0\\0&0&0\end{pmatrix}$
+    相似的充分必要条件为（\qquad）
+    \choices{$a=0,\ b=2$}{$a=0$，$b$ 为任意常数}
+            {$a=2,\ b=0$}{$a=2$，$b$ 为任意常数}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $X_1,X_2,X_3$ 是随机变量，且 $X_1\sim N(0,1)$，$X_2\sim N(0,2^2)$，$X_3\sim N(5,3^2)$。
+    记 $P_i=P(-2\le X_i\le2)$（$i=1,2,3$），则（\qquad）
+    \choices{$P_1>P_2>P_3$}{$P_2>P_1>P_3$}
+            {$P_3>P_1>P_2$}{$P_1>P_3>P_2$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 随机变量 $X$ 和 $Y$ 相互独立，概率分布分别为
+    \[
+      \begin{array}{c|cccc}
+        X & 0 & 1 & 2 & 3\\ \hline
+        P & 1/2 & 1/4 & 1/8 & 1/8
+      \end{array}
+      \qquad
+      \begin{array}{c|ccc}
+        Y & -1 & 0 & 1\\ \hline
+        P & 1/3 & 1/3 & 1/3
+      \end{array}
+    \]
+    则 $P(X+Y=2)=$（\qquad）
+    \choices[0.4em]{$\dfrac1{12}$}{$\dfrac18$}{$\dfrac16$}{$\dfrac12$}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} 曲线 $y=f(x)$ 与 $y=x^2-x$ 在点 $(1,0)$ 处有公共切线。\par
+    则 $\displaystyle\lim_{n\to\infty}nf\left(\frac{n}{n+2}\right)=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 函数 $z=z(x,y)$ 由方程 $(z+y)^x=xy$ 确定。
+    则 $\left.\dfrac{\partial z}{\partial x}\right|_{(1,2)}=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $\displaystyle\int_1^{+\infty}\frac{\ln x}{(1+x)^2}\,\mathrm dx=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 微分方程 $\displaystyle y''-y'+\frac14 y=0$ 的通解 $y=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A=(a_{ij})$ 是三阶非零矩阵，$|A|$ 为其行列式，$A_{ij}$ 为 $a_{ij}$ 的代数余子式。
+    若 $a_{ij}+A_{ij}=0$（$i,j=1,2,3$），则 $|A|=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 随机变量 $X$ 服从标准正态分布 $N(0,1)$。则 $E(X\mathrm e^{2X})=$\blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）当 $x\to0$ 时，$1-\cos x\cdot\cos 2x\cdot\cos 3x$ 与 $ax^n$ 是等价无穷小量。
+    求 $n$ 和 $a$ 的值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）设 $D$ 是由曲线 $y=x^{1/3}$、直线 $x=a$（$a>0$）和 $x$ 轴围成的平面图形。
+    记 $D$ 绕 $x$ 轴、$y$ 轴旋转一周所得旋转体的体积分别为 $V_x,V_y$。
+    若 $V_y=10V_x$，求 $a$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）平面区域 $D$ 由直线 $x=3y$、$y=3x$ 和 $x+y=8$ 围成。
+    计算 $\displaystyle\iint_D x^2\,\mathrm dx\,\mathrm dy$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）某产品的固定成本为 $60\,000$ 元，可变成本为 $20$ 元/件。
+    单价 $p$（元）与销量 $Q$（件）满足 $\displaystyle p=60-\frac{Q}{1000}$。已知产销平衡。
+    \begin{enumerate}
+      \item 求该商品的边际利润。
+      \item 求 $p=50$ 时的边际利润，并解释其经济含义。
+      \item 求使利润最大的定价 $p$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （10 分）设函数 $f(x)$ 在 $[0,+\infty)$ 上可导，$f(0)=0$，且 $\displaystyle\lim_{x\to+\infty}f(x)=2$。证明
+    \begin{enumerate}
+      \item 存在 $a>0$，使得 $f(a)=1$。
+      \item 对于第 (1) 问中的 $a$，存在 $\xi\in(0,a)$，使得 $\displaystyle f'(\xi)=\frac1a$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）设 $A=\begin{pmatrix}1&a\\1&0\end{pmatrix}$，
+    $B=\begin{pmatrix}0&1\\1&b\end{pmatrix}$。
+    当 $a,b$ 为何值时，存在矩阵 $C$ 使得 $AC-CA=B$？求出此时所有的矩阵 $C$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）设二次型
+    \[
+      f(x_1,x_2,x_3)=2(a_1x_1+a_2x_2+a_3x_3)^2+(b_1x_1+b_2x_2+b_3x_3)^2,
+    \]
+    记 $\alpha=(a_1,a_2,a_3)^{\mathsf T}$，$\beta=(b_1,b_2,b_3)^{\mathsf T}$。
+    \begin{enumerate}
+      \item 证明二次型 $f$ 对应的矩阵为 $2\alpha\alpha^{\mathsf T}+\beta\beta^{\mathsf T}$。
+      \item 若 $\alpha,\beta$ 正交且均为单位向量，证明 $f$ 在正交变换下的标准形为 $2y_1^2+y_2^2$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）设 $(X,Y)$ 是二维随机变量，$X$ 的边缘概率密度为
+    \[
+      f_X(x)=\begin{cases}3x^2,&0<x<1,\\0,&\text{其他}.\end{cases}
+    \]
+    给定 $X=x$（$0<x<1$）时，$Y$ 的条件概率密度为
+    \[
+      f_{Y\mid X}(y\mid x)=\begin{cases}
+        3y^2/x^3,&0<y<x,\\
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $(X,Y)$ 的联合概率密度 $f(x,y)$。
+      \item 求 $Y$ 的边缘概率密度 $f_Y(y)$。
+      \item 求 $P(X>2Y)$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （11 分）总体 $X$ 的概率密度为
+    \[
+      f(x;\theta)=\begin{cases}
+        \dfrac{\theta^2}{x^3}\mathrm e^{-\theta/x},&x>0,\\
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    其中 $\theta>0$ 是未知参数，$X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的简单随机样本。
+    \begin{enumerate}
+      \item 求 $\theta$ 的矩估计量。
+      \item 求 $\theta$ 的最大似然估计量。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}

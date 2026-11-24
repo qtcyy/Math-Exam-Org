@@ -43,7 +43,8 @@ yearly-paper/
     ├── 2009/main.tex
     ├── 2010/main.tex
     ├── 2011/main.tex
-    └── 2012/main.tex
+    ├── 2012/main.tex
+    └── 2013/main.tex
 ```
 
 数学一、数学二、数学三分别使用 `math-1`、`math-2`、`math-3`。试卷和做题本均采用这两级科目目录。
@@ -61,7 +62,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009–2020 年的做题本，数学二已整理 2009–2026 年，数学三已整理 2009–2012 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009–2020 年的做题本，数学二已整理 2009–2026 年，数学三已整理 2009–2013 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -164,6 +165,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2012 年数学（三）来源
 
 以新东方完整图版为底本，对照文都同期题卷和历年题解。第 3 题 C、D 项保留图版的积分下限，内层微分采用 $\mathrm{d}x$。第 4 题 D 项为 $3/2<\alpha<2$，第 10 题在 $x=\mathrm e$ 处求导，第 16 题保留 $y$ 轴边界，第 22 题采用联合分布表并求协方差。第 19、23 题分别计 10、11 分。 [新东方完整图版](https://kaoyan.xdf.cn/202310/13540607.html) · [文都同期题卷](https://www.chinakaoyan.com/up_files/FCK/File/news/2012/01/12/2012shuxuesanshiti01.pdf) · [历年题解](https://lvjr.bitbucket.io/course/kysx/Math3Solution.pdf)
+
+## 2013 年数学（三）来源
+
+以新东方图版为底本，对照跨考题卷和逐题图版。第 3、7 题补全图版中缺失的不等号，第 6 题 D 项采用 $a=2$、$b$ 为任意常数。第 18 题按新东方和逐题图版采用固定成本 60,000 元，跨考题卷记为 6,000 元。第 22 题第 (3) 问求 $P(X>2Y)$。 [新东方图版](https://kaoyan.xdf.cn/202310/13540605.html) · [跨考题卷](https://doc.kmf.com/ky_material/e1/00/e100ea6157e4c89151d225c827052ab1.pdf) · [逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2013)
 
 ## 新增试卷
 
