@@ -1,0 +1,184 @@
+% 据《24张宇八套卷-数三.pdf》第 81--89 页核对并整理推导。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 泰勒展开给出
+    $\ln(1+x)=x-\frac12x^2+o(x^2)$、$\tan x=x+o(x^2)$。
+    两式相减得到 $\ln(1+x)-\tan x\sim-\frac12x^2$，故 $(a,b)=(-\frac12,2)$。
+
+  \item \textbf{B。} 由 $(\mathrm e^{-x}f(x))'=2x$ 得 $f(x)=(x^2+C)\mathrm e^x$。
+    进一步有
+    \[
+      f'(x)=\mathrm e^x[(x+1)^2+C-1],\qquad
+      f''(x)=\mathrm e^x[(x+2)^2+C-2].
+    \]
+    第一个二次式在 $C<1$ 时有两个变号零点，在 $C\ge1$ 时恒非负。
+    所以无极值点等价于 $C\ge1$。第二个二次式只有在 $C<2$ 时才变号，
+    所以有拐点还需 $C<2$。两者合得 $1\le C<2$。
+
+  \item \textbf{A。} 由 $\eta=-PQ'(P)/Q$ 和 $R=PQ$，有 $R'(P)=Q(1-\eta)$。
+    所以在 $\eta>1$ 时，足够小的降价会使收益增加。$\eta<1$ 时则相反。
+    若把 $\Delta P$ 理解为较大的价格变动，需相应的弹性不等式在整个变动区间上成立，
+    才能由单调性判断收益增减。
+
+  \item \textbf{C。} 设势函数为 $z(x,y)$。对 $z_y=x/y^2$ 关于 $y$ 积分得
+    $z=-x/y+\varphi(x)$，故 $P=z_x=-1/y+\varphi'(x)$。
+    取 $\varphi(x)=x^3/3$ 即得 C。A、B 中 $P+1/y$ 仍依赖 $y$，
+    D 在所给半平面的 $x=0$ 处无定义。
+
+  \item \textbf{C。} 向量组等价即 $A,B$ 的列空间相同，因此
+    $A^{\mathsf T}\boldsymbol x=\boldsymbol0$ 和 $B^{\mathsf T}\boldsymbol x=\boldsymbol0$
+    的解空间均为这个列空间的正交补，故 \textcircled{2}、\textcircled{4} 成立。
+    例如取 $A=\operatorname{diag}(1,0,0)$，令 $B$ 的第二列为 $\boldsymbol e_1$、其余列为零，
+    则两列空间相同，但 $\boldsymbol e_2$ 满足 $A\boldsymbol x=\boldsymbol0$，
+    而不满足 $B\boldsymbol x=\boldsymbol0$。故 \textcircled{1}、\textcircled{3} 均不必成立。
+
+  \item \textbf{原参考答案为 B。} 按印刷题面，四个选项都并非恒成立。
+    对第二、第三个分块矩阵作合法的初等变换，得
+    $r_2=r(B)+r(ABC)$ 和 $r_3=r(B)+r(BA)$。
+    对第一个矩阵，原解析试图以分块列变换消去 $CB$，但右乘列变换得到的是 $B$ 的右倍数。
+    例如取
+    \[
+      A=O,\qquad B=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+      C=\begin{pmatrix}0&0\\1&0\end{pmatrix},
+    \]
+    则 $r(AB)=r(BA)=0$，而 $r_1=2$、$r_2=r_3=1$，排除 B、C。
+    保持 $B$ 不变，改取 $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$、$C=O$，
+    则 $r(AB)=0<1=r(BA)$，且 $r_1=r_2=1<r_3=2$，排除 A、D。
+    若题中 $CB$ 改为 $BC$，即可用第二块列减去第一块列的右倍数消去右下块，
+    得 $r_1=r(B)+r(AB)$，此时 B 成立。
+
+  \item \textbf{B。} 令 $u=x_2+x_3$、$v=x_2-x_3$、$w=x_1$。配方得
+    \[
+      f=wu-\frac34(u^2-v^2)
+        =\frac34v^2+\frac13w^2-\frac34\left(u-\frac23w\right)^2.
+    \]
+    三个线性式互相独立，分别按系数的平方根缩放就得到规范形 $z_1^2+z_2^2-z_3^2$。
+
+  \item \textbf{C。} 按参考解，将“有 $1$ 个是白球”理解为至少有一个白球。
+    两球均白的取法有 $\binom42$ 种，一红一白有 $6\cdot4$ 种，
+    故条件概率为 $\binom42/(\binom42+6\cdot4)=1/5$。
+    若理解为恰有一个白球，则所求概率为 $0$。
+
+  \item \textbf{D。} 泊松随机变量只取整数，故 $p_1=1$。又
+    \[
+      p_2-p_3=\sum_{k=0}^{\infty}(-1)^kP(X=k)
+        =\mathrm e^{-\lambda}\sum_{k=0}^{\infty}\frac{(-\lambda)^k}{k!}
+        =\mathrm e^{-2\lambda}>0.
+    \]
+    由于 $\lambda>0$，有 $p_3\ge P(X=1)>0$，从而 $p_1>p_2>p_3$。
+
+  \item \textbf{D。} 对于 $x_i>0$ 的样本，记 $S=\sum_{i=1}^n x_i^2$。
+    对数似然函数去掉与 $\sigma$ 无关的项后为 $-n\ln\sigma-S/\sigma$，
+    其导数为 $(S-n\sigma)/\sigma^2$，在 $\sigma=S/n$ 的两侧由正变负。
+    故最大似然估计量为 $\widehat\sigma=n^{-1}\sum_{i=1}^n X_i^2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$-1$。} 对 $f_x'=1+2\cos x$ 关于 $x$ 积分，得
+    $f(x,y)=x+2\sin x+g(y)$。又 $f(x,\sin x)=x+\sin x$，
+    故 $g(y)=-y$ 在 $-1\le y\le1$ 上成立。
+    因而 $g'(y)=-1$ 在区间内部成立，在两端点的偏导数若存在也等于相应的单侧导数 $-1$。
+
+  \item \textbf{$-\dfrac{n!}{2^{n-2}(n-2)}$。} 在 $|x|<2$ 内，
+    \[
+      x^2\ln(2-x)=x^2\ln2+x^2\ln(1-x/2)
+        =x^2\ln2-\sum_{n=3}^{\infty}\frac{x^n}{2^{n-2}(n-2)}.
+    \]
+    $f^{(n)}(0)$ 等于 $x^n$ 的系数乘以 $n!$。
+
+  \item \textbf{$\dfrac12$。} 对 $\mathrm e^x$ 的幂级数在 $[0,1]$ 上逐项积分，有
+    \[
+      \sum_{n=1}^{\infty}\frac1{(n+2)n!}
+        =\int_0^1 x(\mathrm e^x-1)\,\mathrm dx
+        =\left[(x-1)\mathrm e^x-\frac{x^2}{2}\right]_0^1=\frac12.
+    \]
+
+  \item \textbf{$y_{t+1}-y_t=t$。} 相邻两项相减得到
+    $y_{t+1}-y_t=\frac12[(t+1)^2-(t+1)-t^2+t]=t$。
+    反过来，该差分方程的任意两解之差为常数，故确得题给通解。
+
+  \item \textbf{$11$。} 由相似知 $B$ 的特征值为 $1,2,3$，所以 $\det B=6$，
+    且 $B^*=6B^{-1}$。故 $B^*$ 的特征值为 $6,3,2$，迹为 $11$。
+
+  \item \textbf{$2$。} 原参考答案把 $Y_1,\ldots,Y_n$ 理解为从 $Y$ 的边缘分布独立抽样。
+    根据全期望公式，$E(Y^2)=E[E(Y^2\mid X)]=E(1+X^2)=2$，用大数定律即得结论。
+
+    若解释为给定同一个 $X$ 后作条件独立抽样，则极限为 $1+X^2$。
+    此时给定 $X$，样本平方均值的条件期望为 $1+X^2$，条件方差为 $(2+4X^2)/n$，
+    故样本平方均值与 $1+X^2$ 的均方误差为 $6/n$，也就依概率收敛于 $1+X^2$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 当 $t\to0$ 时，$(1+t)^{1/t}\to\mathrm e$，故补定义后在原点连续，
+    从而 $\displaystyle\frac1x\int_0^x(1+t)^{1/t}\,\mathrm dt\to\mathrm e$。
+    又 $\sin x=x-x^3/6+o(x^3)$，所以
+    \[
+      \frac1x-\frac1{\sin x}=\frac{\sin x-x}{x\sin x}\longrightarrow0.
+    \]
+    因此所求极限为 $\mathrm e$。
+
+  \item 对 $\sin x$ 在 $[0,x_n]$ 上应用中值定理，得
+    $\cos x_{n+1}=\sin x_n/x_n=\cos\xi_n$，其中 $0<\xi_n<x_n$。
+    因 $\cos x$ 在 $(0,\pi/2)$ 上严格递减，故 $x_{n+1}=\xi_n<x_n$。
+    数列单调递减且以下界 $0$ 有界，故其极限 $\ell$ 存在。
+    递推关系两端取极限，得 $\ell\cos\ell=\sin\ell$。在 $(0,\pi/2)$ 上，
+    $(x\cos x-\sin x)'=-x\sin x<0$，而 $0\cos0-\sin0=0$，
+    故 $\ell=0$。
+
+  \item 由 $a\le0$、$b\ge0$ 得
+    $\int_a^b|x|\,\mathrm dx=(a^2+b^2)/2=1/2$，即 $a^2+b^2=1$。
+    两曲线交点的横坐标为 $0$ 和 $b-a$，且直线在上方，故所围面积为
+    \[
+      S=\int_0^{b-a}[(b-a)x-x^2]\,\mathrm dx=\frac{(b-a)^3}{6}.
+    \]
+    由 $b-a>0$ 和 $(b-a)^2=1-2ab$，知 $b-a\ge1$，
+    等号在 $(a,b)=(-1,0),(0,1)$ 成立。由柯西不等式，$b-a\le\sqrt2$，
+    等号在 $(a,b)=(-1/\sqrt2,1/\sqrt2)$ 成立。
+    所以面积最大值为 $\sqrt2/3$，最小值为 $1/6$。
+
+  \item 令 $u=-(x+y)$、$v=x$，则 $x=v$、$y=-u-v$，变换的雅可比行列式绝对值为 $1$。
+    变换后的区域是 $-1\le u\le0$、$0\le v\le-u$。
+    \begin{center}
+      \input{../figures/s20.tex}
+    \end{center}
+    对固定的 $-1\le u<0$，取 $v=(-u)\sin^2 t$，有
+    $\displaystyle\int_0^{-u}\frac{\mathrm dv}{\sqrt{v(-u-v)}}=2\int_0^{\pi/2}\mathrm dt=\pi$。
+    原被积函数非负，可按反常积分处理，于是
+    \[
+      \iint_D\frac{\mathrm e^{-(x+y)}}{\sqrt{xy}}\,\mathrm d\sigma
+      =\int_{-1}^{0}\mathrm e^u\,\mathrm du
+        \int_{0}^{-u}\frac{\mathrm dv}{\sqrt{v(-u-v)}}
+      =\pi(1-\mathrm e^{-1}).
+    \]
+
+  \item
+    \begin{enumerate}
+      \item $B$ 的末两行分别为 $(0,1)$ 和 $(1,0)$，故 $C$ 的第一、二行
+        分别为 $A$ 的第四、三行，即
+        $C=\begin{pmatrix}-1&0&1&2\\2&1&0&-1\end{pmatrix}$。
+        $C$ 的两行之和为 $(1,1,1,1)$，故 $BC$ 的前两行也与 $A$ 一致。
+      \item 直接相乘得 $CB=\begin{pmatrix}1&0\\2&3\end{pmatrix}$。令 $m=3^9$，
+        由归纳法得 $(CB)^9=\begin{pmatrix}1&0\\m-1&m\end{pmatrix}$，所以
+        \[
+          A^{10}=B(CB)^9C
+           =\begin{pmatrix}
+             m&m&m&m\\m&m&m&m\\m+1&m&m-1&m-2\\-1&0&1&2
+           \end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 按参考解，折点位置 $V$ 在 $(0,1)$ 上均匀分布，故 $X=\min\{V,1-V\}$。
+        \begin{center}
+          \input{../figures/s22.tex}
+        \end{center}
+        当 $0<x<1/2$ 时，$P(X\le x)=1-P(x<V<1-x)=2x$。
+        分布函数在 $x\le0$ 时为 $0$，在 $x\ge1/2$ 时为 $1$，故
+        $f_X(x)=2$（$0<x<1/2$），其余处为 $0$。
+      \item 矩形的两条边长为 $X$、$1-X$，因此
+        $\displaystyle E(Z)=E[X(1-X)]=2\int_0^{1/2}x(1-x)\,\mathrm dx=\frac16$。
+    \end{enumerate}
+\end{enumerate}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.45,>=Stealth]
+  \pgfmathsetmacro{\splitradius}{(sqrt(1+4*sqrt(2))-1)/2}
+  \fill[gray!12] (0,0) -- (0.5,-0.8660254)
+    arc[start angle=-120,end angle=120,radius=1] -- cycle;
+  \fill[gray!32] (0,0) -- (-60:\splitradius)
+    arc[start angle=-60,end angle=60,radius=\splitradius] -- cycle;
+  \draw[gray,dashed] (1,0) circle[radius=1];
+  \draw[thick] (0,0) -- (0.5,-0.8660254)
+    arc[start angle=-120,end angle=120,radius=1] -- cycle;
+  \draw (-60:\splitradius) arc[start angle=-60,end angle=60,radius=\splitradius];
+  \draw[->] (-0.35,0) -- (2.4,0) node[right] {$x$};
+  \draw[->] (0,-1.2) -- (0,1.25) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[below right,inner sep=1pt] at (\splitradius,0) {$s$};
+  \node at (0.44,0.21) {$D_1$};
+  \node at (1.25,0.39) {$D_2$};
+\end{tikzpicture}

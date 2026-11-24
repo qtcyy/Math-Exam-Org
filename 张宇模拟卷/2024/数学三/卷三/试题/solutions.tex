@@ -1,0 +1,180 @@
+% 据《24张宇八套卷-数三.pdf》第 89--97 页核对，并按项目版式整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 当 $x\le0$ 时 $f(x)=x(x+1)$，当 $x>0$ 时 $f(x)$ 与 $\ln x$ 同号。
+    因此 $f$ 在 $(-1,0)$ 和 $(0,1)$ 上为负，在 $(-\infty,-1)$ 和 $(1,+\infty)$ 上为正。
+    积分取最小值时应包含全部负值区间并舍去正值区间，故 $a=-1$、$b=1$。
+    \begin{center}
+      \input{../figures/s01.tex}
+    \end{center}
+
+  \item \textbf{D（原参考答案，需补充连续性）。} 由 $f'(-1)=1$，知 $f(x)$ 在 $-1$ 左侧附近为负，
+    右侧附近为正。若 $f$ 连续，再由负半轴上零点的唯一性知
+    $f<0$ 在 $(-\infty,-1)$ 上成立，$f>0$ 在 $(-1,0)$ 上成立。
+    由奇性可知 $f<0$ 在 $(0,1)$ 上成立，$f>0$ 在 $(1,+\infty)$ 上成立。
+    因此变上限积分的严格单调增区间为 $(-1,0)$ 和 $(1,+\infty)$，所选定的积分下限不影响单调性。
+
+    原题只给出 $-1$ 处可导。例如取 $f(x)=x+1$（$x\le-\frac12$）、
+    $f(x)=-1$（$-\frac12<x<0$），再作奇延拓，则满足原题条件，
+    但变上限积分在 $(-\frac12,0)$ 上严格递减。
+
+  \item \textbf{B。} 在 $0<x<1$ 上有 $\sin x<x$，故 $I_2<I_3$。
+    令 $x=\sin t$，可得
+    \[
+      I_1=\int_0^{\pi/2}\cos(\sin t)\,\mathrm dt
+        >\int_0^{\pi/2}\cos t\,\mathrm dt
+        =\int_0^{\pi/2}\sin t\,\mathrm dt=I_3,
+    \]
+    因为 $0<\sin t<t<\pi/2$ 且余弦函数在该区间递减。
+
+  \item \textbf{D。} $b_n\to0$，故存在 $M>0$ 使 $|a_nb_n|\le M|a_n|$，从而 D 绝对收敛。
+    A 中 $\sum |a_n|$ 收敛而 $\sum |b_n|$ 发散，故级数发散。
+    若 B 绝对收敛，则由 $|b_n|\le|a_n+b_n|+|a_n|$ 会推出 $\sum |b_n|$ 收敛，矛盾。
+    C 可取 $a_n=0$、$b_n=(-1)^n/\sqrt n$，此时 $\sum b_n^2$ 发散。
+
+  \item \textbf{A。} 设 $c_1\boldsymbol\alpha_1+c_2\boldsymbol\alpha_2+c_3\boldsymbol\alpha_3=\boldsymbol0$。
+    第三、第一分量给出 $c_2=c_3$、$c_1=0$，再由第二、第四分量得
+    $(k-3)c_2=(k+4)c_2=0$。因为 $k-3$、$k+4$ 不会同时为 $0$，
+    所以 $c_2=c_3=0$，三个向量对任意 $k$ 均线性无关。
+
+  \item \textbf{C。} 同时相似对角化的两个矩阵必须可交换，直接相乘可排除 A、B、D。
+    C 中第二个矩阵等于第一个矩阵减去单位矩阵。第一个矩阵实对称，因而可相似对角化，
+    同一变换也会将第二个矩阵对角化。
+
+  \item \textbf{D。} 令 $\boldsymbol x=(\boldsymbol u^{\mathsf T},\boldsymbol v^{\mathsf T})^{\mathsf T}$。
+    在 $AB\boldsymbol u+B\boldsymbol v=\boldsymbol0$ 的条件下，
+    $CAB\boldsymbol u=\boldsymbol0$ 等价于 $CB\boldsymbol v=\boldsymbol0$，所以 D 中两个方程组同解。
+    对 A、B、C，均可取一阶矩阵 $A=(0)$、$B=C=(1)$。
+    此时 A、B 中两个系数矩阵均奇异，C 中左方程组为 $u+v=0$，右方程组为 $v=0$，并不同解。
+
+  \item \textbf{C。} 令 $p=P(A)$，则 $P(A)=P(\overline A)$ 等价于 $p=1/2$；
+    而 $p=\frac14+p^2$ 等价于 $(p-\frac12)^2=0$，所以两条件等价。
+
+  \item \textbf{B。} 当 $X<0$ 时 $Y=0$，当 $X\ge0$ 时 $Y=2X$，故
+    $P\{Y>1\}=P\{X>1/2\}=1-\Phi(1/2)$。
+
+  \item \textbf{B。} 由题设 $E(X-Y)=0$，且 $\operatorname{Cov}(X,Y)=1\cdot\sqrt{1\cdot2}=\sqrt2$。
+    因此 $D(X-Y)=1+2-2\sqrt2=3-2\sqrt2$。
+    两个观测对相互独立，故
+    $E[(\overline X-\overline Y)^2]=D(\overline X-\overline Y)=\frac32-\sqrt2$。
+    这里按允许相关系数为 $1$ 的退化二维正态分布理解。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$1-\dfrac1{\mathrm e}$。} 分子、分母均趋于零，
+    应用洛必达法则，得到 $\displaystyle\lim_{x\to0}
+    \frac{\mathrm e^x-1/(\mathrm e+x)}{\cos x}=1-\frac1{\mathrm e}$。
+
+  \item \textbf{$y_x=1+\dfrac{x(x-1)(2x-1)}6$。} 由前向差分定义，$y_{x+1}-y_x=x^2$。
+    对 $k=0,1,\ldots,x-1$ 累加 $y_{k+1}-y_k=k^2$，得
+    $y_x=y_0+\sum_{k=0}^{x-1}k^2=1+\frac{x(x-1)(2x-1)}6$。
+
+  \item \textbf{$\mathrm e$。} 令 $t=\ln x$，则原积分化为
+    $\displaystyle\int_0^1 f(t)\,\mathrm dt$，由题设取 $x=1$ 得其值为 $\mathrm e$。
+
+  \item \textbf{$-\pi(\mathrm e^\pi-\mathrm e^{1/\pi})$。} 只需考虑 $t>1$。
+    将内层积分反向并交换积分次序，得
+    \[
+      f(t)=-\int_1^t\mathrm dy\int_1^{y^2}\mathrm e^{x/y}\,\mathrm dx
+        =-\int_1^t y(\mathrm e^y-\mathrm e^{1/y})\,\mathrm dy.
+    \]
+    对上限求导后取 $t=\pi$ 即得。
+
+  \item \textbf{$\dfrac12$。} 设 $C=\begin{pmatrix}1&-1&1\\0&1&-a\\1&0&a\end{pmatrix}$，
+    则二次型矩阵为 $C^{\mathsf T}C$。因 $\ker(C^{\mathsf T}C)=\ker C$，两者同秩。
+    $C$ 的前两行线性无关，故秩为 $2$ 等价于 $\det C=2a-1=0$，得 $a=1/2$。
+
+  \item \textbf{$-\dfrac{\sqrt3}{3}$。} 单次观测取到 $-1$ 与取到 $0$ 的示性变量互斥，
+    协方差为 $0-\frac14\cdot\frac12=-1/8$；不同观测独立，
+    故 $\operatorname{Cov}(N_1,N_2)=-n/8$。
+    因 $N_1\sim B(n,1/4)$、$N_2\sim B(n,1/2)$，相应方差为
+    $3n/16$、$n/4$，故相关系数为 $-\sqrt3/3$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 对任意 $x$，左端 $|x|y^3+y-1$ 关于 $y$ 严格递增，在 $y=0$ 时为 $-1$，
+    在 $y=1$ 时为 $|x|$，故唯一实根满足 $0<y\le1$。
+    当 $x=0$ 时 $y=1$，当 $x\ne0$ 时 $y<1$，所以 $f$ 在 $x=0$ 取得极大值 $1$。
+
+  \item 分子、分母同时除以 $\mathrm e^{x^2}$。对任意实数 $b$，$x^b\mathrm e^{-x^2}\to0$，
+    而题给极限有限，故分子必须趋于 $0$，即
+    \[
+      a=-\int_0^\infty t^2\mathrm e^{-t^2}\,\mathrm dt
+       =-\frac12\int_0^\infty\mathrm e^{-t^2}\,\mathrm dt=-\frac{\sqrt\pi}{4}.
+    \]
+    中间等式由分部积分得到。此时分子可写为 $-\int_x^\infty t^2\mathrm e^{-t^2}\,\mathrm dt$，且
+    \[
+      \lim_{x\to+\infty}
+        \frac{\int_x^\infty t^2\mathrm e^{-t^2}\,\mathrm dt}{x\mathrm e^{-x^2}}
+       =\lim_{x\to+\infty}\frac{-x^2}{1-2x^2}=\frac12.
+    \]
+    因此题给分式等价于 $-\frac12 x^{1-b}$，要使极限为 $-1/2$，必须取 $b=1$，代回也满足题意。
+
+  \item
+    \begin{enumerate}
+      \item 两方程相减得 $f'(x)+f(x)=-1$。结合 $f(0)=0$，解得 $f(x)=\mathrm e^{-x}-1$，
+        代入第一个方程也成立。
+      \item 令 $u_n=n^{-a}\ln n$。因 $a>0$，有 $u_n\to0^+$，且
+        $-f(u_n)=1-\mathrm e^{-u_n}\sim u_n$。故只需判别 $\sum_{n=2}^{\infty}(\ln n)/n^a$。
+        当 $0<a\le1$ 时，通项最终不小于 $1/n$，级数发散。
+        当 $a>1$ 时，取 $0<\varepsilon<a-1$。由 $\ln n=o(n^\varepsilon)$，
+        可与收敛的 $\sum n^{-(a-\varepsilon)}$ 比较，知级数收敛。所求范围为 $a>1$。
+    \end{enumerate}
+
+  \item 用极坐标，$D$ 对应 $-\pi/3\le\theta\le\pi/3$、$0\le r\le2\cos\theta$。
+    比较 $\sqrt2-r^2$ 与 $r$，得分界半径
+    $s=(\sqrt{1+4\sqrt2}-1)/2\in(0,1)$，满足 $s^2+s=\sqrt2$。
+    图中 $D_1$ 为 $r\le s$ 的部分，此处取 $\sqrt2-r^2$。其余部分 $D_2$ 取 $r$。
+    \begin{center}
+      \input{../figures/s20.tex}
+    \end{center}
+    先对全区域积 $r$，再补上 $r\le s$ 内的差额，得
+    \[
+      \begin{aligned}
+        I&=2\int_0^{\pi/3}\int_0^{2\cos\theta}r^2\,\mathrm dr\,\mathrm d\theta
+            +\frac{2\pi}{3}\int_0^s(\sqrt2-r^2-r)r\,\mathrm dr\\
+         &=2\sqrt3+\frac{2\pi}{3}\left(\frac{s^4}{4}+\frac{s^3}{6}\right).
+      \end{aligned}
+    \]
+    原参考解析把第一项写作 $\sqrt{2-r^2}$，所得 $2\sqrt3+\frac{4\pi}{9}(\sqrt2-1)$
+    对应另一分段函数，它在 $r\le1$ 时取 $\sqrt{2-r^2}$，在 $r>1$ 时取 $r$。
+    由于 $D$ 中存在 $r>\sqrt2$ 的点，将该根式直接用于原式的最大值运算也无法在整个 $D$ 上定义实值。
+
+  \item 扫描题面的 $a_{22}$ 缺字，按参考解析采用 $a_{22}=1$。
+    验算可知 $A$ 的特征值 $-3,0,3$ 依次对应特征向量
+    $(1,1,-2)^{\mathsf T}$、$(1,1,1)^{\mathsf T}$、$(1,-1,0)^{\mathsf T}$。
+    令这三个向量作矩阵 $P$ 的列。由 $(A+E)B=A$，得 $B=(A+E)^{-1}A$，因此
+    $AB$ 在上述特征向量上的特征值为 $\lambda^2/(\lambda+1)$。可取
+    \[
+      P=\begin{pmatrix}1&1&1\\1&1&-1\\-2&1&0\end{pmatrix},\qquad
+      P^{-1}(AB)P=\operatorname{diag}\!\left(-\frac92,0,\frac94\right).
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 对观测值 $x_1,\ldots,x_n$，记 $m=\min_i x_i$。固定 $\alpha>0$ 时，
+        似然在 $0<\beta\le m$ 上随 $\beta$ 递增，故 $\hat\beta=X_{(1)}=\min_i X_i$。
+        令 $\beta=m$ 后，对数似然关于 $\alpha$ 的导数为
+        $n/\alpha-\sum_{i=1}^n\ln(x_i/m)$，二阶导数为 $-n/\alpha^2<0$，得
+        \[
+          \hat\alpha=\frac{n}{\sum_{i=1}^n\ln(X_i/X_{(1)})}.
+        \]
+        当 $n\ge2$ 时，样本几乎必然不会全相等，分母几乎必然为正。
+        若样本全相同，包括 $n=1$ 的情形，似然关于 $\alpha$ 无有限最大值。
+      \item 存在，且 $a=\beta$。因为 $\hat\beta\ge\beta$ 几乎必然成立，
+        对任意 $\varepsilon>0$，
+        \[
+          P\{|\hat\beta-\beta|\ge\varepsilon\}
+           =P\{X_i\ge\beta+\varepsilon,\ i=1,\ldots,n\}
+           =\left(\frac{\beta}{\beta+\varepsilon}\right)^{n\alpha}
+           \longrightarrow0.
+        \]
+        依概率极限唯一，故仅 $a=\beta$ 满足题意。
+      \item 令 $Z=\ln(X_1/\beta)$。对 $z\ge0$，
+        $P(Z>z)=P(X_1>\beta\mathrm e^z)=\mathrm e^{-\alpha z}$，
+        故 $Z$ 服从参数为 $\alpha$ 的指数分布。于是
+        $E(\ln X_1)=\ln\beta+1/\alpha$。
+    \end{enumerate}
+\end{enumerate}

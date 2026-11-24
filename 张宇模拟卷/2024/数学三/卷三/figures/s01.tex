@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1.25cm,y=1.25cm,>=Stealth]
+  \draw[->] (-2,0) -- (2.45,0) node[right] {$x$};
+  \draw[->] (0,-0.6) -- (0,1.95) node[above] {$y$};
+  \draw[thick,domain=-1.87:0,samples=65] plot (\x,{\x*\x+\x});
+  \draw[thick,domain=0.001:2.14,samples=65] plot (\x,{\x*ln(\x)});
+  \node[above left] at (0,0) {$O$};
+  \node[below left] at (-1,0) {$-1$};
+  \node[below right] at (1,0) {$1$};
+\end{tikzpicture}

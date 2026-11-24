@@ -1,0 +1,188 @@
+% 据《24张宇八套卷-数三.pdf》第 73--81 页核对并整理推导。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 分子和分母在 $x=0$ 附近分别为
+    \[
+      (1+a)x+\tfrac13x^3+O(x^5),\qquad
+      (1-b)x+\tfrac b6x^3+O(x^5).
+    \]
+    A 项的商趋于 $+\infty$，不属于第一类间断点。B、C、D 项的极限依次为
+    $2,1,0$，且原式在 $x=0$ 处均无定义，故都是可去间断点。
+
+  \item \textbf{B。} 按原题的收益模型，无销量时 $f_1(0)=0$，三图中只有 $y_2$ 经过原点，
+    所以 $f_1=y_2$。边际收益是 $f_1'$，在 $y_2$ 由增转减时由正变负，
+    与 $y_3$ 的符号变化相符。因此 $f_2=y_3$，区间平均值函数 $f_3=y_1$。
+    原扫描的第二条曲线部分缺线，图中按原参考解析所用的这些定性关系补绘。
+
+  \item \textbf{C。} 沿 $x$ 轴的差商 $|h|/h$ 左、右极限分别为 $-1,1$，故 $f_x'(0,0)$ 不存在。
+    沿 $y$ 轴的差商 $h|h|/h=|h|$ 趋于 $0$，故 $f_y'(0,0)=0$。
+
+  \item \textbf{B。} 在 $-\pi/2\le x\le\pi/2$ 上，$x\le\arcsin y$ 等价于 $y\ge\sin x$。
+    将积分区域改写成 $-\pi/2\le x\le\pi/2$、$\sin x\le y\le1$，见图。
+    \begin{center}
+      \input{../figures/s04.tex}
+    \end{center}
+    交换积分次序得
+    \[
+      \int_{-\pi/2}^{\pi/2}\mathrm dx\int_{\sin x}^1|x|y^2\,\mathrm dy
+      =\frac13\int_{-\pi/2}^{\pi/2}|x|(1-\sin^3 x)\,\mathrm dx
+      =\frac23\int_0^{\pi/2}x\,\mathrm dx=\frac{\pi^2}{12}.
+    \]
+    其中 $|x|\sin^3 x$ 为奇函数。
+
+  \item \textbf{C。} 令 $x=0$，沿第一行展开再计算三阶行列式，得
+    \[
+      f(0)=\begin{vmatrix}2&2&1\\2&0&-1\\-1&1&0\end{vmatrix}
+      =2+2+2=6.
+    \]
+
+  \item \textbf{C。} 令 $u=(x_1+x_2)/2$、$v=(x_1-x_2)/2$、$w=x_3$，配方得
+    \[
+      f=-2(u-w)^2+2(v-2w)^2-6w^2.
+    \]
+    所用变换均可逆，标准形恰有一个正平方项，故正惯性指数为 $1$。
+
+  \item \textbf{A。} 以单位块 $E$ 为主元作分块消元，前两矩阵的秩分别为
+    $n+r(AA^{\mathsf T})$ 和 $n+r(A^{\mathsf T}AA^{\mathsf T})$。
+    第三矩阵的下半块行恰是 $A^{\mathsf T}A$ 乘以上半块行，且上半块行含 $E$，故 $r_3=n$。
+    由 $r(AA^{\mathsf T})=r(A)=r(A^{\mathsf T}A)$ 以及
+    \[
+      r(A)\ge r(A^{\mathsf T}AA^{\mathsf T})
+      \ge r\bigl((A^{\mathsf T}A)^2\bigr)
+      = r(A^{\mathsf T}A)
+    \]
+    可得 $r_1=r_2=n+r(A)\ge r_3$。最后一个等号来自 $A^{\mathsf T}A$ 的对称性。
+
+  \item \textbf{D。} $A\cap BC=\varnothing$，且 $P(BC)=P(B)P(C)=\frac14$，故
+    $\frac12=P(A)/(P(A)+\frac14)$，解得 $P(A)=\frac14$。
+
+  \item \textbf{A。} 在 $X_1=1$ 时 $Y=X_2$，在 $X_1=0$ 时 $Y=-X_2$。
+    独立性保证这两个条件分布均为 $N(0,1)$，所以 $Y$ 的分布函数为 $\Phi(y)$。
+
+  \item \textbf{D。} 设 $Z_i=X_i/2$，则各 $Z_i$ 独立且服从 $N(0,1)$。
+    A 中的量服从 $2\chi^2(1)$ 的缩放分布，B 中的量为 $\frac14\sum_i Z_i^2$，
+    因而两项给出的缩放系数都不对。C 中的量恒非负，而 $t(n-1)$ 在负半轴也取值。
+    在 D 中，$Z_1^2$ 与 $\sum_{i=2}^n Z_i^2$ 分别服从独立的 $\chi^2(1)$ 和 $\chi^2(n-1)$，
+    按定义有 $\dfrac{Z_1^2}{(\sum_{i=2}^n Z_i^2)/(n-1)}\sim F(1,n-1)$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\sqrt2(\mathrm e^{-1}-1)$。} 分子为 $(\mathrm e^{-1}-1)x+o(x)$。
+    当 $x\to0^+$ 时，分母等价于 $x/\sqrt2$，故极限为 $\sqrt2(\mathrm e^{-1}-1)$。
+
+  \item \textbf{$0<p<1$。} 将反常积分在 $x=1$ 处分开。
+    在 $x\to0^+$ 时，被积函数绝对值与 $-x^{p-1}\ln x$ 等价，令 $x=\mathrm e^{-t}$，
+    化为 $\int_0^\infty t\mathrm e^{-pt}\,\mathrm dt$ 的敛散性，需 $p>0$。
+    在 $x\to+\infty$ 时，被积函数与 $x^{p-2}\ln x$ 等价，令 $x=\mathrm e^t$，
+    化为 $\int_0^\infty t\mathrm e^{-(1-p)t}\,\mathrm dt$ 的敛散性，需 $p<1$。
+
+  \item \textbf{$-\dfrac{\mathrm e-1}{4}$。} 由于区间长为 $1$，平均值等于积分。
+    将内积分换向后，交换积分次序得
+    \[
+      \int_0^1 f(x)\,\mathrm dx
+      =-\int_0^1\frac{\mathrm e^{t^2}}{t}
+         \left(\int_0^t x\,\mathrm dx\right)\mathrm dt
+      =-\frac12\int_0^1t\mathrm e^{t^2}\,\mathrm dt
+      =-\frac{\mathrm e-1}{4}.
+    \]
+
+  \item \textbf{$\dfrac\pi2\,\mathrm dx$。} 令 $u=xy+\cos(x+y)$，则
+    \[
+      \mathrm dz=\frac{[y-\sin(x+y)]\,\mathrm dx+[x-\sin(x+y)]\,\mathrm dy}{1+u^2}.
+    \]
+    代入 $(x,y)=(0,\pi)$，有 $u=-1$，所求为 $\frac\pi2\,\mathrm dx$。
+
+  \item \textbf{$E-B$。} $B$ 是四阶上移矩阵，故 $B^4=O$。由
+    \[
+      (E+B+B^2+B^3)(E-B)=E-B^4=E
+    \]
+    得 $A^{-1}=E-B$，其主对角为 $1$，紧邻主对角的上方为 $-1$，其余元素为 $0$。
+
+  \item \textbf{$\dfrac14$。} 均匀选取切分点后等可能地留下任一子区间，故 $E(X)=\frac12$。
+    给定 $X=x$，第二次切分后留下的长度的条件平均值为 $x/2$，由全期望公式，
+    $E(Y)=\frac12E(X)=\frac14$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 当 $0\le x\le\pi/2$，利用 $\sin t$ 在 $[0,\pi/2]$ 上递增，在 $t=x$ 处分段得
+    \[
+      \begin{aligned}
+      F(x)&=\int_0^x(\sin x-\sin t)\,\mathrm dt
+            +\int_x^{\pi/2}(\sin t-\sin x)\,\mathrm dt\\
+          &=(2x-\pi/2)\sin x+2\cos x-1.
+      \end{aligned}
+    \]
+    当 $x\to0^+$ 时，代入 $\sin x=x+O(x^3)$ 和 $\cos x=1-x^2/2+O(x^4)$，
+    得 $F(x)=1-\frac\pi2x+x^2+O(x^3)$。故 $a=1$、$b=-\pi/2$、$c=1$。
+
+  \item
+    \begin{enumerate}
+      \item 将等式乘以 $\mathrm e^{2x}$ 并对 $x$ 积分，有
+        $f(x,y)=\mathrm e^{2x}(x+2y+y^2)+C(y)$。由 $f(0,y)=2y+y^2$ 得 $C(y)=0$。
+      \item 由 $f_y=2\mathrm e^{2x}(1+y)$ 得 $y=-1$，再代入 $f_x=0$ 得 $x=\frac12$。
+        唯一驻点为 $(\frac12,-1)$，其 Hessian 矩阵为 $2\mathrm e E_2$，正定，
+        因此极小值为 $-\mathrm e/2$，无极大值。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 在 $0<x<1$ 上方程等价于
+        $a_n'+(-n/x+2/(1-x))a_n=0$。用积分因子可知
+        $a_n(x)=C_n x^n(1-x)^2$，初值得 $C_n=1$。
+        在两端点，原方程分别给出 $-na_n(0)=0,\ 2a_n(1)=0$，故该公式适用整个 $[0,1]$。
+      \item 对 $0\le x<1$，由等比级数有
+        $\sum_{n=1}^{\infty}x^n(1-x)^2=x(1-x)$；在 $x=1$ 时各项均为 $0$，仍满足同一和式。
+        部分和的余项为 $x^{N+1}(1-x)$，在 $x=(N+1)/(N+2)$ 处取得最大值，
+        且此值不超过 $1/(N+2)$，
+        故级数在 $[0,1]$ 上处处收敛，且一致收敛。
+    \end{enumerate}
+
+  \item 按原参考解析，题设的 $x\to\infty$ 指 $|x|\to\infty$。
+    \begin{enumerate}
+      \item 令 $g(x)=f(x)-x$，则 $g(1)\le-1$ 且 $\lim_{x\to+\infty}g(x)=0$。
+        取 $b>1$ 使 $g(b)>g(1)$。由拉格朗日中值定理，存在 $\xi\in(1,b)$
+        使 $g'(\xi)>0$，即 $f'(\xi)>1$。
+      \item 当 $t\to+\infty$ 时，$f(t+1)-f(t)\to1$；
+        当 $t\to-\infty$ 时，$f(t+1)-f(t)\to-1$。
+        对充分靠右和靠左的区间 $[t,t+1]$ 应用中值定理，可得 $a<\xi<c$，
+        使得 $f'(a)<f'(\xi)$ 且 $f'(c)<f'(\xi)$。
+        因为 $f'$ 在 $[a,c]$ 上连续，其最大值一定在内点 $\eta$ 取得，从而 $f''(\eta)=0$。
+    \end{enumerate}
+    若仅取 $x\to+\infty$，则第（2）问的结论不能保证。
+    例如 $f(x)=x-\mathrm e^{1-x}$ 满足右端极限和 $f(1)=0$，但 $f''(x)=-\mathrm e^{1-x}<0$。
+
+  \item
+    \begin{enumerate}
+      \item 将题中矩阵与其转置取平均，得二次型的对称矩阵
+        $A=\boldsymbol v\boldsymbol v^{\mathsf T}$，其中 $\boldsymbol v=(1,2,3)^{\mathsf T}$。
+        其特征值为 $0,0,14$。取垂直于 $\boldsymbol v$ 的两个正交单位向量作前两列，
+        并取 $\boldsymbol v/\sqrt{14}$ 作第三列，例如
+        \[
+          Q=\begin{pmatrix}
+            -\dfrac2{\sqrt5}&-\dfrac3{\sqrt{70}}&\dfrac1{\sqrt{14}}\\[0.4em]
+             \dfrac1{\sqrt5}&-\dfrac6{\sqrt{70}}&\dfrac2{\sqrt{14}}\\[0.4em]
+             0&\dfrac5{\sqrt{70}}&\dfrac3{\sqrt{14}}
+          \end{pmatrix}.
+        \]
+        因此 $Q^{\mathsf T}AQ=\operatorname{diag}(0,0,14)$，标准形为 $14y_3^2$。
+      \item 正交变换保持向量的模，故
+        $g=14y_3^2/(y_1^2+y_2^2+y_3^2)\le14$。取 $\boldsymbol y=(0,0,1)^{\mathsf T}$，
+        得最大值 $14$，一个最大值点为 $(1,2,3)/\sqrt{14}$。
+    \end{enumerate}
+
+  \item 在样本值均非负时，似然为 $2^{-8}\theta^{-5}$ 乘以约束
+    $\theta\ge\max\{x_1/2,x_2/2,y_1/4,y_2/4,y_3/4\}$ 的指示函数。
+    在可行区间似然递减，故最大似然估计量为
+    \[
+      \hat\theta=\max\left\{\frac{X_1}{2},\frac{X_2}{2},
+                   \frac{Y_1}{4},\frac{Y_2}{4},\frac{Y_3}{4}\right\}.
+    \]
+    这五个缩放后的变量独立且均服从 $U[0,\theta]$，所以当 $0<t<\theta$ 时，
+    $P(\hat\theta\le t)=(t/\theta)^5$，相应密度为 $5t^4/\theta^5$。
+    积分得 $E(\hat\theta)=5\theta/6$、$E(\hat\theta^2)=5\theta^2/7$，因此
+    \[
+      D(\hat\theta)=\left(\frac57-\frac{25}{36}\right)\theta^2=\frac5{252}\theta^2.
+    \]
+\end{enumerate}

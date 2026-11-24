@@ -1,0 +1,188 @@
+% 据《24张宇八套卷-数三.pdf》第 18--24 页录入。第 21 题矩阵缺字据参考解析补录。
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项最符合题目要求。
+
+\questionspace{25mm}
+\begin{enumerate}[series=paper]
+  \begin{paperquestion}
+    设 $f(x)=\begin{cases}x\ln x,&x>0,\\x^2+x,&x\le0,\end{cases}$
+    若 $\displaystyle\int_a^b f(x)\,\mathrm dx$（$a<b$）取得最小值，则 $(a,b)=$（\qquad）
+    \choices{$(-1,1)$}{$(-1,2)$}{$(0,1)$}{$(1,2)$}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    设 $f(x)$ 是奇函数。若 $x=-1$ 是 $f(x)$ 在 $(-\infty,0)$ 上的唯一零点，
+    且 $f'(-1)=1$，则 $\displaystyle\int^x f(t)\,\mathrm dt$ 的严格单调增区间为（\qquad）
+    \choices{$(-\infty,0)$}{$(0,+\infty)$}
+            {$(-\infty,-1),(0,1)$}{$(-1,0),(1,+\infty)$}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    设
+    \[
+      I_1=\int_0^1\frac{\cos x}{\sqrt{1-x^2}}\,\mathrm dx,\quad
+      I_2=\int_0^1\frac{\sin x}{\sqrt{1-x^2}}\,\mathrm dx,\quad
+      I_3=\int_0^1\frac{x}{\sqrt{1-x^2}}\,\mathrm dx,
+    \]
+    则（\qquad）
+    \choices{$I_1<I_2<I_3$}{$I_2<I_3<I_1$}{$I_3<I_2<I_1$}{$I_2<I_1<I_3$}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    已知级数 $\displaystyle\sum_{n=1}^{\infty}a_n$ 绝对收敛，
+    $\displaystyle\sum_{n=1}^{\infty}b_n$ 条件收敛，则以下级数中，绝对收敛的是（\qquad）
+    \choices{$\displaystyle\sum_{n=1}^{\infty}(|a_n|-|b_n|)$}
+            {$\displaystyle\sum_{n=1}^{\infty}(a_n+b_n)$}
+            {$\displaystyle\sum_{n=1}^{\infty}(a_n^2+b_n^2)$}
+            {$\displaystyle\sum_{n=1}^{\infty}a_nb_n$}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    设 $\boldsymbol\alpha_1=(1,1,0,-2)^{\mathsf T}$，
+    $\boldsymbol\alpha_2=(1,k,-2,0)^{\mathsf T}$，
+    $\boldsymbol\alpha_3=(-1,-3,2,k+4)^{\mathsf T}$，则（\qquad）
+    \begin{enumerate}[label=(\Alph*)]
+      \item 对任意常数 $k$，$\boldsymbol\alpha_1,\boldsymbol\alpha_2,\boldsymbol\alpha_3$ 线性无关。
+      \item 当 $k=3$ 时，$\boldsymbol\alpha_1,\boldsymbol\alpha_2,\boldsymbol\alpha_3$ 线性相关。
+      \item 当 $k=-4$ 时，$\boldsymbol\alpha_1,\boldsymbol\alpha_2,\boldsymbol\alpha_3$ 线性相关。
+      \item $k\ne3$ 且 $k\ne-4$ 是 $\boldsymbol\alpha_1,\boldsymbol\alpha_2,\boldsymbol\alpha_3$ 线性无关的充要条件。
+    \end{enumerate}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    以下两个矩阵，可用同一可逆矩阵 $P$ 相似对角化的是（\qquad）
+    \choices[0.45em]{$\begin{pmatrix}1&1\\1&0\end{pmatrix},\ \begin{pmatrix}0&1\\1&1\end{pmatrix}$}
+            {$\begin{pmatrix}1&1\\1&-1\end{pmatrix},\ \begin{pmatrix}-1&1\\1&1\end{pmatrix}$}
+            {$\begin{pmatrix}0&1\\1&1\end{pmatrix},\ \begin{pmatrix}-1&1\\1&0\end{pmatrix}$}
+            {$\begin{pmatrix}0&1\\1&-1\end{pmatrix},\ \begin{pmatrix}-1&1\\1&0\end{pmatrix}$}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    设 $A,B,C$ 为 $n$ 阶矩阵，则下列说法中，正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.55em]
+      \item $\begin{pmatrix}O&AB\\BC&B\end{pmatrix}\boldsymbol x=\boldsymbol0$ 只有零解。
+      \item $\begin{pmatrix}AB&B\\CAB&O\end{pmatrix}\boldsymbol x=\boldsymbol0$ 只有零解。
+      \item $\begin{pmatrix}O&AB\\BC&B\end{pmatrix}\boldsymbol x=\boldsymbol0$ 与
+        $\begin{pmatrix}ABC&O\\O&B\end{pmatrix}\boldsymbol x=\boldsymbol0$ 同解。
+      \item $\begin{pmatrix}AB&B\\CAB&O\end{pmatrix}\boldsymbol x=\boldsymbol0$ 与
+        $\begin{pmatrix}O&CB\\AB&B\end{pmatrix}\boldsymbol x=\boldsymbol0$ 同解。
+    \end{enumerate}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    对于任意事件 $A$，$P(A)=P(\overline A)$ 是 $P(A)=\dfrac14+[P(A)]^2$ 的（\qquad）
+    \choices{充分非必要条件}{必要非充分条件}{充要条件}{既非充分也非必要条件}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    设 $X\sim N(0,1)$，$Y=X+|X|$，则 $P\{Y>1\}=$（\qquad）
+    \choices{$\Phi(\frac12)$}{$1-\Phi(\frac12)$}{$\Phi(1)$}{$1-\Phi(1)$}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    设总体 $(X,Y)$ 服从 $N(0,0;1,2;1)$，$(X_1,Y_1),(X_2,Y_2)$ 是来自总体 $(X,Y)$ 的简单随机样本。
+    记 $\overline X=\dfrac{X_1+X_2}{2}$，$\overline Y=\dfrac{Y_1+Y_2}{2}$，
+    则 $E[(\overline X-\overline Y)^2]=$（\qquad）
+    \choices{$\dfrac32$}{$\dfrac32-\sqrt2$}{$\dfrac32-\dfrac{\sqrt2}{2}$}{$\dfrac32+\dfrac{\sqrt2}{2}$}
+  \end{paperquestion}
+\end{enumerate}
+
+\Needspace{10\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\questionspace{22mm}
+\begin{enumerate}[resume=paper]
+  \begin{paperquestion}
+    $\displaystyle\lim_{x\to0}\frac{\mathrm e^x-\ln(\mathrm e+x)}{\sin x}=\blank$。
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    $\Delta y_x=x^2$ 满足 $y_0=1$ 的解为 \blank。
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    设连续函数 $f(x)$ 满足 $\displaystyle\int_0^x f(t)\,\mathrm dt=x\mathrm e^x$，
+    则 $\displaystyle\int_1^{\mathrm e}\frac{f(\ln x)}{x}\,\mathrm dx=\blank$。
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    已知函数 $f(t)=\displaystyle\int_1^{t^2}\mathrm dx\int_t^{\sqrt x}\mathrm e^{x/y}\,\mathrm dy$，
+    则 $f'(\pi)=\blank$。
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    已知二次型 $f(x_1,x_2,x_3)=(x_1-x_2+x_3)^2+(x_2-ax_3)^2+(ax_3+x_1)^2$ 的秩为 $2$，
+    则 $a=\blank$。
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    设总体 $X$ 的概率分布如下
+    \[
+      X\sim\begin{pmatrix}
+        -1&0&1\\
+        \frac14&\frac12&\frac14
+      \end{pmatrix}.
+    \]
+    从总体中抽取 $n$ 个简单随机样本，$N_1$ 表示 $n$ 个样本中取到 $-1$ 的个数，
+    $N_2$ 表示 $n$ 个样本中取到 $0$ 的个数，$N_3$ 表示 $n$ 个样本中取到 $1$ 的个数，
+    则 $N_1$ 与 $N_2$ 的相关系数为 \blank。
+  \end{paperquestion}
+\end{enumerate}
+
+\Needspace{13\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。解答应写出文字说明、证明过程或演算步骤。
+
+\questionspace{65mm}
+\begin{enumerate}[resume=paper]
+  \begin{paperquestion}
+    （本题满分 10 分）设 $y=f(x)$ 由方程 $|x|y^3+y-1=0$ 确定，求 $y=f(x)$ 的极大值。
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    （本题满分 12 分）已知
+    \[
+      \lim_{x\to+\infty}\frac{\displaystyle\int_0^x t^2\mathrm e^{x^2-t^2}\,\mathrm dt
+                                          +a\mathrm e^{x^2}}{x^b}=-\frac12,
+    \]
+    求 $a,b$ 的值。
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    （本题满分 12 分）已知函数 $f(x)$ 满足 $f''(x)+f'(x)=0$ 及
+    $f''(x)+2f'(x)+f(x)=-1$，且 $f(0)=0$。
+    \begin{enumerate}
+      \item 求 $f(x)$ 的表达式；
+      \item 设 $a>0$，级数 $\displaystyle\sum_{n=2}^{\infty}f(n^{-a}\ln n)$ 收敛，求 $a$ 的取值范围。
+    \end{enumerate}
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    （本题满分 12 分）设区域 $D$ 为 $x^2+y^2\le2x$ 与 $|y|\le\sqrt3x$ 的重合部分，计算
+    \[
+      \iint_D\max\bigl\{\sqrt2-(x^2+y^2),\,\sqrt{x^2+y^2}\bigr\}\,\mathrm dx\,\mathrm dy.
+    \]
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    （本题满分 12 分）设 $A=\begin{pmatrix}1&-2&1\\-2&1&1\\1&1&-2\end{pmatrix}$，
+    矩阵 $B$ 满足 $AB=A-B$。求可逆矩阵 $P$，使 $P^{-1}(AB)P$ 为对角矩阵，并写出该对角矩阵。
+  \end{paperquestion}
+
+  \begin{paperquestion}
+    （本题满分 12 分）设总体 $X$ 的概率密度为
+    \[
+      f(x;\alpha,\beta)=\begin{cases}
+        \dfrac{\alpha\beta^\alpha}{x^{\alpha+1}},&x\ge\beta,\\
+        0,&x<\beta,
+      \end{cases}
+    \]
+    $\alpha,\beta$ 均大于 $0$，$X_1,X_2,\ldots,X_n$ 为总体 $X$ 的简单随机样本。
+    \begin{enumerate}
+      \item 求 $\alpha,\beta$ 的最大似然估计量 $\hat\alpha,\hat\beta$；
+      \item 对任意 $\varepsilon>0$，是否存在常数 $a$，使得 $\displaystyle\lim_{n\to\infty}P\{|\hat\beta-a|\ge\varepsilon\}=0$？
+      \item 求 $E(\ln X_1)$。
+    \end{enumerate}
+  \end{paperquestion}
+\end{enumerate}

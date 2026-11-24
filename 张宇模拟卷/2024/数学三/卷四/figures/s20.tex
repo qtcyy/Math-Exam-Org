@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=0.88cm,y=0.88cm,>=Stealth,font=\small]
+  \path[fill=gray!25] (2,2) arc[start angle=90,end angle=180,radius=2]
+    arc[start angle=180,end angle=90,radius=1] -- cycle;
+  \draw[->] (-0.32,0) -- (4.48,0) node[right] {$x$};
+  \draw[->] (0,-0.28) -- (0,2.6) node[above] {$y$};
+  \draw[thick] (4,0) arc[start angle=0,end angle=180,radius=2];
+  \draw[thick] (2,0) arc[start angle=0,end angle=180,radius=1];
+  \draw (0,0) -- (2.38,2.38) node[above right,inner sep=1pt] {$y=x$};
+  \draw[densely dashed] (2,2) -- (2,0) node[below] {$2$};
+  \node[below] at (4,0) {$4$};
+  \node[below left,inner sep=1pt] at (0,0) {$O$};
+  \node at (0.97,1.56) {$D$};
+\end{tikzpicture}

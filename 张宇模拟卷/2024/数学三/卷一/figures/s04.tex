@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1.15cm,y=0.86cm,>=Stealth,font=\small]
+  \fill[gray!20] (-1.5708,1) -- (1.5708,1)
+    plot[domain=1.5708:-1.5708,samples=45] (\x,{sin(\x r)}) -- cycle;
+  \draw[->] (-2,0) -- (2.15,0) node[right] {$x$};
+  \draw[->] (0,-1.29) -- (0,1.45) node[above] {$y$};
+  \draw[thick] (-1.5708,-1) -- (-1.5708,1) -- (1.5708,1);
+  \draw[thick,domain=-1.5708:1.5708,samples=45]
+    plot (\x,{sin(\x r)}) node[above right] {$y=\sin x$};
+  \draw[dashed] (-1.5708,-1) -- (0,-1) node[right] {$-1$};
+  \draw[dashed] (1.5708,1) -- (1.5708,0) node[below] {$\frac{\pi}{2}$};
+  \node[above left,inner sep=1pt] at (-1.5708,0) {$-\frac{\pi}{2}$};
+  \node[above right,inner sep=1pt] at (0,1) {$1$};
+  \node[below right,inner sep=1pt] at (0,0) {$O$};
+\end{tikzpicture}

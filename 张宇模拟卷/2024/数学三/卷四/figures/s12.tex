@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1.12cm,y=1.03cm,>=Stealth,font=\small]
+  \path[fill=gray!20]
+    plot[domain=-1:1,samples=60] (\x,{sqrt(2-\x*\x)})
+    -- plot[domain=1:-1,samples=60] (\x,{\x*\x}) -- cycle;
+  \draw[->] (-1.46,0) -- (1.78,0) node[right] {$x$};
+  \draw[->] (0,-0.28) -- (0,1.72) node[above] {$y$};
+  \draw[thick] plot[domain=-1:1,samples=60] (\x,{sqrt(2-\x*\x)});
+  \draw[thick] plot[domain=-1:1,samples=60] (\x,{\x*\x});
+  \draw[densely dashed] (-1,1) -- (-1,0) node[below] {$-1$};
+  \draw[densely dashed] (1,1) -- (1,0) node[below] {$1$};
+  \draw (0.04,1) -- (-0.04,1) node[left] {$1$};
+  \node[below left,inner sep=1pt] at (0,0) {$O$};
+  \node[right] at (0.72,1.36) {$y=\sqrt{2-x^2}$};
+  \node[right] at (0.72,0.52) {$y=x^2$};
+\end{tikzpicture}
