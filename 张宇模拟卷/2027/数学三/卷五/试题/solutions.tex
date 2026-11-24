@@ -1,0 +1,337 @@
+\section*{一、选择题}
+\begin{enumerate}
+\item \textbf{答案：C。}
+令 $u=xt$，则 $f'(x)=\ln(1+x^2)-\int_0^xg(u)\,du$，故
+\[
+f''(x)=\frac{2x}{1+x^2}-g(x),\qquad
+\lim_{x\to0}\frac{f''(x)}{x}
+=\lim_{x\to0}\left(\frac{2}{1+x^2}-\frac{g(x)}{x}\right)=5.
+\]
+因此 $f''$ 在 $0$ 左侧为负、右侧为正，$(0,f(0))$ 为曲线的拐点。
+
+\item \textbf{答案：C。}
+固定 $x\ne0$，当 $y\to0$ 时，$y\cos(1/x)$ 趋于 $0$，
+而 $x\cos(1/y)$ 振荡，故 $\lim_{y\to0}f(x,y)$ 不存在。
+交换 $x,y$ 同理，所以 \statementnumber{1} 错误，\statementnumber{2} 正确。
+又 $|f(x,y)|\le |x|+|y|$ 对一切 $(x,y)$ 成立，由夹逼定理知二重极限为 $0$，
+故 \statementnumber{3} 正确。
+
+\item \textbf{答案：A。}
+对于 \statementnumber{1}，在 $[0,1]$ 上令 $f(0)=1$，其余点取 $0$，
+则 $\int_0^1 f^2(x)\,dx=0$，但 $f$ 不恒为零。
+对于 \statementnumber{2} 和 \statementnumber{3}，
+取 $f(x)=0$（$0\le x<1/2$）、$f(x)=1$（$1/2\le x\le1$）。
+此时积分平均值为 $1/2$，函数取不到该值，且 $\int_0^x f(t)\,dt=\max\{0,x-1/2\}$
+在 $x=1/2$ 处不可导。
+对于 \statementnumber{4}，由积分的区间可加性，
+$\int_a^x f(t)\,dt+\int_x^b f(t)\,dt=\int_a^b f(t)\,dt$ 与 $x$ 无关，
+故仅 \statementnumber{4} 正确。
+
+\Needspace{15\baselineskip}
+\item \textbf{答案：B。}
+两圆在第一象限围成的区域是图中阴影部分。
+\begin{center}
+\input{../figures/intersecting-circles.tex}
+\end{center}
+在极坐标下，区域内须有 $r\le a\sin\theta$、$r\le a\cos\theta$，
+所以 $0\le r\le a/\sqrt2$，对每个这样的 $r$ 有
+$\arcsin(r/a)\le\theta\le\arccos(r/a)$。于是
+\[
+\iint_D f(x,y)\,dx\,dy
+=\int_0^{a/\sqrt2}r\,dr\int_{\arcsin(r/a)}^{\arccos(r/a)}
+  f(r\cos\theta,r\sin\theta)\,d\theta.
+\]
+
+\item \textbf{答案：D。}
+$\alpha_1,\alpha_2$ 线性无关，且 $\alpha_3=3\alpha_1+2\alpha_2$，
+故两组向量的秩均为 $2$。于是
+\[
+0=\det(\beta_1,\beta_2,\beta_3)=3b-a,
+\qquad
+0=\det(\alpha_1,\alpha_2,\beta_3)=2b-10.
+\]
+因此 $b=5$，$a=15$。
+也可分别对 $(\alpha_1,\alpha_2,\alpha_3,\beta_3)$ 和 $(\beta_1,\beta_2,\beta_3)$ 做行变换。
+前者消去前两列后，末行末项为 $(5-b)/3$；后者消去前两列后，末行末项为 $b-a/3$。
+由两矩阵的秩皆为 $2$，两项均须为零。
+
+\item \textbf{答案：A。}
+记 $\Lambda=\operatorname{diag}(1,2,a)$。由 $Q^{-1}A^*Q=\Lambda^{-1}$ 知 $A^*$ 可逆。
+对于 3 阶矩阵有 $\det A^*=(\det A)^2$，因而 $A$ 可逆。由 $A^*=(\det A)A^{-1}$ 得
+\[
+Q^{-1}AQ=(\det A)\Lambda.
+\]
+又 $Q^{-1}=Q^{\mathrm T}$。将上式代入二次型并比较 $y_1^2$ 的系数，得 $\det A=1$。
+于是 $\det A=\det\Lambda=2a=1$，所以 $a=1/2$，
+标准形正定，对任意 $x\ne0$ 均有 $f(x_1,x_2,x_3)>0$。
+
+\item \textbf{答案：B。}
+对第一个矩阵用第一块列右乘 $-C$ 后加到第二块列，得到
+$\left(\begin{smallmatrix}O&AB\\B&O\end{smallmatrix}\right)$，故 $r_1=r(B)+r(AB)$。
+对第二个矩阵，先用第一块行左乘 $-A$ 后加到第二块行，再做同样的列变换，
+得到 $\operatorname{diag}(B,-ABC)$，故 $r_2=r(B)+r(ABC)$。
+对第三个矩阵直接做同样的列变换，得到 $\operatorname{diag}(BA,B)$，即 $r_3=r(B)+r(BA)$。
+由 $r(ABC)\le r(AB)\le r(BA)$，得 $r_2\le r_1\le r_3$。
+
+\item \textbf{答案：B。}
+设 $U_i=F(X_i)$，则 $\{U_i\}$ 独立同分布于 $U(0,1)$，
+故 $EU_i=\tfrac12$，$DU_i=\tfrac1{12}$。由中心极限定理，
+\[
+\lim_{n\to\infty}P\left\{\frac1n\sum_{i=1}^n U_i\le\frac12\right\}
+=\lim_{n\to\infty}P\left\{\frac{\sum_{i=1}^nU_i-n/2}{\sqrt{n/12}}\le0\right\}
+=\Phi(0)=\frac12.
+\]
+
+\item \textbf{答案：D。}
+由 $P(\sigma X+\mu\le y)=F((y-\mu)/\sigma)=G(y)$，
+可知 $Y$ 与 $\sigma X+\mu$ 同分布，因此
+\[
+EY=\sigma EX+\mu=\mu(\sigma+1),\qquad DY=\sigma^2DX=\sigma^4.
+\]
+
+\item \textbf{答案：C。}
+似然函数为 $L(\theta)=2^{-10}\exp(-\sum_{i=1}^{10}|x_i-\theta|)$。
+当 $x_k<\theta<x_{k+1}$ 时，
+\[
+\ln L(\theta)=-10\ln2+\sum_{i=1}^kx_i-\sum_{i=k+1}^{10}x_i+(10-2k)\theta.
+\]
+因此对数似然在 $[x_5,x_6]$ 上达到最大值，区间外左侧递增、右侧递减。
+该区间上的任意值均为最大似然估计，选项 (C) 中的 $(x_5+x_6)/2$ 一定在区间内。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[start=11]
+\item \textbf{答案：}$1$。
+\[
+\lim_{x\to0}\frac{\sqrt{1+x^2}-\cos x}{x\sin x}
+=\lim_{x\to0}\frac{1+\tfrac12x^2+o(x^2)-[1-\tfrac12x^2+o(x^2)]}{x\sin x}
+=1.
+\]
+
+\item \textbf{答案：}$\tfrac12$。
+令 $S(x)=\sum_{n=1}^{\infty}x^{n+2}/[(n+2)n!]$，得
+$S'(x)=x(e^x-1)$。又 $S(0)=0$，所以
+\[
+S(x)=\int_0^x t(e^t-1)\,dt=(x-1)e^x+1-\frac{x^2}2.
+\]
+令 $x=1$，即得 $S(1)=1/2$。
+
+\item \textbf{答案：}$\left(0,\tfrac{\sqrt3}{3}\right)$。
+由 $\bigl(y/x\bigr)'=-9x^2+6$，得 $y=x(-3x^3+6x+C)$。
+代入 $y(1)=3$ 得 $C=0$，故 $y''=-36x^2+12$。
+按照本卷对凹区间的定义，取 $y''>0$ 且 $x>0$，得所求区间。
+
+\item \textbf{答案：}$y_x=\tfrac13x^3-\tfrac12x^2+\tfrac16x+1$。
+齐次方程 $y_{x+1}-y_x=0$ 的解为常数。设非齐次方程的特解为
+$ax^3+bx^2+cx$，代入 $y_{x+1}-y_x=x^2$ 得
+\[
+3ax^2+(3a+2b)x+(a+b+c)=x^2.
+\]
+比较系数，得 $a=1/3$、$b=-1/2$、$c=1/6$，由 $y_0=1$ 得通解中的常数为 $1$。
+
+\item \textbf{答案：}$\begin{pmatrix}0&1\\-1&1\end{pmatrix}$。
+$P,A$ 均可逆，故由 $PA(PA-E)=O$ 得 $PA=E$，
+即 $P=A^{-1}$。也可将 $A$ 分解为两个初等矩阵的乘积：
+\[
+A=\begin{pmatrix}1&0\\1&1\end{pmatrix}
+  \begin{pmatrix}1&-1\\0&1\end{pmatrix},
+\qquad
+P=\begin{pmatrix}1&1\\0&1\end{pmatrix}
+  \begin{pmatrix}1&0\\-1&1\end{pmatrix}
+=\begin{pmatrix}0&1\\-1&1\end{pmatrix}.
+\]
+
+\item \textbf{答案：}$\tfrac12$。
+独立的 $k$ 个同参数指数变量的最小值仍服从指数分布，因为
+\[
+P(\min(T_1,\ldots,T_k)>t)=e^{-k\lambda t}\qquad(t\ge0).
+\]
+由指数分布的无记忆性，从开始工作到第一台故障、从第一台到第二台故障、
+从第二台到第三台故障的等待时间均值依次为 $1/(3\lambda)$、$1/(2\lambda)$、$1/\lambda$。
+相加得 $EX=11/(6\lambda)=11/3$，即 $\lambda=1/2$。
+\end{enumerate}
+
+\Needspace{9\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[start=17]
+\item
+\begin{enumerate}
+\item 由导数定义，
+\[
+g'(0)=\lim_{x\to0}\frac{g(x)-g(0)}{x}
+=\lim_{x\to0}\frac{f(x)-xf'(0)}{x^2}.\tag*{（2 分）}
+\]
+由 $f(0)=0$，上式为 $0/0$ 型。应用洛必达法则并使用 $f''(0)$ 的定义，得
+\[
+g'(0)=\lim_{x\to0}\frac{f'(x)-f'(0)}{2x}
+=\frac12 f''(0).\tag*{（4 分）}
+\]
+
+\item 当 $x\ne0$ 时，
+\[
+g'(x)=\frac{xf'(x)-f(x)}{x^2},\tag*{（5 分）}
+\]
+由于 $f,f'$ 连续，$g'$ 在 $x\ne0$ 时连续。由 (1) 知 $g'(0)=\tfrac12f''(0)$。 \hfill（6 分）
+
+又由于 $f(0)=0$，由洛必达法则得
+\[
+\lim_{x\to0}g'(x)=\lim_{x\to0}\frac{xf''(x)}{2x}
+=\lim_{x\to0}\frac{f''(x)}2.\tag*{（8 分）}
+\]
+由 $f''$ 在 $0$ 处连续，上式等于 $\tfrac12 f''(0)=g'(0)$，所以 $g'$ 在全实轴连续。 \hfill（10 分）
+\end{enumerate}
+
+\item 曲线上点 $(x,y(x))$ 的法线方程可写成
+\[
+(X-x)+y'(Y-y)=0.\tag*{（3 分）}
+\]
+原点到法线的距离等于该点到 $x$ 轴的距离，故
+\[
+\frac{|x+yy'|}{\sqrt{1+(y')^2}}=y.\tag*{（5 分）}
+\]
+两边平方得 $x^2+2xyy'=y^2$。因 $y>0$，该式推出 $x\ne0$；
+含点 $(1,2)$ 的曲线分支满足 $x>0$。由上式得
+\[
+\frac{dy}{dx}=\frac{y^2-x^2}{2xy}.
+\]
+令 $y=xu$，则 $\dfrac{dx}{x}=-\dfrac{2u}{1+u^2}\,du$。积分得
+$x^2+y^2=Cx$，代入 $(1,2)$ 得 $C=5$。
+故曲线方程为 $x^2+y^2=5x$（$y>0$），正支为 $y=\sqrt{5x-x^2}$（$0<x<5$）。 \hfill（7 分）
+\[
+y'=\frac{5-2x}{2\sqrt{5x-x^2}}.\tag*{（8 分）}
+\]
+令 $y'=0$，得 $x=5/2$。当 $x<5/2$ 时 $y'>0$，当 $x>5/2$ 时 $y'<0$。 \hfill（10 分）
+
+故 $y(5/2)=5/2$ 为极大值。 \hfill（12 分）
+
+\item
+\begin{enumerate}
+\item 令 $F(x)=(\int_0^x f'(t)\,dt)^2-x\int_0^x[f'(t)]^2\,dt$，得
+\[
+\begin{aligned}
+F'(x)&=2f'(x)\int_0^x f'(t)\,dt-\int_0^x[f'(t)]^2\,dt-x[f'(x)]^2\\
+&=-\int_0^x[f'(x)-f'(t)]^2\,dt\le0.
+\end{aligned}\tag*{（4 分）}
+\]
+因 $F(0)=0$，故 $F(x)\le0$（$0\le x\le1$），即所证不等式。 \hfill（6 分）
+
+\item 由 $f(0)=f(1)=0$，
+$f(x)=\int_0^x f'(t)\,dt=-\int_x^1 f'(t)\,dt$。
+由 (1) 在两个区间上的同样估计，
+\[
+f^2(x)\le x\int_0^x[f'(t)]^2\,dt,\qquad
+f^2(x)\le(1-x)\int_x^1[f'(t)]^2\,dt.\tag*{（8 分）}
+\]
+将两式分别乘 $1-x$ 与 $x$ 后相加，得
+\[
+f^2(x)\le x(1-x)\int_0^1[f'(t)]^2\,dt
+\le\frac14\int_0^1[f'(t)]^2\,dt.\tag*{（10 分）}
+\]
+开平方并对 $x\in[0,1]$ 取最大值，即得 $\sqrt{\int_0^1[f'(t)]^2\,dt}\ge2M$。 \hfill（12 分）
+\end{enumerate}
+
+\Needspace{16\baselineskip}
+\item 设绝对值内的函数为
+\[
+f(x,y)=\left(x-\frac{\sqrt2}4\right)^2+
+       \left(y-\frac{\sqrt2}4\right)^2-\frac14.
+\]
+$f=0$ 为半径 $\tfrac12$、圆心到原点距离 $\tfrac12$ 的圆，圆及其内部都在 $D$ 内。
+记 $D_1=\{(x,y)\in D:f(x,y)\le0\}$、$D_2=\{(x,y)\in D:f(x,y)>0\}$。
+\begin{center}
+\input{../figures/absolute-integrand-regions.tex}
+\end{center}
+所以
+\[
+I=-\iint_{D_1} f\,d\sigma+\iint_{D_2} f\,d\sigma
+=\iint_D f\,d\sigma-2\iint_{D_1} f\,d\sigma.\tag*{（6 分）}
+\]
+由对称性，$\iint_Dx\,d\sigma=\iint_Dy\,d\sigma=0$，故
+\[
+\iint_D f\,d\sigma=\iint_D(x^2+y^2)\,d\sigma
+=\int_0^{2\pi}d\theta\int_0^1 r^3\,dr=\frac{\pi}2.\tag*{（8 分）}
+\]
+再以 $\bigl(\tfrac{\sqrt2}4,\tfrac{\sqrt2}4\bigr)$ 为极点，
+令 $x-\tfrac{\sqrt2}4=r\cos\theta$、$y-\tfrac{\sqrt2}4=r\sin\theta$，得
+\[
+\iint_{D_1} f\,d\sigma
+=\int_0^{2\pi}d\theta\int_0^{1/2}(r^2-\tfrac14)r\,dr
+=-\frac{\pi}{32}.\tag*{（10 分）}
+\]
+综上，$I=\tfrac{\pi}2+\tfrac{\pi}{16}=\tfrac{9\pi}{16}$。 \hfill（12 分）
+
+\item
+\begin{enumerate}
+\item 由网络总流入等于总流出知 $a=40+100+b$。逐点列式，
+\[
+\begin{cases}
+x_1-x_3-x_4=40,\\
+x_1+x_2=a,\\
+x_2+x_3-x_5=100,\\
+x_4+x_5=b.
+\end{cases}\tag*{（3 分）}
+\]
+对增广矩阵作初等行变换：
+\[
+\left(\begin{array}{rrrrr|r}
+1&0&-1&-1&0&40\\
+1&1&0&0&0&a\\
+0&1&1&0&-1&100\\
+0&0&0&1&1&b
+\end{array}\right)
+\longrightarrow
+\left(\begin{array}{rrrrr|l}
+1&0&-1&0&1&40+b\\
+0&1&1&0&-1&100\\
+0&0&0&1&1&b\\
+0&0&0&0&0&0
+\end{array}\right).\tag*{（4 分）}
+\]
+设 $x_3=k_1$、$x_5=k_2$，解得
+\[
+\begin{pmatrix}x_1\\x_2\\x_3\\x_4\\x_5\end{pmatrix}
+=\begin{pmatrix}40+b\\100\\0\\b\\0\end{pmatrix}
++k_1\begin{pmatrix}1\\-1\\1\\0\\0\end{pmatrix}
++k_2\begin{pmatrix}-1\\1\\0\\-1\\1\end{pmatrix}
+=\begin{pmatrix}40+b+k_1-k_2\\100-k_1+k_2\\k_1\\b-k_2\\k_2\end{pmatrix}.
+\tag*{（7 分）}
+\]
+因各流量均非负，参数须满足
+\[
+-(40+b)\le k_1-k_2\le100,\qquad k_1\ge0,\qquad0\le k_2\le b.\tag*{（9 分）}
+\]
+
+\item 当 $x_4=0$ 时，$k_2=b$，故 $x_2=100+b-k_1$。
+$k_1=0$ 满足条件，此时 $x_2$ 取得最大值 $100+b$。 \hfill（12 分）
+\end{enumerate}
+
+\item 记 $A$ 为启动时发生故障的事件。发生 $A$ 时 $Y=0$，
+否则 $Y=\min\{X,2\}$。 \hfill（2 分）
+
+在启动成功的条件下，$X$ 服从指数分布：
+\[
+P(X\le x\mid\overline A)=
+\begin{cases}0,&x\le0,\\1-e^{-\lambda x},&x>0.\end{cases}\tag*{（4 分）}
+\]
+其中 $\lambda=\tfrac1{10}$，且 $P(A)=p$、$P(\overline A)=1-p$。 \hfill（5 分）
+
+当 $y\ge2$ 时，因 $Y$ 至多为 $2$，$F_Y(y)=1$。 \hfill（7 分）
+
+当 $0\le y<2$ 时，由全概率公式，
+\[
+F_Y(y)=p+(1-p)P(X\le y\mid\overline A)
+=1-(1-p)e^{-y/10}.\tag*{（10 分）}
+\]
+当 $y<0$ 时，$F_Y(y)=0$。 \hfill（11 分）
+
+综上，
+\[
+F_Y(y)=
+\begin{cases}
+0,&y<0,\\
+1-(1-p)e^{-y/10},&0\le y<2,\\
+1,&y\ge2.
+\end{cases}\tag*{（12 分）}
+\]
+\end{enumerate}

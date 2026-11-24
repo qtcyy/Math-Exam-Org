@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.32,>=Stealth]
+  \begin{scope}
+    \clip (1,0) circle (1);
+    \fill[black!18] (0,1) circle (1);
+  \end{scope}
+  \draw (1,0) circle (1);
+  \draw (0,1) circle (1);
+  \draw[->] (-1.35,0) -- (2.45,0) node[right] {$x$};
+  \draw[->] (0,-1.25) -- (0,2.32) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[above left,inner sep=1pt] at (-0.76,1.66) {$x^2+y^2=ay$};
+  \node[below right,inner sep=1pt] at (1.48,-0.88) {$x^2+y^2=ax$};
+\end{tikzpicture}

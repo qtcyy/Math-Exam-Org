@@ -1,0 +1,23 @@
+\begin{tikzpicture}[
+  directed/.style={postaction={decorate},
+    decoration={markings,mark=at position 0.54 with {\arrow{Stealth}}}},
+  every node/.style={inner sep=2pt}
+]
+  \coordinate (A) at (-0.5,0.9);
+  \coordinate (B) at (-2,0);
+  \coordinate (C) at (0.95,-1.15);
+  \coordinate (D) at (2.35,0);
+  \draw[-{Stealth}] (-0.5,1.92) -- node[right] {$a$} (A);
+  \draw[-{Stealth}] (B) -- (-2.9,0) node[left] {$40$};
+  \draw[-{Stealth}] (D) -- (3.3,0) node[right] {$100$};
+  \draw[-{Stealth}] (C) -- node[right] {$b$} (0.95,-2.1);
+  \draw[directed] (A) -- node[above left] {$x_1$} (B);
+  \draw[directed] (A) -- node[above] {$x_2$} (D);
+  \draw[directed] (B) -- node[above,pos=0.66] {$x_3$} (D);
+  \draw[directed] (B) -- node[below left] {$x_4$} (C);
+  \draw[directed] (D) -- node[below right] {$x_5$} (C);
+  \fill (A) circle (1pt) node[above right] {$A$};
+  \fill (B) circle (1pt) node[below left] {$B$};
+  \fill (C) circle (1pt) node[below right] {$C$};
+  \fill (D) circle (1pt) node[above right] {$D$};
+\end{tikzpicture}
