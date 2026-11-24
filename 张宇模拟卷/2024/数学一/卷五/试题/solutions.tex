@@ -1,0 +1,189 @@
+% 据《24张宇八套卷-数一.pdf》第 97--104 页核对并整理推导。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 分母只在整数处为零。因为 $\sin\pi x\sim\pi x$（$x\to0$），
+    有 $\lim_{x\to0}f(x)=1/\pi$，故 $0$ 是可去间断点。
+    令 $x=1+h$，则 $\sin\pi(1+h)\sim-\pi h$，故在 $1$ 处的左、右极限
+    分别为 $1/\pi$ 和 $-1/\pi$。其余整数处的分子非零，故无其他可去间断点。
+
+  \item \textbf{B。} 由 $\beta(x)/\alpha(x)\to1$ 和 $\alpha(x)/\beta(x)\to1$，有
+    \[
+      \frac{\alpha-\beta}{\alpha}=1-\frac{\beta}{\alpha}\longrightarrow0,\qquad
+      \frac{\alpha-\beta}{\beta}=\frac{\alpha}{\beta}-1\longrightarrow0.
+    \]
+    所以 \textcircled{3}、\textcircled{4} 成立。前两个等式都要求 $\alpha(x)=\beta(x)$，
+    与题设的不相等条件矛盾。
+
+  \item \textbf{A。} 由于 $a^{-\ln n}=n^{-\ln a}$，原级数为指数 $\ln a$ 的 $p$ 级数，
+    收敛的充要条件是 $\ln a>1$，即 $a>\mathrm e$。
+
+  \item \textbf{C。} 由两点得 $g(x)=2x+1$。令 $t=2x+1$，再由周期性，
+    \[
+      \int_0^2 f[g(x)]\,\mathrm dx
+      =\frac12\int_1^5 f(t)\,\mathrm dt
+      =\int_0^2 f(t)\,\mathrm dt=1.
+    \]
+
+  \item \textbf{B。} 用 $E_{ij}$ 表示第 $(i,j)$ 个位置为 $1$、其余元素为 $0$ 的矩阵，
+    则 $B=(E+2E_{21})A$，$D=C(E-3E_{31})$。撤销两次初等变换得到
+    \[
+      AC=(E-2E_{21})BD(E+3E_{31})
+      =\begin{pmatrix}1&0&0\\-2&2&0\\9&0&3\end{pmatrix}.
+    \]
+
+  \item \textbf{D。} 由 $\boldsymbol\beta_2\perp\boldsymbol\beta_1$ 得
+    $k_1=\langle\boldsymbol\alpha_2,\boldsymbol\beta_1\rangle/
+    \|\boldsymbol\beta_1\|^2=1/2$，所以 $\boldsymbol\beta_2=(1/2,-1/2,1)^{\mathsf T}$。
+    再由 $\boldsymbol\beta_3$ 与前两个向量正交，得到
+    \[
+      k_2=\frac{\langle\boldsymbol\alpha_3,\boldsymbol\beta_1\rangle}{\|\boldsymbol\beta_1\|^2}
+      =-\frac12,\qquad
+      k_3=\frac{\langle\boldsymbol\alpha_3,\boldsymbol\beta_2\rangle}{\|\boldsymbol\beta_2\|^2}
+      =\frac{-1/2}{3/2}=-\frac13.
+    \]
+
+  \item \textbf{D。} 将两个一次因子分别记为 $u,v$，取第三个新变量为 $x_3$。
+    该线性变换的行列式为 $2$，与 $a,b$ 无关，因而可逆。再作
+    $s=(u+v)/2$、$t=(u-v)/2$，则 $f=uv=s^2-t^2$，所以 $p=1$。
+
+  \item \textbf{C。} 由分布列归一性，
+    $\sum_{k=1}^{\infty}a^{-k}=1/(a-1)=1$，故 $a=2$。独立性给出
+    $P(X=Y)=\sum_{k=1}^{\infty}4^{-k}=1/3$。
+    由同分布和独立性，$P(X>Y)=P(Y>X)=[1-P(X=Y)]/2=1/3$。
+
+  \item \textbf{A。} $(X,Y)$ 在单位圆盘上均匀分布。由对坐标轴的对称性，
+    $E(X)=E(Y)=E(XY)=0$，所以 $X,Y$ 不相关。
+    取 $c=3/4$，$P(X>c)$ 和 $P(Y>c)$ 均为正，但两事件不能同时发生，
+    因为 $2c^2>1$。因此 $X,Y$ 不独立。
+
+  \item \textbf{C。} 在取值从 $1$ 开始的几何分布下，
+    $E(\overline X)=1/p$，$D(\overline X)=(1-p)/(np^2)$。于是
+    \[
+      E(Y)=\left(a-\frac bn\right)\frac1p+\frac{b(n+1)}{np^2}.
+    \]
+    要使其对所有 $p$ 等于 $1/p^2$，必须有 $a=b/n$ 和 $b(n+1)=n$。
+    故 $a=1/(n+1)$、$b=n/(n+1)$，得 $a+b=1$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$-\dfrac4\pi$。} 令 $h=x-1$，则
+    $x^2-1=h(2+h)$，$\tan(\pi x/2)=-\cot(\pi h/2)$。
+    由 $h\cot(\pi h/2)\to2/\pi$，得所求极限为 $-4/\pi$。
+
+  \item \textbf{$2$。} 相切给出 $f(1)=a$、$f'(1)=a\ln a$。
+    分部积分，并用 $f(0)=0$，得
+    \[
+      \int_0^1 xf''(x)\,\mathrm dx=f'(1)-f(1)=a\ln a-a=2\ln2-2.
+    \]
+    函数 $a\ln a-a$ 在 $a>1$ 时导数为 $\ln a>0$，故唯一解为 $a=2$。
+
+  \item \textbf{$y=2$。} 令 $F(x,y,z)=\mathrm e^z-xz+y-3$，
+    则 $\nabla F=(-z,1,\mathrm e^z-x)$。在 $(1,2,0)$ 处的梯度为 $(0,1,0)$，
+    将其作为法向量得到切平面 $y=2$。
+
+  \item \textbf{$8\pi$。} 按原参考解析，将“上侧”理解为沿球冠轴线 $(1,1,1)$ 指向外侧，
+    即取球面的外法向。用平面 $x+y+z=\sqrt3$ 的圆盘补齐球冠。
+    该圆盘距球心 $1$，面积为 $3\pi$，球冠所围的体积为
+    \[
+      V=\int_1^2\pi(4-t^2)\,\mathrm dt=5\pi/3,
+      \qquad t=(x+y+z)/\sqrt3.
+    \]
+    向量场 $(x,y,z)$ 的散度为 $3$，在底面外法向 $-(1,1,1)/\sqrt3$ 上的分量为 $-1$，
+    所以由高斯公式得 $I-3\pi=3V$，即 $I=8\pi$。
+    此球冠跨过 $z=0$，没有处处朝 $z$ 轴正向的连续法向，因此“上侧”需要依球冠轴线理解。
+
+  \item \textbf{$\dfrac12 E$。} 题给等式可因式分解为 $(E-2A)(E+A^2)=O$。
+    由于 $A$ 对称，对任意非零实向量 $\boldsymbol x$ 有
+    $\boldsymbol x^{\mathsf T}(E+A^2)\boldsymbol x
+    =\|\boldsymbol x\|^2+\|A\boldsymbol x\|^2>0$。
+    故 $E+A^2$ 可逆，从而 $E-2A=O$。
+
+  \item \textbf{$\dfrac12$。} 各 $Y_k^2$ 由相互独立的 $X_k$ 分别变换得到，故相互独立。
+    用 $\cos^2(kx)=(1+\cos(2kx))/2$ 在 $[-\pi,\pi]$ 上积分可得 $E(Y_k^2)=1/2$。
+    因 $0\le Y_k^2\le1$，有 $D(Y_k^2)\le1/4$，因此
+    $D(n^{-1}\sum_{k=1}^{n}Y_k^2)\le1/(4n)$。由切比雪夫不等式，样本平均依概率收敛于 $1/2$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由 $f(0)=1$ 得 $f'(0)=\tfrac12 f(0)=\tfrac12$。
+    $f(x)-1$ 在 $x$ 充分接近 $0$ 时仍落在 $f$ 的可导邻域内，因而可对复合函数应用链式法则，
+    \[
+      f''(x)=\tfrac12 f'[f(x)-1]f'(x),\qquad
+      f''(0)=\tfrac12[f'(0)]^2=\tfrac18.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item $\arcsin$ 的主值区间为 $[-\pi/2,\pi/2]$。
+        在 $0\le x\le\pi/2$ 时，$\arcsin(\sin x)=x$；
+        在 $\pi/2<x\le\pi$ 时，$\sin x=\sin(\pi-x)$，故
+        \[
+          f(x)=\begin{cases}x,&0\le x\le\pi/2,\\\pi-x,&\pi/2<x\le\pi.\end{cases}
+        \]
+      \item 由 $\sin(x+\pi)=-\sin x$ 和 $\arcsin$ 的奇性，$f$ 以 $\pi$ 为周期。
+        \begin{center}
+          \input{../figures/s18.tex}
+        \end{center}
+        每个周期的积分等于三角形面积 $\pi^2/4$。令 $x=m\pi+r$，其中 $0\le r<\pi$，
+        则 $S(x)=m\pi^2/4+S(r)$，且 $0\le S(r)\le\pi^2/4$。所以
+        $S(x)=\pi x/4+O(1)$，从而极限为 $\pi/4$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 设 $H(u)=(\mathrm e^u-1)/u$（$u\ne0$），并补定义 $H(0)=1$。当 $x\ne0$ 时，
+        \[
+          \frac{f(x,y)}{x^2}
+          =2yH(x^2 y)-\frac{\mathrm e^x+\mathrm e^{-x}-2}{x^2}.
+        \]
+        右端第二个分式趋于 $1$，对固定 $y$，所求极限为 $2y-1$。
+      \item 当 $(x,y)\to(0,0)$ 且 $x\ne0$ 时，上式右端趋于 $-1$，
+        所以在原点充分小的邻域内，对 $x\ne0$ 有 $f(x,y)<0$。
+        又 $f(0,y)=0$，故 $f$ 在 $(0,0)$ 取得极大值 $0$，且为非严格极大值。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 球面在 $P$ 处的法线方向为 $(x,y,z-1)$。它与平面的法向量 $(1,0,1)$ 正交，
+        故 $x+z-1=0$。代入球面方程得
+        \[
+          \Gamma:\quad\begin{cases}2x^2+y^2=1,\\z=1-x.\end{cases}
+        \]
+      \item 代入 $z=1-x$ 和 $\mathrm dz=-\mathrm dx$，投影曲线为椭圆域
+        $D=\{(x,y)\mid 2x^2+y^2\le1\}$ 的正向边界。由格林公式和 $D$ 的对称性，
+        \[
+          \begin{aligned}
+            \oint_\Gamma y^2\,\mathrm dx+z^2\,\mathrm dy+x^2\,\mathrm dz
+            &=\oint_{\partial D}(y^2-x^2)\,\mathrm dx+(1-x)^2\,\mathrm dy\\
+            &=\iint_D(2x-2-2y)\,\mathrm dx\,\mathrm dy
+             =-2\frac{\pi}{\sqrt2}=-\sqrt2\pi.
+          \end{aligned}
+        \]
+    \end{enumerate}
+
+  \item 令 $u=x_1+x_2$、$v=x_2$，则 $f=u^2+v^2$，
+    $g=f-2x_1^2=u^2+v^2-2(u-v)^2$。取
+    $u=(y_1+y_2)/\sqrt2$、$v=(-y_1+y_2)/\sqrt2$，有
+    \[
+      f=y_1^2+y_2^2,\qquad g=-3y_1^2+y_2^2,qquad
+      P=\begin{pmatrix}\sqrt2&0\\-1/\sqrt2&1/\sqrt2\end{pmatrix}.
+    \]
+    这组解给出 $k_1=-3$、$k_2=1$。互换 $P$ 的两列可相应互换 $k_1,k_2$，
+    各列也可以独立变号。由于保持 $u^2+v^2$ 的变换必须正交，
+    $g$ 对应的两个不同特征值确定了这两列的方向。
+
+  \item 该密度可写成 $\lambda\mathrm e^{-\lambda x}$（$x>0$），其中 $\lambda=\beta\ln\alpha$。
+    \begin{enumerate}
+      \item 当 $\beta=1$，$E(X)=1/\ln\alpha$。用 $\overline X$ 代替总体均值并解出 $\alpha$，
+        得矩估计量 $\widehat\alpha=\mathrm e^{1/\overline X}$。
+      \item 当 $\alpha=2$，对数似然为
+        \[
+          \ell(\beta)=n\ln\beta+n\ln(\ln2)-\beta\ln2\sum_{i=1}^n x_i.
+        \]
+        令 $\ell'(\beta)=n/\beta-\ln2\sum_{i=1}^n x_i=0$，且
+        $\ell''(\beta)=-n/\beta^2<0$，故最大似然估计量为
+        $\widehat\beta=1/(\overline X\ln2)$。
+    \end{enumerate}
+\end{enumerate}

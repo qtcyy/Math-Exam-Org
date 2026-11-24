@@ -1,0 +1,221 @@
+% 据《24张宇八套卷-数一.pdf》第 111--117 页核对，并按项目版式整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{C。} 当 $x>0$ 时，由 $|f(x)|=1$ 得
+    $\left|\displaystyle\int_0^{1/x}f(x)\mathrm e^{-t^2}\,\mathrm dt\right|\le1/x$，
+    故所求极限为 $0$。
+
+  \item \textbf{B。} 对每个固定的 $x$，有 $\lim_{y\to0}f(x,y)=\sin x$，
+    再令 $x\to0$ 得 $0$，所以 B 正确。
+    沿坐标轴分别算得 $f_x'(0,0)=1$、$f_y'(0,0)=0$。
+    又 $f_y'(x,0)=0$ 对所有 $x$ 成立，故
+    $f_{yx}''(0,0)=\left.\dfrac{\partial}{\partial x}f_y'(x,0)\right|_{x=0}=0$。
+
+  \item \textbf{A。} 变化率最大的方向由梯度给出，而
+    $\nabla f=\mathrm e^{-(x^2+2y^2)}(-2x,-4y)$。
+    因而在包含 $x=1$ 的正半轴上，曲线满足 $y'=2y/x$。
+    由 $(y/x^2)'=0$ 得 $y=Cx^2$，代入 $y(1)=2$，得 $y=2x^2$。
+
+  \item \textbf{A。} 设后一数列的前 $m$ 项和是 $S_m$，则
+    $S_{2n}=0$，$S_{2n-1}=a_n$，故该级数收敛当且仅当 $a_n\to0$。
+    $\sum a_n$ 收敛必有 $a_n\to0$，但取 $a_n=1/n$ 时，$\sum a_n$ 发散，
+    所以题中条件充分而非必要。
+
+  \item \textbf{A。} 将方程组的增广矩阵行化简为
+    \[
+      \left(\begin{array}{ccc|c}
+        1&2&1&1\\
+        0&-1&a&1\\
+        0&0&(a-3)(a+1)&a-3
+      \end{array}\right).
+    \]
+    方程组无解应有 $(a-3)(a+1)=0$ 且 $a-3\ne0$，故 $a=-1$。
+    又 $\ker(A^{\mathsf T}A)=\ker(A)$，故 $A^{\mathsf T}A$ 和 $A^{\mathsf T}$ 同秩，
+    列空间也相同，因而 $A^{\mathsf T}A\boldsymbol x=A^{\mathsf T}\boldsymbol b$ 总有解。
+
+  \item \textbf{D。} 设题给矩阵为 $M$，四个选项的矩阵依次为 $M_A,M_B,M_C,M_D$。
+    $\operatorname{tr} M_B=1$，而 $\operatorname{tr} M=2$；
+    $M_A-E$、$M_C-E$ 的秩均为 $2$，而 $M-E$ 的秩为 $3$，所以这三个选项均可排除。
+    设 $e_{41}$ 是仅第 $(4,1)$ 元为 $1$ 的矩阵。
+    $M_D$ 先作列变换 $C_1\leftarrow C_1-C_4$，再作行变换 $R_4\leftarrow R_4+R_1$，
+    得 $M=(E+e_{41})M_D(E-e_{41})$。
+    两侧因子互为逆矩阵，故 $M_D$ 与 $M$ 相似。
+
+  \item \textbf{B。} 直线经过题给点等价于
+    $\boldsymbol\alpha_3=\boldsymbol\alpha_1+k\boldsymbol\alpha_2$。
+    若 $\boldsymbol\alpha_1,\boldsymbol\alpha_2$ 共线，三个平面的法向量均平行。
+    例如取 $\boldsymbol\alpha_2=\boldsymbol\alpha_1$、$k=1$，则前两个平面重合，
+    并与第三个平面平行，图 \textcircled{2} 可以成立。
+
+    若 $\boldsymbol\alpha_1,\boldsymbol\alpha_2$ 不共线且 $k\ne0$，三对平面均相交，
+    各交线都平行于 $\boldsymbol\alpha_1\times\boldsymbol\alpha_2$。
+    三平面若有公共点，前两式可推出第三式的左端是 $1+k\ne1$，矛盾。
+    因而三条交线互相平行且互不重合，图 \textcircled{3} 可以成立。
+    $k=0$ 时第一、第三个平面重合，可能与第二个平面相交。
+    图 \textcircled{1} 画的是三个互异的平面共一条交线，图 \textcircled{4} 画的是两互异平行平面与第三个平面相交，两者都无法由题设得到。
+
+  \item \textbf{C。} $U=X_1-1$、$V=X_2-1$ 是独立的标准正态变量，
+    故 $V^2\sim\chi^2(1)$ 且与 $U$ 独立。
+    由 $t$ 分布的定义，$U/\sqrt{V^2/1}\sim t(1)$。
+
+  \item \textbf{D。} 按各步独立的随机游走模型，到达 $(3,2)$ 的路径恰有两步向上、三步向右，
+    所有 $\binom52$ 条路径的概率均为 $p^2(1-p)^3$。
+    在已到达 $(3,2)$ 的条件下，题给路径的概率为 $1/\binom52=1/10$。
+
+  \item \textbf{B。} 由泊松分布的概率质量函数，
+    \[
+      E\!\left(\frac1{X+1}\right)
+        =\sum_{k=0}^{\infty}\frac{\mathrm e^{-1}}{(k+1)k!}
+        =\mathrm e^{-1}\sum_{k=1}^{\infty}\frac1{k!}
+        =1-\mathrm e^{-1}.
+    \]
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\dfrac\pi6$。} 由 $f(x)>0$ 得 $f(x)=\sqrt{4-(x-1)^2}$。
+    令 $t=x-1$，所求积分为
+    $\displaystyle\int_{-1}^0\frac{\mathrm dt}{\sqrt{4-t^2}}
+    =\left.\arcsin(t/2)\right|_{-1}^0=\pi/6$。
+
+  \item \textbf{$a\ge0,\ b=2a$。} 极值必要条件给出 $f_x'(-1,0)=\mathrm e(2a-b)=0$。
+    取 $b=2a$ 后，$f(x,y)=a(x+2)\mathrm e^{-x}-y^2\mathrm e^{-x}$。
+    函数 $(x+2)\mathrm e^{-x}$ 的导数是 $-(x+1)\mathrm e^{-x}$，在 $x=-1$ 处取最大值。
+    当 $a>0$ 时，$(-1,0)$ 为严格极大值点；
+    当 $a=0$ 时，$f(x,y)=-y^2\mathrm e^{-x}\le0=f(-1,0)$，仍为极大值。
+    当 $a<0$ 时，限制在 $y=0$ 上，$x=-1$ 为严格极小值点，不满足题意。
+
+  \item \textbf{$\dfrac32$。} 根式减去 $x$ 可写成
+    $x[(1+1/x)^{3/2}-1]$，由 $(1+t)^{3/2}-1\sim3t/2$ 得极限 $3/2$。
+
+  \item \textbf{$\dfrac{3\pi}4$。} 记 $V$ 为上半单位球体，积分是向量场
+    $(x|y|,0,z^2)$ 穿过上半球面的外向通量。底面 $z=0$ 的通量为零，
+    故由高斯公式
+    \[
+      \begin{aligned}
+        \iint_\Sigma(x|y|\cos\alpha+z^2\cos\beta)\,\mathrm dS
+          &=\iiint_V (|y|+2z)\,\mathrm dV\\
+          &=\pi\int_0^1 y(1-y^2)\,\mathrm dy
+             +2\pi\int_0^1z(1-z^2)\,\mathrm dz
+          =\frac{3\pi}{4}.
+      \end{aligned}
+    \]
+    应用公式时也可沿 $y=0$ 分开，两个剖面通量均为零。
+    原参考答案漏算了第一项。由于 $\cos\alpha=x$，被积式中的 $x|y|\cos\alpha=x^2|y|$
+    关于 $yOz$ 平面为偶对称，积分为 $\pi/4$。
+
+  \item \textbf{$1$。} 因 $A$ 有零特征值，$\det(AB)=\det A\det B=0$。
+    将 $\det(AB)$ 按第 4 列展开，得到
+    $0=-2+2\begin{vmatrix}a&0&1\\1&a&1\\1&2&a\end{vmatrix}$，
+    故所求行列式为 $1$。
+
+  \item \textbf{$1$。} 联合密度等于 $N(0,2)$ 与 $N(0,1)$ 的密度之积，
+    所以 $X\sim N(0,2)$、$Y\sim N(0,1)$，从而 $E(Z)=E(X^2)-E(Y^2)=2-1=1$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 按原题，当 $n$ 为偶数时，$i=n/2$ 对应的分母为零，故原和式未定义，
+    所写的全序列极限不存在。原参考答案对应 $n$ 取奇数的子序列。
+
+    若 $n$ 只取奇数，令 $h=2/n$、$x_i=ih$，则和式为
+    $\tfrac12 h\sum_{i=1}^n [x_i|1-x_i|]^{-1/2}$。
+    除去 $0$、$1$ 的 $\delta$ 邻域后，和式收敛到对应的定积分。
+    在两个邻域内，被积函数分别为 $O(x^{-1/2})$ 和 $O(|x-1|^{-1/2})$；
+    采样点到奇点的距离分别按 $h$ 和 $h/2$ 起算、以 $h$ 递增。
+    利用 $\sum_{j=1}^m j^{-1/2}\le2\sqrt m$，可知邻域内和式的贡献
+    为 $O(\sqrt\delta+\sqrt h)$。因此奇数子序列的极限等于反常积分
+    \[
+      \frac12\left(\int_0^1\frac{\mathrm dx}{\sqrt{x-x^2}}
+        +\int_1^2\frac{\mathrm dx}{\sqrt{x^2-x}}\right)
+      =\frac12\left[\pi+\ln(3+2\sqrt2)\right]
+      =\frac\pi2+\ln(1+\sqrt2).
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 切线为 $y=1+(x-1)/n$，在 $[0,1]$ 上位于曲线 $y=x^{1/n}$ 上方。因此
+        \[
+          a_n=\int_0^1\left(1+\frac{x-1}{n}-x^{1/n}\right)\mathrm dx
+             =1-\frac1{2n}-\frac n{n+1}=\frac{n-1}{2n(n+1)}.
+        \]
+      \item 由 $a_n\sim1/(2n)$ 得收敛半径为 $1$，且 $x=1$ 处发散。
+        又 $a_n=1/(n+1)-1/(2n)$，故 $x=-1$ 处是两个收敛交错级数的差。
+        收敛域为 $[-1,1)$。由 $\sum_{n=1}^{\infty}x^n/n=-\ln(1-x)$，当
+        $x\in[-1,1)$ 且 $x\ne0$ 时，
+        \[
+          \begin{aligned}
+            S(x)&=\frac1x\left[-\ln(1-x)-x-\frac{x^2}{2}\right]
+                   -\frac12[-\ln(1-x)-x]\\
+                &=-1+\frac{x-2}{2x}\ln(1-x).
+          \end{aligned}
+        \]
+        $x=0$ 时 $S(0)=0$。
+    \end{enumerate}
+
+  \item 按原题参考解所用的积分求导条件，取
+    $F(x)=\displaystyle\int_0^x f(t)\,\mathrm dt-x^2$，则 $F''(x)=f'(x)-2$。
+    若允许 $f$ 为任意可积函数，需补充 $\bigl(\int_0^x f(t)\,\mathrm dt\bigr)'=f(x)$
+    的条件，例如 $f$ 连续。
+    \begin{enumerate}
+      \item $F(0)=F(1)=0$，且 $F(1/2)>0$。
+        由中值定理，存在 $u\in(0,1/2)$、$v\in(1/2,1)$，使
+        $F'(u)=2F(1/2)>0$、$F'(v)=-2F(1/2)<0$。
+        对 $F'$ 再用中值定理，得某 $\xi\in(u,v)$ 使 $F''(\xi)<0$，即 $f'(\xi)<2$。
+      \item 若 $f'$ 在 $(0,1)$ 上处处不等于 $2$，则由 $F''$ 连续且某点取负值，
+        可知 $F''<0$ 在 $(0,1)$ 上处处成立。于是 $F$ 严格凹，
+        所以对任意 $x\in(0,1)$ 有 $F(x)>(1-x)F(0)+xF(1)=0$，即得所证结论。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 应用格林公式，得
+        \[
+          I=\iint_D(1+x^2+y^2)(a-\mathrm e^{x^2+y^2})\,\mathrm dx\,\mathrm dy.
+        \]
+        取半径 $R$ 的圆盘，所得积分关于 $R$ 的导数为
+        $2\pi R(1+R^2)(a-\mathrm e^{R^2})$。
+        $R=1$ 处取最大值，故 $a=\mathrm e$。
+        此时被积函数在单位圆内为正，在圆外为负，所以单位圆盘也确实使积分最大。
+      \item 在单位圆盘上用极坐标，再令 $s=r^2$ 得
+        \[
+          I_{\max}=2\pi\int_0^1(1+r^2)(\mathrm e-\mathrm e^{r^2})r\,\mathrm dr
+             =\pi\int_0^1(1+s)(\mathrm e-\mathrm e^s)\,\mathrm ds
+             =\frac{\pi\mathrm e}{2}.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 令 $B=aE+A$，$M=B^2$。由 $BM=MB$，$B$ 保持 $M$ 的各特征子空间不变。
+        由 $M^2=2M$、$r(M)=2$ 可知，特征值 $0$ 和 $2$ 的子空间分别为一维和二维。
+        $B$ 在一维零特征子空间上必为零，在二维子空间上的限制满足 $B^2=2E$，
+        因而在该子空间上可对角化，特征值为 $\pm\sqrt2$ 中的值。
+        由 $\operatorname{tr}(B)=2\sqrt2$，两个特征值均为 $\sqrt2$。
+        因此 $B=M/\sqrt2$，从而
+        \[
+          A=\begin{pmatrix}
+            \dfrac{1}{\sqrt2}-a&0&\dfrac1{\sqrt2}\\
+            0&\sqrt2-a&0\\
+            \dfrac1{\sqrt2}&0&\dfrac1{\sqrt2}-a
+          \end{pmatrix}.
+        \]
+      \item $A$ 为实对称矩阵，特征值为 $-a$、$\sqrt2-a$（二重）。
+        三个特征值都为正等价于 $a<0$，即为所求范围。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 销量 $10,15,20$ 万台的观测频数分别为 $2,3,2$，故似然函数可写成
+        $L(\theta)=(\theta^2)^2[\theta(1-\theta)]^3(1-\theta)^2
+          =\theta^7(1-\theta)^5$。
+        对数似然的导数为 $(7-12\theta)/[\theta(1-\theta)]$，在 $\theta=7/12$ 由正变负，
+        故 $\hat\theta=7/12$。
+      \item 按题给退货率，$E(Y\mid X)=0.05X$，将 $\hat\theta=7/12$ 代入后得
+        \[
+          E(Y)=0.5\left(\frac7{12}\right)^2+
+            0.75\cdot\frac7{12}\cdot\frac5{12}+\frac5{12}
+            =\frac{443}{576}\quad\text{（万台）}.
+        \]
+    \end{enumerate}
+\end{enumerate}
