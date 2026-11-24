@@ -1,0 +1,283 @@
+\section*{一、选择题}
+\begin{enumerate}
+\item \textbf{答案：C。}
+由 $u=x$、$v=x^2+y^2$ 及链式法则，
+\[
+\frac{\partial z}{\partial x}=\frac{\partial z}{\partial u}+2x\frac{\partial z}{\partial v},
+\qquad
+\frac{\partial z}{\partial y}=2y\frac{\partial z}{\partial v}.
+\]
+代入原方程得 $y\,\partial z/\partial u=0$。因 $y\ne0$，所以 $\partial z/\partial u=0$。
+
+\item \textbf{答案：D。}
+当 $x<0$ 时，$f(x)=e^{-x}$，其原函数为 $-e^{-x}+C_1$。
+当 $x\ge0$ 时取 $F(x)=e^x+C_2$。由 $F$ 在 $0$ 处连续，得
+$-1+C_1=1+C_2$，即 $C_1=C_2+2$。两段在 $0$ 处的单侧导数均为 $1$，
+故拼接所得函数在全实轴上满足 $F'=f$。令 $C_2=C$，即得 (D)。
+
+\item \textbf{答案：A。}
+由 $R=PQ$ 和需求弹性 $\eta=-\dfrac{P}{Q}\dfrac{dQ}{dP}$，有
+\[
+\frac{dR}{dP}=Q+P\frac{dQ}{dP}=Q(1-\eta).
+\]
+在 $\eta>1$ 的区间内，收益随价格下降而增加。在 $\eta<1$ 的区间内，收益随价格上升而增加。
+因此选 (A)。
+
+\item \textbf{答案：B。}
+记 $f'$ 在 $\pi y-\sqrt2\,z$ 处取值，则
+\[
+F'_x=-2e^{2x-z},\qquad F'_y=\pi f',\qquad F'_z=-\sqrt2\,f'+e^{2x-z}.
+\]
+于是 $aF'_x+bF'_y+cF'_z=(c-2a)e^{2x-z}+(b\pi-\sqrt2\,c)f'$。
+令 $c=2a$、$b\pi=\sqrt2\,c$，取 $a=1$ 得 $(a,b,c)=(1,2\sqrt2/\pi,2)$。
+
+\item \textbf{答案：C。}
+将两次初等变换写为 $P_1A^*P_2=-E$，其中
+\[
+P_1=\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix},\qquad
+P_2=\begin{pmatrix}1&0&0\\0&1&-2\\0&0&1\end{pmatrix}.
+\]
+于是 $A^*$ 可逆，且 $\det A^*=1=(\det A)^2$，故 $\det A=\pm1$。
+由 $AA^*=(\det A)E$，得
+\[
+A=(\det A)(A^*)^{-1}=-(\det A)P_2P_1
+=\pm\begin{pmatrix}0&0&1\\-2&1&0\\1&0&0\end{pmatrix}.
+\]
+故选 (C)。
+
+\item \textbf{答案：D。}
+$r(A)=2$，故 $0$ 是一个特征值。由各行元素之和为 $2$，知
+$A(1,1,1)^{\mathrm T}=2(1,1,1)^{\mathrm T}$，故 $2$ 是一个特征值。
+由 $\operatorname{tr}A=5$，另一特征值为 $3$。正交变换 $x=Qy$ 将二次型化为
+$2y_2^2+3y_3^2$，且 $y_1^2+y_2^2+y_3^2=1$，所以最大值为 $3$，
+在 $y_1=y_2=0$、$y_3=\pm1$ 时取得。
+
+\item \textbf{答案：D。}
+由 $AB=A+B$，得 $(A-E)(B-E)=E$，所以 $(A-E)^{-1}=B-E$，\statementnumber{1} 正确。
+交换上述逆矩阵的乘积顺序，得 $(B-E)(A-E)=E$，从而 $BA=A+B=AB$，
+\statementnumber{2} 正确。由 $A(B-E)=B$ 且 $B-E$ 可逆，知 $r(A)=r(B)$，
+\statementnumber{3} 正确。若 $B\alpha=\lambda\alpha$，因 $B-E$ 可逆，$\lambda\ne1$。
+由 $AB\alpha=A\alpha+B\alpha$，得 $A\alpha=\dfrac{\lambda}{\lambda-1}\alpha$。
+交换 $A,B$ 同理，因此二者的特征向量相同，\statementnumber{4} 正确。
+
+\item \textbf{答案：B。}
+$X_k>0$ 几乎必然。令 $\xi_k=\ln X_k$，则 $\xi_k$ 独立同分布，且
+$E\xi_k=\int_0^1\ln x\,dx=-1$。由辛钦大数定律，
+$\dfrac1n\sum_{k=1}^n\ln X_k\xrightarrow{P}-1$。
+指数函数连续，故
+\[
+\left(\prod_{k=1}^n X_k\right)^{1/n}
+=\exp\left(\frac1n\sum_{k=1}^n\ln X_k\right)\xrightarrow{P}e^{-1}.
+\]
+
+\item \textbf{答案：A。}
+由 $EX=1$、$DX=1$，得 $E(X^2)=2$，故
+$f(t)=E(X^2)+2tEX+t^2=(t+1)^2+1$。
+在 $[-2,0]$ 上最小值为 $f(-1)=1$，最大值为 $f(-2)=f(0)=2$。
+
+\item \textbf{答案：C。}
+由二维正态分布的参数可知 $X,Y$ 均服从 $N(1,2)$，
+且 $\operatorname{Cov}(X,Y)=\frac12\sqrt{2\cdot2}=1$。
+所以 $X+Y\sim N(2,6)$。又 $E(X-Y)=0$、$D(X-Y)=2$，故 $E[(X-Y)^2]=2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[start=11]
+\item \textbf{答案：}$\dfrac{7\pi^2}{144}$。
+令 $t=\sqrt x$，得
+\[
+\int_{1/2}^{3/4}\frac{\arcsin\sqrt x}{\sqrt{x(1-x)}}\,dx
+=2\int_{\sqrt2/2}^{\sqrt3/2}\frac{\arcsin t}{\sqrt{1-t^2}}\,dt
+=\left[(\arcsin t)^2\right]_{\sqrt2/2}^{\sqrt3/2}
+=\frac{7\pi^2}{144}.
+\]
+也可直接利用 $d(\arcsin\sqrt x)=dx/(2\sqrt{x(1-x)})$，原式等于
+$\left[(\arcsin\sqrt x)^2\right]_{1/2}^{3/4}$。
+
+\item \textbf{答案：}$2$。
+记 $H(x)=\int_0^x f(u)\,du$。对 $x>0$ 换元 $u=tx$，得到
+$f(x)H(x)=2x^3$，因此 $(H^2(x))'=4x^3$。由 $H(0)=0$ 得 $H^2(x)=x^4$。
+又 $f$ 非负，故 $H(x)=x^2$，所求平均值为 $\dfrac12H(2)=2$。
+
+\item \textbf{答案：}$-\dfrac12$。
+\[
+\lim_{x\to0}\frac{1-(1+x^2)\cos x}{x^2(1+x^2)}
+=\lim_{x\to0}\frac{1}{1+x^2}
+\left(\frac{1-\cos x}{x^2}-\cos x\right)=\frac12-1=-\frac12.
+\]
+
+\item \textbf{答案：}$y_{t+1}-y_t=t$。
+相应齐次差分方程的通解是任意常数，故归一化后方程可写为 $y_{t+1}-y_t=g(t)$。
+将特解 $y_t=\tfrac12 t(t-1)$ 代入，得 $g(t)=\tfrac12(t+1)t-\tfrac12t(t-1)=t$。
+
+\item \textbf{答案：}$-2$。
+对增广矩阵作初等行变换：
+\[
+\left(\begin{array}{rrr|r}
+1&1&-1&2k+1\\-1&-2&1&k+3\\1&-1&-1&3k-1
+\end{array}\right)
+\longrightarrow
+\left(\begin{array}{rrr|r}
+1&1&-1&2k+1\\0&-1&0&3k+4\\0&0&0&-5k-10
+\end{array}\right).
+\]
+原方程组有解当且仅当 $-5k-10=0$，所以 $k=-2$。
+
+\item \textbf{答案：}$\dfrac{\sqrt6}{4}$。
+由 $DX=DY=4$ 和 $\operatorname{Cov}(X,Y)=-1$，
+\[
+\operatorname{Cov}(X,Z)=4+a,\qquad \operatorname{Cov}(Y,Z)=-1-4a.
+\]
+令两者相等得 $a=-1$，故 $Z=X+Y$ 且 $DZ=4+4-2=6$。
+因此 $\rho_{XZ}=\dfrac{3}{\sqrt4\sqrt6}=\dfrac{\sqrt6}{4}$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[start=17]
+\item 对 $x>0$，方程的积分因子为 $e^{\sqrt x}$，故
+\[
+y(x)=e^{-\sqrt x}\left[\int e^{\sqrt x}\left(\frac{\sqrt x}{2}+1\right)dx+C\right].\tag*{（2 分）}
+\]
+令 $t=\sqrt x$，上式所含不定积分为
+$\int e^t(t^2+2t)\,dt=t^2e^t+C_0$，因此
+\[
+y(x)=x+Ce^{-\sqrt x}.\tag*{（6 分）}
+\]
+由 $y(1)=2$ 得 $C=e$，即 $y(x)=x+e^{1-\sqrt x}$。 \hfill（7 分）
+
+当 $x\to0^+$ 时 $y\to e$，无铅直渐近线。当 $x\to+\infty$ 时 $y\to+\infty$，
+且 $y-x=e^{1-\sqrt x}\to0$，故渐近线为 $y=x$。 \hfill（10 分）
+
+\item 令 $u=tx$，得到
+\[
+g(x)=\int_0^x f(u)\,du,\qquad g'(x)=f(x).\tag*{（2 分）}
+\]
+原方程化为 $f'(x)+f(x)=x$。 \hfill（4 分）
+
+两边乘以 $e^x$ 并积分，得 $f(x)=x-1+Ce^{-x}$。
+由 $f(0)=0$ 得 $C=1$，即 $f(x)=x-1+e^{-x}$。 \hfill（7 分）
+
+两曲线之差为 $f(x)-e^{-x}=x-1$，故以交点 $x=1$ 为界，
+\[
+S=\int_0^1[e^{-x}-f(x)]\,dx+\int_1^2[f(x)-e^{-x}]\,dx.\tag*{（10 分）}
+\]
+化简得 $S=\int_0^1(1-x)\,dx+\int_1^2(x-1)\,dx=\tfrac12+\tfrac12=1$。 \hfill（12 分）
+
+\item
+\begin{enumerate}
+\item 由 $f(0)=f(1)$ 及罗尔定理，存在 $\xi\in(0,1)$ 使得 $f'(\xi)=0$。 \hfill（2 分）
+
+又 $f''(x)<0$，故 $f'$ 严格递减，因而 $f'(x)>0$（$0<x<\xi$），
+$f'(x)<0$（$\xi<x<1$）。 \hfill（4 分）
+
+\item 以 $\xi$ 分段，写成
+\[
+\int_0^1\sqrt{1+[f'(x)]^2}\,dx=
+\int_0^\xi\sqrt{1+[f'(x)]^2}\,dx+
+\int_\xi^1\sqrt{1+[f'(x)]^2}\,dx.\tag*{（6 分）}
+\]
+对 $u\ne0$，有 $\sqrt{1+u^2}<1+|u|$。由上问两区间内 $f'$ 的符号，得
+\[
+\int_0^1\sqrt{1+[f'(x)]^2}\,dx<
+\int_0^\xi(1+f'(x))\,dx+\int_\xi^1(1-f'(x))\,dx.\tag*{（9 分）}
+\]
+右式为 $1+2f(\xi)-f(0)-f(1)=1+2f(\xi)\le3$，故原不等式成立。 \hfill（12 分）
+\end{enumerate}
+
+\item \textbf{方法一。}
+令 $x=1+r\cos\theta$、$y=1+r\sin\theta$。积分区域对应
+$0\le r\le\sqrt2$、$0\le\theta\le2\pi$，面积元素为 $r\,dr\,d\theta$。 \hfill（3 分）
+
+\begin{align*}
+\iint_D(x^2+x+y)\,dx\,dy
+&=\int_0^{2\pi}\!\!\int_0^{\sqrt2}
+ \bigl[(1+r\cos\theta)^2+2+r(\cos\theta+\sin\theta)\bigr]r\,dr\,d\theta\tag*{（6 分）}\\
+&=\int_0^{2\pi}\left[\cos^2\theta+
+  \frac{2\sqrt2}{3}(3\cos\theta+\sin\theta)+3\right]d\theta\tag*{（9 分）}\\
+&=\pi+6\pi=7\pi.\tag*{（12 分）}
+\end{align*}
+
+\textbf{方法二。}
+令 $u=x-1$、$v=y-1$，则 $D$ 化为 $D'=\{(u,v)\mid u^2+v^2\le2\}$。 \hfill（3 分）
+\[
+\iint_D(x^2+x+y)\,dx\,dy=\iint_{D'}(u^2+3u+v+3)\,du\,dv.\tag*{（6 分）}
+\]
+由 $D'$ 的对称性，$u,v$ 的积分均为零，且 $u^2$ 与 $v^2$ 的积分相等，故
+\[
+\iint_{D'}(u^2+3u+v+3)\,du\,dv=
+\tfrac12\iint_{D'}(u^2+v^2)\,du\,dv+3\iint_{D'}du\,dv.\tag*{（9 分）}
+\]
+换成极坐标计算得 $\tfrac12(2\pi)\int_0^{\sqrt2}r^3\,dr+3\pi(\sqrt2)^2=7\pi$。 \hfill（12 分）
+
+\item
+\begin{enumerate}
+\item 设 $\eta_3=(x_1,x_2,x_3)^{\mathrm T}$ 是属于特征值 $-1$ 的特征向量。
+由实对称矩阵不同特征值的特征向量相互正交，
+\[
+x_1+x_2+x_3=0,\qquad 2x_1+2x_2+x_3=0.
+\]
+解得 $x_3=0$、$x_1=-x_2$，故所求特征向量为 $k(-1,1,0)^{\mathrm T}$（$k\ne0$）。 \hfill（4 分）
+
+\item 将 $\eta_1,\eta_2$ 正交化：
+$\alpha_1=\eta_1$，
+$\alpha_2=\eta_2-\dfrac{\eta_2^{\mathrm T}\eta_1}{\eta_1^{\mathrm T}\eta_1}\eta_1
+=\tfrac13(1,1,-2)^{\mathrm T}$。
+取 $\eta_3=(-1,1,0)^{\mathrm T}$。将 $\alpha_1,\alpha_2,\eta_3$ 单位化后按列排列，得
+\[
+P=\begin{pmatrix}
+1/\sqrt3&1/\sqrt6&-1/\sqrt2\\
+1/\sqrt3&1/\sqrt6&1/\sqrt2\\
+1/\sqrt3&-2/\sqrt6&0
+\end{pmatrix},
+\qquad P^{\mathrm T}AP=\operatorname{diag}(1,1,-1).\tag*{（8 分）}
+\]
+由 $P^{\mathrm T}P=E$，得 $AP+P=P\operatorname{diag}(2,2,0)$。 \hfill（10 分）
+
+因此 $(AP+P)^{\mathrm T}(AP+P)=\operatorname{diag}(4,4,0)$，满足题意。 \hfill（12 分）
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item 由 $EX=\int_{\theta-1/2}^{\theta+1/2}x\,dx=\theta$，
+令 $EX=\overline X$，得 $\widehat\theta_M=\overline X=\dfrac1n\sum_{i=1}^nX_i$。 \hfill（2 分）
+
+对样本观测值 $x_1,\ldots,x_n$，似然函数为
+\[
+L(\theta)=\prod_{i=1}^n f(x_i;\theta)=
+\begin{cases}
+1,&\theta-\tfrac12\le\min_i x_i\le\max_i x_i\le\theta+\tfrac12,\\
+0,&\text{其他}.
+\end{cases}\tag*{（3 分）}
+\]
+由样本来自该总体，区间 $\bigl[X_{(n)}-\tfrac12,\ X_{(1)}+\tfrac12\bigr]$ 非空。
+满足
+\[
+X_{(n)}-\tfrac12\le\widehat\theta_L\le X_{(1)}+\tfrac12
+\tag*{（5 分）}
+\]
+的统计量均为最大似然估计量。
+
+\item $\dfrac{X_{(1)}+X_{(n)}}2$ 是最大似然估计区间的中点。 \hfill（6 分）
+
+在总体的支撑区间内，$F(x;\theta)=x-\theta+\tfrac12$，于是最小值与最大值的密度分别为
+\[
+f_{(1)}(x)=n\left(\theta+\tfrac12-x\right)^{n-1},
+\qquad f_{(n)}(x)=n\left(x-\theta+\tfrac12\right)^{n-1}.
+\tag*{（8 分）}
+\]
+两密度在支撑区间之外均为 $0$。分别令 $t=\theta+\tfrac12-x$ 和
+$t=x-\theta+\tfrac12$，可得
+\begin{align*}
+E[X_{(1)}]&=n\int_0^1\left(\theta+\tfrac12-t\right)t^{n-1}\,dt
+=\theta+\tfrac12-\frac{n}{n+1},\\
+E[X_{(n)}]&=n\int_0^1\left(\theta-\tfrac12+t\right)t^{n-1}\,dt
+=\theta-\tfrac12+\frac{n}{n+1}.\tag*{（10 分）}
+\end{align*}
+因此
+\[
+E\left[\frac{X_{(1)}+X_{(n)}}2\right]=\frac{E[X_{(1)}]+E[X_{(n)}]}2=\theta.
+\tag*{（12 分）}
+\]
+\end{enumerate}
+\end{enumerate}
