@@ -1,0 +1,248 @@
+% 据《【解析】25张宇四套卷数三.pdf》印刷页第 1--10 页整理（PDF 第 7--16 页）。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{C。} 简记 $\alpha=\alpha(x)$、$\beta=\beta(x)$。由 $\ln(1+\alpha)\sim\alpha$，
+    $\ln(1+\alpha)/\beta\to1$ 等价于 $\alpha/\beta\to1$。
+    对前者取指数，或对极限为 $\mathrm e$ 的幂式取对数，分别得到 \textcircled{1}、\textcircled{2}。
+    在 \textcircled{3} 中，$\alpha-\beta=o(\alpha)$ 给出 $\alpha/\beta\to1$，从而
+    \[
+      \frac{1-\cos\alpha}{\alpha\beta}
+      =\frac{1-\cos\alpha}{\alpha^2}\frac{\alpha}{\beta}\longrightarrow\frac12.
+    \]
+    对于 \textcircled{4}，取 $\alpha=x$、$\beta=-x$，极限成立，
+    但 $(\alpha-\beta)/\beta=-2$，故该命题为假。
+
+  \item \textbf{A。} 幂级数 $\sum_{n=1}^{\infty}a_nt^n$ 在 $t=2$ 处条件收敛，故收敛半径为 $2$。
+    逐项求导再乘以 $t$ 后，$\sum_{n=1}^{\infty}na_nt^n$ 的收敛半径仍为 $2$。
+    取 $t=x-1$，当 $x=2$ 时 $|t|=1<2$，所以绝对收敛。
+
+  \item \textbf{A。} 换元 $t=sx$ 得 $\overline f(x)=\int_0^1 f(sx)\,\mathrm ds$。
+    若 $f$ 为奇函数，此式直接给出 $\overline f(-x)=-\overline f(x)$，故 \textcircled{1} 成立。
+    对于 \textcircled{2}，取教材约定下的凹函数 $f(x)=x^2$，其平均值 $\overline f(x)=x^2/3$ 也是凹函数，
+    故该结论不成立。
+    对于 \textcircled{3}，取 $f(x)=\sin x$，则 $\overline f(x)=(1-\cos x)/x$。
+    它在 $x\to+\infty$ 时趋于零而在 $x=\pi$ 处非零，故无正周期。
+
+  \item \textbf{D。} 当 $t>0$ 时，平均成本条件给出
+    $\int_0^t C(s)\,\mathrm ds=t(1-t/2)C(t)$，故 $C(t)$ 在 $(0,1)$ 内可导。
+    两边求导得 $C(t)=(1-t)C(t)+t(1-t/2)C'(t)$，即
+    $(2-t)C'(t)=2C(t)$。于是 $[(2-t)^2C(t)]'=0$。
+    由连续性及 $C(0)=1$，得 $C(t)=4/(2-t)^2$。
+
+  \item \textbf{A。} $A^*\ne O$ 说明 $A$ 有非零的 $n-1$ 阶子式，因此 $r(A)\ge n-1$。
+    由 $AB=O$，$B$ 的列空间包含于 $A$ 的零空间，故 $r(B)\le n-r(A)\le1$。
+    又 $B\ne O$，所以 $r(B)=1$。
+
+  \item \textbf{B。} 方程组 (I) 的后两式线性无关，公共解为 $k(1,1,-1)^{\mathsf T}$。
+    方程组 (II) 两行且有三个未知数，必有非零解，故同解时 $\boldsymbol x=(1,1,-1)^{\mathsf T}$ 必是两组的解。
+    代入 (I) 的第一式得 $a=2$，代入 (II) 的第一式得 $b=1$。
+    此时两组都以 $\boldsymbol x$ 张成的直线为解空间，因为 (II) 的两行也线性无关。
+
+  \item \textbf{D。} 若 $P^{-1}A^{-1}P=B^{-1}$，两边取逆即得 $P^{-1}AP=B$。
+    相似矩阵可以是奇异矩阵，此时逆矩阵条件无法成立，所以 D 是充分非必要条件。
+    对于 A，取三阶矩阵 $A=\operatorname{diag}(1,0,0)$、$B$ 仅在 $(1,2)$ 位置有一个 $1$，
+    则 $A^*=B^*=O$，但 $A,B$ 的迹不同。
+    对于 B、C，取 $A=E_2$、$B=\begin{pmatrix}1&1\\0&1\end{pmatrix}$。
+    两者的特征多项式及各阶主子式之和分别相同，但 $E_2$ 与 $B$ 不相似。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{C。} 记 $Z=X_1-X_2$，则 $Z\sim N(0,2k\sigma^2)$。
+    由正态密度的对称性，
+    \[
+      E|Z|=2\int_0^\infty\frac{z}{2\sigma\sqrt{\pi k}}\,
+        \mathrm e^{-z^2/(4k\sigma^2)}\,\mathrm dz
+        =\frac{2\sigma\sqrt k}{\sqrt\pi}.
+    \]
+    令其等于 $\sigma$，得 $k=\pi/4$。
+
+  \item \textbf{D。} 由正态样本的性质，
+    \[
+      \frac1u\sum_{i=1}^nX_i^2\sim\chi^2(n),\qquad
+      \frac1u\sum_{i=1}^n(X_i-\overline X)^2\sim\chi^2(n-1).
+    \]
+    A、C 均缺少因子 $1/u$。因 $X_n-X_1\sim N(0,2u)$，
+    $(X_n-X_1)^2/(2u)\sim\chi^2(1)$，故 B 的倍数不对。
+    由 $\overline X\sim N(0,u/n)$ 得 $n\overline X^2/u\sim\chi^2(1)$。
+
+  \item \textbf{B。} $A_2$ 非负且 $E(A_2)=\mu_2$，由马尔可夫不等式，
+    \[
+      P\{A_2\le1\}=1-P\{A_2>1\}\ge1-\mu_2.
+    \]
+    样本独立给出 $\operatorname{Var}(A_2)=(\mu_4-\mu_2^2)/n$。
+    切比雪夫不等式对此方差给出的是 C 项所列概率的上界。
+    具体地，若 $X$ 在 $(0,1)$ 上均匀分布，则 $|A_2-\mu_2|<1$ 恒成立，
+    而 $0<\mu_2<1$ 且 $\operatorname{Var}(A_2)>0$，同时否定 A、C。
+    若 $X$ 在 $(1,1.1)$ 上均匀分布，则 $P\{A_2\ge1\}=1$，
+    而 $1<A_2<1.21$ 给出 $\operatorname{Var}(A_2)\le E[(A_2-1)^2]<1$，故 D 错误。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{答案为 $\dfrac13$。}
+    令 $u=x+y$，则 $u'=1+u^2$ 且 $u(0)=0$。
+    分离变量得 $\arctan u=x$，故原点附近 $y=\tan x-x$。
+    由 $\tan x=x+x^3/3+o(x^3)$，所求极限为 $1/3$。
+
+  \item \textbf{答案为 $\dfrac12-\dfrac{\sqrt3\pi}{12}$。}
+    由 $\mathrm d\sqrt{1-x^2}=-x\,\mathrm dx/\sqrt{1-x^2}$，分部积分得
+    \[
+      \int_0^{1/2}\frac{x\arcsin x}{\sqrt{1-x^2}}\,\mathrm dx
+      =\left[-\sqrt{1-x^2}\arcsin x\right]_0^{1/2}+\int_0^{1/2}\mathrm dx
+      =\frac12-\frac{\sqrt3\pi}{12}.
+    \]
+
+  \item \textbf{答案为 $y_x=C\cdot2^x-1$，其中 $C$ 为任意常数。}
+    由 $\Delta^2y_x=y_{x+2}-2y_{x+1}+y_x$，原式化为 $y_{x+2}-2y_{x+1}=1$。
+    平移指标后得 $y_{x+1}-2y_x=1$，即 $y_{x+1}+1=2(y_x+1)$，于是得到所求通解。
+
+  \item \textbf{答案为 $\dfrac1{6\mathrm e}$。}
+    积分区域 $0\le x\le1,\ x^3\le y\le x$ 也可写为 $0\le y\le1,\ y\le x\le\sqrt[3]y$。
+    交换积分次序，并令 $u=y^2$，得
+    \[
+      \int_0^1 x^2f(x)\,\mathrm dx
+      =\int_0^1\mathrm e^{-y^2}\int_y^{\sqrt[3]y}x^2\,\mathrm dx\,\mathrm dy
+      =\frac16\int_0^1(1-u)\mathrm e^{-u}\,\mathrm du
+      =\frac16\left[u\mathrm e^{-u}\right]_0^1=\frac1{6\mathrm e}.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item \textbf{答案为 $8$。}
+    由 $A_{ij}=(-1)^{i+j}M_{ij}$，所求为 $A_{31}-A_{32}+A_{33}-A_{34}$。
+    它等于将原行列式第三行换成 $(1,-1,1,-1)$ 后得到的行列式。
+    将第一行减去第三行的两倍，第四行减去第三行，得
+    \[
+      \begin{vmatrix}
+        0&1&0&5\\
+        0&1&-1&0\\
+        1&-1&1&-1\\
+        0&2&0&2
+      \end{vmatrix}
+      =\begin{vmatrix}1&0&5\\1&-1&0\\2&0&2\end{vmatrix}=8.
+    \]
+
+  \item \textbf{答案为 $\dfrac{31}{70}$。}
+    从 21 到 90 共有 $70$ 个整数，能被 $2$ 整除的有 $35$ 个，
+    能被 $9$ 整除的有 $\lfloor90/9\rfloor-\lfloor20/9\rfloor=8$ 个，
+    同时能被两者整除的有 $\lfloor90/18\rfloor-\lfloor20/18\rfloor=4$ 个。
+    由容斥原理，所求概率为 $(70-35-8+4)/70=31/70$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item \begin{enumerate}
+      \item 令 $y=0$，由 $x(0)=1$ 得 $0=\int_a^1\mathrm e^{-u^2}\,\mathrm du$。
+        因被积函数恒正，故 $a=1$。
+      \item 两边对 $y$ 求导，得
+        $1=\mathrm e^{-(x+y)^2}[x'(y)+1]$，
+        即 $x'(y)+1=\mathrm e^{(x+y)^2}$，所以 $x'(0)+1=\mathrm e$。
+        再求导，得到
+        \[
+          x''(y)=2(x+y)[x'(y)+1]\mathrm e^{(x+y)^2}.
+        \]
+        代入 $x(0)=1$，得 $x''(0)=2\mathrm e^2$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item \begin{enumerate}
+      \item $f'(x)=-\sin x+a$，由 $f'(5\pi/4)=0$，得 $a=-\sqrt2/2$。
+      \item 此时驻点为 $5\pi/4,7\pi/4$。由于 $f''(x)=-\cos x$，
+        两点分别为极小值点、极大值点。比较端点和驻点的函数值。
+        \[
+          \begin{aligned}
+            f(0)&=1,& f(2\pi)&=1-\sqrt2\pi,\\
+            f(5\pi/4)&=-\frac{\sqrt2}{2}\left(1+\frac{5\pi}{4}\right),&
+            f(7\pi/4)&=\frac{\sqrt2}{2}\left(1-\frac{7\pi}{4}\right).
+          \end{aligned}
+        \]
+        最大值为 $1$，最小值为 $-\dfrac{\sqrt2}{2}\bigl(1+\dfrac{5\pi}{4}\bigr)$。
+        其中 $f(2\pi)-f(5\pi/4)=\dfrac{\sqrt2}{2}(\sqrt2+1-3\pi/4)>0$，
+        因为 $\sqrt2>7/5$ 且 $\pi<22/7$。
+        由 $f''$ 在 $\pi/2$、$3\pi/2$ 两侧均变号，得两个拐点
+        \[
+          \left(\frac\pi2,-\frac{\sqrt2\pi}{4}\right),\qquad
+          \left(\frac{3\pi}{2},-\frac{3\sqrt2\pi}{4}\right).
+        \]
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item 记 $g(x,y)=x^2+y^2-\frac{\sqrt2}{2}(x+y)$，配方得
+    \[
+      g(x,y)=\left(x-\frac{\sqrt2}{4}\right)^2
+             +\left(y-\frac{\sqrt2}{4}\right)^2-\frac14.
+    \]
+    $D_1=\{(x,y)\mid g(x,y)\le0\}$ 是半径为 $1/2$ 的圆盘，圆心到原点的距离也为 $1/2$，
+    故 $D_1\subseteq D$。设 $D_2=D\setminus D_1$，则
+    $I=\iint_D g\,\mathrm d\sigma-2\iint_{D_1}g\,\mathrm d\sigma$。
+    \begin{center}
+      \input{../figures/q19-region.tex}
+    \end{center}
+    由 $D$ 的对称性，$x$、$y$ 的积分均为零。用极坐标得
+    \[
+      \iint_D g\,\mathrm d\sigma=2\pi\int_0^1 r^3\,\mathrm dr=\frac\pi2.
+    \]
+    以 $D_1$ 的圆心为极点，则
+    \[
+      \iint_{D_1}g\,\mathrm d\sigma
+      =2\pi\int_0^{1/2}\left(r^2-\frac14\right)r\,\mathrm dr=-\frac\pi{32}.
+    \]
+    故 $I=\dfrac\pi2+\dfrac\pi{16}=\dfrac{9\pi}{16}$。
+
+  \Needspace{10\baselineskip}
+  \item 当 $|x|<1$ 时，对 $1/(1+x)$ 的几何级数逐项求导，
+    并将 $\ln(2+x)$ 写成 $\ln2+\ln(1+x/2)$，得到
+    \[
+      \frac1{(1+x)^2}=\sum_{n=0}^\infty(-1)^n(n+1)x^n,\qquad
+      \ln(2+x)=\ln2+\sum_{n=1}^\infty\frac{(-1)^{n-1}}{n2^n}x^n.
+    \]
+    逐项相减有
+    \[
+      a_n=\begin{cases}
+        1-\ln2,&n=0,\\[0.3em]
+        (-1)^n\left(n+1+\dfrac1{n2^n}\right),&n\ge1.
+      \end{cases}
+    \]
+
+  \Needspace{12\baselineskip}
+  \item \begin{enumerate}
+      \item 配方得
+        \[
+          f=(x_1+x_2)^2+(x_2+x_3)^2+(x_1+ax_3)^2.
+        \]
+        由于 $x_1,x_2,x_3$ 均为实数，$f=0$ 当且仅当三个平方项都为零。
+        前两项给出 $x_1=x_3=-x_2$，第三项给出 $(1+a)x_3=0$。
+        因存在非零解，必有 $a=-1$，且所有非零解为
+        $\boldsymbol x=k(1,-1,1)^{\mathsf T}$，其中 $k\ne0$。
+      \item 当 $a=-1$ 时，令 $u=x_1+x_2$、$v=x_2+x_3$，则 $x_1-x_3=u-v$。
+        故 $f=u^2+v^2+(u-v)^2=(u+v)^2/2+3(u-v)^2/2$。
+        取 $y_1=(u+v)/\sqrt2$、$y_2=\sqrt{3/2}(u-v)$、$y_3=x_3$，
+        该变换可逆，因而规范形为 $y_1^2+y_2^2$。
+    \end{enumerate}
+
+  \Needspace{14\baselineskip}
+  \item \begin{enumerate}
+      \item 对于 $0<x<1$，有 $f_X(x)=1$，且条件密度为
+        $f_{Y\mid X}(y\mid x)=x^{-1}\mathrm e^{-y/x}$（$y>0$）。
+        因此联合密度为
+        \[
+          f_{X,Y}(x,y)=
+          \begin{cases}
+            \dfrac1x\mathrm e^{-y/x},&0<x<1,\ y>0,\\[0.4em]
+            0,&\text{其他}.
+          \end{cases}
+        \]
+      \item 在带状区域 $0<x<1,\ y>0$ 内，以 $y=x$ 为界拆分绝对值，如图所示。
+        \begin{center}
+          \input{../figures/q22-region.tex}
+        \end{center}
+        固定 $x$，在条件期望中令 $t=y/x$，有
+        \[
+          E(|X-Y|\mid X=x)
+          =x\left[\int_0^1(1-t)\mathrm e^{-t}\,\mathrm dt
+                  +\int_1^\infty(t-1)\mathrm e^{-t}\,\mathrm dt\right]
+          =\frac{2x}{\mathrm e}.
+        \]
+        对 $X$ 取期望，得到 $E(|X-Y|)=\int_0^1(2x/\mathrm e)\,\mathrm dx=1/\mathrm e$。
+    \end{enumerate}
+\end{enumerate}

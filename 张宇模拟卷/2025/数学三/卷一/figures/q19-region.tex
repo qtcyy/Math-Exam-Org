@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=2.1]
+  \pgfmathsetmacro{\centercoord}{sqrt(2)/4}
+  \fill[gray!22] (\centercoord,\centercoord) circle[radius=0.5];
+  \draw (0,0) circle[radius=1];
+  \draw (\centercoord,\centercoord) circle[radius=0.5];
+  \draw[->] (-1.15,0) -- (1.22,0) node[right] {$x$};
+  \draw[->] (0,-1.14) -- (0,1.19) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[below right] at (1,0) {$1$};
+  \node[above left] at (0,1) {$1$};
+  \node at (0.40,0.48) {$D_1$};
+  \node at (0.41,-0.48) {$D_2$};
+\end{tikzpicture}
