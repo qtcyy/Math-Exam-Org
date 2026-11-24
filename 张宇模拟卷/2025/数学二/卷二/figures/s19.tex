@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1.15]
+  \fill[black!9] (0,0) -- (1,0)
+    plot[domain=0:90,samples=48] ({cos(\x)},{sqrt(sin(\x))}) -- cycle;
+  \draw[->] (-1.35,0) -- (1.36,0) node[right] {$x$};
+  \draw[->] (0,-1.29) -- (0,1.32) node[above] {$y$};
+  \draw plot[domain=0:360,samples=129]
+    ({cos(\x)},{sign(sin(\x))*sqrt(abs(sin(\x)))});
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (1,0) {$1$};
+  \node[left] at (0,1) {$1$};
+  \node at (0.56,0.56) {$D_0$};
+\end{tikzpicture}
