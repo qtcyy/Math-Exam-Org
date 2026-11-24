@@ -1,0 +1,206 @@
+% 据《【解析】25张宇四套卷数一.pdf》实际第 24--35 页（书内标第 25--36 页）整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 函数在 $-1,0,1$ 之外连续。考察
+    $\ln f(x)=\dfrac{x+1}{x-1}(\ln|x|-\ln|x+1|)$。
+    当 $x\to-1$ 时，$(x+1)\ln|x+1|\to0$，故 $f(x)\to1$，是可去间断点。
+    当 $x\to0$ 时，$\ln f(x)\to+\infty$，所以 $f(x)\to+\infty$。
+    当 $x\to1^-$ 时，$\ln|x/(x+1)|\to-\ln2$，故 $f(x)\to+\infty$；
+    当 $x\to1^+$ 时，$f(x)\to0$。三个间断点中没有跳跃间断点。
+
+  \item \textbf{B。} 在 $|t|<1$ 时，几何级数逐项求导得
+    $\sum_{n=1}^{\infty}n t^{n-1}=1/(1-t)^2$。
+    乘以 $t$ 并令 $t=\mathrm e^{-1}$，得原级数之和为
+    $\mathrm e/(\mathrm e-1)^2$。
+
+  \item \textbf{C。} 记 $r=\sqrt{x^2+y^2}$。C 的条件给出
+    $f(x,y)-f(0,0)=o(r^2)=o(r)$，即 $f$ 在原点可微，且微分为零。
+    对于 A，取 $f(x,y)=x^2+y^2$（$(x,y)\ne(0,0)$），并令 $f(0,0)=1$，
+    则极限条件成立但函数不连续。对于 B，常函数 $f\equiv1$ 是反例。
+    对于 D，取 $f(x,y)=x^2+y^2$，相应的商恒为 $1$。
+
+  \item \textbf{C。} 记 $P=2x/(x^2+y^2)$、$Q=y/(x^2+y^2)$，则在原点之外
+    \[
+      Q_x-P_y=\frac{2xy}{(x^2+y^2)^2}.
+    \]
+    取 $L_1$ 为单位圆且方向为逆时针，参数化得 $a=0$。
+    将圆在第一象限的一段圆弧向外鼓出，其他部分保持不变，得到同向的 $L_2$。
+    在二者之间新增区域 $D$ 上，上式为正。由格林公式，
+    $b-a=\iint_D(Q_x-P_y)\,\mathrm dx\,\mathrm dy>0$。
+    因此两积分不必相等，且积分值会随曲线形状改变。
+
+  \item \textbf{B。} $\alpha_2,\alpha_3,\alpha_4$ 都在平面 $x+y=0$ 内，
+    因此无论参数如何取值，这三个向量都线性相关。
+    取 $b=1$ 时，$\det(\alpha_1,\alpha_2,\alpha_3)=1$，
+    $\det(\alpha_1,\alpha_2,\alpha_4)=-1$，所以 A、D 不一定成立。
+    取 $a=0,\ c=d=1$ 时，$\det(\alpha_1,\alpha_3,\alpha_4)=-2$，所以 C 也不一定成立。
+
+  \item \textbf{D。} 由 $A(A-E)=3E$，$A$ 可逆，原方程组只有零解。
+    另有 $(A+E)(A-2E)=A^2-A-2E=E$，故 $A+E$ 和 $A-2E$ 都可逆。
+    \begin{enumerate}[label=(\Alph*)]
+      \item 由 $A\boldsymbol x=B\boldsymbol x$，第二个块方程变成
+        $(A+E)B\boldsymbol x=\boldsymbol0$，故 $B\boldsymbol x=A\boldsymbol x=\boldsymbol0$。
+      \item 由 $A\boldsymbol x=-B\boldsymbol x$，第二个块方程变成
+        $(A-2E)B\boldsymbol x=\boldsymbol0$，结论同上。
+      \item 两个块方程相加得 $3A\boldsymbol x=\boldsymbol0$，故 $\boldsymbol x=\boldsymbol0$。
+      \item 第二个块方程是第一个左乘 $B$ 的结果，故它只要求
+        $(A+B)\boldsymbol x=\boldsymbol0$。例如取 $B=-A$，该方程对任意 $\boldsymbol x$ 都成立，
+        因此无法保证与原方程组同解。
+    \end{enumerate}
+
+  \item \textbf{A。} 若二次型矩阵为 $M$，题设说明
+    $P^{\mathsf T}MP=\operatorname{diag}(1,1,-2)$。$Q$ 的列向量依次对应特征值 $-2,1,1$，
+    改变特征向量的符号不影响对应的特征值，故新标准形为 $-2y_1^2+y_2^2+y_3^2$。
+
+  \item \textbf{C。} 在两组样本独立的通常取样设定下，
+    $\bar X-\bar Y\sim N(0,2\sigma^2/n)$。标准化得
+    \[
+      P\{|\bar X-\bar Y|>\sigma\}
+      =2\left[1-\Phi\left(\sqrt{n/2}\right)\right],
+    \]
+    只与 $n$ 有关。
+
+  \item \textbf{D（参考答案）。} 因为 $\alpha>1$，有 $\sqrt{\alpha}<\alpha$，故
+    $p=\int_0^{\sqrt{\alpha}}2x/\alpha^2\,\mathrm dx=1/\alpha$。
+    对正的样本观测值，似然在 $\alpha\ge X_{(n)}$ 的可行范围内与 $\alpha^{-2n}$ 成正比，
+    随 $\alpha$ 递减。当 $X_{(n)}>1$ 时，最大值在 $\widehat\alpha=X_{(n)}$ 处取得，
+    由最大似然估计的不变性，$\widehat p=1/X_{(n)}$。
+    当 $X_{(n)}\le1$ 时，按题设开参数域 $\alpha>1$，似然在 $\alpha\to1^+$ 时仅有上确界，
+    无最大似然估计。选项 D 对应样本最大值落在参数域内的情形。
+
+  \item \textbf{B。} 记 $\mu=E(X)$。由中心极限定理，用标准正态分布近似
+    $6(\bar X-\mu)$ 的抽样分布。由 $\Phi(1.96)=0.975$，
+    得到近似置信度为 $0.95$ 的区间
+    $\bigl(a-1.96/6,a+1.96/6\bigr)\approx(a-0.327,a+0.327)$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$-\frac16$。} 令 $t=1/n$。由
+    $\sin t/t=1-t^2/6+O(t^4)$，得 $\ln(\sin t/t)=-t^2/6+O(t^4)$。
+    除以 $t^2$ 后取极限，得到 $-1/6$。
+
+  \item \textbf{$1+\frac{\sqrt2}{2}$。} 分别对三个分量求相应的偏导，
+    \[
+      \operatorname{div}\boldsymbol u=2xy+\mathrm e^y z+\frac{xz}{\sqrt{1+z^2}}.
+    \]
+    代入 $(1,0,1)$ 即得结果。
+
+  \item \textbf{$y=-\frac34x^2+x+1$（$x\ge-2$）。} 令 $u=y+x^2$，有 $u'=\sqrt u$，$u(0)=1$。
+    在 $u>0$ 处积分得 $2\sqrt u=x+2$，在 $x\ge-2$ 上有
+    $u=(x+2)^2/4$，端点 $x=-2$ 处也满足原方程。减去 $x^2$ 即得 $y$。
+
+  \item \textbf{$\frac{4\sqrt6}{9}\pi$。} 由于 $\Gamma$ 在 $x,y,z$ 的轮换下不变，
+    \[
+      \oint_\Gamma(x^2+2y-z)\,\mathrm ds
+      =\frac13\oint_\Gamma\bigl[(x^2+y^2+z^2)+(x+y+z)\bigr]\,\mathrm ds
+      =\frac23\operatorname{length}(\Gamma).
+    \]
+    球心到平面的距离为 $d=1/\sqrt3$，故截圆半径 $r=\sqrt{1-d^2}=\sqrt{2/3}$。
+    \begin{center}
+      \input{../figures/s14.tex}
+    \end{center}
+    因此原积分为 $\frac23\cdot2\pi\sqrt{2/3}=\frac{4\sqrt6}{9}\pi$。
+
+  \item \textbf{$6$。} 设 $\boldsymbol e=(1,1,1)^{\mathsf T}$，由题意 $A^{-1}\boldsymbol e=2\boldsymbol e$。
+    又 $A^*=3A^{-1}$，故伴随矩阵的每行元素之和为 $6$。
+    第三行恰为 $(A_{13},A_{23},A_{33})$，所以所求和为 $6$。
+
+  \item \textbf{$\dfrac{3-2p}{p(2-p)}$。} 对 $k\ge1$，独立性给出
+    $P\{\min(X,Y)\ge k\}=(1-p)^{2(k-1)}$，
+    故 $\min(X,Y)$ 服从参数为 $1-(1-p)^2=p(2-p)$ 的几何分布。
+    由 $\max(X,Y)+\min(X,Y)=X+Y$，得
+    \[
+      E(\max\{X,Y\})=\frac2p-\frac1{p(2-p)}=\frac{3-2p}{p(2-p)}.
+    \]
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item
+    \begin{enumerate}
+      \item 交换积分次序，
+        \[
+          g(1)=-\int_0^1\!\mathrm dx\int_x^1\sin(t^2)\,\mathrm dt
+          =-\int_0^1 t\sin(t^2)\,\mathrm dt=\frac{\cos1-1}{2}.
+        \]
+      \item 对 $g(x)$ 和 $h(x)=x^2$ 在 $[0,1]$ 上应用柯西中值定理。
+        存在 $\xi\in(0,1)$，使
+        $\dfrac{f(\xi)}{2\xi}=\dfrac{g(1)-g(0)}{1-0}=\dfrac{\cos1-1}{2}$，
+        即 $f(\xi)=\xi(\cos1-1)$，代回 $f$ 的定义便得所证等式。
+    \end{enumerate}
+
+  \item 定义域为 $y>0$。对任意固定的 $y$，$x^2(2+y^2)\ge0$，等号仅在 $x=0$ 时成立。
+    令 $h(y)=y^2\ln y$，则 $h'(y)=y(2\ln y+1)$，
+    在 $0<y<\mathrm e^{-1/2}$ 时为负，在 $y>\mathrm e^{-1/2}$ 时为正。
+    因而唯一的极值在 $(0,\mathrm e^{-1/2})$ 处取得，为极小值 $-1/(2\mathrm e)$。
+    固定 $y$ 后，沿 $x$ 方向总能在任意邻域内增大函数值，故无极大值。
+
+  \item 记题设等式右侧的积分为 $a$，则 $f(x,y)=\mathrm e^{x^2+y^2}-a$，
+    具有 $f(x,y)=f(y,x)$ 的对称性。
+    在 $a$ 的积分表达式中交换 $x,y$，然后与原式取平均，得
+    \[
+      a=\iint_D\frac{(2x^2+1)+(2y^2+1)}{2(x^2+y^2+1)}f(x,y)\,\mathrm d\sigma
+      =\iint_D f(x,y)\,\mathrm d\sigma.
+    \]
+    再代入 $f$ 的表达式，以极坐标计算，
+    $a=2\pi\int_0^1\mathrm e^{r^2}r\,\mathrm dr-\pi a=\pi(\mathrm e-1)-\pi a$，
+    因此所求积分为 $\pi(\mathrm e-1)/(\pi+1)$。
+
+  \item
+    \begin{enumerate}
+      \item 方程等价于 $\dfrac{\mathrm d}{\mathrm dx}\bigl(y'-\dfrac1{2y}\bigr)=0$。
+        由 $y(1)=1$、$y'(1)=1/2$ 知积分常数为零，所以 $2yy'=1$。
+        再积分并代入 $y(1)=1$，得 $y^2=x$。取过 $(1,1)$ 的正支，故 $f(x)=\sqrt x$。
+      \item 旋转面为 $x=y^2+z^2$（$0<x\le1$）。
+        \begin{center}
+          \input{../figures/s20.tex}
+        \end{center}
+        由旋转曲面面积公式，
+        \[
+          S=2\pi\int_0^1\sqrt x\sqrt{1+\frac1{4x}}\,\mathrm dx
+          =\pi\int_0^1\sqrt{4x+1}\,\mathrm dx
+          =\frac{\pi}{6}(5\sqrt5-1).
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 若 $A+E$ 可逆，则右乘 $A+E$ 不改变秩，故题设推出 $\det(A+E)=0$。
+        计算得 $\det(A+E)=-2a(1+b)$，由 $a\ne0$ 得 $b=-1$。
+        另一方面，$AA^*=4E$，故 $\det A=4$。
+        代入 $b=-1$ 有 $\det A=2(a+1)$，解得 $a=1$。
+      \item 代入 $a=1,b=-1$，特征多项式为 $(\lambda-2)(\lambda+1)(\lambda+2)$。
+        对应于 $2,-1,-2$ 的特征向量可分别取
+        $(4,3,1)^{\mathsf T}$、$(-1,0,2)^{\mathsf T}$、$(0,-1,1)^{\mathsf T}$。
+        令
+        \[
+          P=\begin{pmatrix}4&-1&0\\3&0&-1\\1&2&1\end{pmatrix},\qquad
+          \Lambda=P^{-1}AP=\operatorname{diag}(2,-1,-2).
+        \]
+        由 $A^*=4A^{-1}$ 得
+        $P^{-1}(A^3+A^*)P=\Lambda^3+4\Lambda^{-1}=\operatorname{diag}(10,-5,-10)$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 按随机停车时轮角均匀的设定，记点 $P$ 的半径方向与水平向右方向的夹角为
+        $\Theta\sim U(0,2\pi)$，则 $X=1+\sin\Theta$。
+        \begin{center}
+          \input{../figures/s22.tex}
+        \end{center}
+        当 $0<x<2$ 时，圆周上满足 $\sin\Theta\le x-1$ 的弧长为
+        $\pi+2\arcsin(x-1)$，故 $F_X(x)=\frac12+\frac1\pi\arcsin(x-1)$。
+        在 $x\le0$ 时 $F_X(x)=0$，在 $x\ge2$ 时 $F_X(x)=1$。求导得
+        \[
+          f_X(x)=
+          \begin{cases}
+            \dfrac{1}{\pi\sqrt{1-(x-1)^2}},&0<x<2,\\
+            0,&\text{其他}.
+          \end{cases}
+        \]
+      \item 由角度均匀性，$E(\sin\Theta)=0$，$E(\sin^2\Theta)=1/2$，
+        所以 $E(X)=1$ 且 $D(X)=D(\sin\Theta)=1/2$。
+    \end{enumerate}
+\end{enumerate}

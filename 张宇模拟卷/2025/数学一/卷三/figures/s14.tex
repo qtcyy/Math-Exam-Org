@@ -1,0 +1,9 @@
+\begin{tikzpicture}[scale=1.15]
+  \draw (0,0) circle[radius=1.2];
+  \draw[dashed] (0,0.69) ++(0.98,0) arc[start angle=0,end angle=180,x radius=0.98,y radius=0.23];
+  \draw (0,0.69) ++(-0.98,0) arc[start angle=180,end angle=360,x radius=0.98,y radius=0.23];
+  \draw (0,0) node[below] {$O$} -- node[left] {$d$} (0,0.69) coordinate (C);
+  \draw (C) -- node[above] {$r$} (0.98,0.69) coordinate (P)
+    -- node[below right] {$1$} (0,0);
+  \draw (0,0.57) -- (0.12,0.57) -- (0.12,0.69);
+\end{tikzpicture}

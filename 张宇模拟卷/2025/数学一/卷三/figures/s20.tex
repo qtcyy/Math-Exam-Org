@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=1.1]
+  \draw[->] (-0.35,0) -- (3.15,0) node[right] {$x$};
+  \draw[dashed] (2.3,0.98) arc[start angle=90,end angle=270,x radius=0.21,y radius=0.98];
+  \draw (2.3,-0.98) arc[start angle=270,end angle=450,x radius=0.21,y radius=0.98];
+  \draw plot[domain=-1:1,samples=41] ({2.3*\x*\x},{0.98*\x});
+  \node[below left] at (0,0) {$O$};
+  \node[below right] at (2.35,0) {$1$};
+\end{tikzpicture}
