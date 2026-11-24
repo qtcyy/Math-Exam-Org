@@ -1,0 +1,180 @@
+% 据解析分册（数学一）卷（六）第 65--78 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{B。} 将 $\sin x/x$ 在 $0$ 处连续延拓。令
+    $F(t)=\int_1^t(\sin x/x)\,\mathrm dx$，原式是 $F$ 在 $[0,1]$ 上的黎曼和极限。
+    由 $F(1)=0$ 和分部积分，
+    \[
+      \int_0^1F(t)\,\mathrm dt
+      =[tF(t)]_0^1-\int_0^1\sin t\,\mathrm dt=\cos 1-1.
+    \]
+
+  \item \textbf{C。} 令 $h=f-g$，则 $h(x_0)=0$、$h'(x_0)<0$。
+    由导数定义，$x$ 充分接近但不等于 $x_0$ 时，$h(x)/(x-x_0)<0$。
+    故 $x<x_0$ 时有 $f(x)>g(x)$，$x>x_0$ 时有 $f(x)<g(x)$。
+
+  \item \textbf{A。} 任意两解之差是齐次方程的解，因此齐次方程的所有解都必须有界。
+    特征方程 $r^2+ar+1=0$ 的两根之积为 $1$、和为 $-a$，由此知
+    $a>0$ 时两根实部为负，$a=0$ 时为一对单纯虚根，$a<0$ 时存在实部为正的根。
+    因此齐次解全有界当且仅当 $a\ge0$。
+    非齐次项 $(x+1)\mathrm e^{bx}$ 对应的特解为
+    $x^k(Ax+B)\mathrm e^{bx}$，其中 $k$ 为 $b$ 作为特征根的重数（非特征根时为 $0$），且 $A\ne0$。
+    该特解有界当且仅当 $b<0$，合得 $a\ge0,\ b<0$。
+
+  \item \textbf{D。} 记 $\mathrm dx$ 和 $\mathrm dy$ 的系数分别为 $P,Q$。由全微分的必要条件，
+    \[
+      P_y-Q_x=\frac{-4xy[(a+1)x+(b+1)y]}{(x^2+y^2)^3}=0,
+    \]
+    比较系数得 $a=b=-1$。此时原式正是 $u=(x-y)/(x^2+y^2)$ 的全微分。
+
+  \item \textbf{C。} 因 $\det(AB)=\det(BA)$ 且两者秩不同，有 $r(AB)\le2$、$r(BA)\le1$。
+    又 $ABA=A(BA)$、$BAB=(BA)B$，所以
+    $r(ABA)+r(BAB)\le 2r(BA)\le2$。将两矩阵叠放得到的系数矩阵秩小于 $3$，
+    故第二个结论成立。对第一个结论，取
+    \[
+      A=\begin{pmatrix}0&1&0\\1&0&0\\0&0&0\end{pmatrix},
+      \qquad B=\begin{pmatrix}1&0&0\\0&0&1\\0&0&0\end{pmatrix}.
+    \]
+    此时 $AB\boldsymbol{x}=(x_3,x_1,0)^{\mathsf T}$，
+    $BA\boldsymbol{x}=(x_2,0,0)^{\mathsf T}$，秩分别为 $2,1$，却只有零公共解。
+
+  \item \textbf{C。} 选项 C 的第二个矩阵等于第一个矩阵减 $E$。
+    第一个矩阵是实对称矩阵，能正交对角化，同一变换也将第二个矩阵对角化。
+    其余选项中各对矩阵的乘积交换次序后不相等，而能同时相似对角化的两个矩阵必可交换。
+
+  \item \textbf{B。} 若 $AB=AC$ 且 $B\ne C$，则 $B-C$ 的任一非零列是 $A$ 的零空间中的非零向量。
+    反过来，可将这样的向量作为 $B-C$ 的一列、其余列取零。
+    因此题设的存在性等价于 $\det A=0$。计算得 $\det A=4(a-1)(a-7)$，
+    故 $a=1$ 可以保证存在性，但 $a=7$ 也可以，选 B。
+
+  \item \textbf{D（参考答案）。} 由 $\alpha>1$ 知 $\sqrt\alpha<\alpha$，故
+    $p=\int_0^{\sqrt\alpha}2x/\alpha^2\,\mathrm dx=1/\alpha$。
+    对正的样本值，似然在 $\alpha\ge X_{(n)}$ 时与 $\alpha^{-2n}$ 成正比，其余时候为零。
+    若 $X_{(n)}>1$，最大似然估计为 $\widehat\alpha=X_{(n)}$，从而 $\widehat p=1/X_{(n)}$。
+    若 $X_{(n)}\le1$，似然的上确界在 $\alpha\downarrow1$ 时达到极限，
+    在原题参数空间 $\alpha>1$ 内无最大值。此情形有正概率，因而选项 D 须带上述条件。
+
+  \item \textbf{A。} 令 $t=(x-\mu)/\sigma$。由归一化条件，
+    \[
+      C=\int_{-\mu/\sigma}^\infty\varphi(t)\,\mathrm dt=\Phi(\mu/\sigma).
+    \]
+    又 $\varphi'(t)=-t\varphi(t)$，因此
+    \[
+      EX=\mu+\frac{\sigma}{C}\int_{-\mu/\sigma}^\infty t\varphi(t)\,\mathrm dt
+        =\mu+\frac{\sigma\,\varphi(\mu/\sigma)}{\Phi(\mu/\sigma)}.
+    \]
+
+  \item \textbf{B。} 记 $v=DX=DZ$，则 $DY=4v$。
+    由 $\rho_{XY}=-1$，$Y-EY=-2(X-EX)$ 几乎处处成立，故
+    $\operatorname{Cov}(Y,Z)=-2\operatorname{Cov}(X,Z)=-v$。
+    因此 $D(Y+Z)=4v+v-2v=3v$，
+    而 $\operatorname{Cov}(X,Y+Z)=-2v+v/2=-3v/2$，所求相关系数为 $-\sqrt3/2$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$1$。} 通分得
+    \[
+      \frac{2+x}{\sin x}-\frac2x
+      =\frac{x^2+2(x-\sin x)}{x\sin x}.
+    \]
+    因 $x-\sin x=O(x^3)$ 且 $x\sin x\sim x^2$，极限为 $1$。
+
+  \item \textbf{$\sqrt x-1$。} 两边求导并用 $g(f(x))=x$，得
+    $xf'(x)=\sqrt x/2$，故 $f(x)=\sqrt x+C$。
+    当 $x=4$ 时，原等式右端为零。$g$ 在所取的反函数定义域上为正，
+    故从 $1$ 到 $f(4)$ 的积分为零只能是 $f(4)=1$，于是 $C=-1$。
+
+  \item \textbf{$(1-\sqrt2,1+\sqrt2)$。} 对 $x\ne1$，相邻项绝对值之比趋于 $(x-1)^2/2$。
+    当 $|x-1|<\sqrt2$ 时绝对收敛（$x=1$ 时各项全为零），当 $|x-1|>\sqrt2$ 时发散。
+    两端点处通项为 $(-1)^n n$，不趋于零，故均不纳入。
+
+  \item \textbf{$-32\pi$。} 先对 $z$ 积分，得到 $-x^2(x^2+y^2)^2$。
+    在圆盘 $x^2+y^2\le4$ 上改用极坐标，原积分为
+    \[
+      -\int_0^{2\pi}\cos^2\theta\,\mathrm d\theta\int_0^2 r^7\,\mathrm dr=-32\pi.
+    \]
+
+  \item \textbf{$1/2$。} 三个平方项的系数矩阵为
+    $C=\begin{pmatrix}1&-1&1\\0&1&-a\\1&0&a\end{pmatrix}$。
+    二次型矩阵为 $C^{\mathsf T}C$，其秩等于 $r(C)$，因为两者零空间相同。
+    前两行线性无关，故秩恰为 $2$ 当且仅当 $\det C=2a-1=0$，即 $a=1/2$。
+
+  \item \textbf{$4/9$。} 由容斥公式，$P(BC)=1/3+1/3-2/3=0$，故 $P(ABC)=0$。
+    又 $A,B$ 独立，故 $P(AB\cup C)=P(A)P(B)+P(C)-P(ABC)=4/9$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 令 $u=1/x$。当 $x\to+\infty$ 时，$u\to0^+$，且
+    \[
+      1+\int_0^u\mathrm e^{t^2}\,\mathrm dt=1+u+O(u^3),\qquad
+      1-\mathrm e^u=-u(1+u/2+O(u^2)).
+    \]
+    因此 $y=-1/u-1/2+O(u)=-x-1/2+O(1/x)$，所求斜渐近线为 $y=-x-1/2$。
+
+  \item 按原卷术语，曲线为凸表示 $y''\le0$。由曲率公式，
+    $-y''/[1+(y')^2]^{3/2}=y/(2-y^2)^{3/2}$。
+    两边乘以 $y'$，可写成
+    \[
+      \frac{\mathrm d}{\mathrm dx}\frac1{\sqrt{1+(y')^2}}
+      =\frac{\mathrm d}{\mathrm dx}\frac1{\sqrt{2-y^2}}.
+    \]
+    由 $y(0)=0$、$y'(0)=1$，积分常数为零，故 $(y')^2=1-y^2$。
+    由于 $y'(0)>0$，起初取正号，积分得 $\arcsin y=x$。
+    若 $y'$ 首次为零，则 $y=1$，而依此式首次到达 $y=1$ 要到 $x=\pi/2>1$，
+    所以在整个区间内 $y=\sin x$（$0\le x\le1$）。
+
+  \item 由 $f$ 连续，积分等式两边可求导，得 $f'+f=\mathrm e^x$，且 $f(0)=1$。
+    用积分因子 $\mathrm e^x$ 解得 $f=(\mathrm e^x+\mathrm e^{-x})/2$。
+    将两个指数函数展开，奇次项相消，得到
+    \[
+      f(x)=\sum_{n=0}^\infty\frac{x^{2n}}{(2n)!},\qquad x\in\mathbb R.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item 记 $r=\sqrt{x^2+y^2}$。圆锥下侧的有向面积元为
+    $(x/r,y/r,-1)\,\mathrm dx\,\mathrm dy$，在 $r>0$ 时可将原式写为
+    \[
+      \iint_{r\le1}\left(\frac{x^3}{r}+\frac{y}{r}-\frac{\mathrm e^2}{r}\right)
+        \mathrm dx\,\mathrm dy .
+    \]
+    在去掉原点附近小圆盘的积分区域上，前两项分别关于 $x$、$y$ 为奇函数，积分为零。
+    最后一项改用极坐标，其奇点处可积，故取极限得
+    $-\mathrm e^2\int_0^{2\pi}\mathrm d\theta\int_0^1\mathrm dr=-2\pi\mathrm e^2$。
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $A^*$ 与 $B$ 相似故具有相同的特征多项式。由于
+        \[
+          \det(\lambda E-A^*)=(\lambda+1)(\lambda^2-9+2a),\qquad
+          \det(\lambda E-B)=(\lambda+1)^2(\lambda-1),
+        \]
+        比较系数得 $a=4$。
+      \item $B^2=E$，所以 $(A^*)^2=E$。又 $\det B=1$，
+        故 $(\det A)^2=\det A^*=1$，由 $\det A>0$ 得 $\det A=1$。
+        从 $AA^*=E$ 知 $A=(A^*)^{-1}=A^*$，且 $A^2=E$。因此
+        \[
+          A^{99}=A=\begin{pmatrix}3&2&-2\\0&-1&0\\4&2&-3\end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 记 $S=\sum_{j=1}^N X_j$（$N=0$ 时为零）。
+        按参考解析采用的独立顾客模型，给定 $N=m$ 后各 $X_j$ 相互独立且仍服从 $B(n,p)$。
+        因而 $S\mid(N=m)\sim B(mn,p)$，即
+        \[
+          P(S=k\mid N=m)=\binom{mn}{k}p^k(1-p)^{mn-k},
+          \qquad k=0,1,\ldots,mn.
+        \]
+        原题仅写出每个 $X_j$ 与 $N$ 独立，单凭这一条件无法确定该分布。
+        例如令所有 $X_j$ 都等于同一个与 $N$ 独立的 $B(n,p)$ 随机变量 $U$，则 $S\mid(N=m)$ 与 $mU$ 同分布。
+      \item 由条件期望的线性性及每个 $X_j$ 与 $N$ 独立，
+        $E(S\mid N=m)=\sum_{j=1}^m E(X_j\mid N=m)=mnp$，所以 $E(S\mid N)=nNp$。
+      \item 由全期望公式，$ES=E(nNp)=np\lambda$。
+    \end{enumerate}
+\end{enumerate}
