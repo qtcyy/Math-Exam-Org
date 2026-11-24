@@ -1,0 +1,180 @@
+% 据解析分册（数学一）卷（七）第 79--93 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{D。} 分母只在 $x=-\ln2$ 为零，且此时分子非零，故 $x=-\ln2$ 是铅直渐近线。
+    又 $\lim_{x\to+\infty}y=1/2$、$\lim_{x\to-\infty}y=-1$，故还有两条水平渐近线
+    $y=1/2$ 和 $y=-1$，合计三条。
+
+  \item \textbf{C（必然可微的是前三个）。}
+    令 $h=(\Delta x,\Delta y)$，记 $f(P_0+h)=L(h)+o(\lVert h\rVert)$，
+    其中 $L$ 为 $f$ 的微分。由连续性，$g(P_0+h)=g(P_0)+o(1)$。
+    因此 $F_1=O(\lVert h\rVert^2)$，
+    $F_2=g(P_0)L(h)+o(\lVert h\rVert)$，
+    $F_3=|g(P_0)|L(h)+o(\lVert h\rVert)$，故三者均可微。
+    取 $P_0=(0,0)$、$f=x$、$g=1+|y|$，则 $F_4=|x|(1+|y|)$ 在原点不可微。
+    题面 C 的「只有」按「只有这三个一定可微」理解。
+    若 $g(P_0)=0$ 或 $L=0$，则 $F_4$ 也可微，此时其微分为零。
+
+  \item \textbf{A。} 由根值法，两个幂级数的收敛半径均为 $1$。
+    第一个级数在 $x-a=1$ 时发散，因为 $1/\ln(n+2)\ge 1/(n+2)$，
+    在 $x-a=-1$ 时按交错级数判别法条件收敛。因此 $-2-a=-1$，即 $a=-1$。
+    第二个级数在 $x=1/2$ 时与中心的距离为 $3/2>1$，故发散。
+
+  \item \textbf{A。} 用柱坐标 $x=r\cos\theta$、$y=r\sin\theta$。
+    给定 $1\le z\le2$ 时，截面是半径为 $z$ 的圆盘，故 $0\le r\le z$、$0\le\theta\le2\pi$。
+    体积元为 $r\,\mathrm dr\,\mathrm d\theta\,\mathrm dz$，代入即得选项 A。
+
+  \item \textbf{B。} 记 $M=\begin{pmatrix}O&A\\B&C\end{pmatrix}$。
+    交换两组各 $3$ 列，得到一个分块下三角矩阵，故 $\det M=-\det A\det B$。
+    又由分块乘法可验证
+    \[
+      M^{-1}=\begin{pmatrix}-B^{-1}CA^{-1}&B^{-1}\\A^{-1}&O\end{pmatrix}.
+    \]
+    将其乘以 $\det M$，并用 $A^*=(\det A)A^{-1}$、$B^*=(\det B)B^{-1}$，
+    得
+    \[
+      M^*=\begin{pmatrix}B^*CA^*&-|\!A\!|B^*\\-|\!B\!|A^*&O\end{pmatrix}.
+    \]
+
+  \item \textbf{C。} 由 $Q\boldsymbol y=P\boldsymbol z$，
+    将等式两边按基 $\boldsymbol e_1,\boldsymbol e_2,\boldsymbol e_3$ 比较系数，得
+    $y_1=z_3$、$y_2=z_1$、$y_3=-z_2$。故 $y_1^2-y_2^2=-z_1^2+z_3^2$。
+
+  \item \textbf{B。} $C$ 与 $E$ 合同等价于 $C$ 正定。对任意 $\boldsymbol{x}$，
+    $\boldsymbol{x}^{\mathsf T}C\boldsymbol{x}=(B\boldsymbol{x})^{\mathsf T}A(B\boldsymbol{x})$。
+    由于 $A$ 正定，此值严格为正当且仅当 $B\boldsymbol{x}\ne\boldsymbol0$。
+    因此 $C$ 正定等价于 $B\boldsymbol{x}=\boldsymbol0$ 只有零解。
+
+  \item \textbf{A。} 由乘法公式，题设等价于 $P(B)=P(A_1B)+P(A_2B)$。
+    两边除以 $P(B)$ 即得第二个结论。为排除其余结论，取三个等可能结果
+    $\{1,2,3\}$，令 $B=\{1,2\}$，$A_1=A_2=\{1\}$。
+    该例满足题设，但 $A_1,A_2$ 不是完备事件组，它们在 $\overline B$ 下的条件概率和为零，
+    且 $P((A_1\cup A_2)\mid B)=1/2$。所以只有第二个结论成立。
+
+  \item \textbf{C。} $X\sim B(2,1/6)$、$Y\sim B(2,1/3)$，故 $DX=5/18$、$DY=4/9$。
+    将 $X,Y$ 各写为两次试验的指示变量之和。不同次试验的指示变量独立，
+    而同次试验的两个事件互斥，协方差为 $0-(1/6)(1/3)=-1/18$。
+    因此 $\operatorname{Cov}(X,Y)=-1/9$，相关系数为 $-\sqrt{10}/10$。
+
+  \item \textbf{D。} 由 $EX_i=DX_i=\lambda$ 和样本独立性，
+    \[
+      ET_1=\lambda,\quad ET_2=\lambda+\frac{\lambda}{n},\qquad
+      DT_1=\frac{\lambda}{n},\quad DT_2=\frac{\lambda}{n-1}+\frac{\lambda}{n^2}.
+    \]
+    由 $\lambda>0$、$n\ge2$，得 $ET_1<ET_2$ 且 $DT_1<DT_2$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\dfrac{x}{\mathrm e^x-x}+C$。}
+    对 $x/(\mathrm e^x-x)$ 求导，分子化为
+    $(\mathrm e^x-x)-x(\mathrm e^x-1)=\mathrm e^x(1-x)$，即得被积函数。
+    因 $\mathrm e^x\ge1+x$，分母在整个实轴上非零。
+
+  \item \textbf{$a<-\mathrm e/6$ 或 $a>0$。} $y''=\mathrm e^x+6ax$。
+    当 $a>0$ 时，$y''$ 严格递增，从负值变到正值，故有拐点。
+    当 $a=0$ 时，$y''$ 恒正。当 $a<0$ 时，$x\le0$ 上 $y''>0$，
+    而在 $x>0$ 上，$y''$ 的符号由 $\mathrm e^x/x+6a$ 决定。
+    函数 $\mathrm e^x/x$ 在 $x=1$ 取最小值 $\mathrm e$，且在 $0^+$、$+\infty$ 两端都趋于无穷。
+    所以仅当 $-6a>\mathrm e$ 时有变号零点。等号时只在 $x=1$ 取零，符号不变。
+
+  \item \textbf{$\dfrac{125\sqrt5-1}{420}$。}
+    曲面投影为单位圆盘，且 $\mathrm dS=\sqrt{1+4(x^2+y^2)}\,\mathrm dx\,\mathrm dy$。
+    由四个象限的对称性，用极坐标得
+    \[
+      \iint_\Sigma |xyz|\,\mathrm dS
+      =4\int_0^{\pi/2}\sin\theta\cos\theta\,\mathrm d\theta
+          \int_0^1r^5\sqrt{1+4r^2}\,\mathrm dr
+      =2\int_0^1r^5\sqrt{1+4r^2}\,\mathrm dr.
+    \]
+    令 $t=\sqrt{1+4r^2}$，化为 $\frac1{32}\int_1^{\sqrt5}(t^2-1)^2t^2\,\mathrm dt$。
+    展开后逐项积分，即得所求。
+
+  \item \textbf{$-\sqrt2$。} 在 $(1,0,-1)$ 处，梯度为 $(-1,0,1)$。
+    方向导数等于梯度与单位方向向量的内积，在反梯度方向取最小值 $-\lVert\nabla f\rVert=-\sqrt2$。
+
+  \item \textbf{$k<0$ 且 $k\ne-2$。} $A$ 的特征值为 $-3,-2,3$，$B$ 的特征值为 $-3,3,k$。
+    两矩阵实对称，由惯性定理，它们合同当且仅当正、负特征值的个数分别相等，即 $k<0$。
+    实对称矩阵可对角化，故在这个条件下它们相似当且仅当 $k=-2$，所以还须排除该值。
+
+  \item \textbf{$1/7$。} 由概率非负且总和为 $1$，可知 $a>1$，且
+    $\sum_{k=1}^\infty a^{-k}=1/(a-1)=1$，得 $a=2$。于是所求概率为
+    $\sum_{j=1}^\infty 2^{-3j}=(1/8)/(1-1/8)=1/7$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由 $f(0)=0$ 且 $f$ 在原点可导，$\lim_{x\to0}f(x)/x=f'(0)$。
+    由差商和洛必达法则，
+    \[
+      g'(0)=\lim_{x\to0}\frac{g(x)-g(0)}x
+      =\lim_{x\to0}\frac{\int_0^x tf(t)\,\mathrm dt}{x^3}
+      =\lim_{x\to0}\frac{f(x)}{3x}=\frac13 f'(0).
+    \]
+    对 $x\ne0$，由微积分基本定理和乘积法则，
+    $g'(x)=f(x)/x-2x^{-3}\int_0^x tf(t)\,\mathrm dt$。
+    两项的极限分别为 $f'(0)$ 和 $-2f'(0)/3$，故 $\lim_{x\to0}g'(x)=g'(0)$。
+
+  \item
+    \begin{enumerate}
+      \item 换元 $x=t+1$，由 $f(t+1)=-f(t)$ 得
+        $\int_0^1 f(x)\,\mathrm dx=-\int_{-1}^0 f(t)\,\mathrm dt$，所以 $\int_{-1}^1 f(x)\,\mathrm dx=0$。
+      \item 由定义及第一问，有 $F(-1)=F(0)=F(1)=0$。又因 $f$ 可导，$F$ 二阶可导。
+        分别在 $[-1,0]$、$[0,1]$ 上用罗尔定理，得
+        $\xi_1\in(-1,0)$、$\xi_2\in(0,1)$，使 $F'(\xi_1)=F'(\xi_2)=0$。
+        再对 $F'$ 在 $[\xi_1,\xi_2]$ 上用罗尔定理，得某个 $\xi\in(\xi_1,\xi_2)$ 满足 $F''(\xi)=0$。
+    \end{enumerate}
+
+  \item 移项配方得 $\iint_D(z_x-xz)^2\,\mathrm dx\,\mathrm dy=0$。
+    因被积函数连续且非负，且该等式对任意有界区域成立，故 $z_x-xz=0$ 处处成立。
+    乘以积分因子 $\mathrm e^{-x^2/2}$，得
+    $\partial_x(z\mathrm e^{-x^2/2})=0$，故 $z\mathrm e^{-x^2/2}=C(y)$。
+    由 $z(0,y)=y^2$，得 $z(x,y)=y^2\mathrm e^{x^2/2}$。
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 当 $x\ne1$ 时，方程给出 $\bigl(y/(1-x)^2\bigr)'=0$。
+        由 $y(0)=1$，得在 $x<1$ 的分支上 $y(x)=(1-x)^2$，且由连续性 $y(1)=0$。
+        因此在本题积分涉及的 $[0,1]$ 上，$y(x)=(1-x)^2$。
+        若将解延伸到 $x>1$，则可取 $y(x)=C(x-1)^2$，初值不能确定该分支的常数 $C$。
+      \item 对 $t\in[0,1]$ 有 $0\le\sin t\le\sin 1<1$，故
+        \[
+          0\le a_n(1)\le(\sin 1)^n\int_0^1(1-t)^2\,\mathrm dt
+          =\frac13(\sin 1)^n.
+        \]
+        由等比级数的收敛性和比较判别法，$\sum_{n=1}^\infty a_n(1)$ 收敛。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $g(\boldsymbol{x})=(x_1-x_2)^2+x_2^2$，取
+        $D=\begin{pmatrix}1&-1\\0&1\end{pmatrix}$，则 $D^{\mathsf T}D=B$，且 $\det D=1$。
+      \item 令 $u=x_1-x_2$、$v=x_2$，则
+        $\frac{f(\boldsymbol{x})}{g(\boldsymbol{x})}=\frac{(u-v)^2}{u^2+v^2}\le2$。
+        当 $u=-v\ne0$ 时取等号，例如 $\boldsymbol{x}=(0,1)^{\mathsf T}$。
+        所以所求最大值为 $2$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 按参考解析，设各服务器寿命独立同分布。
+        已观察到的 $k$ 次故障贡献密度项，其余 $n-k$ 台仅知道寿命超过 $t_k$，贡献生存概率项。
+        记 $U=\sum_{i=1}^k t_i+(n-k)t_k$，忽略与 $\theta$ 无关的因子，似然为
+        \[
+          L(\theta)\propto
+          \prod_{i=1}^k\left(\theta^{-1}\mathrm e^{-t_i/\theta}\right)
+          \bigl(\mathrm e^{-t_k/\theta}\bigr)^{n-k}
+          =\theta^{-k}\mathrm e^{-U/\theta}.
+        \]
+        对数似然的导数为 $(U-k\theta)/\theta^2$。在 $U>0$ 时，
+        它在 $\theta=U/k$ 的两侧由正变负，所以
+        $\widehat\theta=\bigl[\sum_{i=1}^k t_i+(n-k)t_k\bigr]/k$。
+      \item 当 $k=n$ 时，$\widehat\theta_n=\frac1n\sum_{i=1}^n T_i$。
+        排序不改变寿命之和，而每台服务器的期望寿命为 $\theta$，
+        因此 $E\widehat\theta_n=\theta$，是无偏估计。
+    \end{enumerate}
+\end{enumerate}
