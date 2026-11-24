@@ -1,0 +1,338 @@
+\section*{一、选择题}
+\begin{enumerate}
+\item \textbf{答案：A。}
+由 $\lim_{t\to0}\sin t/t=1$，有 $\int_0^{x^2}(\sin t/t)\,dt\sim x^2$，故 $\lim_{x\to0}f(x)/x^2=-1$。
+将 $f$ 在 $0$ 处展开：
+\[
+f(x)=f(0)+f'(0)x+\tfrac12 f''(0)x^2+o(x^2).
+\]
+比较各项得 $f(0)=f'(0)=0$、$f''(0)=-2$，因此 $x=0$ 为极大值点。
+
+\item \textbf{答案：B。}
+在对称区间上，$\dfrac{\sin^3x}{1+x^2}\cos^4x$、$\ln\dfrac{4+x}{4-x}$ 和
+$e^{x^2}\sin x$ 均为奇函数，积分均为零。故
+\[
+M=\pi,\qquad N=2\int_0^{\pi/2}\cos^3 x\,dx=\frac43,\qquad P=-2\pi.
+\]
+从而 $P<N<M$。
+
+\item \textbf{答案：B。}
+积分得 $y=\tfrac x2(1-e^{-x^2})$。定义域为全体实数，且函数处处连续。
+当 $x\to\pm\infty$ 时，$y-x/2=-xe^{-x^2}/2\to0$，
+两端均趋近同一条斜渐近线 $y=x/2$。两端的 $y$ 均无有限极限，故渐近线共一条。
+
+\Needspace{13\baselineskip}
+\item \textbf{答案：A。}
+积分区域 $D$ 是第一象限中直线 $x+y=a$ 下方的三角形。
+\begin{center}
+\begin{tikzpicture}[scale=1.05]
+  \fill[black!18] (0,0) -- (2,0) -- (0,2) -- cycle;
+  \draw[->] (-0.45,0) -- (2.85,0) node[right] {$x$};
+  \draw[->] (0,-0.45) -- (0,2.65) node[above] {$y$};
+  \draw (-0.32,2.32) -- (2.32,-0.32);
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (2,0) {$a$};
+  \node[left] at (0,2) {$a$};
+  \node at (0.59,0.56) {$D$};
+  \node[above right] at (1.12,0.88) {$x+y=a$};
+\end{tikzpicture}
+\end{center}
+令 $t=x+y$ 并交换积分次序，得
+\[
+I=\int_0^a dx\int_0^{a-x} f(x+y)\,dy
+=\int_0^a dx\int_x^a f(t)\,dt
+=\int_0^a dt\int_0^t f(t)\,dx
+=\int_0^a tf(t)\,dt.
+\]
+
+\item \textbf{答案：D。}
+由 $A^{\mathrm T}A=E$，知 $A$ 的两列正交，\statementnumber{1}正确。
+由 $\beta=A(A^{\mathrm T}\alpha)$ 知 $Ax=\beta$ 有解，\statementnumber{2}错误。
+又 $A^{\mathrm T}\beta=A^{\mathrm T}AA^{\mathrm T}\alpha=A^{\mathrm T}\alpha$，\statementnumber{3}正确。
+最后，
+\[
+\beta^{\mathrm T}(\alpha-\beta)
+=(A^{\mathrm T}\alpha)^{\mathrm T}A^{\mathrm T}(\alpha-\beta)=0,
+\]
+故\statementnumber{4}正确。
+
+\item \textbf{答案：C。}
+若存在 $B$ 使 $C=AB+B^{\mathrm T}A$ 正定，而 $A$ 不满秩，取非零向量 $x$ 使 $Ax=0$。
+由 $A=A^{\mathrm T}$，得
+\[
+x^{\mathrm T}Cx=(Ax)^{\mathrm T}Bx+x^{\mathrm T}B^{\mathrm T}(Ax)=0,
+\]
+与正定矛盾，因此 $r(A)=n$。
+反之，若 $r(A)=n$，取 $B=A^{-1}$。由 $B^{\mathrm T}=B$，得 $AB+B^{\mathrm T}A=2E$，正定。
+
+\item \textbf{答案：C。}
+将 $\xi_1,\xi_2,\xi_3$ 单位化为 $\eta_1,\eta_2,\eta_3$，令
+$Q=(\eta_1,\eta_2,\eta_3)$，$x=Qy$。由 $Q$ 正交，约束化为
+$y_1^2+y_2^2+y_3^2=1$、$y_1=0$。于是
+\[
+x^{\mathrm T}Ax=\lambda_2y_2^2+\lambda_3y_3^2
+\le\lambda_2(y_2^2+y_3^2)=\lambda_2,
+\]
+当 $y_2=\pm1$ 且 $y_3=0$ 时取等号。
+
+\item \textbf{答案：A。}
+$(\xi,\eta)$ 仍服从二维正态分布，所以 $\xi$ 与 $\eta$ 独立当且仅当协方差为零。
+\[
+\operatorname{Cov}(\xi,\eta)=a^2 DX-b^2 DY
+=a^2\sigma_1^2-b^2\sigma_2^2.
+\]
+令上式为零，得 $a^2/b^2=\sigma_2^2/\sigma_1^2$。
+
+\item \textbf{答案：B。}
+由对立事件公式，
+\[
+P(\overline A\,\overline B)-P(\overline A)P(\overline B)
+=P(AB)-P(A)P(B).
+\]
+又 $P(A\overline B)-P(A)P(\overline B)=P(A)P(B)-P(AB)$。
+在题设给出的概率范围内，$P(B\mid\overline A)>P(B\mid A)$ 与
+$P(A\mid\overline B)>P(A\mid B)$ 也分别等价于 $P(A)P(B)>P(AB)$。故选 (B)。
+
+\item \textbf{答案：D。}
+由概率积分变换，$F(X)\sim U(0,1)$。记 $Z=Y/(X+Y)$，其取值在 $(0,1)$。
+当 $0<z<1$ 时，
+\[
+\begin{aligned}
+P(Z\le z)
+ &=\int_0^\infty\lambda e^{-\lambda x}
+       \left[\int_0^{zx/(1-z)}\lambda e^{-\lambda y}\,dy\right]dx\\
+ &=\int_0^\infty\lambda e^{-\lambda x}(1-e^{-\lambda zx/(1-z)})\,dx
+ =1-(1-z)=z.
+\end{aligned}
+\]
+也可令 $u=y/(x+y)$、$v=y$，其逆变换为 $x=v/u-v,\ y=v$，
+雅可比行列式的绝对值为 $v/u^2$。当 $0<u<1$ 时，
+\[
+f_Z(u)=\int_0^\infty \lambda^2 e^{-\lambda v/u}\frac{v}{u^2}\,dv=1.
+\]
+因此 $Z$ 与 $F(X)$ 同分布。(A)、(B)、(C) 的取值均有正概率超过 $1$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[start=11]
+\item \textbf{答案：}$\ln 2$。
+分部积分得
+\[
+\int_1^\infty\frac{\ln x}{(1+x)^2}\,dx
+=\left[-\frac{\ln x}{1+x}\right]_1^\infty+\int_1^\infty\frac{dx}{x(1+x)}
+=\left[\ln\frac{x}{1+x}\right]_1^\infty=\ln 2.
+\]
+
+\item \textbf{答案：}$-4$。
+当 $x=\frac12$ 时，$y=e^2$、$z=2$。对原两式求导，得到
+\[
+e^z z'-yz-xzy'-xyz'=0,\qquad z^2+2xz z'=\frac{y'}{y}.
+\]
+代入得 $\tfrac12 e^2z'-y'=2e^2$、$2z'-e^{-2}y'=-4$，联立解得 $z'=-4$。
+在 $x=\tfrac12$，由 $y=e^{z^2/2}$、$e^z=\tfrac12 yz$ 知 $z>0$。
+取对数后方程左侧可写为 $\ln(z/2)+z^2/2-z=0$，
+其导数为 $1/z+z-1>0$，故 $z=2$ 唯一。
+
+\item \textbf{答案：}$e^x$。
+设 $H(x)=\int_{-\infty}^x f(t)\,dt$，由题意 $H(x)\ne0$ 且
+$\int_{+\infty}^x dt/f(t)=-1/H(x)$。两边求导得
+\[
+\frac1{f(x)}=\frac{f(x)}{H(x)^2},\qquad H(x)^2=f(x)^2.
+\]
+$f(x)$ 在全实轴上无零点，否则会有 $H(x)=0$。由连续性和 $f(0)=1$，
+得 $f(x)>0$，从而 $H(x)>0$，故 $H=f$。因此 $f'=H'=f$，
+结合 $f(0)=1$，得 $f(x)=e^x$，代回两积分之积确为 $-1$。
+
+\item \textbf{答案：}$-4$。
+方程的通解为 $y=e^{-x}(C_1+C_2x+x^2/2)$，所以当 $x\to+\infty$ 时
+$y,y',xy$ 的极限均为零。将微分方程从 $0$ 积分到 $+\infty$，得
+\[
+-y'(0)-2y(0)+\int_0^\infty y\,dx=1,
+\quad\text{故}\quad \int_0^\infty y\,dx=4.
+\]
+分部积分得 $\int_0^\infty x\,dy=[xy]_0^\infty-\int_0^\infty y\,dx=-4$。
+
+\item \textbf{答案：}$a\ne-1$。
+两个方程组的公共解即合并后方程组的解。合并系数矩阵并作初等行变换：
+\[
+\begin{pmatrix}
+1&-1&3&-2\\1&1&-1&-6\\3&a&1&-2\\0&2&-5&a-1\\1&-1&2&0
+\end{pmatrix}
+\longrightarrow
+\begin{pmatrix}
+1&-1&3&-2\\0&1&-2&-2\\0&0&-1&2\\0&0&0&a+1\\0&0&0&0
+\end{pmatrix}.
+\]
+合并后的方程组只有零解当且仅当系数矩阵秩为 $4$，即 $a\ne-1$。
+
+\item \textbf{答案：}$1-\dfrac2\pi$。
+由二维正态性和相关系数为零，$X,Y$ 独立，且均服从 $N(0,1/25)$。
+设 $Z=3X-4Y$，则 $EZ=0$、$DZ=(9+16)/25=1$，即 $Z\sim N(0,1)$。
+\[
+E|Z|=\frac{2}{\sqrt{2\pi}}\int_0^\infty ze^{-z^2/2}\,dz=\sqrt{\frac2\pi},
+\quad E(|Z|^2)=E(Z^2)=1.
+\]
+故 $D(|3X-4Y|)=1-2/\pi$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[start=17]
+\item 当 $x\to0$ 时，
+\begin{align*}
+\ln\frac{2+x}{2-x}
+ &=\ln(1+x/2)-\ln(1-x/2)\tag*{（4 分）}\\
+ &=2\left[\frac{x}{2}+\frac13\left(\frac{x}{2}\right)^3\right]+o(x^3)
+ =x+\frac{x^3}{12}+o(x^3).\tag*{（8 分）}
+\end{align*}
+代回得
+\[
+\lim_{x\to0}\left(1+\frac1{x^2}-\frac1{x^3}\ln\frac{2+x}{2-x}\right)
+=1-\frac1{12}=\frac{11}{12}.\tag*{（10 分）}
+\]
+
+\item 改用极坐标，原式为
+\[
+f(t)=2\int_0^{2\pi}d\theta\int_0^t r^3 f(r)\,dr+t^4
+=4\pi\int_0^t r^3 f(r)\,dr+t^4.\tag*{（5 分）}
+\]
+由连续性，可对两边求导得
+$f'(t)-4\pi t^3 f(t)=4t^3$。 \hfill（7 分）
+
+乘以积分因子 $e^{-\pi t^4}$ 并积分，得
+$f(t)=Ce^{\pi t^4}-1/\pi$。 \hfill（10 分）
+
+由原式 $f(0)=0$，所以
+\[
+f(t)=\frac{e^{\pi t^4}-1}{\pi},\quad t\ge0.\tag*{（12 分）}
+\]
+
+\item 依本卷凹曲线的定义，对 $x,y\in[a,b]$、$t\in(0,1)$，
+\[
+f(tx+(1-t)y)\le tf(x)+(1-t)f(y).\tag*{（2 分）}
+\]
+任取 $x_1<x_t<x_2$，令 $t=(x_2-x_t)/(x_2-x_1)$，则
+$x_t=tx_1+(1-t)x_2$。
+\begin{center}
+\begin{tikzpicture}
+  \draw[->] (0,0) -- (4,0);
+  \foreach \x/\lab in {0.8/x_1,2/x_t,3.2/x_2}
+    \draw (\x,0.07) -- (\x,-0.07) node[below] {$\lab$};
+\end{tikzpicture}
+\end{center}
+代入定义得
+\[
+f(x_t)\le\frac{x_2-x_t}{x_2-x_1}f(x_1)
++\frac{x_t-x_1}{x_2-x_1}f(x_2).\tag*{（4 分）}
+\]
+整理得
+\[
+\frac{f(x_t)-f(x_1)}{x_t-x_1}\le
+\frac{f(x_2)-f(x_t)}{x_2-x_t}.\tag*{（7 分）}
+\]
+对 $a<x<y<b$，取 $h>0$ 足够小，使 $x-h,y+h\in[a,b]$。
+\begin{center}
+\begin{tikzpicture}
+  \draw[->] (0,0) -- (5.2,0);
+  \foreach \x/\lab in {0.7/x-h,1.65/x,3.4/y,4.35/y+h}
+    \draw (\x,0.07) -- (\x,-0.07) node[below] {$\lab$};
+\end{tikzpicture}
+\end{center}
+分别对 $(x-h,x,y)$ 和 $(x,y,y+h)$ 应用上式，得
+\[
+\frac{f(x)-f(x-h)}{h}\le
+\frac{f(y)-f(x)}{y-x}\le
+\frac{f(y+h)-f(y)}{h}.\tag*{（10 分）}
+\]
+令 $h\to0^+$，得 $f'(x)\le f'(y)$，由光滑性延至端点，
+所以切线斜率在 $[a,b]$ 上单调递增。 \hfill（12 分）
+
+\item
+\begin{enumerate}
+\item 对给定的 $n$，令 $u=x-t$，则积分方程化为
+\[
+e^{x/n}\int_0^x f(u)e^{-u/n}\,du=\cos x-1.\tag*{（2 分）}
+\]
+两边对 $x$ 求导，由微积分基本定理得
+\[
+\frac1n e^{x/n}\int_0^x f(u)e^{-u/n}\,du+f(x)=-\sin x.\tag*{（4 分）}
+\]
+代回原式，得到
+\[
+f(x)=-\sin x-\frac{\cos x-1}{n}.\tag*{（6 分）}
+\]
+
+\item 由 $f(0)=0$，有 $I_n=-1/n$，所求级数为 $-\tfrac12\sum_{n=1}^\infty 1/(n2^n)$。 \hfill（7 分）
+
+记 $g(x)=\sum_{n=1}^\infty x^n/n$（$|x|<1$），逐项求导得到
+$g'(x)=\sum_{n=1}^\infty x^{n-1}=1/(1-x)$。 \hfill（9 分）
+
+又 $g(0)=0$，故 $g(x)=-\ln(1-x)$。 \hfill（11 分）
+\[
+\sum_{n=1}^\infty\frac{I_n}{2^{n+1}}=-\tfrac12g(\tfrac12)
+=-\frac12\ln2.\tag*{（12 分）}
+\]
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item 计算特征多项式，
+\[
+|\lambda E-A|=
+\begin{vmatrix}\lambda+1&2&-6\\1&\lambda&-3\\1&1&\lambda-4\end{vmatrix}
+=(\lambda-1)^3.\tag*{（2 分）}
+\]
+$A$ 的唯一特征值是 $1$。若 $A$ 可相似对角化，对角形必为 $E$，则 $A=E$，
+与题设矛盾。因此 $A$ 不可相似对角化。 \hfill（3 分）
+
+\item 设 $P=(\alpha_1,\alpha_2,\alpha_3)$。由 $AP=PB$ 得
+\[
+(A-E)\alpha_1=0,\quad (A-E)\alpha_2=\alpha_3,\quad
+(A-E)\alpha_3=0.\tag*{（6 分）}
+\]
+将 $A-E$ 行化简，得到零空间的一个基础解系为
+$(-1,1,0)^{\mathrm T}$、$(3,0,1)^{\mathrm T}$。 \hfill（9 分）
+
+取 $\alpha_1=(-1,1,0)^{\mathrm T}$、$\alpha_2=(-1,0,0)^{\mathrm T}$，则
+$\alpha_3=(A-E)\alpha_2=(2,1,1)^{\mathrm T}$，满足 $(A-E)\alpha_3=0$。
+所得矩阵为
+\[
+P=\begin{pmatrix}-1&-1&2\\1&0&1\\0&0&1\end{pmatrix},
+\qquad \det P=1,\qquad P^{-1}AP=B.\tag*{（12 分）}
+\]
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item 按取到的硬币类型用全概率公式：
+\begin{align*}
+P(X=0)&=\frac{\theta}{N}\cdot\frac14=\frac{\theta}{4N},\tag*{（3 分）}\\
+P(X=1)&=\frac{\theta}{N}\cdot\frac12=\frac{\theta}{2N},\tag*{（5 分）}\\
+P(X=2)&=\frac{\theta}{N}\cdot\frac14+\frac{N-\theta}{N}
+=1-\frac{3\theta}{4N}.\tag*{（7 分）}
+\end{align*}
+
+\item 样本的似然函数为
+\[
+L(\theta)=\left(\frac{\theta}{4N}\right)^{n_0}
+\left(\frac{\theta}{2N}\right)^{n_1}
+\left(1-\frac{3\theta}{4N}\right)^{n_2}.
+\]
+在连续参数下，对数似然为
+\[
+\ln L(\theta)=n_0\ln\frac{\theta}{4N}+n_1\ln\frac{\theta}{2N}
++n_2\ln\left(1-\frac{3\theta}{4N}\right).\tag*{（9 分）}
+\]
+令 $\dfrac{d\ln L}{d\theta}=\dfrac{n_0+n_1}{\theta}-\dfrac{3n_2}{4N-3\theta}=0$，
+得到原解析给出的连续候选值
+\[
+\theta_*=\frac{4N(n_0+n_1)}{3n}.\tag*{（12 分）}
+\]
+
+实际参数为硬币枚数，取值在 $\{0,1,\ldots,N\}$。
+若 $n_0+n_1=0$，似然递减，取 $\widehat\theta=0$。若 $\theta_*\ge N$，取 $\widehat\theta=N$。
+其余情况下，对数似然在 $\theta_*$ 左侧递增、右侧递减，
+因此比较 $L(\lfloor\theta_*\rfloor)$ 与 $L(\lceil\theta_*\rceil)$，
+取似然较大的整数，两者相等时均为最大似然估计。
+\end{enumerate}
+\end{enumerate}
