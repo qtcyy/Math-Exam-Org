@@ -1,0 +1,181 @@
+% 据《【解析】25张宇四套卷数二.pdf》实际第 22--32 页（书内标第 23--33 页）整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 除 $-1,0,1$ 外函数连续。在定义域内取对数，有
+    $\ln f(x)=\frac{x+1}{x-1}[\ln|x|-\ln|x+1|]$。
+    当 $x\to-1$，由 $(x+1)\ln|x+1|\to0$，得 $f(x)\to1$；
+    当 $x\to0$，有 $f(x)\to+\infty$；
+    当 $x\to1^-$，有 $f(x)\to+\infty$，而 $x\to1^+$ 时 $f(x)\to0$。
+    没有两侧极限都有限且不相等的间断点。
+
+  \item \textbf{A。} $f(x)$ 在三个区间上分别为 $-x$、$1$、$x$。
+    \begin{center}
+      \input{../figures/s02.tex}
+    \end{center}
+    分段积分得 $-\frac12x^2+C_1$、$x+C_2$、$\frac12x^2+C_3$。
+    原函数在 $x=\pm1$ 处须连续，因而 $C_2=C_1+\frac12$、$C_3=C_1+1$。
+    这两点的左右导数均为 $1$，所以 A 给出完整的原函数族。
+
+  \item \textbf{D。} 令 $t=-\ln x$，原积分化为
+    $\int_0^\infty \mathrm e^{(p-1)t}t^{-q}\,\mathrm dt$。
+    在 $t=0$ 附近，被积函数与 $t^{-q}$ 等价，须 $q<1$。
+    在无穷远处，$p<1$ 时指数衰减使积分收敛，$p>1$ 时积分发散。
+    若 $p=1$，无穷远的积分要求 $q>1$，与 $q<1$ 矛盾。
+    因此充要条件为 $p<1,\ q<1$。
+
+  \item \textbf{C。} $f$ 在开区间内可导，因而在任意 $\xi\in(0,1)$ 处连续，故 C 成立。
+    取 $f(0)=2$、$f(1)=-2$，且在开区间内取 $f(x)=x$。
+    此时没有零点，导数恒为 $1$，不等于 $f(1)-f(0)=-4$，故 A、B、D 均不由题设保证。
+
+  \item \textbf{B。} 利用积分因子 $\mathrm e^x$ 得
+    $y(x)=\mathrm e^{-x}\!\left[C+\int_1^x\mathrm e^t(1+1/t)^t\,\mathrm dt\right]$。
+    当 $x\to+\infty$ 时，洛必达法则给出
+    \[
+      \lim_{x\to+\infty}y(x)=\lim_{x\to+\infty}(1+1/x)^x=\mathrm e.
+    \]
+    所以水平渐近线为 $y=\mathrm e$。
+
+  \item \textbf{B。} 在 $\pi/2\le x\le\pi$ 上，$\sin x$ 单调递减。
+    对固定的 $y\in[0,1]$，不等式 $\sin x\le y$ 等价于 $x\ge\pi-\arcsin y$。
+    换序后为 $\int_0^1\mathrm dy\int_{\pi-\arcsin y}^\pi f(x,y)\,\mathrm dx$。
+    \begin{center}
+      \input{../figures/s06.tex}
+    \end{center}
+
+  \item \textbf{D。} 两列均为正、单调递减，极限满足 $s=\sin s$，所以都趋于零。
+    设 $x_0>y_0$，取固定的正整数 $k$，使 $x_k<y_0$。
+    $\sin t$ 在 $(0,\pi/2)$ 内严格递增，故对任意 $n$ 均有 $x_{n+k}<y_n<x_n$。
+    又 $x_{n+1}/x_n=\sin x_n/x_n\to1$，得 $x_{n+k}/x_n\to1$。
+    由夹逼定理，$y_n/x_n\to1$。若 $x_0<y_0$，交换两列也得等价，故 A、B、C 不成立。
+
+  \item \textbf{B。} $\alpha_2,\alpha_3,\alpha_4$ 均位于平面 $x+y=0$，所以始终线性相关。
+    令 $b=1$，则 A、D 中向量组的行列式分别为 $1$、$-1$。
+    另取 $a=0,\ c=d=1$，则 C 中向量组的行列式为 $-2$。
+    因此其余向量组并非对任意参数都线性相关。
+
+  \item \textbf{D。} 由 $A^{\mathsf T}=-A$，得
+    $\boldsymbol\alpha^{\mathsf T}A\boldsymbol\alpha=0$。
+    因 $\boldsymbol\alpha$ 和 $A\boldsymbol\alpha$ 非零且正交，$P$ 可逆。
+    写成 $A=\begin{pmatrix}0&c\\-c&0\end{pmatrix}$，则 $\det(A+E)=1+c^2>0$。
+    将未知量分成上下两个向量，D 上半部分唯一确定下向量，下半部分再利用 $P$ 唯一确定上向量。
+    A 上半部分恒为零，只有下半部分施加约束，故有非零解。
+    B 的系数矩阵是对角块均可逆的下三角分块矩阵，故只有零解。
+    C 上半部分为 $\boldsymbol0=\boldsymbol\alpha$，所以无解。
+
+  \item \textbf{C。} 记 $D=\operatorname{diag}(1,1,-2)$，则在基 $P$ 下二次型矩阵为 $D$。
+    在变换 $\boldsymbol x=Q\boldsymbol y$ 下，原基 $P$ 中的坐标为
+    $(y_2,y_3,-y_1)^{\mathsf T}$，代入原标准形得 $-2y_1^2+y_2^2+y_3^2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$-\frac16$。} 令 $t=1/n$，则
+    $\sin t/t=1-t^2/6+O(t^4)$，故 $\ln(\sin t/t)=-t^2/6+O(t^4)$。
+    两边除以 $t^2$ 后取极限即得。
+
+  \item \textbf{$4\,\mathrm{cm/s}$。} 设质点距原点的距离为 $r$，则 $r^2=x^2+x^3$。
+    对时间求导得 $2rr'=(2x+3x^2)x'$，代入 $r'=11$、$x=3$、$r=6$，
+    得 $x'=2\cdot6\cdot11/(6+27)=4\,\mathrm{cm/s}$。
+
+  \item \textbf{$y=-\frac34x^2+x+1$（$x\ge-2$）。}
+    令 $u=y+x^2$，则 $u'=\sqrt u,\ u(0)=1$。
+    在 $u>0$ 的解段积分得 $2\sqrt u=x+2$，所以 $u=(x+2)^2/4$；
+    该式延伸到 $x=-2$ 仍满足方程。减去 $x^2$ 即得答案。
+
+  \item \textbf{$4$。} 取从 $0$ 到 $x$ 的整个积分区间上 $\sqrt{\sin t}$ 为实数，
+    因而 $x\in[0,\pi]$。由 $y'=\sqrt{\sin x}$，弧长为
+    \[
+      \int_0^\pi\sqrt{1+\sin x}\,\mathrm dx
+      =\int_0^\pi\left(\sin\frac x2+\cos\frac x2\right)\mathrm dx=4.
+    \]
+
+  \item \textbf{$-\mathrm e^4$。} 令 $w=yz$。方程化为 $xw-\ln w=-2$，且 $w(0)=\mathrm e^2$。
+    该式对 $w$ 的偏导在 $x=0$ 时非零，故在 $(0,1)$ 附近可写为 $z=w(x)/y$。
+    对化简后的方程求导得 $w'=\frac{w^2}{1-xw}$，故 $w'(0)=\mathrm e^4$。
+    因此 $z''_{xy}(0,1)=\left.-w'(x)/y^2\right|_{(0,1)}=-\mathrm e^4$。
+
+  \item \textbf{$-E_2$。} $A$ 是旋转角为 $\pi/3$ 的旋转矩阵。
+    $A^{-9}$ 对应旋转角 $-3\pi$，故 $A^{-9}=-E_2$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item
+    \begin{enumerate}
+      \item 令 $x=\sec t$，则 $t\in[\pi/4,\pi/3]$，从而
+        \[
+          S=\int_{\sqrt2}^2\frac{\sqrt{x^2-1}}{x^2}\,\mathrm dx
+          =\int_{\pi/4}^{\pi/3}(\sec t-\cos t)\,\mathrm dt
+          =\ln\frac{2+\sqrt3}{1+\sqrt2}-\frac{\sqrt3-\sqrt2}{2}.
+        \]
+      \item 由圆盘法，
+        \[
+          V=\pi\int_{\sqrt2}^2\left(\frac{\sqrt{x^2-1}}{x^2}\right)^2\mathrm dx
+          =\left.\pi\left(-\frac1x+\frac1{3x^3}\right)\right|_{\sqrt2}^{2}
+          =\frac{10\sqrt2-11}{24}\pi.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 将 $\sin t/t$ 在 $t=0$ 处按极限 $1$ 连续延拓。由 $f(0)=0$，有
+        $f(x)=\int_0^x(\sin t)/t\,\mathrm dt$。将最后半个区间换元 $t=\pi+u$，得
+        \[
+          f(3\pi/2)
+          =\int_0^{\pi/2}\left(\frac1t-\frac1{\pi+t}\right)\sin t\,\mathrm dt
+            +\int_{\pi/2}^\pi\frac{\sin t}{t}\,\mathrm dt>0.
+        \]
+      \item 记 $F(x)=\int_1^x(\sin t)/t\,\mathrm dt-2\ln|x|$（$x\ne0$）。
+        这里过零点的积分使用上面的连续延拓。
+        因 $F'(x)=(\sin x-2)/x$，$F$ 在正半轴严格递减，且 $F(1)=0$；
+        在负半轴严格递增，且 $\lim_{x\to0^-}F(x)=+\infty$。
+        又 $\sin t/t$ 是偶函数，所以
+        $F(-3\pi/2)=-f(3\pi/2)-f(1)-2\ln(3\pi/2)<0$。
+        故正、负半轴各有且仅有一根，总计两根。
+    \end{enumerate}
+
+  \item 记等式中的积分项为 $a$。由 $f(x,y)=\mathrm e^{x^2+y^2}-a$，
+    函数关于交换 $x,y$ 对称。将积分内的权重用交换 $x,y$ 前后的平均值替代，
+    有
+    \[
+      a=\iint_D\frac{(2x^2+1)+(2y^2+1)}{2(x^2+y^2+1)}f(x,y)\,\mathrm d\sigma
+      =\iint_Df(x,y)\,\mathrm d\sigma.
+    \]
+    因而 $a=2\pi\int_0^1\mathrm e^{r^2}r\,\mathrm dr-\pi a=\pi(\mathrm e-1)-\pi a$，
+    所求积分为 $\dfrac{\pi(\mathrm e-1)}{1+\pi}$。
+
+  \item 定义域为 $y>0$。固定 $y$，$x^2(2+y^2)$ 的最小值为零，且仅在 $x=0$ 处取到。
+    对 $h(y)=y^2\ln y$ 求导得 $h'(y)=y(2\ln y+1)$，它在 $\mathrm e^{-1/2}$ 左侧为负、
+    右侧为正。故 $f$ 在 $(0,\mathrm e^{-1/2})$ 处有唯一极小值 $-1/(2\mathrm e)$。
+    对任意固定的 $y>0$，都可以在任意邻域内增大 $|x|$，故无极大值。
+
+  \item
+    \begin{enumerate}
+      \item $f'(x)=\sqrt{2f(x)-1}>0$，故 $(\sqrt{2f(x)-1})'=1$。
+        由 $f(1)=1$ 得 $\sqrt{2f(x)-1}=x$，即 $f(x)=(x^2+1)/2$。
+      \item 在 $P=(x,f(x))$ 处，切线斜率为 $x$，故
+        $M=(x-f(x)/x,0)$、$N=(x,0)$。
+        因此 $S(x)=\frac{f(x)^2}{2x}=\frac{(x^2+1)^2}{8x}$。
+        其导数为 $(x^2+1)(3x^2-1)/(8x^2)$，在 $1/\sqrt3$ 左侧为负、右侧为正。
+        最小值为 $S(1/\sqrt3)=2\sqrt3/9$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $A+E$ 若可逆，右乘 $A+E$ 不改变秩，与题设矛盾，故 $\det(A+E)=0$。
+        直接展开得 $\det(A+E)=-2a(b+1)$，结合 $a\ne0$ 得 $b=-1$。
+        又 $A^*=(\det A)A^{-1}=4A^{-1}$，所以 $\det A=4$。
+        当 $b=-1$ 时，$\det A=2(a+1)$，从而 $a=1$。
+      \item 此时 $A$ 的特征多项式为 $(\lambda-2)(\lambda+1)(\lambda+2)$。
+        对应 $2,-1,-2$ 的特征向量可取 $(4,3,1)^{\mathsf T}$、
+        $(-1,0,2)^{\mathsf T}$、$(0,-1,1)^{\mathsf T}$，组成可逆矩阵
+        $P=\begin{pmatrix}4&-1&0\\3&0&-1\\1&2&1\end{pmatrix}$。
+        令 $\Lambda=P^{-1}AP=\operatorname{diag}(2,-1,-2)$，则
+        \[
+          P^{-1}(A^3+A^*)P=\Lambda^3+4\Lambda^{-1}
+          =\operatorname{diag}(10,-5,-10).
+        \]
+    \end{enumerate}
+\end{enumerate}
