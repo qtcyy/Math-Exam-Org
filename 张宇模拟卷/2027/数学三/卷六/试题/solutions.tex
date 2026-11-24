@@ -1,0 +1,305 @@
+\section*{一、选择题}
+\begin{enumerate}
+\item \textbf{答案：B。}
+将 $\sin x/x$ 在 $x=0$ 处连续延拓。所给极限是黎曼和的极限。交换积分次序，得到
+\[
+\int_0^1 dy\int_1^y\frac{\sin x}{x}\,dx
+=-\int_0^1 dx\int_0^x\frac{\sin x}{x}\,dy
+=-\int_0^1\sin x\,dx=\cos 1-1.
+\]
+
+\item \textbf{答案：C。}
+由 $f'(x_0)<g'(x_0)$ 及导数的定义，存在 $\delta>0$，当 $0<|x-x_0|<\delta$ 时，
+\[
+\frac{f(x)-f(x_0)}{x-x_0}<\frac{g(x)-g(x_0)}{x-x_0}.
+\]
+又 $f(x_0)=g(x_0)$，故在 $x_0$ 左侧该邻域中 $f(x)>g(x)$，在右侧该邻域中 $f(x)<g(x)$。
+
+\item \textbf{答案：C。}
+任意两个解的差是齐次方程的解，故所求条件等价于齐次方程所有解有界且存在有界的特解。
+齐次特征方程为 $\lambda^2+a\lambda+1=0$。当 $a>2$ 时两根为负实数，
+$a=2$ 时为重根 $-1$，$0\le a<2$ 时共轭根的实部为 $-a/2\le0$，
+这三种情况的齐次解均有界。$a<0$ 时特征根的实部为正，有无界的齐次解。
+
+非齐次项 $(x+1)e^{bx}$ 对应的特解形如 $x^k(Ax+B)e^{bx}$，
+其中 $k$ 是 $b$ 作为特征根的重数，$A\ne0$。因此特解有界恰要求 $b<0$，故选 (C)。
+
+\item \textbf{答案：D。}
+记全微分的系数为 $P(x,y)$、$Q(x,y)$。在 $(x,y)\ne(0,0)$ 处，
+\[
+\begin{aligned}
+P_y&=\frac{2[x^3+(1-2a)x^2y-3xy^2-y^3]}{(x^2+y^2)^3},\\
+Q_x&=\frac{2[x^3+3x^2y+(2b-1)xy^2-y^3]}{(x^2+y^2)^3}.
+\end{aligned}
+\]
+由 $P_y=Q_x$，比较各项系数得 $1-2a=3$、$2b-1=-3$，故 $a=b=-1$。
+此时对应的一个原函数为 $u(x,y)=(x-y)/(x^2+y^2)$。
+
+\item \textbf{答案：C。}
+由于 $\det(AB)=\det(BA)$，$AB$ 不可能满秩，否则 $BA$ 也满秩。
+于是 $r(AB)\le2$、$r(BA)\le1$。又 $ABA=A(BA)$、$BAB=(BA)B$，所以
+\[
+r\begin{pmatrix}ABA\\BAB\end{pmatrix}
+\le r(ABA)+r(BAB)\le2r(BA)\le2.
+\]
+因此两个方程有非零公共解，\statementnumber{2}正确。
+
+\statementnumber{1}的反例为
+\[
+A=\begin{pmatrix}0&1&0\\1&0&0\\0&0&0\end{pmatrix},\qquad
+B=\begin{pmatrix}1&0&0\\0&0&1\\0&0&0\end{pmatrix}.
+\]
+此时 $AB=\begin{pmatrix}0&0&1\\1&0&0\\0&0&0\end{pmatrix}$、
+$BA=\begin{pmatrix}0&1&0\\0&0&0\\0&0&0\end{pmatrix}$，分别为秩 $2$ 和秩 $1$，
+两个矩阵叠成的系数矩阵秩为 $3$，故公共解只有零解。
+
+\item \textbf{答案：A。}
+在 (A) 中，第二个矩阵为 $B=A-E$，其中 $E$ 是单位矩阵。第一个矩阵 $A$ 为实对称矩阵，
+可取正交矩阵 $P$ 使 $P^{-1}AP=\Lambda$，于是 $P^{-1}BP=\Lambda-E$ 也是对角矩阵。
+也可先注意到 $B=A^{-1}$，从而 $P^{-1}BP=\Lambda^{-1}$。
+
+若两矩阵能被同一矩阵相似对角化，则两矩阵必交换。对于 (B)、(C)、(D)，
+分别比较 $AB$ 和 $BA$ 的第 $(1,2)$ 元素，依次得到 $2\ne-2$、$2\ne0$、$0\ne-2$，
+故这三组选项均不可同时相似对角化。
+
+\item \textbf{答案：B。}
+存在 $B\ne C$ 使得 $AB=AC$，等价于存在非零矩阵 $D=B-C$ 满足 $AD=0$，
+也等价于 $Ax=0$ 有非零解。展开得
+\[
+|A|=4(a-1)(a-7).
+\]
+所以 $a=1$ 或 $a=7$ 时条件成立，$a=1$ 是充分非必要条件。
+
+\item \textbf{原参考答案：D。}
+因 $\alpha>1$，有 $\sqrt\alpha<\alpha$，故
+\[
+p=\int_0^{\sqrt\alpha}\frac{2x}{\alpha^2}\,dx=\frac1\alpha.
+\]
+对正的观测值 $x_1,\ldots,x_n$，当 $\alpha$ 不小于样本最大值 $x_{(n)}$ 时，似然为
+\[
+L(\alpha)=2^n\alpha^{-2n}\prod_{i=1}^n x_i,
+\]
+随 $\alpha$ 严格递减；当 $\alpha<x_{(n)}$ 时，似然为零。若 $x_{(n)}>1$，则最大值在
+$\widehat\alpha=x_{(n)}$ 处取得，故由最大似然估计的不变性，
+$\widehat p=1/X_{(n)}$。
+
+若 $x_{(n)}\le1$，似然的上确界出现在 $\alpha\downarrow1$ 的极限，
+但题设 $\alpha>1$ 排除了端点，这种样本下严格的最大似然估计不存在。
+
+\item \textbf{答案：A。}
+令 $t=(x-\mu)/\sigma$，由密度的归一性，
+\[
+C=\int_{-\mu/\sigma}^{+\infty}\varphi(t)\,dt
+=1-\Phi(-\mu/\sigma)=\Phi(\mu/\sigma).
+\]
+进一步，
+\[
+EX=\frac1C\int_{-\mu/\sigma}^{+\infty}(\mu+\sigma t)\varphi(t)\,dt
+=\mu+\frac{\sigma}{C}\varphi(\mu/\sigma),
+\]
+其中第二项用了 $\varphi'(t)=-t\varphi(t)$ 及 $\varphi$ 的偶性。
+
+\item \textbf{答案：B。}
+由 $\rho_{XY}=-1$ 及 $DY=4DX$，有 $Y-EY=-2(X-EX)$ 几乎处处成立，
+故 $\operatorname{Cov}(Y,Z)=-2\operatorname{Cov}(X,Z)=-DX$。
+因此
+\[
+\begin{aligned}
+\operatorname{Cov}(X,Y+Z)&=-2DX+\tfrac12 DX=-\tfrac32 DX,\\
+D(Y+Z)&=4DX+DX-2DX=3DX.
+\end{aligned}
+\]
+所以 $\rho_{X,Y+Z}=-\sqrt3/2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[start=11]
+\item \textbf{答案：}$1$。
+由 $\sin x\sim x$ 及 $x-\sin x=O(x^3)$，得到
+\[
+\lim_{x\to0}\left(\frac{2+x}{\sin x}-\frac2x\right)
+=\lim_{x\to0}\frac{x^2+2(x-\sin x)}{x\sin x}=1.
+\]
+
+\item \textbf{答案：}$\sqrt{x}-1$。
+对两边求导得 $g(f(x))f'(x)=\frac12\sqrt x$，即 $xf'(x)=\frac12\sqrt x$。
+由 $x>0$，积分得到 $f(x)=\sqrt x+C$。
+按题设正半轴上的反函数，$g(t)>0$。取 $x=4$，原积分为零，故 $f(4)=1$，
+代入解得 $C=-1$。
+
+\item \textbf{答案：}$(1-\sqrt2,1+\sqrt2)$。
+当 $x\ne1$ 时，相邻项绝对值之比的极限为 $(x-1)^2/2$。
+故当 $|x-1|<\sqrt2$ 时绝对收敛（$x=1$ 时各项为零），当 $|x-1|>\sqrt2$ 时发散。
+在两个端点上，级数的通项为 $(-1)^n n$，不趋于零，也发散。
+
+\item \textbf{答案：}$\frac23Q$。
+时刻 $t$ 的库存为 $Q-\int_0^t rs\,ds=Q-rt^2/2$。
+由于 $t=A$ 时库存为零，$r=2Q/A^2$；故平均库存为
+\[
+\frac1A\int_0^A\left(Q-\frac{Q}{A^2}t^2\right)dt=\frac23Q.
+\]
+
+\item \textbf{答案：}$\frac12$。
+令 $C=\begin{pmatrix}1&-1&1\\0&1&-a\\1&0&a\end{pmatrix}$，则 $f=x^{\mathrm T}C^{\mathrm T}Cx$，
+且 $C^{\mathrm T}C$ 与 $C$ 有相同的零空间，因此二次型的秩为 $r(C)$。
+把第一、二行依次从第三行减去，第三行化为 $(0,0,2a-1)$，前两行始终独立。
+故 $r(C)=2$ 当且仅当 $a=\frac12$。也可直接展开二次型求其矩阵行列式，
+等于 $(\det C)^2=(2a-1)^2$。
+
+\item \textbf{答案：}$\frac49$。
+由 $P(B\cup C)=P(B)+P(C)-P(BC)$，得 $P(BC)=0$，从而 $P(ABC)=0$。
+\[
+P(AB\cup C)=P(AB)+P(C)-P(ABC)=\tfrac13\cdot\tfrac13+\tfrac13=\tfrac49.
+\]
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[start=17]
+\item 设斜渐近线为 $y=ax+b$。令 $u=1/x$，则
+\[
+a=\lim_{x\to+\infty}\frac{y}{x}
+=\lim_{u\to0^+}\frac{u\bigl(1+\int_0^u e^{t^2}\,dt\bigr)}{1-e^u}
+=-1.\tag*{（3 分）}
+\]
+因此
+\[
+b=\lim_{x\to+\infty}(y+x)
+=\lim_{u\to0^+}\left(\frac{1+\int_0^u e^{t^2}\,dt}{1-e^u}+\frac1u\right).\tag*{（5 分）}
+\]
+由 $e^u=1+u+\frac12u^2+o(u^2)$、$\int_0^u e^{t^2}\,dt\sim u$，
+\[
+b=\lim_{u\to0^+}\frac{u+1-e^u}{u(1-e^u)}
++\lim_{u\to0^+}\frac{\int_0^u e^{t^2}\,dt}{1-e^u}
+=\frac12-1=-\frac12.\tag*{（8 分）}
+\]
+故所求斜渐近线为 $y=-x-\tfrac12$。 \hfill（10 分）
+
+\item 在含 $0$ 且 $f>0$ 的区间上，
+$(\sqrt{f(x)})'=1$。由 $f(0)=1$ 得 $\sqrt{f(x)}=x+1$，
+于是 $x>-1$ 时 $f(x)=(x+1)^2$。 \hfill（3 分）
+
+在 $0<x<2$ 上，
+\[
+\left(\frac{g(x)}{x-2}\right)'
+=\frac{g'(x)(x-2)-g(x)}{(x-2)^2}
+=\frac1x.
+\]
+由 $g(1)=0$，知 $g(x)=(x-2)\ln x$，连续性给出 $g(2)=0$。 \hfill（8 分）
+
+按参考解的旋转区域，在 $1\le y\le2$ 取曲线右支
+$x=-1+\sqrt{(2-y)\ln y}$，与旋转轴 $x=-1$ 围成图形。
+水平截面旋转后是圆盘，半径平方为 $(2-y)\ln y$。故
+\[
+V=\pi\int_1^2(2-y)\ln y\,dy
+=\pi\left(2\ln 2-\frac54\right).\tag*{（12 分）}
+\]
+
+\textbf{原题条件说明。}
+参考解把抛物线式 $f(x)=(x+1)^2$ 延伸到 $x<-1$ 以构造对称的闭合图形，
+其旋转体与上面的右支区域相同。按题设微分方程，$f$ 非负且单调不减，
+所以 $f(-1)=0$ 蕴含 $x\le-1$ 时 $f(x)=0$。此时在 $y=1,2$ 处有向左延伸的水平射线，
+原参考的闭合曲线不能由原方程推出。
+另因 $y=2$ 是奇点，$g(1)=0$ 只固定 $0<y<2$ 的分支，不能确定 $y>2$ 时的积分常数。
+上述有限体积采用了参考解的区域解释。
+
+\item 由于 $f$ 连续，$\int_0^x f(t)\,dt$ 可导，从而由原式知 $f$ 可导。 \hfill（2 分）
+
+等式两边求导，得 $f'(x)+f(x)=e^x$。 \hfill（4 分）
+
+乘以 $e^x$ 后积分，得 $f(x)=\frac12e^x+Ce^{-x}$。 \hfill（7 分）
+
+由原式 $f(0)=1$，故 $C=\frac12$。 \hfill（8 分）
+\[
+f(x)=\frac{e^x+e^{-x}}2
+=\sum_{n=0}^{\infty}\frac{x^{2n}}{(2n)!},\qquad x\in\mathbb R.\tag*{（12 分）}
+\]
+
+\Needspace{16\baselineskip}
+\item 直线 $y=-x$ 将单位圆盘 $D$ 分成 $D_1$、$D_2$ 两部分，
+其中 $D_1$ 位于 $x+y\ge0$ 的半平面，$D_2$ 位于 $x+y\le0$ 的半平面。
+\begin{center}
+\begin{tikzpicture}[scale=1.18]
+  \fill[black!13] (0,0) circle (1);
+  \fill[black!35] (-45:1) arc[start angle=-45,end angle=135,radius=1] -- cycle;
+  \draw (0,0) circle (1);
+  \draw[->] (-1.34,0) -- (1.35,0) node[right] {$x$};
+  \draw[->] (0,-1.31) -- (0,1.31) node[above] {$y$};
+  \draw (-1.1,1.1) -- (1.1,-1.1) node[right] {$y=-x$};
+  \node[below left,inner sep=1pt] at (0,0) {$O$};
+  \node at (0.39,0.41) {$D_1$};
+  \node at (-0.44,-0.48) {$D_2$};
+\end{tikzpicture}
+\end{center}
+设原积分为 $I$，则
+\[
+I=\iint_{D_1}(x+y)\,dx\,dy-\iint_{D_2}(x+y)\,dx\,dy.\tag*{（3 分）}
+\]
+由圆盘关于原点对称，$\iint_D(x+y)\,dx\,dy=0$。在 $D_1$ 上取极坐标，得到
+\[
+I=2\int_{-\pi/4}^{3\pi/4}\int_0^1r^2(\cos\theta+\sin\theta)\,dr\,d\theta.\tag*{（7 分）}
+\]
+先对 $r$ 积分，再对 $\theta$ 积分，
+\[
+I=\frac23[\sin\theta-\cos\theta]_{-\pi/4}^{3\pi/4}.\tag*{（10 分）}
+\]
+因此 $I=4\sqrt2/3$。 \hfill（12 分）
+
+\item
+\begin{enumerate}
+\item $B$ 为下三角矩阵，故 $|\lambda E-B|=(\lambda+1)^2(\lambda-1)$。 \hfill（1 分）
+
+由于 $A^*$ 与 $B$ 相似，又 $|\lambda E-A^*|=(\lambda+1)(\lambda^2-9+2a)$，
+比较系数得 $a=4$。 \hfill（3 分）
+
+\item $A$ 可逆，由 $AA^*=|A|E$ 知，若 $A^*\xi=\lambda\xi$，
+则 $A\xi=(|A|/\lambda)\xi$。 \hfill（5 分）
+
+又 $|A^*|=|B|=1=|A|^2$ 且 $|A|>0$，故 $|A|=1$，$A$ 的特征值为 $-1,-1,1$。 \hfill（6 分）
+
+对 $\lambda=-1$，化简 $-E-A^*$ 得到方程 $2x_1+x_2-x_3=0$，
+可取 $\xi_1=(1,-2,0)^{\mathrm T}$、$\xi_2=(1,0,2)^{\mathrm T}$。
+由于 $|A|=1$，这也是 $A$ 属于特征值 $-1$ 的特征向量。 \hfill（8 分）
+
+对 $\lambda=1$，化简 $E-A^*$ 得到 $x_1=x_3$、$x_2=0$，
+可取 $A$ 的特征向量 $\xi_3=(1,0,1)^{\mathrm T}$。 \hfill（10 分）
+
+取 $P=(\xi_1,\xi_2,\xi_3)$，有 $P^{-1}AP=\operatorname{diag}(-1,-1,1)$。
+又 $A^*$ 在这组基下为同一个对角矩阵，故
+\[
+A^{99}=A=A^*=\begin{pmatrix}3&2&-2\\0&-1&0\\4&2&-3\end{pmatrix}.\tag*{（12 分）}
+\]
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item 参考解按各顾客的消费次数相互独立、且 $(X_1,\ldots,X_m)$ 与 $N$ 独立处理。
+设 $Y_{ji}$ 是第 $j$ 个顾客第 $i$ 次试验消费的指示变量。按参考解的独立试验模型，
+$Y_{ji}\sim B(1,p)$。 \hfill（2 分）
+
+给定 $N=m$，全天营业额等于前 $m$ 位顾客的消费次数之和，
+在上述模型中可写为 $\sum_{j=1}^m X_j=\sum_{j=1}^m\sum_{i=1}^nY_{ji}$。 \hfill（4 分）
+\[
+P(S=k\mid N=m)=\binom{mn}{k}p^k(1-p)^{mn-k},\quad k=0,\ldots,mn.\tag*{（5 分）}
+\]
+题面仅给出每个 $X_j$ 与 $N$ 独立以及各自的边缘分布。单凭这些条件，条件分布无法唯一确定。
+例如所有 $X_j$ 都等于同一个与 $N$ 独立的二项随机变量时，$S\mid(N=m)$ 等于该变量的 $m$ 倍。
+
+\item 由条件期望的线性性，以及每个 $X_j$ 与 $N$ 独立，给定 $N=m$ 时有
+$E(S\mid N=m)=\sum_{j=1}^m E(X_j\mid N=m)=mnp$。
+当 $m=0$ 时也成立，故 $E(S\mid N)=nNp$。 \hfill（9 分）
+
+\item 由全期望公式及 $EN=\lambda$，
+$ES=E[E(S\mid N)]=npEN=np\lambda$。 \hfill（12 分）
+
+也可对顾客数直接求和。按第 (1) 问的独立模型，
+\[
+P(S=k,N=m)=\binom{mn}{k}p^k(1-p)^{mn-k}e^{-\lambda}\frac{\lambda^m}{m!}.\tag*{（10 分）}
+\]
+因此
+\[
+ES=\sum_{m=0}^\infty \sum_{k=0}^{mn} kP(S=k,N=m)
+=np\sum_{m=0}^\infty m e^{-\lambda}\frac{\lambda^m}{m!}=np\lambda.\tag*{（12 分）}
+\]
+\end{enumerate}
+\end{enumerate}
