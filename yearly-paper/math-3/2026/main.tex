@@ -1,0 +1,347 @@
+% 题源及版本校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2026 年全国硕士研究生招生考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 对曲线 $y=x\mathrm e^{1/x}$ 的水平渐近线、铅直渐近线，正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.25em]
+      \item 无水平渐近线，无铅直渐近线。
+      \item 有水平渐近线，有铅直渐近线。
+      \item 无水平渐近线，有铅直渐近线。
+      \item 有水平渐近线，无铅直渐近线。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item 隐函数 $z=z(x,y)$ 由方程 $x-az=\mathrm e^{y+az}$ 确定，其中 $a$ 为非零常数。
+    则（\qquad）
+    \choices[0.45em]
+      {$\dfrac{\partial z}{\partial x}-\dfrac{\partial z}{\partial y}=\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}-\dfrac{\partial z}{\partial y}=-\dfrac1a$}
+      {$\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=-\dfrac1a$}
+
+  \Needspace{8\baselineskip}
+  \item 已知 $\displaystyle f(x)=\int_1^{x^3}\frac{\mathrm e^t}{1+t^2}\,\mathrm dt$，
+    $g$ 是 $f$ 的反函数，则（\qquad）
+    \choices[0.45em]
+      {$g(0)=1,\ g'(0)=\dfrac32\mathrm e$}{$g(0)=1,\ g'(0)=\dfrac{2}{3\mathrm e}$}
+      {$g(1)=0,\ g'(1)=\dfrac32\mathrm e$}{$g(1)=0,\ g'(1)=\dfrac{2}{3\mathrm e}$}
+
+  \Needspace{9\baselineskip}
+  \item 设 $t$ 时刻某证券的交易单价为 $p(t)$，某机构持有该证券的份额为 $q(t)$。
+    若该机构在 $t\in[0,T]$ 持续购入一定份额的该证券，则这些证券的平均购入价格为（\qquad）
+    \choices[0.55em]
+      {$\displaystyle\frac1T\int_0^T p(t)\,\mathrm dt$}
+      {$\displaystyle\frac1{q(T)-q(0)}\int_0^T p(t)\,\mathrm dt$}
+      {$\displaystyle\frac1T\int_0^T p(t)q'(t)\,\mathrm dt$}
+      {$\displaystyle\frac1{q(T)-q(0)}\int_0^T p(t)q'(t)\,\mathrm dt$}
+
+  \Needspace{10\baselineskip}
+  \item 已知
+    \[
+      A=\begin{pmatrix}1&0&1\\0&0&1\\1&1&3\\1&1&1\end{pmatrix},\qquad
+      C=\begin{pmatrix}2&0\\1&1\\1&1\\a&b\end{pmatrix}.
+    \]
+    若存在矩阵 $B$ 满足 $AB=C$，则（\qquad）
+    \choices{$a=-1,\ b=-1$}{$a=2,\ b=2$}{$a=-1,\ b=2$}{$a=2,\ b=-1$}
+
+  \Needspace{11\baselineskip}
+  \item 设 $A$ 为三阶非零矩阵，$A^*$ 为 $A$ 的伴随矩阵。若 $A^*=-2A$，则 $A^2=$（\qquad）
+    \choices[0.55em]
+      {$\begin{pmatrix}-4&0&0\\0&-4&0\\0&0&-4\end{pmatrix}$}
+      {$\begin{pmatrix}-4&0&0\\0&-4&0\\0&0&4\end{pmatrix}$}
+      {$\begin{pmatrix}-4&0&0\\0&4&0\\0&0&4\end{pmatrix}$}
+      {$\begin{pmatrix}4&0&0\\0&4&0\\0&0&4\end{pmatrix}$}
+
+  \Needspace{8\baselineskip}
+  \item 设三阶矩阵 $A,B$ 满足 $AB+BA=A^2+B^2$ 且 $A\ne B$。下列结论错误的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.25em]
+      \item $(A-B)^3=O$。
+      \item $A-B$ 只有零特征值。
+      \item $A$ 和 $B$ 不能都是对角矩阵。
+      \item $A-B$ 只有一个线性无关的特征向量。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item 随机变量 $X,Y$ 独立同分布，且 $X$ 的概率密度为
+    \[
+      f(x)=\begin{cases}(1+x)^{-2},&x>0,\\0,&x\le0.\end{cases}
+    \]
+    则 $P(XY\le1)=$（\qquad）
+    \choices[0.4em]{$\dfrac34$}{$\dfrac12$}{$\dfrac13$}{$\dfrac16$}
+
+  \Needspace{8\baselineskip}
+  \item 随机变量 $X\sim N(0,1)$，$Y\sim B(2,1/2)$，且 $X,Y$ 独立。
+    则 $XY$ 与 $X+Y$ 的相关系数为（\qquad）
+    \choices[0.4em]{$\dfrac{\sqrt6}{3}$}{$\dfrac{\sqrt2}{2}$}{$\dfrac23$}{$\dfrac12$}
+
+  \Needspace{8\baselineskip}
+  \item 随机变量 $X$ 的概率分布为 $P(X=k)=2^{-(k+1)}+3^{-k}$（$k=1,2,\ldots$）。
+    对任意正整数 $m,n$，有（\qquad）
+    \choices[0.45em]{$P(X>m+n\mid X>m)=P(X>m)$}{$P(X>m+n\mid X>m)=P(X>n)$}
+                   {$P(X>m+n\mid X>m)>P(X>m)$}{$P(X>m+n\mid X>m)>P(X>n)$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\int_0^1 x(x-1)\left(x-\frac12\right)\mathrm dx=$\blank。
+
+  \item $\displaystyle\lim_{x\to0}\frac1x\left(\frac{\sqrt{1+x^2}}{\sin x}-\frac1{\tan x}\right)=$\blank。
+
+  \item 已知 $p$ 为实数，且反常积分 $\displaystyle\int_0^{+\infty}\frac{\arctan x}{x^p(1+x)}\,\mathrm dx$
+    收敛，则 $p$ 的取值范围为 \blank。
+
+  \item 微分方程 $y''-2y'=\mathrm e^x$ 满足 $y(0)=1,\ y'(0)=1$ 的解为 $y=$\blank。
+
+  \Needspace{7\baselineskip}
+  \item 设 $A=\begin{pmatrix}1&b&-1\\a+2&3&-3a\end{pmatrix}$。
+    若二次型 $x^{\mathsf T}AA^{\mathsf T}x$ 的规范形为 $y_1^2$，则 $a+b=$\blank。
+
+  \item 随机变量 $X$ 服从参数为 $1$ 的泊松分布，$Y$ 服从参数为 $3$ 的泊松分布，
+    且 $X$ 与 $X-Y$ 相互独立，则 $E(XY)=$\blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）已知 $\displaystyle f(x)=\frac1{(2-x)^2}-\int_0^1 f(t)\,\mathrm dt$，
+    将 $f(x)$ 展开为 $x$ 的幂级数。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）已知 $g$ 连续，$\displaystyle f(x)=\int_0^{x^2}g(xt)\,\mathrm dt$。
+    求 $f'(x)$ 的表达式，并判断 $f'$ 在 $x=0$ 处的连续性。
+
+  \item （12 分）求函数 $f(x,y)=(2x^2-y^2)\mathrm e^x$ 的极值。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）设平面区域 $D=\{(x,y)\mid 0\le x\le1,\ 0\le y\le1\}$。计算
+    \[
+      \iint_D\frac{y}{(1+x^2+y^2)^{3/2}}\,\mathrm dx\,\mathrm dy.
+    \]
+
+  \Needspace{12\baselineskip}
+  \item （12 分）设
+    \[
+      \alpha_1=\begin{pmatrix}1\\0\\-1\\-1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}1\\-1\\0\\-2\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}0\\-1\\1\\-1\end{pmatrix},\quad
+      \alpha_4=\begin{pmatrix}0\\1\\-1\\1\end{pmatrix},
+    \]
+    $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$，$G=(\alpha_1,\alpha_2)$。
+    \begin{enumerate}
+      \item 证明 $\alpha_1,\alpha_2$ 是 $\alpha_1,\alpha_2,\alpha_3,\alpha_4$ 的一个极大线性无关组。
+      \item 求矩阵 $H$，使 $A=GH$，并求 $A^{10}$。
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item （12 分）某种元件的寿命服从指数分布，均值 $\theta$ 为未知参数。
+    为估计 $\theta$，取 $n$ 个这种元件同时做寿命试验，到出现 $k$（$1\le k\le n$）个失效时停止。
+    \begin{enumerate}
+      \item 若 $k=1$，记失效元件的寿命为 $T$。
+        求 $T$ 的概率密度。设 $\widehat\theta=aT$，确定 $a$ 使 $E(\widehat\theta)=\theta$，
+        并求 $\operatorname{Var}(\widehat\theta)$。
+      \item 已知 $k$ 个失效元件的寿命分别为 $0\le t_1\le t_2\le\cdots\le t_k$，
+        似然函数为
+        \[
+          L(\theta)=\theta^{-k}
+            \exp\left[-\frac{\sum_{i=1}^k t_i+(n-k)t_k}{\theta}\right].
+        \]
+        求 $\theta$ 的最大似然估计值。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{C。} $x\to0^+$ 时，令 $u=1/x$，有 $x\mathrm e^{1/x}=\mathrm e^u/u\to+\infty$。
+    因此 $x=0$ 是铅直渐近线。$x\to\pm\infty$ 时，$\mathrm e^{1/x}\to1$ 且函数值无界，
+    因而无水平渐近线。
+
+  \item \textbf{A。} 记 $v=\mathrm e^{y+az}$。分别对 $x,y$ 求偏导，得
+    $1=a(1+v)z_x$ 与 $0=v+a(1+v)z_y$。
+    相减即 $z_x-z_y=1/a$。
+
+  \item \textbf{B。} $f(1)=0$，故 $g(0)=1$。
+    由变上限积分求导，$f'(1)=3\mathrm e/2$，所以 $g'(0)=1/f'(1)=2/(3\mathrm e)$。
+
+  \item \textbf{D。} 购入份额的微元是 $q'(t)\,\mathrm dt$，支出微元是
+    $p(t)q'(t)\,\mathrm dt$。用总支出除以净购入份额 $q(T)-q(0)$，得到 D 项。
+
+  \item \textbf{A。} $A$ 的第四行等于第三行减去第二行的两倍。
+    此关系右乘 $B$ 后保持，因此 $C$ 的第四行为 $(1,1)-2(1,1)=(-1,-1)$。
+    $A$ 的前三行线性无关，故这两个参数值也确实使方程有解。
+
+  \item \textbf{D。} $AA^*=-2A^2=(\det A)I$。
+    若 $\det A=0$，则 $A^2=O$，从 $\operatorname{im}A\subseteq\ker A$ 得 $r(A)\le1$，
+    进而所有二阶子式均为零。此时 $A^*=O$，与 $A^*=-2A\ne O$ 矛盾。
+    因而 $\det A\ne0$，对 $A^*=-2A$ 取行列式得 $(\det A)^2=-8\det A$，
+    所以 $\det A=-8$，$A^2=4I$。
+
+  \item \textbf{D。} 令 $N=A-B$，则 $N^2=O$ 且 $N\ne O$。
+    故 $N^3=O$、$N$ 的特征值只能是 $0$。若 $A,B$ 都是对角矩阵，$N$ 也是对角矩阵，
+    则 $N^2=O$ 会推出 $N=O$。又由 $\operatorname{im}N\subseteq\ker N$，
+    $1\le r(N)\le 3-r(N)$，所以 $r(N)=1$，零特征空间维数为 $2$。
+
+  \item \textbf{B。} $Y$ 的分布函数为 $F_Y(y)=y/(1+y)$（$y>0$）。
+    给定 $X=x>0$ 时，$P(Y\le1/x)=1/(1+x)$。
+    按 $X$ 积分，得 $P(XY\le1)=\int_0^\infty(1+x)^{-3}\,\mathrm dx=1/2$。
+
+  \item \textbf{C。} 由独立性及 $E(X)=0,\ E(X^2)=1,\ E(Y)=1,\ E(Y^2)=3/2$，
+    得 $E(XY)=0$、$\operatorname{Cov}(XY,X+Y)=E(X^2)E(Y)+E(X)E(Y^2)=1$。
+    两个变量的方差都是 $3/2$，故相关系数为 $2/3$。
+
+  \item \textbf{D。} 对 $j\ge0$，求和得
+    $P(X>j)=\tfrac12(2^{-j}+3^{-j})$。
+    条件概率 $P(X>m+n\mid X>m)$ 与 $P(X>n)$ 之差为
+    \[
+      \frac{(2^{-m}-3^{-m})(2^{-n}-3^{-n})}{2(2^{-m}+3^{-m})}>0 .
+    \]
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$0$。} 以 $1-x$ 代替 $x$ 时，被积函数变号，而积分区间对称，故积分为零。
+
+  \item \textbf{$1$。} 通分可得
+    $(\sqrt{1+x^2}-\cos x)/(x\sin x)$。
+    $\sqrt{1+x^2}=1+x^2/2+o(x^2)$，$\cos x=1-x^2/2+o(x^2)$，而 $x\sin x\sim x^2$。
+
+  \item \textbf{$0<p<2$。} 在 $0^+$ 处，被积函数与 $x^{1-p}$ 等价，收敛需 $p<2$。
+    在无穷远处，被积函数与 $(\pi/2)x^{-p-1}$ 等价，收敛需 $p>0$。
+
+  \item \textbf{$1+\mathrm e^{2x}-\mathrm e^x$。} 齐次方程的特征根为 $0,2$，
+    非齐次方程的一个特解是 $-\mathrm e^x$。
+    写 $y=C_1+C_2\mathrm e^{2x}-\mathrm e^x$，用两个初值解得 $C_1=C_2=1$。
+
+  \item \textbf{$2$。} 规范形表明 $r(AA^{\mathsf T})=1$。
+    由 $\ker(AA^{\mathsf T})=\ker(A^{\mathsf T})$ 得 $r(A)=1$。
+    $A$ 的第二行是第一行的 $a+2$ 倍，故 $3a=a+2$、$3=(a+2)b$，解得 $a=b=1$。
+
+  \item \textbf{$4$。} 独立性给出 $\operatorname{Cov}(X,X-Y)=0$，故
+    $\operatorname{Cov}(X,Y)=\operatorname{Var}(X)=1$。
+    所以 $E(XY)=\operatorname{Cov}(X,Y)+E(X)E(Y)=1+1\cdot3=4$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 记 $C=\int_0^1 f(t)\,\mathrm dt$。将原方程两端在 $[0,1]$ 上积分，
+    得 $C=1/2-C$，所以 $C=1/4$。对几何级数 $\sum_{n=0}^\infty x^n/2^{n+1}$
+    在 $|x|<2$ 内逐项求导，得到
+    \[
+      f(x)=\frac1{(2-x)^2}-\frac14
+           =\sum_{n=1}^\infty\frac{n+1}{2^{n+2}}x^n,\qquad -2<x<2 .
+    \]
+
+  \Needspace{13\baselineskip}
+  \item 对 $x\ne0$ 作代换 $u=xt$，得 $f(x)=x^{-1}\int_0^{x^3}g(u)\,\mathrm du$。
+    因此
+    \[
+      f'(x)=3xg(x^3)-\frac1{x^2}\int_0^{x^3}g(u)\,\mathrm du\qquad(x\ne0).
+    \]
+    $g$ 在原点附近有界，故 $f(x)=O(x^2)$，又 $f(0)=0$，所以 $f'(0)=0$。
+    在上式中，第一项趋于 $0$，第二项的绝对值也为 $O(|x|)$，故 $f'$ 在 $0$ 处连续。
+
+  \Needspace{11\baselineskip}
+  \item $f_y=-2y\mathrm e^x$，$f_x=(2x^2+4x-y^2)\mathrm e^x$。
+    令二者为零，得到驻点 $(0,0)$ 和 $(-2,0)$。
+    在这两点 $f_{xy}=0$、$f_{yy}=-2\mathrm e^x<0$。
+    $f_{xx}$ 在原点为 $4$，故原点是鞍点。$f_{xx}(-2,0)=-4\mathrm e^{-2}$，
+    故 $(-2,0)$ 是极大点，极大值为 $8\mathrm e^{-2}$。函数无极小值。
+
+  \Needspace{12\baselineskip}
+  \item 先对 $y$ 积分，
+    \[
+      \int_0^1\frac{y}{(1+x^2+y^2)^{3/2}}\,\mathrm dy
+      =\frac1{\sqrt{1+x^2}}-\frac1{\sqrt{2+x^2}}.
+    \]
+    对 $c>0$，$\ln(x+\sqrt{c+x^2})$ 是 $1/\sqrt{c+x^2}$ 的一个原函数。
+    故再对 $x$ 从 $0$ 积到 $1$，得到
+    $\displaystyle\ln\frac{2+\sqrt2}{1+\sqrt3}$。
+
+  \Needspace{17\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $\alpha_1,\alpha_2$ 的前两个分量组成的二阶子式非零，故二者线性无关。
+        直接相减得 $\alpha_3=\alpha_2-\alpha_1$、$\alpha_4=\alpha_1-\alpha_2$，
+        所以它们是极大线性无关组。
+      \item 由各列的组合系数得到
+        \[
+          H=\begin{pmatrix}1&0&-1&1\\0&1&1&-1\end{pmatrix},\qquad
+          HG=\begin{pmatrix}1&-1\\0&1\end{pmatrix}.
+        \]
+        利用 $A^{10}=G(HG)^9H$，以及 $(HG)^9=\begin{pmatrix}1&-9\\0&1\end{pmatrix}$，计算得
+        \[
+          A^{10}=\begin{pmatrix}
+            1&-8&-9&9\\
+            0&-1&-1&1\\
+            -1&9&10&-10\\
+            -1&7&8&-8
+          \end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \Needspace{16\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 设各元件寿命为独立同分布的 $T_1,\ldots,T_n$，则 $T=\min_i T_i$。
+        对 $t\ge0$，$P(T>t)=\prod_i P(T_i>t)=\mathrm e^{-nt/\theta}$。所以
+        \[
+          f_T(t)=\begin{cases}(n/\theta)\mathrm e^{-nt/\theta},&t>0,\\0,&t\le0.\end{cases}
+        \]
+        $E(T)=\theta/n$，$\operatorname{Var}(T)=\theta^2/n^2$，
+        故 $a=n$、$\operatorname{Var}(\widehat\theta)=\theta^2$。
+      \item 令 $S=\sum_{i=1}^k t_i+(n-k)t_k$，则对数似然为 $-k\ln\theta-S/\theta$。
+        在 $S>0$ 时，其导数为 $(S-k\theta)/\theta^2$，在 $\theta=S/k$ 处由正变负。
+        故最大似然估计值为
+        \[
+          \widehat\theta=\frac{\sum_{i=1}^k t_i+(n-k)t_k}{k}.
+        \]
+        试验中 $S>0$ 几乎必然成立。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

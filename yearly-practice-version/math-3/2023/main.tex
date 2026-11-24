@@ -1,0 +1,187 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2023 年考研数学（三）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 已知 $f(x,y)=\ln(y+|x\sin y|)$，则关于 $f$ 在 $(0,1)$ 处的偏导数，下列说法正确的是（\qquad）
+    \choices{$f_x$ 不存在，$f_y$ 存在}{$f_x$ 存在，$f_y$ 不存在}
+            {$f_x,f_y$ 均存在}{$f_x,f_y$ 均不存在}
+  \end{practicequestion}
+
+  \begin{practicequestion} 函数 $f(x)=\begin{cases}
+    (1+x^2)^{-1/2},&x\le0,\\
+    (x+1)\cos x,&x>0
+    \end{cases}$ 的一个原函数为（\qquad）
+    \choices[0.5em]
+      {$\begin{cases}\ln(\sqrt{1+x^2}-x),&x\le0,\\(x+1)\cos x-\sin x,&x>0\end{cases}$}
+      {$\begin{cases}\ln(\sqrt{1+x^2}-x)+1,&x\le0,\\(x+1)\cos x-\sin x,&x>0\end{cases}$}
+      {$\begin{cases}\ln(\sqrt{1+x^2}-x),&x\le0,\\(x+1)\sin x+\cos x,&x>0\end{cases}$}
+      {$\begin{cases}\ln(\sqrt{1+x^2}+x)+1,&x\le0,\\(x+1)\sin x+\cos x,&x>0\end{cases}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知微分方程 $y''+ay'+by=0$ 的解在 $(-\infty,+\infty)$ 内有界，则（\qquad）
+    \choices{$a<0,\ b>0$}{$a>0,\ b>0$}{$a=0,\ b>0$}{$a=0,\ b<0$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知 $a_n<b_n$（$n=1,2,\ldots$），且级数 $\sum_{n=1}^\infty a_n$ 与
+    $\sum_{n=1}^\infty b_n$ 均收敛，则「$\sum_{n=1}^\infty a_n$ 绝对收敛」
+    是「$\sum_{n=1}^\infty b_n$ 绝对收敛」的（\qquad）
+    \choices{充分必要条件}{充分不必要条件}{必要不充分条件}{既不充分也不必要的条件}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A,B$ 为 $n$ 阶可逆矩阵，$E$ 为 $n$ 阶单位矩阵，$M^*$ 表示矩阵 $M$ 的伴随矩阵，
+    则 $\begin{pmatrix}A&E\\ O&B\end{pmatrix}^{\!*}=$（\qquad）
+    \choices[0.5em]
+      {$\begin{pmatrix}|A|B^*&-B^*A^*\\O&|B|A^*\end{pmatrix}$}
+      {$\begin{pmatrix}|B|A^*&-A^*B^*\\O&|A|B^*\end{pmatrix}$}
+      {$\begin{pmatrix}|B|A^*&-B^*A^*\\O&|A|B^*\end{pmatrix}$}
+      {$\begin{pmatrix}|A|B^*&-A^*B^*\\O&|B|A^*\end{pmatrix}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 二次型 $f(x_1,x_2,x_3)=(x_1+x_2)^2+(x_1+x_3)^2-4(x_2-x_3)^2$ 的规范形为（\qquad）
+    \choices{$y_1^2+y_2^2$}{$y_1^2-y_2^2$}{$y_1^2+y_2^2-4y_3^2$}{$y_1^2+y_2^2-y_3^2$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设
+    $\alpha_1=\begin{pmatrix}1\\2\\3\end{pmatrix}$，
+    $\alpha_2=\begin{pmatrix}2\\1\\1\end{pmatrix}$，
+    $\beta_1=\begin{pmatrix}2\\5\\9\end{pmatrix}$，
+    $\beta_2=\begin{pmatrix}1\\0\\1\end{pmatrix}$。
+    若 $\gamma$ 既能由 $\alpha_1,\alpha_2$ 线性表示，也能由 $\beta_1,\beta_2$ 线性表示，
+    则 $\gamma=$（\qquad），其中 $k\in\mathbb R$。
+    \choices[0.5em]
+      {$k\begin{pmatrix}3\\3\\4\end{pmatrix}$}{$k\begin{pmatrix}3\\5\\10\end{pmatrix}$}
+      {$k\begin{pmatrix}-1\\1\\2\end{pmatrix}$}{$k\begin{pmatrix}1\\5\\8\end{pmatrix}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 随机变量 $X$ 服从参数为 $1$ 的泊松分布，则 $\mathrm E(|X-\mathrm EX|)=$（\qquad）
+    \choices[0.45em]{$\dfrac1{\mathrm e}$}{$\dfrac12$}{$\dfrac2{\mathrm e}$}{$1$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $X_1,\ldots,X_n$ 为来自 $N(\mu_1,\sigma^2)$ 的简单随机样本，
+    $Y_1,\ldots,Y_m$ 为来自 $N(\mu_2,2\sigma^2)$ 的简单随机样本，两个样本相互独立。
+    记
+    \begin{align*}
+      \overline X&=\frac1n\sum_{i=1}^n X_i,&
+      \overline Y&=\frac1m\sum_{i=1}^mY_i,\\
+      S_1^2&=\frac1{n-1}\sum_{i=1}^n(X_i-\overline X)^2,&
+      S_2^2&=\frac1{m-1}\sum_{i=1}^m(Y_i-\overline Y)^2.
+    \end{align*}
+    则（\qquad）
+    \choices[0.5em]
+      {$\dfrac{S_1^2}{S_2^2}\sim F(n,m)$}{$\dfrac{S_1^2}{S_2^2}\sim F(n-1,m-1)$}
+      {$\dfrac{2S_1^2}{S_2^2}\sim F(n,m)$}{$\dfrac{2S_1^2}{S_2^2}\sim F(n-1,m-1)$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $X_1,X_2$ 为来自 $N(\mu,\sigma^2)$ 的简单随机样本，其中 $\sigma>0$ 为未知参数。
+    记 $\widehat\sigma=a|X_1-X_2|$，若 $\mathrm E(\widehat\sigma)=\sigma$，则 $a=$（\qquad）
+    \choices[0.5em]{$\dfrac{\sqrt\pi}{2}$}{$\dfrac{\sqrt{2\pi}}2$}{$\sqrt\pi$}{$\sqrt{2\pi}$}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} $\displaystyle \lim_{x\to\infty}x^2\left(2-x\sin\frac1x-\cos\frac1x\right)=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知 $\displaystyle \mathrm df(x,y)=\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}$，
+    且 $f(1,1)=\pi/4$，则 $f(\sqrt3,3)=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $\displaystyle \sum_{n=0}^\infty\frac{x^{2n}}{(2n)!}=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 某公司在 $t$ 时刻的资产为 $f(t)$，从 $0$ 时刻到 $t$ 时刻的平均资产为
+    $f(t)/t-t$。假设 $f$ 连续且 $f(0)=0$，则 $f(t)=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知线性方程组
+    \[
+      \begin{cases}
+        ax_1+x_3=1,\\
+        x_1+ax_2+x_3=0,\\
+        x_1+2x_2+ax_3=0,\\
+        ax_1+bx_2=2
+      \end{cases}
+    \]
+    有解，其中 $a,b$ 为常数。若 $\begin{vmatrix}a&0&1\\1&a&1\\1&2&a\end{vmatrix}=4$，
+    则 $\begin{vmatrix}1&a&1\\1&2&a\\a&b&0\end{vmatrix}=$\blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $X,Y$ 相互独立，$X\sim B(1,p)$，$Y\sim B(2,p)$，其中 $p\in(0,1)$。
+    则 $X+Y$ 与 $X-Y$ 的相关系数为 \blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）可导函数 $y=y(x)$ 满足
+    $a\mathrm e^x+y^2+y-\ln(1+x)\cos y+b=0$，且 $y(0)=0,\ y'(0)=0$。
+    \begin{enumerate}
+      \item 求 $a,b$。
+      \item 判断 $x=0$ 是否为 $y(x)$ 的极值点。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $\displaystyle D=\left\{(x,y)\mid 0\le y\le\frac1{x\sqrt{1+x^2}},\ x\ge1\right\}$。
+    \begin{enumerate}
+      \item 求 $D$ 的面积。
+      \item 求 $D$ 绕 $x$ 轴旋转一周所得旋转体的体积。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $D=\{(x,y)\mid (x-1)^2+y^2\le1\}$，计算
+    $\displaystyle \iint_D\left|\sqrt{x^2+y^2}-1\right|\,\mathrm dx\,\mathrm dy$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $a>0$，函数 $f(x)$ 在 $[-a,a]$ 上具有二阶连续导数。证明
+    \begin{enumerate}
+      \item 若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使
+        $\displaystyle f''(\xi)=\frac{f(-a)+f(a)}{a^2}$。
+      \item 若 $f(x)$ 在 $(-a,a)$ 内取得极值，则存在 $\eta\in(-a,a)$，使
+        \[
+          |f''(\eta)|\ge\frac{|f(a)-f(-a)|}{2a^2}.
+        \]
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）矩阵 $A$ 对任意 $x_1,x_2,x_3$ 都满足
+    \[
+      A\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}
+      =\begin{pmatrix}x_1+x_2+x_3\\2x_1-x_2+x_3\\x_2-x_3\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 求 $A$。
+      \item 求可逆矩阵 $P$ 与对角矩阵 $\Lambda$，使 $P^{-1}AP=\Lambda$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设随机变量 $X$ 的概率密度为
+    $\displaystyle f(x)=\frac{\mathrm e^x}{(1+\mathrm e^x)^2}$（$-\infty<x<+\infty$），令 $Y=\mathrm e^X$。
+    \begin{enumerate}
+      \item 求 $X$ 的分布函数。
+      \item 求 $Y$ 的概率密度。
+      \item 判断 $Y$ 的数学期望是否存在。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}

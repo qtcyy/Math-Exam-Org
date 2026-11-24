@@ -1,0 +1,350 @@
+% 题源及转载差异见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2022 年全国硕士研究生招生考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0$ 时，$\alpha(x),\beta(x)$ 是非零无穷小量。给出以下四个命题：
+    \begin{enumerate}[label=\protect\textcircled{\scriptsize\arabic*},leftmargin=2em,itemsep=0.3em]
+      \item 若 $\alpha(x)\sim\beta(x)$，则 $\alpha^2(x)\sim\beta^2(x)$。
+      \item 若 $\alpha^2(x)\sim\beta^2(x)$，则 $\alpha(x)\sim\beta(x)$。
+      \item 若 $\alpha(x)\sim\beta(x)$，则 $\alpha(x)-\beta(x)=o(\alpha(x))$。
+      \item 若 $\alpha(x)-\beta(x)=o(\alpha(x))$，则 $\alpha(x)\sim\beta(x)$。
+    \end{enumerate}
+    其中所有真命题的序号是（\qquad）
+    \choices{$1,3$}{$1,4$}{$1,3,4$}{$2,3,4$}
+
+  \Needspace{7\baselineskip}
+  \item 已知 $\displaystyle a_n=\sqrt[n]{n}-\frac{(-1)^n}{n}$（$n=1,2,\ldots$），
+    则 $\{a_n\}$（\qquad）
+    \choices{有最大值，有最小值}{有最大值，没有最小值}
+            {没有最大值，有最小值}{没有最大值，没有最小值}
+
+  \Needspace{9\baselineskip}
+  \item 设 $f(t)$ 连续，令 $\displaystyle F(x,y)=\int_0^{x-y}(x-y-t)f(t)\,\mathrm dt$，则（\qquad）
+    \choices[0.6em]
+      {$F_x=F_y,\quad F_{xx}=F_{yy}$}
+      {$F_x=F_y,\quad F_{xx}=-F_{yy}$}
+      {$F_x=-F_y,\quad F_{xx}=F_{yy}$}
+      {$F_x=-F_y,\quad F_{xx}=-F_{yy}$}
+
+  \Needspace{8\baselineskip}
+  \item 若
+    \[
+      I_1=\int_0^1\frac{x}{2(1+\cos x)}\,\mathrm dx,\qquad
+      I_2=\int_0^1\frac{\ln(1+x)}{1+\cos x}\,\mathrm dx,\qquad
+      I_3=\int_0^1\frac{2x}{1+\sin x}\,\mathrm dx,
+    \]
+    则（\qquad）
+    \choices{$I_1<I_2<I_3$}{$I_2<I_1<I_3$}{$I_1<I_3<I_2$}{$I_3<I_2<I_1$}
+
+  \Needspace{9\baselineskip}
+  \item 设 $A$ 为三阶矩阵，$\Lambda=\operatorname{diag}(1,-1,0)$。
+    则 $A$ 的特征值为 $1,-1,0$ 的充分必要条件是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=2em,itemsep=0.4em]
+      \item 存在可逆矩阵 $P,Q$，使得 $A=P\Lambda Q$。
+      \item 存在可逆矩阵 $P$，使得 $A=P\Lambda P^{-1}$。
+      \item 存在正交矩阵 $Q$，使得 $A=Q\Lambda Q^{-1}$。
+      \item 存在可逆矩阵 $P$，使得 $A=P\Lambda P^{\mathsf T}$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item 设 $A=\begin{pmatrix}1&1&1\\1&a&a^2\\1&b&b^2\end{pmatrix}$，
+    $\boldsymbol b=\begin{pmatrix}1\\2\\4\end{pmatrix}$，
+    则线性方程组 $Ax=\boldsymbol b$ 的解的情况为（\qquad）
+    \choices{无解}{有解}{有无穷多解或无解}{有唯一解或无解}
+
+  \Needspace{8\baselineskip}
+  \item 设
+    $\alpha_1=(\lambda,1,1)^{\mathsf T}$，$\alpha_2=(1,\lambda,1)^{\mathsf T}$，
+    $\alpha_3=(1,1,\lambda)^{\mathsf T}$，$\alpha_4=(1,\lambda,\lambda^2)^{\mathsf T}$。
+    若向量组 $\alpha_1,\alpha_2,\alpha_3$ 与 $\alpha_1,\alpha_2,\alpha_4$ 等价，
+    则 $\lambda$ 的取值范围为（\qquad）
+    \choices{$\{0,1\}$}{$\{\lambda\in\mathbb R\mid\lambda\ne-2\}$}
+            {$\{\lambda\in\mathbb R\mid\lambda\ne-1,\ \lambda\ne-2\}$}
+            {$\{\lambda\in\mathbb R\mid\lambda\ne-1\}$}
+
+  \Needspace{6\baselineskip}
+  \item 随机变量 $X\sim N(0,4)$，$Y\sim B(3,1/3)$，且 $X,Y$ 不相关。
+    则 $D(X-3Y+1)=$（\qquad）
+    \choices{$2$}{$4$}{$6$}{$10$}
+
+  \Needspace{9\baselineskip}
+  \item 随机变量序列 $X_1,X_2,\ldots$ 独立同分布，且 $X_1$ 的概率密度为
+    \[
+      f(x)=\begin{cases}1-|x|,&|x|<1,\\0,&\text{其他}.\end{cases}
+    \]
+    当 $n\to\infty$ 时，$\displaystyle\frac1n\sum_{i=1}^nX_i^2$ 依概率收敛于（\qquad）
+    \choices{$1/8$}{$1/6$}{$1/3$}{$1/2$}
+
+  \Needspace{10\baselineskip}
+  \item 设二维随机变量 $(X,Y)$ 的概率分布为
+    \[
+      \begin{array}{c|ccc}
+        X\backslash Y & 0 & 1 & 2\\ \hline
+        -1 & 0.1 & 0.1 & b\\
+        1 & a & 0.1 & 0.1
+      \end{array}
+    \]
+    若事件 $\{\max\{X,Y\}=2\}$ 与事件 $\{\min\{X,Y\}=1\}$ 相互独立，
+    则 $\operatorname{Cov}(X,Y)=$（\qquad）
+    \choices{$-0.6$}{$-0.36$}{$0$}{$0.48$}
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\lim_{x\to0}\left(\frac{1+\mathrm e^x}{2}\right)^{\cot x}=$ \blank。
+
+  \item $\displaystyle\int_0^2\frac{2x-4}{x^2+2x+4}\,\mathrm dx=$ \blank。
+
+  \item 已知 $f(x)=\mathrm e^{\sin x}+\mathrm e^{-\sin x}$，则 $f'''(2\pi)=$ \blank。
+
+  \Needspace{7\baselineskip}
+  \item 已知
+    $f(x)=\begin{cases}\mathrm e^x,&0\le x\le1,\\0,&\text{其他},\end{cases}$
+    则 $\displaystyle\int_{-\infty}^{+\infty}\mathrm dx
+          \int_{-\infty}^{+\infty} f(x)f(y-x)\,\mathrm dy=$ \blank。
+
+  \Needspace{7\baselineskip}
+  \item 设 $A$ 为三阶矩阵，交换 $A$ 的第 $2$ 行和第 $3$ 行，再将第 $2$ 列的 $-1$ 倍
+    加到第 $1$ 列，得到矩阵 $\begin{pmatrix}-2&1&-1\\1&-1&0\\-1&0&0\end{pmatrix}$。
+    则 $A^{-1}$ 的迹 $\operatorname{tr}(A^{-1})=$ \blank。
+
+  \Needspace{6\baselineskip}
+  \item 设 $A,B,C$ 为随机事件，$A$ 与 $B$ 互不相容，$A$ 与 $C$ 互不相容，$B$ 与 $C$ 相互独立，
+    且 $P(A)=P(B)=P(C)=1/3$。则 $P(B\cup C\mid A\cup B\cup C)=$ \blank。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）设 $y(x)$ 为微分方程 $\displaystyle y'+\frac{1}{2\sqrt{x}}y=2+\sqrt{x}$
+    满足 $y(1)=3$ 的解，求曲线 $y=y(x)$ 的渐近线。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）某产品的产量 $Q$ 由资本投入量 $x$ 和劳动投入量 $y$ 决定，生产函数为
+    $Q=12x^{1/2}y^{1/6}$，销售单价 $p$ 与产量满足 $p=1160-1.5Q$。
+    若单位资本投入和单位劳动投入的价格分别为 $6$ 和 $8$，求利润最大时的产量。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）已知平面区域 $D=\{(x,y)\mid y-2\le x\le\sqrt{4-y^2},\ 0\le y\le2\}$，
+    计算 $I=\displaystyle\iint_D\frac{(x-y)^2}{x^2+y^2}\,\mathrm dx\,\mathrm dy$。
+
+  \Needspace{6\baselineskip}
+  \item （12 分）求幂级数 $\displaystyle\sum_{n=0}^{\infty}\frac{(-4)^n+1}{4^n(2n+1)}x^{2n}$
+    的收敛域及和函数 $S(x)$。
+
+  \Needspace{8\baselineskip}
+  \item （12 分）已知二次型 $f(x_1,x_2,x_3)=3x_1^2+4x_2^2+3x_3^2+2x_1x_3$。
+    \begin{enumerate}
+      \item 求将 $f$ 化为标准形的正交变换 $x=Qy$。
+      \item 证明 $\displaystyle\min_{x\ne0}\frac{f(x)}{x^{\mathsf T}x}=2$。
+    \end{enumerate}
+
+  \Needspace{5\baselineskip}
+  \item （12 分）设 $X_1,\ldots,X_n$ 为来自均值为 $\theta$ 的指数分布总体的简单随机样本，
+    $Y_1,\ldots,Y_m$ 为来自均值为 $2\theta$ 的指数分布总体的简单随机样本，两样本相互独立。
+    其中 $\theta>0$ 为未知参数。利用这两组样本求 $\theta$ 的最大似然估计量
+    $\widehat\theta$，并求 $D(\widehat\theta)$。
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{C。} 将 $\alpha/\beta\to1$ 平方即得命题 1。
+    取 $\alpha=x,\beta=-x$ 可否定命题 2。命题 3 的条件给出
+    $(\alpha-\beta)/\alpha=1-\beta/\alpha\to0$，反过来同样成立，故命题 3、4 均正确。
+
+  \item \textbf{A。} 由 $\ln n/n\to0$ 可知 $a_n\to1$。
+    由于 $a_1=2>1$，$a_2=\sqrt2-1/2<1$，充分靠后的所有项都在 $(a_2,a_1)$ 内，
+    故全数列的最大值、最小值均可在某个有限前缀内取得。
+
+  \item \textbf{C。} 令 $s=x-y$，则 $F(x,y)=G(s)$，其中
+    $G(s)=s\int_0^s f(t)\,\mathrm dt-\int_0^s tf(t)\,\mathrm dt$。
+    求导得 $G'(s)=\int_0^s f(t)\,\mathrm dt$、$G''(s)=f(s)$，
+    因而 $F_x=-F_y$ 且 $F_{xx}=F_{yy}$。
+
+  \item \textbf{A。} 当 $0<x<1$ 时，
+    $\ln(1+x)=\int_0^x(1+t)^{-1}\,\mathrm dt>x/2$，故 $I_2>I_1$。
+    又 $\ln(1+x)<x$、$1+\cos x>1$、$1+\sin x<2$，
+    因此 $I_2$ 的被积函数小于 $x$，$I_3$ 的被积函数大于 $x$。
+
+  \item \textbf{B。} 三个互异特征值对应的特征向量线性无关，按 $\Lambda$ 的对角元顺序组成 $P$ 即得
+    $A=P\Lambda P^{-1}$。反过来，相似矩阵的特征值相同。
+
+  \item \textbf{D。} $A$ 是由节点 $1,a,b$ 形成的范德蒙德矩阵。
+    节点两两不同时，$A$ 可逆，方程有唯一解。节点有重复时，相应的两行相同，
+    而右端的三个分量互不相同，故无解。
+
+  \item \textbf{C。} 两组按列组成的矩阵的行列式分别为
+    $(\lambda-1)^2(\lambda+2)$ 与 $(\lambda^2-1)^2$。
+    当 $\lambda\notin\{-2,-1,1\}$ 时均满秩，$\lambda=1$ 时四个向量相同，
+    而 $\lambda=-2$ 或 $-1$ 时恰有一组满秩。故只排除 $-2,-1$。
+
+  \item \textbf{D。} 由不相关性，$D(X-3Y+1)=D(X)+9D(Y)$，
+    即 $4+9\cdot3\cdot(1/3)(2/3)=10$。
+
+  \item \textbf{B。} 由大数定律，$X_i^2$ 的样本均值依概率收敛到
+    $E(X_1^2)=2\int_0^1 x^2(1-x)\,\mathrm dx=1/6$。
+
+  \item \textbf{B。} 记题中两个事件为 $M,N$，则 $P(M)=b+0.1$、
+    $P(N)=0.2$、$P(MN)=0.1$。由独立性得 $b=0.4$，
+    再由总概率为 $1$ 得 $a=0.2$。由表得 $EX=-0.2$、$EY=1.2$、$E(XY)=-0.6$，
+    所以协方差为 $-0.6-(-0.2)(1.2)=-0.36$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$\sqrt{\mathrm e}$。} 取对数得
+    $\cot x\ln[1+(\mathrm e^x-1)/2]\to1/2$，再取指数。
+
+  \item \textbf{$\ln3-\pi/\sqrt3$。} 将分子拆为 $2x+2-6$，
+    再将分母配方为 $(x+1)^2+3$，得积分
+    \[
+      \left[\ln(x^2+2x+4)-2\sqrt3\arctan\frac{x+1}{\sqrt3}\right]_0^2
+      =\ln3-\frac{\pi}{\sqrt3}.
+    \]
+
+  \item \textbf{$0$。} $f(2\pi+t)=\mathrm e^{\sin t}+\mathrm e^{-\sin t}$ 是关于 $t$ 的偶函数，
+    故在 $t=0$ 处的三阶导数为零。
+
+  \item \textbf{$(\mathrm e-1)^2$。} 内层积分令 $t=y-x$，即得原积分
+    $\bigl(\int_{\mathbb R}f(x)\,\mathrm dx\bigr)^2$，
+    而 $\int_{\mathbb R}f(x)\,\mathrm dx=\int_0^1\mathrm e^x\,\mathrm dx=\mathrm e-1$。
+
+  \item \textbf{$-1$。} 先将结果矩阵的第 $2$ 列加到第 $1$ 列，再交换第 $2,3$ 行，
+    复原 $A$ 并解出 $Az=w$：
+    \[
+      A=\begin{pmatrix}-1&1&-1\\-1&0&0\\0&-1&0\end{pmatrix},
+      \qquad z=(-w_2,-w_3,-w_1+w_2-w_3)^{\mathsf T}.
+    \]
+    所以 $A^{-1}$ 的对角元依次为 $0,0,-1$。
+
+  \item \textbf{$5/8$。} $P(B\cup C)=2/3-1/9=5/9$。
+    $A$ 与 $B\cup C$ 不相容，故 $P(A\cup B\cup C)=1/3+5/9=8/9$，
+    条件概率为两者之比。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 注意 $2x$ 是一个特解，故 $v=y-2x$ 满足 $v'+v/(2\sqrt{x})=0$，
+    从而 $v=C\mathrm e^{-\sqrt{x}}$。由 $y(1)=3$ 得
+    $y=2x+\mathrm e^{1-\sqrt{x}}$（$x>0$）。
+    当 $x\to+\infty$ 时 $y-2x\to0$，所以斜渐近线为 $y=2x$。
+    $x\to0^+$ 时 $y$ 有有限极限，其他有限点处连续，因此没有垂直渐近线。
+
+  \Needspace{14\baselineskip}
+  \item 固定 $Q>0$ 时，由生产函数得 $y=(Q/12)^6/x^3$，成本为
+    \[
+      C(x)=6x+\frac{8(Q/12)^6}{x^3},\qquad x>0.
+    \]
+    $C'(x)=6-24(Q/12)^6/x^4$ 由负变正，其零点满足
+    $x=\sqrt2(Q/12)^{3/2}$、$y=x/4$。
+    因此最小成本为 $C_*(Q)=8\sqrt2(Q/12)^{3/2}$，
+    且 $Q=0$ 时同一公式给出零成本。
+    用最小成本计算利润 $\Pi(Q)=(1160-1.5Q)Q-C_*(Q)$，
+    有 $\Pi'(Q)=1160-3Q-\sqrt{Q/6}$。
+    导数严格递减，并在 $Q=384$ 时为零，故利润最大时产量为 $384$。
+
+  \Needspace{13\baselineskip}
+  \item 在极坐标下，被积函数为 $(\cos\theta-\sin\theta)^2$。
+    第一象限部分由圆弧限制，$0\le\theta\le\pi/2$、
+    $0\le r\le2$；第二象限部分由直线 $y-x=2$ 限制，
+    $\pi/2\le\theta\le\pi$、$0\le r\le 2/(\sin\theta-\cos\theta)$。
+    将 $r$ 先积分，得
+    \[
+      I=2\int_0^{\pi/2}(\cos\theta-\sin\theta)^2\,\mathrm d\theta
+        +2\int_{\pi/2}^{\pi}\mathrm d\theta
+        =(\pi-2)+\pi=2\pi-2.
+    \]
+
+  \Needspace{15\baselineskip}
+  \item 将系数写为 $\bigl[(-1)^n+4^{-n}\bigr]/(2n+1)$。
+    当 $|x|<1$ 时绝对收敛，当 $|x|>1$ 时通项不趋于零；
+    当 $x=\pm1$ 时，交错部分和加上的绝对收敛部分都收敛。
+    因此收敛域为 $[-1,1]$。在 $|x|<1$ 内逐项求导得
+    \[
+      (xS(x))'=\frac1{1+x^2}+\frac1{1-x^2/4}.
+    \]
+    由 $xS(x)$ 在 $x=0$ 处为零，积分得
+    \[
+      S(x)=\begin{cases}
+        \dfrac{\arctan x+\ln((2+x)/(2-x))}{x},&0<|x|\le1,\\[4pt]
+        2,&x=0.
+      \end{cases}
+    \]
+    端点可由 Abel 定理取内侧极限，$S(1)=S(-1)=\pi/4+\ln3$。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 将二次型矩阵记作 $A$，以其单位特征向量为列组成 $Q$：
+        \[
+          A=\begin{pmatrix}3&0&1\\0&4&0\\1&0&3\end{pmatrix},\qquad
+          Q=\begin{pmatrix}1/\sqrt2&0&1/\sqrt2\\0&1&0\\1/\sqrt2&0&-1/\sqrt2\end{pmatrix}.
+        \]
+        $Q^{\mathsf T}AQ=\operatorname{diag}(4,4,2)$，故标准形为 $4y_1^2+4y_2^2+2y_3^2$。
+      \item 正交变换保持平方范数不变，故所给比值为
+        \[
+          \frac{4y_1^2+4y_2^2+2y_3^2}{y_1^2+y_2^2+y_3^2}\ge2.
+        \]
+        当 $y_1=y_2=0$、$y_3\ne0$ 时取等号，故最小值为 $2$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item 令 $T=\sum_{i=1}^n X_i+\tfrac12\sum_{j=1}^m Y_j$。
+    两组样本独立，对数似然中含参数的部分为
+    $-(n+m)\ln\theta-T/\theta$。其导数为
+    $(T-(n+m)\theta)/\theta^2$，在 $T/(n+m)$ 左正右负。
+    因此
+    \[
+      \widehat\theta=\frac{\sum_{i=1}^n X_i+\frac12\sum_{j=1}^m Y_j}{n+m}.
+    \]
+    $X_i$ 的方差为 $\theta^2$，而 $Y_j/2$ 的方差也为 $\theta^2$。
+    各项独立，从而 $D(\widehat\theta)=(n+m)\theta^2/(n+m)^2=\theta^2/(n+m)$。
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,167 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+
+\title{2021 年考研数学（三）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 当 $x\to0$ 时，$\displaystyle\int_0^{x^2}(\mathrm e^{t^3}-1)\,\mathrm dt$
+    与 $x^7$ 相比属于哪一类无穷小量？（\qquad）
+    \choices{低阶无穷小}{等价无穷小}{高阶无穷小}{同阶但不等价的无穷小}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设
+    \[
+      f(x)=\begin{cases}
+        (\mathrm e^x-1)/x,&x\ne0,\\
+        1,&x=0.
+      \end{cases}
+    \]
+    关于 $f$ 在 $x=0$ 处的性质，哪项正确？（\qquad）
+    \choices{连续且取得极大值}{连续且取得极小值}
+            {可导且导数为零}{可导且导数不为零}
+  \end{practicequestion}
+
+  \begin{practicequestion} 函数 $f(x)=ax-b\ln x$（$a>0$）有两个零点，则 $b/a$ 的取值范围为（\qquad）
+    \choices[0.4em]{$(\mathrm e,+\infty)$}{$(0,\mathrm e)$}
+                    {$\bigl(0,1/\mathrm e\bigr)$}{$\bigl(1/\mathrm e,+\infty\bigr)$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $f(x,y)$ 可微，且 $f(x+1,\mathrm e^x)=x(x+1)^2$、$f(x,x^2)=2x^2\ln x$。
+    则 $\mathrm df(1,1)=$（\qquad）
+    \choices{$\mathrm dx+\mathrm dy$}{$\mathrm dx-\mathrm dy$}
+            {$\mathrm dy$}{$-\mathrm dy$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 二次型
+    $f(x_1,x_2,x_3)=(x_1+x_2)^2+(x_2+x_3)^2-(x_3-x_1)^2$
+    的正、负惯性指数依次为（\qquad）
+    \choices{$2,0$}{$1,1$}{$2,1$}{$1,2$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$ 为四阶正交矩阵，令
+    $B=\begin{pmatrix}\alpha_1^{\mathsf T}\\\alpha_2^{\mathsf T}\\\alpha_3^{\mathsf T}\end{pmatrix}$，
+    $\beta=\begin{pmatrix}1\\1\\1\end{pmatrix}$。则 $Bx=\beta$ 的通解为（$k$ 为任意常数）（\qquad）
+    \choices{$\alpha_2+\alpha_3+\alpha_4+k\alpha_1$}{$\alpha_1+\alpha_3+\alpha_4+k\alpha_2$}
+            {$\alpha_1+\alpha_2+\alpha_4+k\alpha_3$}{$\alpha_1+\alpha_2+\alpha_3+k\alpha_4$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A=\begin{pmatrix}1&0&-1\\2&-1&1\\-1&2&-5\end{pmatrix}$。
+    下三角可逆矩阵 $P$ 与上三角可逆矩阵 $Q$ 使 $PAQ$ 为对角矩阵。
+    则 $P,Q$ 可以分别取（\qquad）
+    \choices[0.7em]
+      {$\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix},\
+        \begin{pmatrix}1&0&1\\0&1&3\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\2&-1&0\\-3&2&1\end{pmatrix},\
+        \begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\2&-1&0\\-3&2&1\end{pmatrix},\
+        \begin{pmatrix}1&0&1\\0&1&3\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\0&1&0\\1&3&1\end{pmatrix},\
+        \begin{pmatrix}1&2&-3\\0&-1&2\\0&0&1\end{pmatrix}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $A,B$ 为随机事件，且 $0<P(B)<1$。下列命题中为假命题的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=2em,itemsep=0.4em]
+      \item 若 $P(A\mid B)=P(A)$，则 $P(A\mid\overline B)=P(A)$。
+      \item 若 $P(A\mid B)>P(A)$，则 $P(\overline A\mid\overline B)>P(\overline A)$。
+      \item 若 $P(A\mid B)>P(A\mid\overline B)$，则 $P(A\mid B)>P(A)$。
+      \item 若 $P(A\mid A\cup B)>P(\overline A\mid A\cup B)$，则 $P(A)>P(B)$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $(X_i,Y_i)$（$i=1,\ldots,n$）为来自总体
+    $N(\mu_1,\mu_2;\sigma_1^2,\sigma_2^2;\rho)$ 的简单随机样本。
+    记 $\theta=\mu_1-\mu_2$，$\widehat\theta=\overline X-\overline Y$，其中
+    $\overline X,\overline Y$ 为对应的样本均值。则（\qquad）
+    \choices[0.5em]
+      {$E(\widehat\theta)=\theta$，$D(\widehat\theta)=\dfrac{\sigma_1^2+\sigma_2^2}{n}$}
+      {$E(\widehat\theta)=\theta$，$D(\widehat\theta)=\dfrac{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2}{n}$}
+      {$E(\widehat\theta)\ne\theta$，$D(\widehat\theta)=\dfrac{\sigma_1^2+\sigma_2^2}{n}$}
+      {$E(\widehat\theta)\ne\theta$，$D(\widehat\theta)=\dfrac{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2}{n}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 总体 $X$ 的概率分布为 $P(X=1)=(1-\theta)/2$，
+    $P(X=2)=P(X=3)=(1+\theta)/4$。由样本观测值
+    $1,3,2,2,1,3,1,2$ 得 $\theta$ 的最大似然估计值为（\qquad）
+    \choices{$1/4$}{$3/8$}{$1/2$}{$5/8$}
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{5cm}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} 若 $y=\cos(\mathrm e^{-\sqrt{x}})$，则 $\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{x=1}=$ \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} $\displaystyle\int_{\sqrt5}^{5}\frac{x}{\sqrt{|x^2-9|}}\,\mathrm dx=$ \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设平面区域 $D$ 由曲线 $y=\sqrt{x}\sin(\pi x)$（$0\le x\le1$）与 $x$ 轴围成，
+    则 $D$ 绕 $x$ 轴旋转所成旋转体的体积为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 差分方程 $\Delta y_t=t$ 的通解为 $y_t=$ \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 多项式
+    $f(x)=\begin{vmatrix}x&x&1&2x\\1&x&2&-1\\2&1&x&1\\2&-1&1&x\end{vmatrix}$
+    中 $x^3$ 项的系数为 \blank。
+  \end{practicequestion}
+
+  \begin{practicequestion} 甲、乙两个盒子中各有两个红球和两个白球。先从甲盒随机取出一个球，观察颜色后放入乙盒，
+    再从乙盒随机取出一个球。令 $X,Y$ 分别表示从甲、乙两盒中取到的红球个数，
+    则 $X$ 与 $Y$ 的相关系数为 \blank。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{9.5cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\setlength{\draftspace}{65mm}
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）已知 $\displaystyle\lim_{x\to0}\left[a\arctan\frac1x+(1+|x|)^{1/x}\right]$
+    存在，求 $a$ 的值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）求函数 $\displaystyle f(x,y)=2\ln|x|+\frac{(x-1)^2+y^2}{2x^2}$ 的极值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设有界区域 $D$ 是圆 $x^2+y^2=1$ 与直线 $y=x$ 及 $x$ 轴在第一象限围成的部分。
+    计算二重积分 $\displaystyle\iint_D\mathrm e^{(x+y)^2}(x^2-y^2)\,\mathrm dx\,\mathrm dy$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $n$ 为正整数，$y=y_n(x)$ 为微分方程 $xy'-(n+1)y=0$
+    满足条件 $y_n(1)=1/[n(n+1)]$ 的解。
+    \begin{enumerate}
+      \item 求 $y_n(x)$。
+      \item 求级数 $\displaystyle\sum_{n=1}^{\infty}y_n(x)$ 的收敛域及和函数。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设矩阵 $A=\begin{pmatrix}2&1&0\\1&2&0\\1&a&b\end{pmatrix}$
+    仅有两个不同的特征值。若 $A$ 相似于对角矩阵，求 $a,b$ 的值，并求使 $P^{-1}AP$ 为对角矩阵的可逆矩阵 $P$。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）在区间 $(0,2)$ 上随机取一点，将区间分成两段。设较短一段的长度为 $X$，
+    较长一段的长度为 $Y$，并记 $Z=Y/X$。
+    \begin{enumerate}
+      \item 求 $X$ 的概率密度。
+      \item 求 $Z$ 的概率密度。
+      \item 求 $E(X/Y)$。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}

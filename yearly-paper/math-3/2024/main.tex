@@ -1,0 +1,354 @@
+% 题面、分值及题源校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2024 年全国硕士研究生招生考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 设 $\displaystyle f(x)=\lim_{n\to\infty}\frac{1+x}{1+nx^{2n}}$，则 $f(x)$（\qquad）
+    \choices{在 $x=1,\ x=-1$ 处都连续}{在 $x=1$ 处连续，在 $x=-1$ 处不连续}
+            {在 $x=1,\ x=-1$ 处都不连续}{在 $x=1$ 处不连续，在 $x=-1$ 处连续}
+
+  \Needspace{7\baselineskip}
+  \item 设 $\displaystyle I=\int_a^{a+k\pi}|\sin x|\,\mathrm dx$，其中 $k$ 为整数。则 $I$ 的值（\qquad）
+    \choices{只与 $a$ 有关}{只与 $k$ 有关}{与 $a,k$ 均有关}{与 $a,k$ 均无关}
+
+  \Needspace{10\baselineskip}
+  \item 设 $f(x,y)$ 是连续函数，则
+    $\displaystyle\int_{\pi/6}^{\pi/2}\mathrm dx\int_{\sin x}^{1}f(x,y)\,\mathrm dy=$（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\int_{1/2}^1\mathrm dy\int_{\pi/6}^{\arcsin y}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_{1/2}^1\mathrm dy\int_{\arcsin y}^{\pi/2}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_0^{1/2}\mathrm dy\int_{\pi/6}^{\arcsin y}f(x,y)\,\mathrm dx$}
+      {$\displaystyle\int_0^{1/2}\mathrm dy\int_{\arcsin y}^{\pi/2}f(x,y)\,\mathrm dx$}
+
+  \Needspace{8\baselineskip}
+  \item 设幂级数 $\displaystyle\sum_{n=0}^\infty a_nx^n$ 的和函数为 $\ln(2+x)$，
+    则 $\displaystyle\sum_{n=0}^\infty na_{2n}=$（\qquad）
+    \choices[0.5em]{$-\dfrac16$}{$-\dfrac13$}{$\dfrac16$}{$\dfrac13$}
+
+  \Needspace{7\baselineskip}
+  \item 二次型 $f(x_1,x_2,x_3)=x^{\mathsf T}Ax$ 在正交变换下可化为
+    $y_1^2-2y_2^2+3y_3^2$，则二次型 $f$ 对应的矩阵 $A$ 的行列式与迹分别为（\qquad）
+    \choices{$-6,\ -2$}{$6,\ -2$}{$-6,\ 2$}{$6,\ 2$}
+
+  \Needspace{14\baselineskip}
+  \item 设 $A$ 为三阶矩阵，$P=\begin{pmatrix}1&0&0\\0&1&0\\1&0&1\end{pmatrix}$。
+    若 $P^{\mathsf T}AP^2=\begin{pmatrix}a+2c&0&c\\0&b&0\\2c&0&c\end{pmatrix}$，
+    则 $A=$（\qquad）
+    \choices[0.6em]
+      {$\begin{pmatrix}c&0&0\\0&a&0\\0&0&b\end{pmatrix}$}
+      {$\begin{pmatrix}b&0&0\\0&c&0\\0&0&a\end{pmatrix}$}
+      {$\begin{pmatrix}a&0&0\\0&b&0\\0&0&c\end{pmatrix}$}
+      {$\begin{pmatrix}c&0&0\\0&b&0\\0&0&a\end{pmatrix}$}
+
+  \Needspace{10\baselineskip}
+  \item 设 $A=\begin{pmatrix}a+1&b&3\\a&b/2&1\\1&1&2\end{pmatrix}$，
+    $M_{ij}$ 表示 $A$ 的第 $i$ 行第 $j$ 列元素的余子式。若 $|A|=-1/2$，
+    且 $-M_{21}+M_{22}-M_{23}=0$，则（\qquad）
+    \choices[0.5em]
+      {$a=0$ 或 $a=-\dfrac32$}{$a=0$ 或 $a=\dfrac32$}
+      {$b=1$ 或 $b=-\dfrac12$}{$b=-1$ 或 $b=\dfrac12$}
+
+  \Needspace{9\baselineskip}
+  \item 随机变量 $X$ 的概率密度为
+    $f(x)=\begin{cases}6x(1-x),&0<x<1,\\0,&\text{其他}.\end{cases}$
+    则 $X$ 的三阶中心矩 $\mathrm E[(X-\mathrm EX)^3]=$（\qquad）
+    \choices[0.45em]{$-\dfrac1{32}$}{$0$}{$\dfrac1{16}$}{$\dfrac12$}
+
+  \Needspace{8\baselineskip}
+  \item 随机变量 $X,Y$ 相互独立，且 $X\sim N(0,2),\ Y\sim N(-1,1)$。
+    记 $p_1=P(2X>Y)$，$p_2=P(X-2Y>1)$，则（\qquad）
+    \choices[0.45em]
+      {$p_1>p_2>\dfrac12$}{$p_2>p_1>\dfrac12$}
+      {$p_1<p_2<\dfrac12$}{$p_2<p_1<\dfrac12$}
+
+  \Needspace{7\baselineskip}
+  \item 设随机变量 $X,Y$ 相互独立，且都服从参数为 $\lambda$ 的指数分布。令 $Z=|X-Y|$，
+    则下列随机变量中与 $Z$ 同分布的是（\qquad）
+    \choices[0.45em]{$X+Y$}{$\dfrac{X+Y}{2}$}{$2X$}{$X$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item 当 $x\to0$ 时，$\displaystyle\int_0^x\frac{(1+t^2)\sin(t^2)}{1+\cos^2 t}\,\mathrm dt$
+    与 $x^k$ 是同阶无穷小，则 $k=$\blank。
+
+  \item $\displaystyle\int_2^\infty\frac{5}{x^4+3x^2-4}\,\mathrm dx=$\blank。
+
+  \item 函数 $f(x,y)=2x^3-9x^2-6y^4+12x+24y$ 的极值点是 \blank。
+
+  \Needspace{7\baselineskip}
+  \item 某产品的价格函数为
+    $p=\begin{cases}25-0.25Q,&Q\le20,\\35-0.75Q,&Q>20,\end{cases}$
+    其中 $p$ 为单价（万元），$Q$ 为产量（件）。总成本函数为
+    $C=150+5Q+0.25Q^2$（万元）。经营该产品可获得的最大利润为 \blank 万元。
+
+  \item 设 $A$ 为三阶矩阵，$A^*$ 为 $A$ 的伴随矩阵，$E$ 为三阶单位矩阵。
+    若 $r(2E-A)=1$，$r(E+A)=2$，则 $|A^*|=$\blank。
+
+  \item 每次随机试验成功的概率为 $p$。进行三次独立重复试验，在至少成功一次的条件下，
+    三次全部成功的概率为 $4/13$，则 $p=$\blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）平面有界区域 $D$ 位于第一象限，由曲线 $xy=1/3,\ xy=3$ 与直线
+    $y=x/3,\ y=3x$ 围成。计算 $\displaystyle\iint_D(1+x-y)\,\mathrm dx\,\mathrm dy$。
+
+  \Needspace{6\baselineskip}
+  \item （12 分）设函数 $z=z(x,y)$ 由方程 $z+\mathrm e^x-y\ln(1+z^2)=0$ 确定。
+    求 $\displaystyle\left.\left(\frac{\partial^2 z}{\partial x^2}
+       +\frac{\partial^2 z}{\partial y^2}\right)\right|_{(0,0)}$。
+
+  \Needspace{6\baselineskip}
+  \item （12 分）设 $t>0$，平面区域 $D$ 由曲线 $y=x\mathrm e^{-2x}$、直线 $x=t,\ x=2t$
+    及 $x$ 轴围成。记 $D$ 的面积为 $S(t)$，求 $S(t)$ 的最大值。
+
+  \Needspace{10\baselineskip}
+  \item （12 分）设 $f(x)$ 二阶可导，且 $f'(0)=f'(1),\ |f''(x)|\le1$。证明下列两式。
+    \begin{enumerate}
+      \item 对 $0<x<1$，有
+        \[
+          \left|f(x)-f(0)(1-x)-f(1)x\right|\le\frac{x(1-x)}2.
+        \]
+      \item $\displaystyle\left|\int_0^1 f(x)\,\mathrm dx-\frac{f(0)+f(1)}2\right|\le\frac1{12}$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item （12 分）设
+    \[
+      A=\begin{pmatrix}1&-1&0&-1\\1&1&0&3\\2&1&2&6\end{pmatrix},\quad
+      B=\begin{pmatrix}1&0&1&2\\1&-1&a&a-1\\2&-3&2&-2\end{pmatrix},\quad
+      \alpha=\begin{pmatrix}0\\2\\3\end{pmatrix},\quad
+      \beta=\begin{pmatrix}1\\0\\-1\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 证明方程组 $Ax=\alpha$ 的解均为方程组 $Bx=\beta$ 的解。
+      \item 若方程组 $Ax=\alpha$ 与方程组 $Bx=\beta$ 不同解，求 $a$ 的值。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （12 分）总体 $X$ 服从 $[0,\theta]$ 上的均匀分布，$\theta>0$ 为未知参数。
+    $X_1,\ldots,X_n$ 是来自总体 $X$ 的简单随机样本。记
+    $X_{(n)}=\max\{X_1,\ldots,X_n\}$，$T_c=cX_{(n)}$。
+    \begin{enumerate}
+      \item 求 $c$，使得 $\mathrm E(T_c)=\theta$。
+      \item 记 $h(c)=\mathrm E[(T_c-\theta)^2]$，求使 $h(c)$ 最小的 $c$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{D。}
+    若 $|x|<1$，则 $nx^{2n}\to0$，故 $f(x)=1+x$。
+    若 $|x|\ge1$，则 $nx^{2n}\to\infty$，故 $f(x)=0$。
+    在 $-1$ 处两侧极限都等于函数值 $0$，在 $1$ 处左极限为 $2$、右极限为 $0$。
+
+  \item \textbf{B。}
+    $|\sin x|$ 的周期为 $\pi$，任意长度为 $\pi$ 的区间上积分均为 $2$。
+    对任意整数 $k$，按有向积分计算得 $I=2k$。
+
+  \item \textbf{A。}
+    原积分的区域满足 $\pi/6\le x\le\pi/2,\ \sin x\le y\le1$。
+    $\sin x$ 在这里递增，故先固定 $y$ 时范围是 $1/2\le y\le1,\ \pi/6\le x\le\arcsin y$。
+
+  \item \textbf{A。}
+    $\ln(2+x)=\ln2+\ln(1+x/2)$，在 $|x|<2$ 内展开得
+    $a_{2n}=-1/(2n4^n)$（$n\ge1$）。因此
+    $\displaystyle\sum_{n=0}^\infty na_{2n}
+      =-\frac12\sum_{n=1}^\infty 4^{-n}=-\frac16$。
+
+  \item \textbf{C。}
+    二次型的矩阵 $A$ 通过正交相似化为 $\operatorname{diag}(1,-2,3)$，
+    因此 $|A|=1\cdot(-2)\cdot3=-6$，$\operatorname{tr}(A)=1-2+3=2$。
+
+  \item \textbf{C。}
+    $P^2=\begin{pmatrix}1&0&0\\0&1&0\\2&0&1\end{pmatrix}$。
+    将 $\operatorname{diag}(a,b,c)$ 代入可得到题给矩阵。
+    因 $P$ 可逆，等式两侧都可消去相应的乘子，所以 $A$ 唯一。
+
+  \item \textbf{B。}
+    $M_{21}=2b-3,\ M_{22}=2a-1,\ M_{23}=a+1-b$，由条件得 $b=a+1$。
+    沿第二行展开，有
+    \[
+      |A|=-a(2b-3)+\frac b2(2a-1)-(a+1-b)
+          =-a^2+\frac32a-\frac12.
+    \]
+    令它等于 $-1/2$，得 $a=0$ 或 $a=3/2$。
+
+  \item \textbf{B。}
+    $f(1-x)=f(x)$，故 $X$ 与 $1-X$ 同分布，均值为 $1/2$。
+    $X-1/2$ 与其相反数同分布，三次方的期望等于自身的相反数，因此为 $0$。
+
+  \item \textbf{B。}
+    由独立性，$2X-Y\sim N(1,9)$，$X-2Y\sim N(2,6)$。
+    若 $\Phi$ 为标准正态分布函数，则 $p_1=\Phi(1/3)$、$p_2=\Phi(1/\sqrt6)$。
+    由 $1/\sqrt6>1/3>0$ 可知 $p_2>p_1>1/2$。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{D。}
+    对 $z\ge0$，对称性与独立性给出
+    \[
+      P(|X-Y|>z)=2P(X>Y+z)
+       =2\int_0^\infty\mathrm e^{-\lambda(y+z)}\lambda\mathrm e^{-\lambda y}\,\mathrm dy
+       =\mathrm e^{-\lambda z}.
+    \]
+    这与 $X$ 的尾概率相同，二者同分布。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$3$。}
+    由 $\sin(t^2)=t^2+O(t^6)$、$\cos^2t=1+O(t^2)$，
+    被积函数为 $t^2/2+O(t^4)$。积分为 $x^3/6+O(x^5)$，
+    除以 $x^3$ 的极限非零。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{$\frac12\ln3-\frac\pi8$。}
+    由于 $x^4+3x^2-4=(x^2-1)(x^2+4)$，原积分为
+    \[
+      \int_2^\infty\left(\frac1{x^2-1}-\frac1{x^2+4}\right)\mathrm dx
+        =\left[\frac12\ln\frac{x-1}{x+1}-\frac12\arctan\frac x2\right]_2^\infty
+        =\frac12\ln3-\frac\pi8.
+    \]
+
+  \item \textbf{$(1,1)$。}
+    $f_x=6(x-1)(x-2)$，$f_y=24(1-y^3)$，故驻点为 $(1,1)$ 和 $(2,1)$。
+    $f_{xy}=0$、$f_{xx}=12x-18$、$f_{yy}=-72y^2$。
+    在 $(1,1)$ 处 Hessian 矩阵负定，故为极大值点，在 $(2,1)$ 处 Hessian 矩阵不定。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{$50$。}
+    利润 $pQ-C$ 在 $0\le Q\le20$ 时为 $20Q-Q^2/2-150$，递增至 $50$。
+    在 $Q>20$ 时为 $30Q-Q^2-150$，严格递减，且右侧极限也是 $50$。
+    所以最大利润在 $Q=20$ 处取得。
+
+  \item \textbf{$16$。}
+    $r(2E-A)=1$ 给出特征值 $2$ 的特征空间维数为 $2$，
+    $r(E+A)=2$ 给出特征值 $-1$ 的特征空间维数为 $1$。
+    因而 $|A|=2^2(-1)=-4$，$|A^*|=|A|^2=16$。
+
+  \item \textbf{$2/3$。}
+    $p>0$，且 $p^3/[1-(1-p)^3]=4/13$。化简得 $3p^2+4p-4=0$，
+    唯一的正根为 $2/3$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item $D$ 关于 $y=x$ 对称，故 $x-y$ 的积分为 $0$，所求就是 $D$ 的面积。
+    在第一象限令 $u=xy,\ v=y/x$，其雅可比行列式
+    $\partial(u,v)/\partial(x,y)=2v$，且 $x=\sqrt{u/v},\ y=\sqrt{uv}$。
+    积分区域变为 $1/3\le u\le3,\ 1/3\le v\le3$，故
+    \[
+      \iint_D\mathrm dx\,\mathrm dy
+      =\int_{1/3}^{3}\mathrm du\int_{1/3}^{3}\frac{\mathrm dv}{2v}
+      =\frac83\ln3.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item 取 $y=0$，有 $z(x,0)=-\mathrm e^x$，故 $z_{xx}(0,0)=-1$。
+    令 $u(y)=z(0,y)$，则 $u(y)=-1+y\ln(1+u(y)^2)$。
+    由隐函数定理，$u$ 在 $0$ 附近二阶可导。求导得
+    \[
+      u(0)=-1,\qquad u'(0)=\ln2,\qquad
+      u''(0)=2\frac{2u(0)u'(0)}{1+u(0)^2}=-2\ln2.
+    \]
+    因此所求为 $-1-2\ln2$。
+
+  \Needspace{11\baselineskip}
+  \item 面积 $S(t)=\int_t^{2t}x\mathrm e^{-2x}\,\mathrm dx$，所以
+    \[
+      S'(t)=4t\mathrm e^{-4t}-t\mathrm e^{-2t}
+            =t\mathrm e^{-2t}(4\mathrm e^{-2t}-1).
+    \]
+    导数在 $t=\ln2$ 左侧为正、右侧为负，最大值为
+    \[
+      S(\ln2)=\left[-\frac{2x+1}{4}\mathrm e^{-2x}\right]_{\ln2}^{2\ln2}
+              =\frac{\ln2}{16}+\frac3{64}.
+    \]
+
+  \Needspace{12\baselineskip}
+  \item 令 $h(x)=f(x)-f(0)(1-x)-f(1)x$，$q(x)=x(1-x)/2$。有 $|h''(x)|\le1$。
+    \begin{enumerate}
+      \item $q\pm h$ 的二阶导数为 $-1\pm h''(x)\le0$，故都是凹函数。
+        它们在 $x=0,1$ 处为 $0$，因而在区间内非负。于是 $-q(x)\le h(x)\le q(x)$。
+      \item 利用 $\int_0^1 h(x)\,\mathrm dx=\int_0^1 f(x)\,\mathrm dx-[f(0)+f(1)]/2$，
+        取绝对值后由前一问得到上界 $\int_0^1 q(x)\,\mathrm dx=1/12$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $x_4=t$，解 $Ax=\alpha$ 得
+        $x_2=1-2t,\ x_1=1-t,\ x_3=-t$，故解集为
+        \[
+          x=x_0+tw,\qquad
+          x_0=(1,1,0,0)^{\mathsf T},\quad w=(-1,-2,-1,1)^{\mathsf T},\quad t\in\mathbb R.
+        \]
+        直接计算得 $Bx_0=\beta,\ Bw=0$，所以任意这样的 $x$ 均是 $Bx=\beta$ 的解。
+      \item 因两组方程有公共特解，解集是否相同只取决于齐次方程的解空间。
+        $r(B)\le3$，且其前两列线性无关。前三列形成的三阶子式等于 $3(a-1)$，
+        所以 $a\ne1$ 时 $r(B)=3$，零空间恰为 $w$ 张成的直线。
+        $a=1$ 时第三列等于第一列，第四列等于前两列各乘 $2$ 后相加，故 $r(B)=2$，
+        这时解集不同。因此 $a=1$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item 对 $0<u<\theta$，$P(X_{(n)}\le u)=(u/\theta)^n$，
+    故在该区间的密度是 $nu^{n-1}/\theta^n$，其余为 $0$。
+    \begin{enumerate}
+      \item 积分得 $\mathrm E X_{(n)}=n\theta/(n+1)$，所以 $c=(n+1)/n$。
+      \item 同理 $\mathrm E X_{(n)}^2=n\theta^2/(n+2)$。于是
+        \[
+          h(c)=\theta^2\left(\frac n{n+2}c^2-\frac{2n}{n+1}c+1\right).
+        \]
+        二次项系数为正，令导数为零得到唯一最小值点 $c=(n+2)/(n+1)$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

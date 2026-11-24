@@ -1,0 +1,373 @@
+% 题面、分值及题源校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2023 年全国硕士研究生招生考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 已知 $f(x,y)=\ln(y+|x\sin y|)$，则关于 $f$ 在 $(0,1)$ 处的偏导数，下列说法正确的是（\qquad）
+    \choices{$f_x$ 不存在，$f_y$ 存在}{$f_x$ 存在，$f_y$ 不存在}
+            {$f_x,f_y$ 均存在}{$f_x,f_y$ 均不存在}
+
+  \Needspace{13\baselineskip}
+  \item 函数 $f(x)=\begin{cases}
+    (1+x^2)^{-1/2},&x\le0,\\
+    (x+1)\cos x,&x>0
+    \end{cases}$ 的一个原函数为（\qquad）
+    \choices[0.5em]
+      {$\begin{cases}\ln(\sqrt{1+x^2}-x),&x\le0,\\(x+1)\cos x-\sin x,&x>0\end{cases}$}
+      {$\begin{cases}\ln(\sqrt{1+x^2}-x)+1,&x\le0,\\(x+1)\cos x-\sin x,&x>0\end{cases}$}
+      {$\begin{cases}\ln(\sqrt{1+x^2}-x),&x\le0,\\(x+1)\sin x+\cos x,&x>0\end{cases}$}
+      {$\begin{cases}\ln(\sqrt{1+x^2}+x)+1,&x\le0,\\(x+1)\sin x+\cos x,&x>0\end{cases}$}
+
+  \Needspace{6\baselineskip}
+  \item 已知微分方程 $y''+ay'+by=0$ 的解在 $(-\infty,+\infty)$ 内有界，则（\qquad）
+    \choices{$a<0,\ b>0$}{$a>0,\ b>0$}{$a=0,\ b>0$}{$a=0,\ b<0$}
+
+  \Needspace{8\baselineskip}
+  \item 已知 $a_n<b_n$（$n=1,2,\ldots$），且级数 $\sum_{n=1}^\infty a_n$ 与
+    $\sum_{n=1}^\infty b_n$ 均收敛，则「$\sum_{n=1}^\infty a_n$ 绝对收敛」
+    是「$\sum_{n=1}^\infty b_n$ 绝对收敛」的（\qquad）
+    \choices{充分必要条件}{充分不必要条件}{必要不充分条件}{既不充分也不必要的条件}
+
+  \Needspace{10\baselineskip}
+  \item 设 $A,B$ 为 $n$ 阶可逆矩阵，$E$ 为 $n$ 阶单位矩阵，$M^*$ 表示矩阵 $M$ 的伴随矩阵，
+    则 $\begin{pmatrix}A&E\\ O&B\end{pmatrix}^{\!*}=$（\qquad）
+    \choices[0.5em]
+      {$\begin{pmatrix}|A|B^*&-B^*A^*\\O&|B|A^*\end{pmatrix}$}
+      {$\begin{pmatrix}|B|A^*&-A^*B^*\\O&|A|B^*\end{pmatrix}$}
+      {$\begin{pmatrix}|B|A^*&-B^*A^*\\O&|A|B^*\end{pmatrix}$}
+      {$\begin{pmatrix}|A|B^*&-A^*B^*\\O&|B|A^*\end{pmatrix}$}
+
+  \Needspace{6\baselineskip}
+  \item 二次型 $f(x_1,x_2,x_3)=(x_1+x_2)^2+(x_1+x_3)^2-4(x_2-x_3)^2$ 的规范形为（\qquad）
+    \choices{$y_1^2+y_2^2$}{$y_1^2-y_2^2$}{$y_1^2+y_2^2-4y_3^2$}{$y_1^2+y_2^2-y_3^2$}
+
+  \Needspace{13\baselineskip}
+  \item 设
+    $\alpha_1=\begin{pmatrix}1\\2\\3\end{pmatrix}$，
+    $\alpha_2=\begin{pmatrix}2\\1\\1\end{pmatrix}$，
+    $\beta_1=\begin{pmatrix}2\\5\\9\end{pmatrix}$，
+    $\beta_2=\begin{pmatrix}1\\0\\1\end{pmatrix}$。
+    若 $\gamma$ 既能由 $\alpha_1,\alpha_2$ 线性表示，也能由 $\beta_1,\beta_2$ 线性表示，
+    则 $\gamma=$（\qquad），其中 $k\in\mathbb R$。
+    \choices[0.5em]
+      {$k\begin{pmatrix}3\\3\\4\end{pmatrix}$}{$k\begin{pmatrix}3\\5\\10\end{pmatrix}$}
+      {$k\begin{pmatrix}-1\\1\\2\end{pmatrix}$}{$k\begin{pmatrix}1\\5\\8\end{pmatrix}$}
+
+  \Needspace{7\baselineskip}
+  \item 随机变量 $X$ 服从参数为 $1$ 的泊松分布，则 $\mathrm E(|X-\mathrm EX|)=$（\qquad）
+    \choices[0.45em]{$\dfrac1{\mathrm e}$}{$\dfrac12$}{$\dfrac2{\mathrm e}$}{$1$}
+
+  \Needspace{12\baselineskip}
+  \item 设 $X_1,\ldots,X_n$ 为来自 $N(\mu_1,\sigma^2)$ 的简单随机样本，
+    $Y_1,\ldots,Y_m$ 为来自 $N(\mu_2,2\sigma^2)$ 的简单随机样本，两个样本相互独立。
+    记
+    \begin{align*}
+      \overline X&=\frac1n\sum_{i=1}^n X_i,&
+      \overline Y&=\frac1m\sum_{i=1}^mY_i,\\
+      S_1^2&=\frac1{n-1}\sum_{i=1}^n(X_i-\overline X)^2,&
+      S_2^2&=\frac1{m-1}\sum_{i=1}^m(Y_i-\overline Y)^2.
+    \end{align*}
+    则（\qquad）
+    \choices[0.5em]
+      {$\dfrac{S_1^2}{S_2^2}\sim F(n,m)$}{$\dfrac{S_1^2}{S_2^2}\sim F(n-1,m-1)$}
+      {$\dfrac{2S_1^2}{S_2^2}\sim F(n,m)$}{$\dfrac{2S_1^2}{S_2^2}\sim F(n-1,m-1)$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $X_1,X_2$ 为来自 $N(\mu,\sigma^2)$ 的简单随机样本，其中 $\sigma>0$ 为未知参数。
+    记 $\widehat\sigma=a|X_1-X_2|$，若 $\mathrm E(\widehat\sigma)=\sigma$，则 $a=$（\qquad）
+    \choices[0.5em]{$\dfrac{\sqrt\pi}{2}$}{$\dfrac{\sqrt{2\pi}}2$}{$\sqrt\pi$}{$\sqrt{2\pi}$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle \lim_{x\to\infty}x^2\left(2-x\sin\frac1x-\cos\frac1x\right)=$\blank。
+
+  \item 已知 $\displaystyle \mathrm df(x,y)=\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}$，
+    且 $f(1,1)=\pi/4$，则 $f(\sqrt3,3)=$\blank。
+
+  \item $\displaystyle \sum_{n=0}^\infty\frac{x^{2n}}{(2n)!}=$\blank。
+
+  \item 某公司在 $t$ 时刻的资产为 $f(t)$，从 $0$ 时刻到 $t$ 时刻的平均资产为
+    $f(t)/t-t$。假设 $f$ 连续且 $f(0)=0$，则 $f(t)=$\blank。
+
+  \Needspace{8\baselineskip}
+  \item 已知线性方程组
+    \[
+      \begin{cases}
+        ax_1+x_3=1,\\
+        x_1+ax_2+x_3=0,\\
+        x_1+2x_2+ax_3=0,\\
+        ax_1+bx_2=2
+      \end{cases}
+    \]
+    有解，其中 $a,b$ 为常数。若 $\begin{vmatrix}a&0&1\\1&a&1\\1&2&a\end{vmatrix}=4$，
+    则 $\begin{vmatrix}1&a&1\\1&2&a\\a&b&0\end{vmatrix}=$\blank。
+
+  \item 设 $X,Y$ 相互独立，$X\sim B(1,p)$，$Y\sim B(2,p)$，其中 $p\in(0,1)$。
+    则 $X+Y$ 与 $X-Y$ 的相关系数为 \blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）可导函数 $y=y(x)$ 满足
+    $a\mathrm e^x+y^2+y-\ln(1+x)\cos y+b=0$，且 $y(0)=0,\ y'(0)=0$。
+    \begin{enumerate}
+      \item 求 $a,b$。
+      \item 判断 $x=0$ 是否为 $y(x)$ 的极值点。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （12 分）设 $\displaystyle D=\left\{(x,y)\mid 0\le y\le\frac1{x\sqrt{1+x^2}},\ x\ge1\right\}$。
+    \begin{enumerate}
+      \item 求 $D$ 的面积。
+      \item 求 $D$ 绕 $x$ 轴旋转一周所得旋转体的体积。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （12 分）设 $D=\{(x,y)\mid (x-1)^2+y^2\le1\}$，计算
+    $\displaystyle \iint_D\left|\sqrt{x^2+y^2}-1\right|\,\mathrm dx\,\mathrm dy$。
+
+  \Needspace{9\baselineskip}
+  \item （12 分）设 $a>0$，函数 $f(x)$ 在 $[-a,a]$ 上具有二阶连续导数。证明
+    \begin{enumerate}
+      \item 若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使
+        $\displaystyle f''(\xi)=\frac{f(-a)+f(a)}{a^2}$。
+      \item 若 $f(x)$ 在 $(-a,a)$ 内取得极值，则存在 $\eta\in(-a,a)$，使
+        \[
+          |f''(\eta)|\ge\frac{|f(a)-f(-a)|}{2a^2}.
+        \]
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （12 分）矩阵 $A$ 对任意 $x_1,x_2,x_3$ 都满足
+    \[
+      A\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}
+      =\begin{pmatrix}x_1+x_2+x_3\\2x_1-x_2+x_3\\x_2-x_3\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 求 $A$。
+      \item 求可逆矩阵 $P$ 与对角矩阵 $\Lambda$，使 $P^{-1}AP=\Lambda$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设随机变量 $X$ 的概率密度为
+    $\displaystyle f(x)=\frac{\mathrm e^x}{(1+\mathrm e^x)^2}$（$-\infty<x<+\infty$），令 $Y=\mathrm e^X$。
+    \begin{enumerate}
+      \item 求 $X$ 的分布函数。
+      \item 求 $Y$ 的概率密度。
+      \item 判断 $Y$ 的数学期望是否存在。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{A。}
+    固定 $y=1$，有 $f(x,1)=\ln(1+|x|\sin1)$，在 $x=0$ 的左右导数分别为 $-\sin1$ 和 $\sin1$。
+    固定 $x=0$ 时，$f(0,y)=\ln y$，在 $y=1$ 的导数为 $1$。
+
+  \item \textbf{D。}
+    $\ln(\sqrt{1+x^2}+x)$ 的导数为 $(1+x^2)^{-1/2}$，
+    $(x+1)\sin x+\cos x$ 的导数为 $(x+1)\cos x$。选项 D 的两段在 $0$ 处接为 $1$，
+    左右导数也都为 $1$，所以在全实轴上都是原函数。
+
+  \item \textbf{C。}
+    特征方程为 $r^2+ar+b=0$。若特征根实部非零，存在在一端无界的指数型解。
+    若特征根是二重零根，则有无界解 $y=x$。因此特征根为一对非零纯虚根，
+    即 $a=0,b>0$，此时通解是正弦与余弦的线性组合。
+
+  \item \textbf{A。}
+    $\sum(b_n-a_n)$ 是收敛的正项级数，因而绝对收敛。
+    利用 $b_n=a_n+(b_n-a_n)$ 与 $a_n=b_n-(b_n-a_n)$，
+    任一原级数绝对收敛都可推出另一原级数绝对收敛。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{B。}
+    分块矩阵的行列式为 $|A||B|$，其逆矩阵为
+    $\begin{pmatrix}A^{-1}&-A^{-1}B^{-1}\\O&B^{-1}\end{pmatrix}$。
+    将逆矩阵乘以 $|A||B|$，即得到选项 B。
+
+  \item \textbf{B。}
+    令 $u=x_1+x_2$、$v=x_1+x_3$，则 $x_2-x_3=u-v$，从而
+    $f=(u+v)^2/2-7(u-v)^2/2$。两项对应的线性形式独立，可以分别缩放得到规范形 $y_1^2-y_2^2$。
+
+  \item \textbf{D。}
+    两组向量各张成二维子空间。$\beta_2$ 不属于 $\alpha_1,\alpha_2$ 所张成的平面
+    （该平面的方程为 $-x+5y-3z=0$）。
+    两个不同平面的交空间是一条直线，又有
+    $\beta_1-\beta_2=3\alpha_1-\alpha_2=(1,5,8)^{\mathsf T}$，故选 D。
+
+  \item \textbf{C。}
+    $\mathrm EX=1$，且 $|X-1|=(X-1)+2\mathbf 1_{\{X=0\}}$。
+    取期望得 $2P(X=0)=2/\mathrm e$。
+
+  \item \textbf{D。}
+    $\frac{(n-1)S_1^2}{\sigma^2}$ 与 $\frac{(m-1)S_2^2}{2\sigma^2}$ 相互独立，
+    分别服从自由度 $n-1,m-1$ 的卡方分布。
+    各自除以自由度后作比，得 $2S_1^2/S_2^2\sim F(n-1,m-1)$。
+
+  \item \textbf{A。}
+    $X_1-X_2$ 服从 $N(0,2\sigma^2)$。对标准正态变量 $Z$，积分得
+    $\mathrm E|Z|=\sqrt{2/\pi}$，故 $\mathrm E|X_1-X_2|=2\sigma/\sqrt\pi$。
+    令 $a$ 乘以上式等于 $\sigma$，得 $a=\sqrt\pi/2$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$2/3$。}
+    令 $t=1/x$。在 $t=0$ 附近，$\sin t/t=1-t^2/6+O(t^4)$，
+    $\cos t=1-t^2/2+O(t^4)$。括号内为 $(1/6+1/2)t^2+O(t^4)$。
+
+  \item \textbf{$\pi/3$。}
+    在 $x>0$ 的半平面有 $\mathrm d\arctan(y/x)=(x\,\mathrm dy-y\,\mathrm dx)/(x^2+y^2)$。
+    定点 $(1,1)$ 给出积分常数为 $0$，所以 $f(\sqrt3,3)=\arctan\sqrt3=\pi/3$。
+
+  \item \textbf{$(\mathrm e^x+\mathrm e^{-x})/2$。}
+    将 $\mathrm e^x$ 与 $\mathrm e^{-x}$ 的幂级数相加，奇次项抵消，偶次项系数加倍。
+
+  \item \textbf{$2\mathrm e^t-2t-2$。}
+    由平均值条件，$\int_0^t f(s)\,\mathrm ds=f(t)-t^2$。
+    求导得到 $f'(t)-f(t)=2t$，乘积分因子 $\mathrm e^{-t}$ 并利用 $f(0)=0$ 得所填函数。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{$8$。}
+    方程组有解，故增广矩阵的末列由前三列线性表示，四阶行列式
+    \[
+      \begin{vmatrix}
+        a&0&1&1\\1&a&1&0\\1&2&a&0\\a&b&0&2
+      \end{vmatrix}=0 .
+    \]
+    沿末列展开，得到所求行列式的相反数加 $2\cdot 4$ 等于 $0$。
+
+  \item \textbf{$-1/3$。}
+    设 $v=p(1-p)>0$，则 $\operatorname{Var}(X)=v,\ \operatorname{Var}(Y)=2v$。
+    两个和差变量的方差都为 $3v$，协方差为
+    $\operatorname{Var}(X)-\operatorname{Var}(Y)=-v$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 记等式左端为 $F(x,y)$。
+    \begin{enumerate}
+      \item 利用 $F(0,0)=0$ 得 $a+b=0$。沿隐函数求导，
+        $F_x+F_y y'=0$，代入 $x=0$ 得 $a-1=0$，故 $a=1,b=-1$。
+      \item $F_y(0,0)=1\ne0$，所以 $y$ 在 $0$ 附近二阶可导。
+        再对隐式关系求导，由 $y'(0)=0$ 得 $y''(0)=-F_{xx}(0,0)/F_y(0,0)=-2$。
+        因此 $x=0$ 是严格极大值点。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $u=1/x$，面积为
+        \[
+          \int_1^\infty\frac{\mathrm dx}{x\sqrt{1+x^2}}
+          =\int_0^1\frac{\mathrm du}{\sqrt{1+u^2}}
+          =\ln(1+\sqrt2).
+        \]
+      \item 用圆盘法得到体积
+        \[
+          V=\pi\int_1^\infty\left(\frac1{x^2}-\frac1{1+x^2}\right)\mathrm dx
+            =\pi\left(1-\frac\pi4\right).
+        \]
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item 以原点为极点，区域为 $-\pi/2\le\theta\le\pi/2,\ 0\le r\le2\cos\theta$。
+    利用对称性，先按带符号的 $r-1$ 积分，再把 $r<1$ 的部分修正为绝对值。于是
+    \begin{align*}
+      I={}&2\int_0^{\pi/2}\left(\frac83\cos^3\theta-2\cos^2\theta\right)\mathrm d\theta\\
+        &+4\int_0^{\pi/3}\frac16\,\mathrm d\theta
+         +4\int_{\pi/3}^{\pi/2}\left(2\cos^2\theta-\frac83\cos^3\theta\right)\mathrm d\theta\\
+       ={}&3\sqrt3-\frac{32+\pi}{9}.
+    \end{align*}
+    其中 $\theta=\pi/3$ 时极径上界恰等于 $1$，第二、三项分别对应修正部分极径上界为 $1$ 与 $2\cos\theta$。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 在 $0$ 处分别对 $f(\pm a)$ 使用二阶 Taylor 公式，存在
+        $\xi_+\in(0,a),\ \xi_-\in(-a,0)$，使
+        \[
+          f(a)+f(-a)=2f(0)+\frac{a^2}{2}\bigl(f''(\xi_+)+f''(\xi_-)\bigr).
+        \]
+        由 $f(0)=0$ 及 $f''$ 连续，$f''$ 在两点之间取到二值的平均。
+      \item 设 $c\in(-a,a)$ 为极值点，则 $f'(c)=0$。在 $c$ 处对 $f(\pm a)$ 展开，
+        令 $\eta_+$、$\eta_-$ 为各自的余项中间点，取 $\eta$ 为其中 $|f''|$ 较大的一点。
+        于是
+        \[
+          |f(a)-f(-a)|
+          \le \frac{(a-c)^2+(a+c)^2}{2}|f''(\eta)|
+          \le 2a^2|f''(\eta)|.
+        \]
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对照各分量的系数，得 $A=\begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}$。
+      \item 特征多项式为 $(\lambda+2)(\lambda-2)(\lambda+1)$。
+        按 $-2,2,-1$ 的顺序把对应的三个线性无关的特征向量排成列，可取
+        \[
+          P=\begin{pmatrix}0&4&1\\-1&3&0\\1&1&-2\end{pmatrix},
+          \qquad \Lambda=\operatorname{diag}(-2,2,-1).
+        \]
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 积分得 $F_X(x)=\mathrm e^x/(1+\mathrm e^x)$。
+      \item $y\le0$ 时 $F_Y(y)=0$。$y>0$ 时，
+        $F_Y(y)=P(X\le\ln y)=y/(1+y)$，故 $f_Y(y)=(1+y)^{-2}$（$y>0$），其余为 $0$。
+      \item $\int_0^\infty y/(1+y)^2\,\mathrm dy$ 发散，因为被积函数在 $y\to\infty$ 时等价于 $1/y$。
+        所以 $Y$ 没有有限数学期望。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

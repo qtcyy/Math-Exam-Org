@@ -1,0 +1,325 @@
+% 题源及转载差异见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2021 年全国硕士研究生招生考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0$ 时，$\displaystyle\int_0^{x^2}(\mathrm e^{t^3}-1)\,\mathrm dt$
+    与 $x^7$ 相比属于哪一类无穷小量？（\qquad）
+    \choices{低阶无穷小}{等价无穷小}{高阶无穷小}{同阶但不等价的无穷小}
+
+  \Needspace{8\baselineskip}
+  \item 设
+    \[
+      f(x)=\begin{cases}
+        (\mathrm e^x-1)/x,&x\ne0,\\
+        1,&x=0.
+      \end{cases}
+    \]
+    关于 $f$ 在 $x=0$ 处的性质，哪项正确？（\qquad）
+    \choices{连续且取得极大值}{连续且取得极小值}
+            {可导且导数为零}{可导且导数不为零}
+
+  \Needspace{6\baselineskip}
+  \item 函数 $f(x)=ax-b\ln x$（$a>0$）有两个零点，则 $b/a$ 的取值范围为（\qquad）
+    \choices[0.4em]{$(\mathrm e,+\infty)$}{$(0,\mathrm e)$}
+                    {$\bigl(0,1/\mathrm e\bigr)$}{$\bigl(1/\mathrm e,+\infty\bigr)$}
+
+  \Needspace{6\baselineskip}
+  \item 设 $f(x,y)$ 可微，且 $f(x+1,\mathrm e^x)=x(x+1)^2$、$f(x,x^2)=2x^2\ln x$。
+    则 $\mathrm df(1,1)=$（\qquad）
+    \choices{$\mathrm dx+\mathrm dy$}{$\mathrm dx-\mathrm dy$}
+            {$\mathrm dy$}{$-\mathrm dy$}
+
+  \Needspace{6\baselineskip}
+  \item 二次型
+    $f(x_1,x_2,x_3)=(x_1+x_2)^2+(x_2+x_3)^2-(x_3-x_1)^2$
+    的正、负惯性指数依次为（\qquad）
+    \choices{$2,0$}{$1,1$}{$2,1$}{$1,2$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$ 为四阶正交矩阵，令
+    $B=\begin{pmatrix}\alpha_1^{\mathsf T}\\\alpha_2^{\mathsf T}\\\alpha_3^{\mathsf T}\end{pmatrix}$，
+    $\beta=\begin{pmatrix}1\\1\\1\end{pmatrix}$。则 $Bx=\beta$ 的通解为（$k$ 为任意常数）（\qquad）
+    \choices{$\alpha_2+\alpha_3+\alpha_4+k\alpha_1$}{$\alpha_1+\alpha_3+\alpha_4+k\alpha_2$}
+            {$\alpha_1+\alpha_2+\alpha_4+k\alpha_3$}{$\alpha_1+\alpha_2+\alpha_3+k\alpha_4$}
+
+  \Needspace{13\baselineskip}
+  \item 设 $A=\begin{pmatrix}1&0&-1\\2&-1&1\\-1&2&-5\end{pmatrix}$。
+    下三角可逆矩阵 $P$ 与上三角可逆矩阵 $Q$ 使 $PAQ$ 为对角矩阵。
+    则 $P,Q$ 可以分别取（\qquad）
+    \choices[0.7em]
+      {$\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix},\
+        \begin{pmatrix}1&0&1\\0&1&3\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\2&-1&0\\-3&2&1\end{pmatrix},\
+        \begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\2&-1&0\\-3&2&1\end{pmatrix},\
+        \begin{pmatrix}1&0&1\\0&1&3\\0&0&1\end{pmatrix}$}
+      {$\begin{pmatrix}1&0&0\\0&1&0\\1&3&1\end{pmatrix},\
+        \begin{pmatrix}1&2&-3\\0&-1&2\\0&0&1\end{pmatrix}$}
+
+  \Needspace{10\baselineskip}
+  \item 设 $A,B$ 为随机事件，且 $0<P(B)<1$。下列命题中为假命题的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=2em,itemsep=0.4em]
+      \item 若 $P(A\mid B)=P(A)$，则 $P(A\mid\overline B)=P(A)$。
+      \item 若 $P(A\mid B)>P(A)$，则 $P(\overline A\mid\overline B)>P(\overline A)$。
+      \item 若 $P(A\mid B)>P(A\mid\overline B)$，则 $P(A\mid B)>P(A)$。
+      \item 若 $P(A\mid A\cup B)>P(\overline A\mid A\cup B)$，则 $P(A)>P(B)$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item 设 $(X_i,Y_i)$（$i=1,\ldots,n$）为来自总体
+    $N(\mu_1,\mu_2;\sigma_1^2,\sigma_2^2;\rho)$ 的简单随机样本。
+    记 $\theta=\mu_1-\mu_2$，$\widehat\theta=\overline X-\overline Y$，其中
+    $\overline X,\overline Y$ 为对应的样本均值。则（\qquad）
+    \choices[0.5em]
+      {$E(\widehat\theta)=\theta$，$D(\widehat\theta)=\dfrac{\sigma_1^2+\sigma_2^2}{n}$}
+      {$E(\widehat\theta)=\theta$，$D(\widehat\theta)=\dfrac{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2}{n}$}
+      {$E(\widehat\theta)\ne\theta$，$D(\widehat\theta)=\dfrac{\sigma_1^2+\sigma_2^2}{n}$}
+      {$E(\widehat\theta)\ne\theta$，$D(\widehat\theta)=\dfrac{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2}{n}$}
+
+  \Needspace{8\baselineskip}
+  \item 总体 $X$ 的概率分布为 $P(X=1)=(1-\theta)/2$，
+    $P(X=2)=P(X=3)=(1+\theta)/4$。由样本观测值
+    $1,3,2,2,1,3,1,2$ 得 $\theta$ 的最大似然估计值为（\qquad）
+    \choices{$1/4$}{$3/8$}{$1/2$}{$5/8$}
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item 若 $y=\cos(\mathrm e^{-\sqrt{x}})$，则 $\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{x=1}=$ \blank。
+
+  \item $\displaystyle\int_{\sqrt5}^{5}\frac{x}{\sqrt{|x^2-9|}}\,\mathrm dx=$ \blank。
+
+  \item 设平面区域 $D$ 由曲线 $y=\sqrt{x}\sin(\pi x)$（$0\le x\le1$）与 $x$ 轴围成，
+    则 $D$ 绕 $x$ 轴旋转所成旋转体的体积为 \blank。
+
+  \item 差分方程 $\Delta y_t=t$ 的通解为 $y_t=$ \blank。
+
+  \Needspace{6\baselineskip}
+  \item 多项式
+    $f(x)=\begin{vmatrix}x&x&1&2x\\1&x&2&-1\\2&1&x&1\\2&-1&1&x\end{vmatrix}$
+    中 $x^3$ 项的系数为 \blank。
+
+  \item 甲、乙两个盒子中各有两个红球和两个白球。先从甲盒随机取出一个球，观察颜色后放入乙盒，
+    再从乙盒随机取出一个球。令 $X,Y$ 分别表示从甲、乙两盒中取到的红球个数，
+    则 $X$ 与 $Y$ 的相关系数为 \blank。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）已知 $\displaystyle\lim_{x\to0}\left[a\arctan\frac1x+(1+|x|)^{1/x}\right]$
+    存在，求 $a$ 的值。
+
+  \Needspace{6\baselineskip}
+  \item （12 分）求函数 $\displaystyle f(x,y)=2\ln|x|+\frac{(x-1)^2+y^2}{2x^2}$ 的极值。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）设有界区域 $D$ 是圆 $x^2+y^2=1$ 与直线 $y=x$ 及 $x$ 轴在第一象限围成的部分。
+    计算二重积分 $\displaystyle\iint_D\mathrm e^{(x+y)^2}(x^2-y^2)\,\mathrm dx\,\mathrm dy$。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）设 $n$ 为正整数，$y=y_n(x)$ 为微分方程 $xy'-(n+1)y=0$
+    满足条件 $y_n(1)=1/[n(n+1)]$ 的解。
+    \begin{enumerate}
+      \item 求 $y_n(x)$。
+      \item 求级数 $\displaystyle\sum_{n=1}^{\infty}y_n(x)$ 的收敛域及和函数。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设矩阵 $A=\begin{pmatrix}2&1&0\\1&2&0\\1&a&b\end{pmatrix}$
+    仅有两个不同的特征值。若 $A$ 相似于对角矩阵，求 $a,b$ 的值，并求使 $P^{-1}AP$ 为对角矩阵的可逆矩阵 $P$。
+
+  \Needspace{6\baselineskip}
+  \item （12 分）在区间 $(0,2)$ 上随机取一点，将区间分成两段。设较短一段的长度为 $X$，
+    较长一段的长度为 $Y$，并记 $Z=Y/X$。
+    \begin{enumerate}
+      \item 求 $X$ 的概率密度。
+      \item 求 $Z$ 的概率密度。
+      \item 求 $E(X/Y)$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{C。} $\mathrm e^{t^3}-1=t^3+O(t^6)$，故积分为
+    $x^8/4+O(x^{14})$，除以 $x^7$ 后趋于零。
+
+  \item \textbf{D。} 由泰勒展开，$f(x)=1+x/2+O(x^2)$，故 $f'(0)=1/2$。
+
+  \item \textbf{A。} 当 $b\le0$ 时，$f'(x)=a-b/x>0$，至多有一个零点。
+    当 $b>0$ 时，$f$ 向 $0^+$、$+\infty$ 两端都趋于 $+\infty$，
+    在 $x=b/a$ 处取得唯一最小值 $b[1-\ln(b/a)]$。有两个零点等价于最小值小于零，
+    即 $b/a>\mathrm e$。
+
+  \item \textbf{C。} 沿两条给定曲线使用链式法则，在第一式取 $x=0$，在第二式取 $x=1$，
+    得 $f_x+f_y=1$ 与 $f_x+2f_y=2$，其中偏导均在 $(1,1)$ 处取值。
+    解得 $f_x=0,f_y=1$。
+
+  \item \textbf{B。} 令 $u=x_1+x_2$、$v=x_2+x_3$，则 $x_3-x_1=v-u$，
+    原式为 $2uv=((u+v)^2-(u-v)^2)/2$。$u,v$ 是两个独立线性形式，
+    可补上第三个线性形式组成可逆变换，所得正、负惯性指数均为 $1$。
+
+  \item \textbf{D。} 将 $x$ 写为正交规范基 $(\alpha_i)$ 的线性组合，$Bx$ 取其前三个系数。
+    因而前三个系数均为 $1$，第四个系数自由。
+
+  \item \textbf{C。} 取 C 中的 $P$，则
+    $PA=\begin{pmatrix}1&0&-1\\0&1&-3\\0&0&0\end{pmatrix}$。
+    再乘 C 中的 $Q$，最后一列变为零，所得为 $\operatorname{diag}(1,1,0)$。
+
+  \item \textbf{D。} $P(A)$ 是 $P(A\mid B)$ 和 $P(A\mid\overline B)$ 的严格加权平均，
+    由此可判定 A、B、C 正确，其中 B 还需取补事件。
+    取 $A\subset B$、$P(A)=0.4$、$P(B)=0.6$，D 的前件成立而结论不成立。
+
+  \item \textbf{B。} 各样本对独立，而一对中的差 $X_i-Y_i$ 的期望为 $\theta$，
+    方差为 $\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2$。
+    对 $n$ 个独立差值取均值即得。
+
+  \item \textbf{A。} 样本中 $1$ 出现三次，其他值共出现五次。
+    忽略与 $\theta$ 无关的常数，对数似然为 $3\ln(1-\theta)+5\ln(1+\theta)$。
+    该式在 $(-1,1)$ 上严格凹，解驻点方程 $-3/(1-\theta)+5/(1+\theta)=0$ 得 $\widehat\theta=1/4$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$\dfrac{1}{2\mathrm e}\sin(1/\mathrm e)$。}
+    使用链式法则，$y'=\mathrm e^{-\sqrt{x}}\sin(\mathrm e^{-\sqrt{x}})/(2\sqrt{x})$。
+
+  \item \textbf{$6$。} 在 $x=3$ 处分段计算反常积分。
+    两段分别用原函数 $-\sqrt{9-x^2}$、$\sqrt{x^2-9}$，得 $2+4=6$。
+
+  \item \textbf{$\pi/4$。} 体积为 $\pi\int_0^1 x\sin^2(\pi x)\,\mathrm dx$。
+    换元 $x\mapsto1-x$ 并将两式相加，得
+    \[
+      V=\frac{\pi}{2}\int_0^1\sin^2(\pi x)\,\mathrm dx=\frac{\pi}{4}.
+    \]
+
+  \item \textbf{$t(t-1)/2+C$。} 将 $\Delta y_t=y_{t+1}-y_t=t$ 从 $0$ 累加到 $t-1$ 即得。
+
+  \item \textbf{$-5$。} 取含有三个 $x$ 因子的排列项，只可能从第一行取第一、第二或第四列。
+    取第一列时没有恰为三次的项，取第二列时对应列序 $(2,1,3,4)$，
+    取第四列时对应 $(4,2,3,1)$。两项分别为 $-x^3$ 与 $-4x^3$。
+
+  \item \textbf{$1/5$。} $X$ 取 $0,1$ 的概率各为 $1/2$，且 $E(Y\mid X)=(2+X)/5$。
+    因而 $E(Y)=1/2$，$D(X)=D(Y)=1/4$，$\operatorname{Cov}(X,Y)=D(X)/5=1/20$。
+    除以标准差的乘积得 $1/5$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item $x$ 从右侧趋于零时，$\arctan(1/x)\to\pi/2$，
+    且 $\ln(1+|x|)/x\to1$。左侧对应极限分别为 $-\pi/2$ 和 $-1$。
+    因此两侧极限相等当且仅当
+    \[
+      \frac{a\pi}{2}+\mathrm e=-\frac{a\pi}{2}+\mathrm e^{-1},
+      \qquad a=\frac{\mathrm e^{-1}-\mathrm e}{\pi}.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item 在定义域 $x\ne0$ 中，
+    $f_x=(2x^2+x-1-y^2)/x^3$、$f_y=y/x^2$。
+    驻点为 $(-1,0)$ 和 $(1/2,0)$。在驻点处，$f_{xy}=0$、$f_{yy}=1/x^2>0$，
+    $f_{xx}=(4x+1)/x^3$ 分别为 $3$ 和 $24$，故两点均为严格极小值点。
+    极小值分别为 $2$ 与 $1/2-2\ln2$，没有极大值。
+
+  \Needspace{12\baselineskip}
+  \item 在极坐标中，$D$ 对应 $0\le r\le1,\ 0\le\theta\le\pi/4$，
+    且 $(x+y)^2=r^2(1+\sin2\theta)$、$x^2-y^2=r^2\cos2\theta$。
+    先对 $\theta$ 积分，得
+    \[
+      \int_0^1\int_0^{\pi/4}\mathrm e^{r^2(1+\sin2\theta)}
+      r^3\cos2\theta\,\mathrm d\theta\,\mathrm dr
+      =\frac12\int_0^1 r(\mathrm e^{2r^2}-\mathrm e^{r^2})\,\mathrm dr
+      =\frac{(\mathrm e-1)^2}{8}.
+    \]
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 在含初值点 $1$ 的区间 $x>0$ 上，
+        $(x^{-(n+1)}y_n)'=0$，故 $y_n=x^{n+1}/[n(n+1)]$。
+        第 (2) 问使用这一式子的多项式延拓。
+      \item 比值判别给出收敛半径 $1$，在 $x=\pm1$ 都绝对收敛，故收敛域为 $[-1,1]$。
+        当 $|x|<1$ 时逐项求导得
+        $S'(x)=\sum_{n=1}^\infty x^n/n=-\ln(1-x)$。
+        再由 $S(0)=0$ 积分得
+        \[
+          S(x)=x+(1-x)\ln(1-x)\quad(-1\le x<1),\qquad S(1)=1.
+        \]
+        端点值由 $[-1,1]$ 上的一致收敛得到，因为每项的绝对值不超过 $1/[n(n+1)]$。
+    \end{enumerate}
+
+  \Needspace{14\baselineskip}
+  \item 特征值为 $1,3,b$，故 $b=1$ 或 $3$。
+    \begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=0.3em]
+      \item 当 $b=1$ 时，可对角化要求 $r(A-I)=1$。
+        由前两行均为 $(1,1,0)$，得 $a=1$。特征值 $1$ 的独立特征向量可取
+        $(-1,1,0)^{\mathsf T},(0,0,1)^{\mathsf T}$，特征值 $3$ 的特征向量可取 $(1,1,1)^{\mathsf T}$。
+        因此取
+        $P=\begin{pmatrix}-1&0&1\\1&0&1\\0&1&1\end{pmatrix}$，得 $P^{-1}AP=\operatorname{diag}(1,1,3)$。
+      \item 当 $b=3$ 时，可对角化要求 $r(A-3I)=1$，由前两行相反得 $a=-1$。
+        取特征值 $1$ 对应的 $(-1,1,1)^{\mathsf T}$，
+        以及特征值 $3$ 对应的 $(1,1,0)^{\mathsf T},(0,0,1)^{\mathsf T}$，
+        则 $P=\begin{pmatrix}-1&1&0\\1&1&0\\1&0&1\end{pmatrix}$，
+        $P^{-1}AP=\operatorname{diag}(1,3,3)$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 设分点为 $U\sim U(0,2)$。当 $0<x<1$，
+        $P(X\le x)=P(U\le x)+P(U\ge2-x)=x$。故 $X\sim U(0,1)$，
+        密度在 $(0,1)$ 上为 $1$，其余为 $0$。
+      \item 由 $Z=2/X-1$，当 $z>1$ 时，
+        $F_Z(z)=P(X\ge 2/(z+1))=1-2/(z+1)$；当 $z\le1$ 时，$F_Z(z)=0$。
+        所以 $Z$ 的密度在 $z>1$ 时为 $2/(z+1)^2$，其他处为 $0$。
+      \item $E(X/Y)=\displaystyle\int_0^1\frac{x}{2-x}\,\mathrm dx=2\ln2-1$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

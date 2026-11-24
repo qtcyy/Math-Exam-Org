@@ -51,7 +51,13 @@ yearly-paper/
     ├── 2017/main.tex
     ├── 2018/main.tex
     ├── 2019/main.tex
-    └── 2020/main.tex
+    ├── 2020/main.tex
+    ├── 2021/main.tex
+    ├── 2022/main.tex
+    ├── 2023/main.tex
+    ├── 2024/main.tex
+    ├── 2025/main.tex
+    └── 2026/main.tex
 ```
 
 数学一、数学二、数学三分别使用 `math-1`、`math-2`、`math-3`。试卷和做题本均采用这两级科目目录。
@@ -69,7 +75,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009–2020 年的做题本，数学二已整理 2009–2026 年，数学三已整理 2009–2020 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009–2020 年的做题本，数学二、数学三已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -193,6 +199,19 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 | 2018 | 第 7 题 D 项采用 $0.6$，第 8 题 $S^*$ 定义中根号内的分母采用 $n$。第 13 题按新东方图版求实特征值，同期点评也记载线代填空考查特征值。文都版第 13 题给出另一组条件并求行列式。[新东方图版](https://kaoyan.xdf.cn/202310/13540578.html) · [文都同期题解](https://www.wendu.com/uploadfile/2017/1225/20171225045335466.pdf) · [沈阳新东方同期点评](https://kaoyan.xdf.cn/201712/10746897.html) |
 | 2019 | 第 8 题保留 $P(\lvert X-Y\rvert<1)$ 的绝对值。第 17 题采用 $y(1)=\sqrt{\mathrm e}$。第 20 题末问将 $\beta_3$ 用 $\alpha_1,\alpha_2,\alpha_3$ 线性表示。[新东方图版](https://kaoyan.xdf.cn/202310/13540576.html) · [新东方同期题解](https://kaoyan.xdf.cn/201812/10837291.html) · [2019 年逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2019) |
 | 2020 | 第 1 题取 $x\to a$。第 4 题保留「收敛区间」，解析说明端点需另行判断。第 11 题采用成本函数 $C(Q)=100+13Q$，并核对第 12、19、20 题的不等号。[新东方图版](https://kaoyan.xdf.cn/202310/13540570.html) · [新东方题解 PDF](https://file.xdf.cn/uploads/200428/675_200428103252CO1UX48uYO9PQhvu.pdf) · [2020 年逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2020) |
+
+## 2021–2026 年数学（三）来源
+
+各卷含 10 道选择题、6 道填空题和 6 道解答题，共 150 分。按下列题源核对题面和分值，解析逐题推导。
+
+| 年份 | 交叉核对来源与版本说明 |
+| --- | --- |
+| 2021 | 第 7 题核定矩阵右下角为 $-5$，第 13 题采用 $\sqrt x\sin(\pi x)$，第 17、18 题分别保留 $(1+\lvert x\rvert)^{1/x}$ 和 $2\ln\lvert x\rvert$。[新东方题解](https://file.xdf.cn/uploads/210102/1113_210102113107hJ1MybsGoBOxaCNw.pdf) · [郑州工商学院存档](https://www.ztbu.edu.cn/uploadfile/files/2023/05/24/20230524103613832.pdf) · [逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2021) |
+| 2022 | 核对第 10 题联合分布表的行序，A 项采用 $-0.6$。[掌上考研题卷](https://static.kaoyan.cn/file/question/2022/11/21/ea56dcdee0a6c11644b67392eb61371f.pdf) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/E/BB/88/9350F2C7F6E4E6FD703232CAD3D_4EBBBC5D_56B56.pdf) · [启航同期版](https://jixun.iqihang.com/uploadfile/2021/1227/20211227102808167.pdf) |
+| 2023 | 第 5 题采用 $A,B$ 可逆及分块矩阵左下为 $O$，第 15 题第一个行列式的中央元素为 $a$，第 20 题第 (2) 问保留 $f''$ 的绝对值。[新东方图版](https://mtoutiao.xdf.cn/kaoyan/202310/13540220.html) · [郑州工商学院存档](https://www.ztbu.edu.cn/uploadfile/files/2023/05/24/20230524103841880.pdf) |
+| 2024 | 第 11 题分母采用 $1+\cos^2t$，第 18 题保留 $-y\ln(1+z^2)$，第 22 题采用 $T_c=cX_{(n)}$。[中国教育在线同期图版](https://kaoyan.eol.cn/shiti/shuxue/202312/t20231226_2551149.shtml) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/5/BB/C6/021099EEDB95E6436FF134C55A1_5223C927_453D5.pdf) · [逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2024) |
+| 2025 | 第 1 题 C 项保留根号，第 7 题保留行列式，第 14 题被积函数保留因子 $x$。按启航版题号将第 21、22 题各保留为两问，第 22 题泊松参数采用 $8$。[启航同期题卷](https://aged-jixun-cdn.iqihang.com/2024/1224/20241224094332295.pdf) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/7/01/C1/8DC571F8909CFAB3A06A15FE5A2_FE2F8339_43011.pdf) · [掌上考研题卷](https://static.kaoyan.cn/file/question/2024/12/22/f4c0c1bef763f04787bc0a6350d4722e.pdf) |
+| 2026 | 第 3 题积分上限按新东方版取 $x^3$，补全掌上考研题卷中缺失的第 12 题极限。第 21 题 $\alpha_4$ 末项取 $+1$，第 22 题保留 $E(\widehat\theta)=\theta$。[新东方图版](https://mtoutiao.xdf.cn/kaoyan/202512/15055475.html) · [掌上考研题卷](https://static.kaoyan.cn/file/question/2025/12/27/000fde2e45f4bafcc0bde33b16b8647b.pdf) |
 
 ## 新增试卷
 

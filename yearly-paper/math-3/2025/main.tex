@@ -1,0 +1,338 @@
+% 题源及版本校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2025 年全国硕士研究生招生考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 当 $x\to0^+$ 时，下列无穷小量中，与 $x$ 等价的是（\qquad）
+    \choices[0.45em]{$\mathrm e^{-\sin x}-1$}{$\sqrt{x+1}-\cos x$}
+                   {$1-\cos\sqrt{2x}$}{$1-\dfrac{\ln(1+x)}x$}
+
+  \Needspace{11\baselineskip}
+  \item 已知
+    \[
+      f(x)=\int_0^x\mathrm e^{t^2}\sin t\,\mathrm dt,\qquad
+      g(x)=\sin^2x\int_0^x\mathrm e^{t^2}\,\mathrm dt.
+    \]
+    则（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.3em]
+      \item $x=0$ 是 $f(x)$ 的极值点，也是 $g(x)$ 的极值点。
+      \item $x=0$ 是 $f(x)$ 的极值点，$(0,0)$ 是曲线 $y=g(x)$ 的拐点。
+      \item $x=0$ 是 $f(x)$ 的极值点，$(0,0)$ 是曲线 $y=f(x)$ 的拐点。
+      \item $(0,0)$ 是曲线 $y=f(x)$ 的拐点，也是曲线 $y=g(x)$ 的拐点。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item 已知 $k$ 为常数，则级数
+    $\displaystyle\sum_{n=1}^\infty(-1)^n\left[\frac1n-\ln\left(1+\frac{k}{n^2}\right)\right]$（\qquad）
+    \choices{绝对收敛}{条件收敛}{发散}{敛散性与 $k$ 的取值有关}
+
+  \Needspace{8\baselineskip}
+  \item 设函数 $f(x)$ 连续，则 $\displaystyle\int_0^1\mathrm dy\int_0^yf(x)\,\mathrm dx=$（\qquad）
+    \choices[0.4em]{$\displaystyle\int_0^1xf(x)\,\mathrm dx$}
+                   {$\displaystyle\int_0^1(1+x)f(x)\,\mathrm dx$}
+                   {$\displaystyle\int_0^1(x-1)f(x)\,\mathrm dx$}
+                   {$\displaystyle\int_0^1(1-x)f(x)\,\mathrm dx$}
+
+  \Needspace{7\baselineskip}
+  \item 已知 $A$ 为 $m\times n$ 矩阵，$\beta$ 为 $m$ 维非零列向量。若 $A$ 有 $k$ 阶非零子式，则（\qquad）
+    \choices{当 $k=m$ 时，$Ax=\beta$ 有解}{当 $k=m$ 时，$Ax=\beta$ 无解}
+            {当 $k<m$ 时，$Ax=\beta$ 有解}{当 $k<m$ 时，$Ax=\beta$ 无解}
+
+  \Needspace{7\baselineskip}
+  \item 设 $A$ 为三阶矩阵，则“$A^3-A^2$ 可对角化”是“$A$ 可对角化”的（\qquad）
+    \choices{充分但不必要条件}{必要但不充分条件}{充分必要条件}{既不充分也不必要条件}
+
+  \Needspace{8\baselineskip}
+  \item 设 $A=\begin{pmatrix}1&2\\-2&-a\end{pmatrix}$，
+    $B=\begin{pmatrix}1&0\\1&a\end{pmatrix}$。
+    若 $f(x,y)=\det(xA+yB)$ 是正定二次型，则 $a$ 的取值范围是（\qquad）
+    \choices{$(0,2-\sqrt3)$}{$(2-\sqrt3,2+\sqrt3)$}
+            {$(2+\sqrt3,4)$}{$(0,4)$}
+
+  \Needspace{8\baselineskip}
+  \item 随机变量 $X\sim N(-1,1)$，$Y\sim N(1,2)$。
+    若 $X$ 与 $X+2Y$ 不相关，则 $X$ 与 $X-Y$ 的相关系数为（\qquad）
+    \choices[0.4em]{$\dfrac13$}{$\dfrac12$}{$\dfrac23$}{$\dfrac34$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $X_1,X_2,\ldots,X_{20}$ 是来自总体 $B(1,0.1)$ 的简单随机样本，
+    令 $\displaystyle T=\sum_{i=1}^{20}X_i$。用泊松分布近似二项分布，可得 $P(T\le1)\approx$（\qquad）
+    \choices[0.4em]{$\dfrac1{\mathrm e^2}$}{$\dfrac2{\mathrm e^2}$}
+                   {$\dfrac3{\mathrm e^2}$}{$\dfrac4{\mathrm e^2}$}
+
+  \Needspace{8\baselineskip}
+  \item 总体 $X$ 的分布函数为 $F(x)$。$X_1,X_2,\ldots,X_n$ 为来自总体 $X$ 的简单随机样本，
+    样本的经验分布函数为 $F_n(x)$。对给定的 $x$（$0<F(x)<1$），$\operatorname{Var}(F_n(x))=$（\qquad）
+    \choices[0.4em]{$F(x)(1-F(x))$}{$(F(x))^2$}
+                   {$\dfrac1n F(x)(1-F(x))$}{$\dfrac1n (F(x))^2$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item 设 $g(x)$ 为函数 $\displaystyle f(x)=\frac12\ln\frac{3+x}{3-x}$ 的反函数，
+    则曲线 $y=g(x)$ 的渐近线方程为 \blank。
+
+  \item 设 $\displaystyle\int_1^{+\infty}\frac{a}{x(2x+a)}\,\mathrm dx=\ln2$，则 $a=$\blank。
+
+  \item 微分方程 $xy'-y+x^2\mathrm e^x=0$ 满足条件 $y(1)=-\mathrm e$ 的解为 $y=$\blank。
+
+  \item 函数 $z=z(x,y)$ 由 $\displaystyle z+\ln z-\int_y^x x\mathrm e^{-t^2}\,\mathrm dt=1$ 确定，
+    则 $\left.\dfrac{\partial^2z}{\partial x^2}\right|_{(1,1)}=$\blank。
+
+  \Needspace{9\baselineskip}
+  \item 已知
+    \[
+      f(x)=\begin{vmatrix}
+        2x+1&3&2x+1&1\\2x&-3&4x&-2\\2x+1&2&2x+1&1\\2x&-4&4x&-2
+      \end{vmatrix},\quad
+      g(x)=\begin{vmatrix}
+        2x+1&1&2x+1&3\\5x+1&-2&4x&-3\\0&1&2x+1&2\\2x&-2&4x&-4
+      \end{vmatrix}.
+    \]
+    则方程 $f(x)=g(x)$ 的不同实根个数为 \blank。
+
+  \Needspace{6\baselineskip}
+  \item 设 $A,B,C$ 为三个随机事件，$A$ 与 $B$ 相互独立，$B$ 与 $C$ 相互独立，
+    $A$ 与 $C$ 互不相容，且 $P(A)=P(C)=1/4$，$P(B)=1/2$。
+    在 $A,B,C$ 至少有一个发生的条件下，恰有一个发生的概率为 \blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）计算 $\displaystyle\int_0^1\frac{\mathrm dx}{(x+1)(x^2-2x+2)}$。
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设函数 $f(x)$ 在 $x=0$ 处连续，且
+    \[
+      \lim_{x\to0}\frac{xf(x)-\mathrm e^{2\sin x}+1}{\ln(1+x)+\ln(1-x)}=-3.
+    \]
+    证明 $f(x)$ 在 $x=0$ 处可导，并求 $f'(0)$。
+
+  \Needspace{7\baselineskip}
+  \item （12 分）已知平面有界区域 $D=\{(x,y)\mid y^2\le x,\ x^2\le y\}$，
+    计算 $\displaystyle\iint_D (x-y+1)^2\,\mathrm dx\,\mathrm dy$。
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设函数 $f(x)$ 在 $(a,b)$ 内可导。证明 $f'(x)$ 在 $(a,b)$ 内严格单调增加的充分必要条件是：
+    对 $(a,b)$ 内任意的 $x_1<x_2<x_3$，均有
+    \[
+      \frac{f(x_2)-f(x_1)}{x_2-x_1}<\frac{f(x_3)-f(x_2)}{x_3-x_2}.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item （12 分）设矩阵
+    $\displaystyle A=\begin{pmatrix}1&-1&3&0&-1\\-1&0&-2&-a&-1\\1&1&a&2&3\end{pmatrix}$
+    的秩为 $2$。
+    \begin{enumerate}
+      \item 求 $a$ 的值。
+      \item 求 $A$ 的列向量组的一个极大线性无关组 $\alpha,\beta$，
+        并求矩阵 $H$，使得 $A=GH$，其中 $G=(\alpha,\beta)$。
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item （12 分）投保人的损失事件发生时，保险公司的赔付额 $Y$ 与损失额 $X$ 满足
+    \[
+      Y=\begin{cases}0,&X\le100,\\X-100,&X>100.\end{cases}
+    \]
+    此时损失额 $X$ 的概率密度为
+    \[
+      f(x)=\begin{cases}\dfrac{2\cdot100^2}{(100+x)^3},&x>0,\\0,&x\le0.\end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $P(Y>0)$ 及 $E(Y)$。
+      \item 记这种损失事件在一年内发生的次数为 $N$，保险公司对应的理赔次数为 $M$。
+        设 $N$ 服从参数为 $8$ 的泊松分布，在给定 $N=n$（$n\ge1$）的条件下，
+        $M$ 服从二项分布 $B(n,p)$，其中 $p=P(Y>0)$。求 $M$ 的概率分布。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{C。} 四个选项的无穷小量与 $x$ 之比分别趋于 $-1,1/2,1,1/2$。
+    其中 $1-\cos\sqrt{2x}\sim(\sqrt{2x})^2/2=x$。
+
+  \item \textbf{B。} $f'(x)=\mathrm e^{x^2}\sin x$ 在 $0$ 附近由负变正，故 $f$ 在 $0$ 处取得极小值。
+    $f''(0)=1$，由连续性知 $f$ 在 $0$ 两侧凹凸性相同。
+    $g$ 在原点的泰勒展开以 $x^3$ 起始，故 $g''(x)=6x+O(x^3)$，原点是 $g$ 的拐点。
+
+  \item \textbf{B。} 固定 $k$ 后，充分大的 $n$ 满足 $\ln(1+k/n^2)=O(n^{-2})$。
+    原级数的尾部是交错调和级数与一个绝对收敛级数之和，故收敛。
+    方括号内的量与 $1/n$ 等价，绝对值级数发散。因此在级数有定义时为条件收敛。
+
+  \item \textbf{D。} 积分区域是 $0\le x\le y\le1$，换序后内层对 $y$ 从 $x$ 积到 $1$，
+    得 $\int_0^1(1-x)f(x)\,\mathrm dx$。
+
+  \item \textbf{A。} $k=m$ 时，$A$ 有非零 $m$ 阶子式，故列空间为 $\mathbb R^m$。
+    此时对任意 $\beta$，$Ax=\beta$ 都有解。仅知有一个小于 $m$ 阶的非零子式，无法判断相容性。
+
+  \item \textbf{B。} 若 $A$ 可对角化，则用同一矩阵可将 $A^3-A^2$ 对角化。
+    反之，取 $A$ 为仅第 $(1,2)$ 个元素为 $1$ 的三阶矩阵，则 $A^2=0$ 且 $A\ne0$。
+    它只有零特征值且不可对角化，而 $A^3-A^2=0$ 可对角化。
+
+  \item \textbf{B。} 展开行列式得 $f(x,y)=(4-a)x^2-2xy+ay^2$。
+    正定要求 $4-a>0$ 且 $a(4-a)-1>0$，故 $2-\sqrt3<a<2+\sqrt3$。
+
+  \item \textbf{D。} $1+2\operatorname{Cov}(X,Y)=0$，所以 $\operatorname{Cov}(X,Y)=-1/2$。
+    继而 $\operatorname{Cov}(X,X-Y)=3/2$，$\operatorname{Var}(X-Y)=4$，
+    所求相关系数为 $(3/2)/2=3/4$。
+
+  \item \textbf{C。} $T\sim B(20,0.1)$，用参数 $\lambda=20\cdot0.1=2$ 的泊松分布近似，
+    所求约为 $\mathrm e^{-2}(1+2)=3/\mathrm e^2$。
+
+  \item \textbf{C。} $nF_n(x)$ 是独立的指示变量 $\boldsymbol1_{\{X_i\le x\}}$ 之和，
+    服从 $B(n,F(x))$。除以 $n$ 后，方差为 $F(x)(1-F(x))/n$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$y=3$ 和 $y=-3$。} 由 $f(g(x))=x$ 解得
+    $g(x)=3(\mathrm e^{2x}-1)/(\mathrm e^{2x}+1)$。它在整个实轴上连续且有界，
+    在正、负无穷远处分别趋于 $3,-3$。
+
+  \item \textbf{$2$。} 被积函数等于 $1/x-2/(2x+a)$。
+    积分存在要求 $a>-2$。原函数为 $\ln[x/(2x+a)]$，取上下限得
+    $\ln[(2+a)/2]=\ln2$，故 $a=2$。
+
+  \item \textbf{$-\!x\mathrm e^x$。} 在包含 $1$ 的正半轴上，原方程给出
+    $(y/x)'=-\mathrm e^x$，所以 $y=x(C-\mathrm e^x)$。初值给出 $C=0$。
+
+  \Needspace{10\baselineskip}
+  \item \textbf{$1/(8\mathrm e^2)$。} 记 $I(x,y)=\int_y^x\mathrm e^{-t^2}\,\mathrm dt$，
+    则 $z+\ln z=1+xI$。在 $(1,1)$ 处，$z=1$，且
+    \begin{align*}
+      (1+1/z)z_x&=I+x\mathrm e^{-x^2},\\
+      (1+1/z)z_{xx}-z_x^2/z^2&=2(1-x^2)\mathrm e^{-x^2}.
+    \end{align*}
+    因此 $z_x=1/(2\mathrm e)$，再代入第二式得到所求。
+
+  \Needspace{10\baselineskip}
+  \item \textbf{$2$。} 对 $f$ 分别用第 1 行减第 3 行、第 2 行减第 4 行，所得两行相同，
+    故 $f(x)\equiv0$。对 $g$ 依次作 $R_1\gets R_1-R_3$、$R_2\gets R_2-R_4$、
+    $R_2\gets R_2-R_1$，第二行成为 $(x,0,0,0)$。
+    沿该行展开得 $g(x)=-x[4x+2(2x+1)]=-2x(4x+1)$，
+    有两个不同的实根 $0,-1/4$。
+
+  \item \textbf{$2/3$。} $P(AB)=P(BC)=1/8$，$P(AC)=P(ABC)=0$。
+    由容斥，至少一个发生的概率为 $3/4$，其中恰好两个发生的概率为 $1/4$。
+    故所求为 $(3/4-1/4)/(3/4)=2/3$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 部分分式分解为
+    \[
+      \frac{1}{(x+1)(x^2-2x+2)}
+       =\frac{1}{5(x+1)}-\frac{x-1}{5[(x-1)^2+1]}+\frac{2}{5[(x-1)^2+1]}.
+    \]
+    原函数可取 $\frac15\ln(x+1)-\frac1{10}\ln[(x-1)^2+1]+\frac25\arctan(x-1)$。
+    代入上下限得 $\displaystyle\frac3{10}\ln2+\frac{\pi}{10}$。
+
+  \Needspace{12\baselineskip}
+  \item $\ln(1+x)+\ln(1-x)=\ln(1-x^2)\sim-x^2$，
+    因此题给分子除以 $x^2$ 的极限是 $3$。又
+    $\mathrm e^{2\sin x}=1+2x+2x^2+o(x^2)$，故
+    \[
+      \lim_{x\to0}\left[\frac{f(x)-2}{x}-2\right]=3 .
+    \]
+    这同时推出 $f(x)\to2$，由连续性 $f(0)=2$。
+    因而 $\lim_{x\to0}[f(x)-f(0)]/x=5$，所以 $f$ 可导且 $f'(0)=5$。
+
+  \Needspace{12\baselineskip}
+  \item 区域可写成 $0\le x\le1,\ x^2\le y\le\sqrt x$，且关于 $y=x$ 对称。
+    展开被积函数后，$2(x-y)$ 的积分为零，常数项的积分为区域面积 $1/3$。
+    对平方项先积 $y$，得
+    \[
+      \int_0^1\left[x^2 y-xy^2+\frac{y^3}{3}\right]_{x^2}^{\sqrt x}\,\mathrm dx
+      =\frac27-\frac15-\frac13+\frac16+\frac2{15}-\frac1{21}=\frac1{210}.
+    \]
+    所求为 $\displaystyle 1/3+1/210=71/210$。
+
+  \Needspace{12\baselineskip}
+  \item 若 $f'$ 严格增加，在 $[x_1,x_2]$ 与 $[x_2,x_3]$ 分别用中值定理，
+    得两割线斜率分别为 $f'(\xi_1)$ 与 $f'(\xi_2)$，其中 $\xi_1<x_2<\xi_2$，
+    故题给不等式成立。
+
+    反之，记 $s(u,v)=[f(v)-f(u)]/(v-u)$。
+    对 $u<u+h<v$ 和 $u<v-h<v$ 应用题给条件，令 $h\to0^+$，
+    得 $f'(u)\le s(u,v)\le f'(v)$。任取 $u<w<v$，再由严格不等式
+    $s(u,w)<s(w,v)$ 得 $f'(u)\le s(u,w)<s(w,v)\le f'(v)$，
+    故 $f'$ 严格增加。
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 前三列组成的三阶子式为 $1-a$，秩为 $2$ 要求 $a=1$。
+      \item 取前两列 $\alpha=(1,-1,1)^{\mathsf T}$、$\beta=(-1,0,1)^{\mathsf T}$，
+        二者线性无关。令 $a=1$ 后，其余三列依次为 $2\alpha-\beta$、$\alpha+\beta$、$\alpha+2\beta$，
+        所以秩确为 $2$，且
+        \[
+          H=\begin{pmatrix}1&0&2&1&1\\0&1&-1&1&2\end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \Needspace{14\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 令 $u=100+x$，则 $p=P(X>100)=2\cdot100^2\int_{200}^\infty u^{-3}\,\mathrm du=1/4$。
+        赔付额的期望为
+        \[
+          E(Y)=2\cdot100^2\int_{200}^\infty\frac{u-200}{u^3}\,\mathrm du=50.
+        \]
+      \item $N=0$ 时 $M=0$。对 $m=0,1,2,\ldots$，用全概率公式并令 $j=n-m$，得
+        \begin{align*}
+          P(M=m)&=\sum_{n=m}^\infty\binom{n}{m}p^m(1-p)^{n-m}\frac{\mathrm e^{-8}8^n}{n!}\\
+                 &=\frac{\mathrm e^{-8}(8p)^m}{m!}
+                   \sum_{j=0}^\infty\frac{[8(1-p)]^j}{j!}
+                   =\frac{\mathrm e^{-2}2^m}{m!}.
+        \end{align*}
+        即 $M$ 服从参数为 $2$ 的泊松分布。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
