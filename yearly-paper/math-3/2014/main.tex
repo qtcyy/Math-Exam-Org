@@ -1,0 +1,400 @@
+% 以新东方图版为底本，题源校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2014 年全国硕士研究生入学统一考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 已知 $\displaystyle\lim_{n\to\infty} a_n=a$，且 $a\ne0$。当 $n$ 充分大时有（\qquad）
+    \choices[0.4em]{$|a_n|>\dfrac{|a|}{2}$}{$|a_n|<\dfrac{|a|}{2}$}
+                   {$a_n>a-\dfrac1n$}{$a_n<a+\dfrac1n$}
+
+  \Needspace{7\baselineskip}
+  \item 下列曲线中有渐近线的是（\qquad）
+    \choices{$y=x+\sin x$}{$y=x^2+\sin x$}
+            {$y=x+\sin\dfrac1x$}{$y=x^2+\sin\dfrac1x$}
+
+  \Needspace{7\baselineskip}
+  \item 设 $p(x)=a+bx+cx^2+dx^3$，当 $x\to0$ 时，$p(x)-\tan x$ 是比 $x^3$ 高阶的无穷小量。
+    下列选项错误的是（\qquad）
+    \choices{$a=0$}{$b=1$}{$c=0$}{$d=\dfrac16$}
+
+  \Needspace{7\baselineskip}
+  \item 设函数 $f(x)$ 具有二阶导数，$g(x)=f(0)(1-x)+f(1)x$。则在区间 $[0,1]$ 上（\qquad）
+    \choices{当 $f'(x)\ge0$ 时，$f(x)\ge g(x)$}
+            {当 $f'(x)\ge0$ 时，$f(x)\le g(x)$}
+            {当 $f''(x)\ge0$ 时，$f(x)\ge g(x)$}
+            {当 $f''(x)\ge0$ 时，$f(x)\le g(x)$}
+
+  \Needspace{9\baselineskip}
+  \item 行列式
+    $\begin{vmatrix}0&a&b&0\\a&0&0&b\\0&c&d&0\\c&0&0&d\end{vmatrix}=$（\qquad）
+    \choices{$(ad-bc)^2$}{$-(ad-bc)^2$}
+            {$a^2d^2-b^2c^2$}{$b^2c^2-a^2d^2$}
+
+  \Needspace{7\baselineskip}
+  \item 设 $\alpha_1,\alpha_2,\alpha_3$ 均为三维向量。
+    对任意常数 $k,l$，向量组 $\alpha_1+k\alpha_3,\alpha_2+l\alpha_3$ 线性无关，
+    是向量组 $\alpha_1,\alpha_2,\alpha_3$ 线性无关的（\qquad）
+    \choices{必要非充分条件}{充分非必要条件}{充分必要条件}{既非充分也非必要条件}
+
+  \Needspace{6\baselineskip}
+  \item 随机事件 $A$ 与 $B$ 相互独立，且 $P(B)=0.5$，$P(A-B)=0.3$。
+    则 $P(B-A)=$（\qquad）
+    \choices{$0.1$}{$0.2$}{$0.3$}{$0.4$}
+
+  \Needspace{8\baselineskip}
+  \item 若 $X_1,X_2,X_3$ 是来自正态总体 $N(0,\sigma^2)$ 的简单随机样本，
+    则统计量 $\displaystyle S=\frac{X_1-X_2}{\sqrt2\,|X_3|}$ 服从（\qquad）
+    \choices{$F(1,1)$}{$F(2,1)$}{$t(1)$}{$t(2)$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 某商品的需求函数为 $Q=40-2P$（$P$ 为商品价格），则该商品的边际收益为 \blank。
+
+  \item 区域 $D$ 由曲线 $xy+1=0$ 与直线 $y+x=0$、$y=2$ 围成，则 $D$ 的面积为 \blank。
+
+  \item 设 $\displaystyle\int_0^a x\mathrm e^{2x}\,\mathrm dx=\frac14$，则 $a=$\blank。
+
+  \item 二次积分
+    $\displaystyle\int_0^1\mathrm dy\int_y^1\left(\frac{\mathrm e^{x^2}}{x}-\mathrm e^{y^2}\right)\mathrm dx=$\blank。
+
+  \item 二次型 $f(x_1,x_2,x_3)=x_1^2-x_2^2+2ax_1x_3+4x_2x_3$ 的负惯性指数为 $1$。
+    则 $a$ 的取值范围为 \blank。
+
+  \Needspace{9\baselineskip}
+  \item 总体 $X$ 的概率密度为
+    \[
+      f(x;\theta)=\begin{cases}
+        \dfrac{2x}{3\theta^2},&\theta<x<2\theta,\\
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    其中 $\theta$ 是未知参数，$X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的简单随机样本。\par
+    若 $\displaystyle E\left(c\sum_{i=1}^n X_i^2\right)=\theta^2$，则 $c=$\blank。
+\end{enumerate}
+
+\Needspace{9\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求极限
+    \[
+      \lim_{x\to+\infty}
+      \frac{\displaystyle\int_1^x\bigl[t^2(\mathrm e^{1/t}-1)-t\bigr]\,\mathrm dt}
+           {x^2\ln(1+1/x)}.
+    \]
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设平面区域 $D=\{(x,y)\mid 1\le x^2+y^2\le4,\ x\ge0,\ y\ge0\}$，计算
+    \[
+      \iint_D\frac{x\sin\bigl(\pi\sqrt{x^2+y^2}\bigr)}{x+y}\,\mathrm dx\,\mathrm dy.
+    \]
+
+  \Needspace{7\baselineskip}
+  \item （10 分）函数 $f(u)$ 具有连续导数，且 $z=f(\mathrm e^x\cos y)$ 满足
+    \[
+      \cos y\,\frac{\partial z}{\partial x}-\sin y\,\frac{\partial z}{\partial y}
+      =(4z+\mathrm e^x\cos y)\mathrm e^x.
+    \]
+    若 $f(0)=0$，求 $f(u)$ 的表达式。
+
+  \item （10 分）求幂级数 $\displaystyle\sum_{n=0}^\infty(n+1)(n+3)x^n$ 的收敛域及和函数。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）设 $f(x),g(x)$ 在区间 $[a,b]$ 上连续，且 $f(x)$ 单调增加，$0\le g(x)\le1$。证明
+    \begin{enumerate}
+      \item $\displaystyle 0\le\int_a^x g(t)\,\mathrm dt\le x-a$，其中 $x\in[a,b]$。
+      \item $\displaystyle\int_a^{a+\int_a^b g(t)\,\mathrm dt} f(x)\,\mathrm dx
+              \le\int_a^b f(x)g(x)\,\mathrm dx$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）设矩阵
+    $\displaystyle A=\begin{pmatrix}
+      1&-2&3&-4\\
+      0&1&-1&1\\
+      1&2&0&-3
+    \end{pmatrix}$，$E$ 为三阶单位矩阵。
+    \begin{enumerate}
+      \item 求方程组 $Ax=0$ 的一个基础解系。
+      \item 求满足 $AB=E$ 的所有矩阵 $B$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）证明下列两个 $n$ 阶矩阵相似。
+    \[
+      \begin{pmatrix}
+        1&1&\cdots&1\\
+        1&1&\cdots&1\\
+        \vdots&\vdots&&\vdots\\
+        1&1&\cdots&1
+      \end{pmatrix}
+      \qquad\text{与}\qquad
+      \begin{pmatrix}
+        0&\cdots&0&1\\
+        0&\cdots&0&2\\
+        \vdots&&\vdots&\vdots\\
+        0&\cdots&0&n
+      \end{pmatrix}
+    \]
+
+  \Needspace{7\baselineskip}
+  \item （11 分）随机变量 $X$ 的概率分布为 $P(X=1)=P(X=2)=1/2$。
+    在给定 $X=i$ 的条件下，随机变量 $Y$ 服从均匀分布 $U(0,i)$（$i=1,2$）。
+    \begin{enumerate}
+      \item 求 $Y$ 的分布函数 $F_Y(y)$。
+      \item 求 $E(Y)$。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （11 分）随机变量 $X,Y$ 的概率分布相同，且 $P(X=0)=1/3$，$P(X=1)=2/3$。
+    已知 $X$ 与 $Y$ 的相关系数为 $\rho_{XY}=1/2$。
+    \begin{enumerate}
+      \item 求 $(X,Y)$ 的联合概率分布。
+      \item 求 $P(X+Y\le1)$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{A。}
+    由收敛性，充分大的 $n$ 满足 $|a_n-a|<|a|/2$，故
+    $|a_n|\ge |a|-|a_n-a|>|a|/2$。
+    收敛性本身未限定收敛速度，例如 $a_n=a-2/n$ 便不满足 C 项，
+    $a_n=a+2/n$ 便不满足 D 项。
+
+  \item \textbf{C。}
+    C 项中 $y-x=\sin(1/x)\to0$（$x\to\pm\infty$），故 $y=x$ 是渐近线。
+    A 项的候选斜率为 $1$，但 $y-x=\sin x$ 没有极限。
+    B、D 项的二次项使 $y/x$ 在无穷远处没有有限极限。
+    四个函数在各有限点附近都有界，因此均无铅直渐近线。
+
+  \item \textbf{D。}
+    $\tan x=x+x^3/3+o(x^3)$。由 $p(x)-\tan x=o(x^3)$，
+    三次及以下各次幂的系数必须相同，所以 $a=c=0$、$b=1$、$d=1/3$。
+
+  \item \textbf{D。}
+    $g$ 是连接 $(0,f(0))$ 与 $(1,f(1))$ 的弦。
+    当 $f''\ge0$ 时，$f$ 为凸函数，满足
+    $f((1-x)\cdot0+x\cdot1)\le(1-x)f(0)+xf(1)=g(x)$。
+    $f(x)=x^2$ 可排除 A、C 项，$f(x)=2x-x^2$ 可排除 B 项。
+
+  \item \textbf{B。}
+    互换第 2、3 行，再按原第 2、3、1、4 列的顺序排列各列，得到
+    $\begin{pmatrix}
+      a&b&0&0\\c&d&0&0\\0&0&a&b\\0&0&c&d
+    \end{pmatrix}$。
+    列重排相当于两次对换，行互换改变一次符号。原行列式为 $-(ad-bc)^2$。
+
+  \item \textbf{A。}
+    若 $\alpha_1,\alpha_2,\alpha_3$ 线性无关，则
+    $s(\alpha_1+k\alpha_3)+t(\alpha_2+l\alpha_3)=0$ 蕴含 $s=t=0$，
+    所以前述条件是必要的。反过来，取 $\alpha_3=0$ 且 $\alpha_1,\alpha_2$ 线性无关，
+    任意 $k,l$ 都满足题给条件，但三个向量线性相关。
+
+  \item \textbf{B。}
+    独立性给出 $P(A-B)=P(A)[1-P(B)]$，故 $P(A)=0.6$。
+    同理 $P(B-A)=P(B)[1-P(A)]=0.2$。
+
+  \item \textbf{C。}
+    $Z=(X_1-X_2)/(\sqrt2\,\sigma)\sim N(0,1)$，
+    $U=X_3^2/\sigma^2\sim\chi^2(1)$，且 $Z,U$ 独立。
+    统计量 $S=Z/\sqrt{U}$ 按定义服从 $t(1)$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$20-Q$。}
+    $P=20-Q/2$，所以总收益 $R(Q)=PQ=20Q-Q^2/2$。
+    对销量求导得边际收益 $R'(Q)=20-Q$。
+
+  \item \textbf{$3/2-\ln2$。}
+    曲线与斜线在 $y=1$ 处相交于 $(-1,1)$，这是由 $y=2$ 封闭的有界区域的下端。
+    对 $1\le y\le2$，左右边界分别是 $x=-y,-1/y$，故面积为
+    \[
+      \int_1^2\left(y-\frac1y\right)\mathrm dy=\frac32-\ln2.
+    \]
+
+  \item \textbf{$1/2$。}
+    分部积分得 $\displaystyle\int_0^a x\mathrm e^{2x}\,\mathrm dx
+    =\frac14(2a-1)\mathrm e^{2a}+\frac14$。指数因子恒正，所以 $2a-1=0$。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{$(\mathrm e-1)/2$。}
+    积分区域为 $0\le y\le x\le1$。
+    第一项换序后，$\mathrm e^{x^2}/x$ 乘上 $y$ 方向的长度 $x$，
+    得 $\int_0^1\mathrm e^{x^2}\,\mathrm dx$。
+    第二项积分是 $\int_0^1(1-y)\mathrm e^{y^2}\,\mathrm dy$，
+    两项之差为 $\int_0^1y\mathrm e^{y^2}\,\mathrm dy=(\mathrm e-1)/2$。
+
+  \Needspace{6\baselineskip}
+  \item \textbf{$[-2,2]$。}
+    配方得
+    \[
+      f=(x_1+ax_3)^2-(x_2-2x_3)^2+(4-a^2)x_3^2.
+    \]
+    配方对应可逆线性变换。已有一个负平方项，因此需 $4-a^2\ge0$。
+
+  \Needspace{6\baselineskip}
+  \item \textbf{$2/(5n)$。}
+    由密度计算得
+    $\displaystyle E(X^2)=\frac{2}{3\theta^2}\int_\theta^{2\theta}x^3\,\mathrm dx
+      =\frac52\theta^2$。
+    $c\sum_{i=1}^n E(X_i^2)=\theta^2$，解得 $c=2/(5n)$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 由 $\mathrm e^{1/t}=1+1/t+1/(2t^2)+o(t^{-2})$，被积函数趋于 $1/2$。
+    因此分子积分趋于无穷，与 $x$ 的比值由洛必达法则趋于 $1/2$。
+    又 $x^2\ln(1+1/x)/x=x\ln(1+1/x)\to1$，所求极限为 $1/2$。
+
+  \Needspace{11\baselineskip}
+  \item 记待求积分为 $I$，$r=\sqrt{x^2+y^2}$。区域关于 $x=y$ 对称，
+    故把分子中的 $x$ 换成 $y$ 后积分仍为 $I$。
+    相加后约去 $x+y$，再取极坐标，得到
+    \[
+      2I=\iint_D\sin(\pi r)\,\mathrm dx\,\mathrm dy
+         =\int_0^{\pi/2}\mathrm d\varphi\int_1^2r\sin(\pi r)\,\mathrm dr.
+    \]
+    径向积分等于
+    $\left[-r\cos(\pi r)/\pi+\sin(\pi r)/\pi^2\right]_1^2=-3/\pi$，
+    故 $I=-3/4$。
+
+  \Needspace{11\baselineskip}
+  \item 令 $u=\mathrm e^x\cos y$。链式法则给出
+    \[
+      z_x=f'(u)\mathrm e^x\cos y,\qquad z_y=-f'(u)\mathrm e^x\sin y.
+    \]
+    代入得 $\mathrm e^xf'(u)=(4f(u)+u)\mathrm e^x$，所以 $f'(u)-4f(u)=u$。
+    方程的通解为 $f(u)=C\mathrm e^{4u}-u/4-1/16$。
+    由 $f(0)=0$ 得 $C=1/16$，因此
+    $\displaystyle f(u)=\frac{\mathrm e^{4u}-1-4u}{16}$。
+
+  \Needspace{9\baselineskip}
+  \item 由相邻系数的比值趋于 $1$，收敛半径为 $1$。在 $x=\pm1$ 处，通项均不趋于零，
+    因此收敛域为 $(-1,1)$。把 $(n+1)(n+3)$ 写成 $(n+1)(n+2)+(n+1)$，
+    用几何级数在收敛域内逐项求导得
+    \[
+      S(x)=\frac{2}{(1-x)^3}+\frac1{(1-x)^2}=\frac{3-x}{(1-x)^3},
+      \qquad -1<x<1.
+    \]
+
+  \Needspace{14\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $0\le g(t)\le1$ 在 $[a,x]$ 上积分，立即得到
+        $\displaystyle 0\le \int_a^x g(t)\,\mathrm dt\le x-a$。
+      \item 令 $G(x)=a+\int_a^xg(t)\,\mathrm dt$。由第 (1) 问，$a\le G(x)\le x$，
+        故 $f(G(x))\le f(x)$。定义 $H(u)=\int_a^u f(t)\,\mathrm dt$，则
+        \[
+          \frac{\mathrm d}{\mathrm dx}H(G(x))=f(G(x))g(x)\le f(x)g(x).
+        \]
+        在 $[a,b]$ 上积分，并用 $G(a)=a$、$H(a)=0$，得到 $H(G(b))\le\int_a^b f(x)g(x)\,\mathrm dx$，
+        即所证不等式。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item 设 $A=(M,v)$，$M$ 为前三列组成的方阵，则 $\det M=1$，且
+    \[
+      M^{-1}=\begin{pmatrix}2&6&-1\\-1&-3&1\\-1&-4&1\end{pmatrix},
+      \qquad -M^{-1}v=\begin{pmatrix}-1\\2\\3\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 取第四个分量为 $1$，前三个分量组成的向量为 $-M^{-1}v$。
+        基础解系由一个向量 $w=(-1,2,3,1)^{\mathsf T}$ 构成。
+      \item $\begin{pmatrix}M^{-1}\\0_{1\times3}\end{pmatrix}$ 是 $AB=E$ 的一个解。
+        各列均可加上 $w$ 的任意倍数，故所有解为
+        \[
+          B=\begin{pmatrix}M^{-1}\\0_{1\times3}\end{pmatrix}
+             +w\begin{pmatrix}c_1&c_2&c_3\end{pmatrix},
+          \qquad c_1,c_2,c_3\in\mathbb R.
+        \]
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item 记第一个矩阵为 $A$，第二个为 $B$。
+    $A$ 的零特征空间由分量之和为零的向量组成，维数为 $n-1$，
+    而全 $1$ 向量是特征值 $n$ 的特征向量。
+    $B$ 的零特征空间是末分量为零的向量组成的空间，维数也为 $n-1$，
+    且 $B(1,2,\ldots,n)^{\mathsf T}=n(1,2,\ldots,n)^{\mathsf T}$。
+    两者都相似于 $\operatorname{diag}(0,\ldots,0,n)$，故 $A$ 与 $B$ 相似。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 由全概率公式，$F_Y$ 是 $U(0,1)$ 和 $U(0,2)$ 的分布函数的等权平均。因此
+        \[
+          F_Y(y)=\begin{cases}
+            0,& y\le0,\\
+            3y/4,&0<y\le1,\\
+            1/2+y/4,&1<y<2,\\
+            1,&y\ge2.
+          \end{cases}
+        \]
+      \item $E(Y\mid X=i)=i/2$，因此 $E(Y)=\frac12\cdot\frac12+\frac12\cdot1=3/4$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 由边缘分布，$E(X)=E(Y)=2/3$，$\operatorname{Var}(X)=\operatorname{Var}(Y)=2/9$。
+        故 $\operatorname{Cov}(X,Y)=(1/2)(2/9)=1/9$，进而
+        $P(X=1,Y=1)=E(XY)=1/9+(2/3)^2=5/9$。
+        其余概率由边缘分布确定，联合分布为
+        \[
+          \begin{array}{c|cc}
+            X\backslash Y & 0 & 1\\ \hline
+            0 & 2/9 & 1/9\\
+            1 & 1/9 & 5/9
+          \end{array}
+        \]
+      \item $X+Y>1$ 只在 $X=Y=1$ 时发生，故 $P(X+Y\le1)=1-5/9=4/9$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
