@@ -1,0 +1,187 @@
+% 据《24张宇八套卷-数二.pdf》第 107--115 页的卷八参考解析核对。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{D。} 当 $t\to0$ 时，前三项的被积函数分别趋于 $\mathrm e^2$、$1$、
+    $\mathrm e-1$。又 $\sin x\sim x$，$\ln(1+x^2)\sim x^2$，
+    所以相应的积分分别等价于 $\mathrm e^2x$、$x^2$、$(\mathrm e-1)x$。
+    对 D，由 $\arctan t=t+O(t^3)$ 与 $x-\tan x\sim-x^3/3$，
+    \[
+      \int_0^{x-\tan x}\arctan t\,\mathrm dt
+      \sim\frac12(x-\tan x)^2\sim\frac{x^6}{18}.
+    \]
+    因而 D 是六阶无穷小，阶数最高。
+
+  \item \textbf{D。} 当 $n=1$ 时，直接求导得 $f_1'(x)=-x^{-2}\mathrm e^{1/x}$。
+    若 $f_n^{(n)}(x)=(-1)^n x^{-n-1}\mathrm e^{1/x}$，由 $f_{n+1}=xf_n$ 及莱布尼茨公式，
+    \[
+      f_{n+1}^{(n+1)}
+      =x\bigl(f_n^{(n)}\bigr)'+(n+1)f_n^{(n)}
+      =(-1)^{n+1}x^{-n-2}\mathrm e^{1/x}.
+    \]
+    归纳即得 $f_n^{(n)}(x)=(-1)^n x^{-n-1}\mathrm e^{1/x}$。
+
+  \item \textbf{C。} 由中值定理和端点值 $f(0)=f(1)=1$，
+    $|f(x)-1|$ 同时不超过 $x$ 与 $1-x$。因此
+    \[
+      1-\min\{x,1-x\}\le f(x)\le 1+\min\{x,1-x\}.
+    \]
+    两条界线在 $x=1/2$ 均不可导，故可导的 $f$ 不可能恒等于任一界线。
+    由连续性，积分后的两个不等号皆为严格的。
+    又 $\int_0^1\min\{x,1-x\}\,\mathrm dx=1/4$，故 $3/4<\int_0^1 f(x)\,\mathrm dx<5/4$。
+    \begin{center}
+      \input{../figures/s03.tex}
+    \end{center}
+
+  \item \textbf{A。} 令 $H=x^2+y^2-1$。若 $(x/H)\,\mathrm dx+(ay/H)\,\mathrm dy$
+    是全微分，则混合偏导数相等，即
+    $\dfrac{\partial}{\partial y}(x/H)=\dfrac{\partial}{\partial x}(ay/H)$。
+    两边分别为 $-2xy/H^2$ 和 $-2axy/H^2$，故 $a=1$。
+    反过来，$a=1$ 时该式正是 $\frac12\ln(1-x^2-y^2)$ 的全微分。
+
+  \item \textbf{A。} $y'=\mathrm e^x+5x^4>0$，故无极值点。
+    $y''=\mathrm e^x+20x^3$ 的导数为 $\mathrm e^x+60x^2>0$，
+    且 $y''$ 在 $x\to-\infty$ 时趋于 $-\infty$，在 $x\to+\infty$ 时趋于 $+\infty$。
+    因此 $y''$ 恰好在一个零点处由负变正，曲线有一个拐点。
+
+  \item \textbf{B。} $\cos x$ 为实常系数齐次方程的解，
+    故特征方程有共轭根 $\pm\mathrm i$。由 $\mathrm e^{2x}$ 是解，又知 $2$ 是特征根。
+    特征多项式可取 $(r^2+1)(r-2)=r^3-2r^2+r-2$，对应的方程为
+    $y'''-2y''+y'-2y=0$。
+
+  \item \textbf{C。} 函数为偶函数，恰有四个零点等价于在 $(0,+\infty)$ 有两个零点。
+    若 $a=0$，函数或处处为零，或没有零点，故可设 $a\ne0$。
+    记 $k=b/a$，正零点满足 $\ln x+\frac32-kx^2=0$。
+    若 $k\le0$，左端严格递增，至多有一个零点。若 $k>0$，左端在两端均趋于 $-\infty$，
+    并在 $x=1/\sqrt{2k}$ 处由增转减，其最大值为 $1-\frac12\ln(2k)$。
+    恰有两个正零点当且仅当该最大值为正，即 $0<k<\mathrm e^2/2$。
+
+  \item \textbf{A。} 令 $P=\begin{pmatrix}1&0&0\\0&1&1\\0&0&1\end{pmatrix}$，
+    则题中的列变换等于右乘 $P$，接着的行变换等于左乘 $P^{-1}$。
+    所得矩阵 $C=P^{-1}AP$ 与 $A$ 相似。
+    按第一列展开 $\lambda E-C$ 的行列式，得特征多项式为
+    $(\lambda-1)(\lambda-2)(\lambda-a)$，所以特征值为 $1,2,a$。
+
+  \item \textbf{B。} 记 $\boldsymbol u=(1,1,1)^{\mathsf T}$，
+    $\boldsymbol v=(1,2,1)^{\mathsf T}$，题设为
+    $(\boldsymbol u,\boldsymbol v,\boldsymbol u)=(\boldsymbol u,\boldsymbol v)A$。
+    由于 $\boldsymbol u,\boldsymbol v$ 线性无关，左边各列在这组向量下的表示唯一，
+    可得 $A=\begin{pmatrix}1&0&1\\0&1&0\end{pmatrix}$。
+
+  \item \textbf{C。} 记 $M=\begin{pmatrix}1&2\\1&0\end{pmatrix}$，则 $Q=PM$，故
+    \[
+      Q^{\mathsf T}AQ=M^{\mathsf T}(P^{\mathsf T}AP)M
+      =\begin{pmatrix}1&1\\2&0\end{pmatrix}
+       \begin{pmatrix}1&0\\0&0\end{pmatrix}
+       \begin{pmatrix}1&2\\1&0\end{pmatrix}
+      =\begin{pmatrix}1&2\\2&4\end{pmatrix}.
+    \]
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\dfrac12$。} 将原式除以 $x$ 后取对数，有
+    \[
+      \theta=\frac1x\ln\frac{\mathrm e^x-1}{x}
+      =\frac1x\ln\bigl(1+\tfrac{x}{2}+O(x^2)\bigr)\longrightarrow\frac12.
+    \]
+
+  \item \textbf{$-\dfrac12$。} 当 $x=-1$ 时，分子 $\ln|x|$ 为 $0$、导数为 $-1$，
+    分母为 $2$，由商的求导公式得 $f'(-1)=-1/2$。
+
+  \item \textbf{$\dfrac53$。} 令 $t=x^2$，则 $f(t+1)-f(t)=\sqrt t$（$t>0$）。
+    因此
+    $\int_1^2 f(x)\,\mathrm dx=\int_0^1 f(t+1)\,\mathrm dt
+     =\int_0^1[f(t)+\sqrt t]\,\mathrm dt=1+\frac23=\frac53$。
+
+  \item \textbf{$\dfrac{\pi}{6}$。} 所求区域由该段曲线与起始极径围成。
+    由极坐标面积公式，
+    \[
+      S=\frac12\int_0^{\pi/6}(2\cos3\theta)^2\,\mathrm d\theta
+      =\frac23\int_0^{\pi/2}\cos^2 t\,\mathrm dt=\frac{\pi}{6}.
+    \]
+
+  \item \textbf{$-\dfrac2\pi$。} 由 $f(1)=0$ 得
+    $f(x)=-\int_x^1(\sin\pi t)/t\,\mathrm dt$。
+    被积函数在 $t=0$ 可连续延拓，在三角形 $0\le x\le t\le1$ 上交换积分顺序，得
+    \[
+      \int_0^1 f(x)\,\mathrm dx
+      =-\int_0^1\left(\int_0^t\frac{\sin\pi t}{t}\,\mathrm dx\right)\mathrm dt
+      =-\int_0^1\sin\pi t\,\mathrm dt=-\frac2\pi.
+    \]
+    \begin{center}
+      \input{../figures/s15.tex}
+    \end{center}
+
+  \item \textbf{$\begin{pmatrix}-1&0\\0&1\end{pmatrix}$。}
+    正交矩阵各行都是单位向量，故 $|a_{11}|\le1$、$|a_{22}|\le1$。
+    $a_{22}-a_{11}=2$ 只可能在 $a_{11}=-1$、$a_{22}=1$ 时成立，
+    此时两行各自的非对角元只能为 $0$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 对 $0<t\le1$ 有 $|\ln t|=-\ln t$，且 $t^{n+1}\ln t\to0$（$t\to0^+$）。
+    分部积分得
+    \[
+      a_n=-\left.\frac{t^{n+1}\ln t}{n+1}\right|_0^1
+          +\frac1{n+1}\int_0^1t^n\,\mathrm dt=\frac1{(n+1)^2}.
+    \]
+    所以 $\lim_{n\to\infty}(n^2a_n)^n
+        =\lim_{n\to\infty}(1+1/n)^{-2n}=\mathrm e^{-2}$。
+
+  \item
+    \begin{enumerate}
+      \item 由 $xz\le(x^2+z^2)/2=(1-y^2)/2$ 以及 $y^3\le y^2$（$-1\le y\le1$），
+        有 $u\le(1-y^2)/2+y^2/3=1/2-y^2/6\le1/2$。
+        当 $x=z=1/\sqrt2$、$y=0$ 时等号成立，故最大值为 $1/2$。
+      \item 取 $(x,y,z)=(0,1,0)$，满足所有约束，此时 $u=t$。
+        $t$ 作为变量可任意增大，因此 $u$ 无上界，也无最大值。
+    \end{enumerate}
+
+  \item 令 $c=1/\sqrt2$，则
+    $g(x,y)=x^2+y^2-\sqrt2(x+y)=(x-c)^2+(y-c)^2-1$。
+    记 $D_1$ 为以 $(c,c)$ 为圆心的单位圆盘。该圆盘包含于 $D$，
+    且 $g$ 在 $D_1$ 内非正、在 $D_2=D\setminus D_1$ 内非负。
+    \begin{center}
+      \input{../figures/s19.tex}
+    \end{center}
+    由 $D$ 关于两坐标轴对称，$\iint_D g\,\mathrm dx\,\mathrm dy
+     =2\pi\int_0^2r^3\,\mathrm dr=8\pi$。
+    在 $D_1$ 上用以 $(c,c)$ 为极点的极坐标，得
+    $\iint_{D_1}g\,\mathrm dx\,\mathrm dy
+     =2\pi\int_0^1(r^2-1)r\,\mathrm dr=-\pi/2$。
+    故原积分等于 $8\pi-2(-\pi/2)=9\pi$。
+
+  \item 取 $\lambda_n=(\ln n)/n>0$，则分部积分给出
+    $\displaystyle a_n=\int_0^{+\infty}x\mathrm e^{-\lambda_n x}\,\mathrm dx
+       =\lambda_n^{-2}=(n/\ln n)^2$。
+    对实数 $t\ge2$，函数 $t/\ln t$ 的导数为 $(\ln t-1)/(\ln t)^2$，
+    故在 $2\le t\le\mathrm e$ 上递减，在 $t\ge\mathrm e$ 上递增。
+    因此只需比较 $n=2$ 与 $n=3$。由 $8<9$ 得 $3\ln2<2\ln3$，
+    即 $3/\ln3<2/\ln2$。故最小值为 $a_3=(3/\ln3)^2$。
+
+  \item 将方程除以 $x(\ln x-1)$，其积分因子可取 $(\ln x-1)/x^2$。
+    于是 $\bigl[(\ln x-1)y/x^2\bigr]'=0$，由初值知
+    \[
+      y=\frac{x^2}{2(\ln x-1)},\qquad
+      y'=\frac{x(2\ln x-3)}{2(\ln x-1)^2}.
+    \]
+    在 $x>\mathrm e$ 上，$y'$ 在 $x=\mathrm e^{3/2}$ 处由负变正，
+    故最小值为 $y(\mathrm e^{3/2})=\mathrm e^3$。
+
+  \item
+    \begin{enumerate}
+      \item 已知 $A^2\boldsymbol\xi\ne\boldsymbol0$，$A^3\boldsymbol\xi=\boldsymbol0$。
+        假设 $c_0\boldsymbol\xi+c_1A\boldsymbol\xi+c_2A^2\boldsymbol\xi=\boldsymbol0$。
+        左乘 $A^2$ 得 $c_0A^2\boldsymbol\xi=\boldsymbol0$，故 $c_0=0$。
+        再左乘 $A$ 得 $c_1A^2\boldsymbol\xi=\boldsymbol0$，故 $c_1=0$。
+        代回得 $c_2=0$，因此 $P$ 可逆。
+      \item 由 $AP=(A\boldsymbol\xi,A^2\boldsymbol\xi,\boldsymbol0)$ 得
+        \[
+          P^{-1}AP=\begin{pmatrix}0&0&0\\1&0&0\\0&1&0\end{pmatrix}.
+        \]
+        $A$ 的唯一特征值为 $0$。如果 $A$ 可以相似对角化，所得对角矩阵只能是零矩阵，
+        从而 $A$ 也为零矩阵，与 $A^2\boldsymbol\xi\ne\boldsymbol0$ 矛盾。
+        所以 $A$ 不能相似对角化。
+    \end{enumerate}
+\end{enumerate}

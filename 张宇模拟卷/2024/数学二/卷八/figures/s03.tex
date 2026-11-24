@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=3cm,y=2cm,>=Stealth]
+  \fill[black!10] (0,1) -- (0.5,1.5) -- (1,1) -- (0.5,0.5) -- cycle;
+  \draw[->] (-0.12,0) -- (1.49,0) node[right] {$x$};
+  \draw[->] (0,-0.12) -- (0,1.84) node[above] {$y$};
+  \draw[densely dashed,black!60] (0,1) -- (1,1) -- (1,0);
+  \draw (0,1) -- (0.5,1.5) -- (1,1) -- (0.5,0.5) -- cycle;
+  \draw[thick] plot[domain=0:1,samples=45] (\x,{1+sin(360*\x)/(2*pi)});
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (0,1) {$1$};
+  \node[below] at (1,0) {$1$};
+  \node[above left] at (0.28,1.28) {$y=x+1$};
+  \node[above right] at (0.72,1.28) {$y=2-x$};
+  \node[below left] at (0.28,0.72) {$y=1-x$};
+  \node[below right] at (0.72,0.72) {$y=x$};
+  \draw[thin] (1.14,1.40) -- (0.34,1.134);
+  \node[right] at (1.14,1.40) {$y=f(x)$};
+\end{tikzpicture}

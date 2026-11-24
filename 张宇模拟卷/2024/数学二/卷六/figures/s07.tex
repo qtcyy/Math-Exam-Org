@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.28]
+  \fill[black!15]
+    plot[domain=0:30,samples=25] ({cos(\x)/sqrt(1-cos(\x)*sin(\x))},
+                                  {sin(\x)/sqrt(1-cos(\x)*sin(\x))}) --
+    plot[domain=30:0,samples=25] ({sqrt(2)*cos(\x)/sqrt(1-cos(\x)*sin(\x))},
+                                  {sqrt(2)*sin(\x)/sqrt(1-cos(\x)*sin(\x))}) -- cycle;
+  \fill[black!15]
+    plot[domain=60:90,samples=25] ({cos(\x)/sqrt(1-cos(\x)*sin(\x))},
+                                   {sin(\x)/sqrt(1-cos(\x)*sin(\x))}) --
+    plot[domain=90:60,samples=25] ({sqrt(2)*cos(\x)/sqrt(1-cos(\x)*sin(\x))},
+                                   {sqrt(2)*sin(\x)/sqrt(1-cos(\x)*sin(\x))}) -- cycle;
+  \draw[->] (-0.16,0) -- (2.09,0) node[right] {$x$};
+  \draw[->] (0,-0.16) -- (0,2.09) node[above] {$y$};
+  \node[below left,inner sep=1pt] at (0,0) {$O$};
+  \draw (0,0) -- ({2.05*cos(30)},{2.05*sin(30)}) node[right] {$l_3$};
+  \draw (0,0) -- ({2.05*cos(60)},{2.05*sin(60)}) node[above] {$l_4$};
+  \draw[thick] plot[domain=0:90,samples=45] ({cos(\x)/sqrt(1-cos(\x)*sin(\x))},
+                                             {sin(\x)/sqrt(1-cos(\x)*sin(\x))});
+  \draw[thick] plot[domain=0:90,samples=45] ({sqrt(2)*cos(\x)/sqrt(1-cos(\x)*sin(\x))},
+                                             {sqrt(2)*sin(\x)/sqrt(1-cos(\x)*sin(\x))});
+  \node[below] at (1,0) {$l_1$};
+  \node[left] at ({0},{sqrt(2)}) {$l_2$};
+\end{tikzpicture}

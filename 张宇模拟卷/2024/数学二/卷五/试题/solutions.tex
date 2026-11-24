@@ -1,0 +1,182 @@
+% 据《24张宇八套卷-数二.pdf》第 86--93 页核对并整理推导。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 给定 $\varepsilon>0$，当 $|x|$ 充分小时，对每个 $k\ge1$ 均有
+    $|\alpha(x/2^{k-1})-\alpha(x/2^k)|\le\varepsilon|x|/2^k$。
+    相加并令 $n\to\infty$，利用 $\alpha(x/2^n)\to0$，得
+    \[
+      |\alpha(x)|\le\varepsilon|x|\sum_{k=1}^{\infty}2^{-k}=\varepsilon|x|.
+    \]
+    因此 $\alpha(x)/x\to0$。
+
+  \item \textbf{D。} $f(0)=0$。当 $x\ne0$ 时，差商 $[f(x)-f(0)]/x$ 等于
+    $1-|x|$ 或 $1+|x|$，这两式都趋于 $1$，故 $f'(0)=1$。
+
+  \item \textbf{C。} 曲率圆在切点处与原曲线具有相同的切线和带符号曲率，
+    故在此处写成关于 $x$ 的图像时，两者的前两阶导数均相等。
+    令 $y=Y(x)$ 为圆在 $(0,1)$ 附近的上支。隐式求导得
+    \[
+      (x-1)+YY'=0,\qquad 1+(Y')^2+YY''=0.
+    \]
+    代入 $x=0$、$Y=1$，得 $f'(0)=Y'(0)=1$、$f''(0)=Y''(0)=-2$。
+    由二阶泰勒公式，$a=1$、$b=1$、$c=-1$。
+
+  \item \textbf{C。} 由两点得 $g(x)=2x+1$，换元后
+    \[
+      \int_0^2 f(2x+1)\,\mathrm dx=\frac12\int_1^5 f(t)\,\mathrm dt.
+    \]
+    区间 $[1,5]$ 的长度恰为两个周期，故上式等于 $\int_0^2 f(t)\,\mathrm dt=1$。
+
+  \item \textbf{A。} 取 $x=-1/2$，由奇性得
+    $f(1)=f(1/2)-f(-1/2)=0$，故 $f$ 以 $1$ 为周期。
+    A 的被积函数 $\sin f(t)+f(t)$ 为奇函数，故以 $0$ 为下限的变上限积分为偶函数。
+    B、D 的被积函数为偶函数，其积分为奇函数（在积分存在时）；它们不一定恒为零。
+    例如取 $f(t)=\sin(2\pi t)$，B、D 的被积函数在 $t=0$ 处均非零。
+    C 的被积函数 $\cos f(t)+f(t)$ 在 $t=0$ 处等于 $1$，
+    故其积分在原点的导数为 $1$，不能为偶函数。
+
+  \item \textbf{B。} 令 $t=\sin x$，得 $F(a,b)=\int_0^1(at-t^2+b)^2\,\mathrm dt$。
+    对 $a,b$ 分别求偏导并令其为零，得到
+    \[
+      \frac a3+\frac b2-\frac14=0,\qquad \frac a2+b-\frac13=0.
+    \]
+    解得 $a=1$、$b=-1/6$。二次项 $\int_0^1(at+b)^2\,\mathrm dt$ 为正定二次型，
+    所以该驻点是唯一的全局最小值点。
+
+  \item \textbf{C。} 若 $p+q\ne0$，取特解 $\mathrm e^{qx}/(p+q)$，其二阶导数
+    恒为零或处处同号，均没有拐点。若 $p=q=0$，解为直线，也没有拐点。
+    当 $p=-q\ne0$ 时，通解为 $y=\mathrm e^{-px}(x+C)$，且
+    $y''=\mathrm e^{-px}[p^2(x+C)-2p]$，必恰好变号一次。
+    因此所求条件为 $p=-q\ne0$。
+
+  \item \textbf{B。} 从 $BD$ 恢复 $AC$，应先从其第 $2$ 行减去第 $1$ 行的 $2$ 倍，
+    再将其第 $3$ 列的 $3$ 倍加至第 $1$ 列。这是因为对 $B$ 的逆行变换作用于积的左侧，
+    对 $D$ 的逆列变换作用于积的右侧。于是
+    \[
+      AC=\begin{pmatrix}1&0&0\\-2&2&0\\9&0&3\end{pmatrix}.
+    \]
+
+  \item \textbf{D。} 由 $\boldsymbol\beta_1\perp\boldsymbol\beta_2$ 得
+    $k_1=(\boldsymbol\alpha_2\cdot\boldsymbol\beta_1)/\|\boldsymbol\beta_1\|^2=1/2$，
+    因而 $\boldsymbol\beta_2=(1/2,-1/2,1)^{\mathsf T}$。
+    分别令 $\boldsymbol\beta_3$ 与 $\boldsymbol\beta_1,\boldsymbol\beta_2$ 正交，得
+    \[
+      k_2=\frac{\boldsymbol\alpha_3\cdot\boldsymbol\beta_1}{\|\boldsymbol\beta_1\|^2}
+         =-\frac12,\qquad
+      k_3=\frac{\boldsymbol\alpha_3\cdot\boldsymbol\beta_2}{\|\boldsymbol\beta_2\|^2}
+         =-\frac13.
+    \]
+
+  \item \textbf{D。} 取 $u=x_1+3x_2+ax_3$、$v=x_1+5x_2+bx_3$、$w=x_3$。
+    变换矩阵的行列式为 $2$，对任意 $a,b$ 都可逆。
+    此时 $f=uv=[(u+v)/2]^2-[(u-v)/2]^2$，故正惯性指数恒为 $1$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$-\dfrac4\pi$。} 令 $h=x-1$，则
+    $\tan(\pi x/2)=-\cot(\pi h/2)\sim-2/(\pi h)$，而 $x^2-1=h(2+h)$。
+
+  \item \textbf{$2$。} 由相切可知 $f(1)=a$、$f'(1)=a\ln a$。
+    分部积分得 $\int_0^1 xf''(x)\,\mathrm dx=f'(1)-f(1)+f(0)=a\ln a-a$。
+    $a\ln a-a$ 在 $a>1$ 上严格递增，令其等于 $2\ln2-2$，唯一解为 $a=2$。
+
+  \item \textbf{$\dfrac{\mathrm e(\sin1-\cos1)+1}{2}$。} 令 $t=\ln x$，则
+    \[
+      \int_1^{\mathrm e}\sin(\ln x)\,\mathrm dx
+      =\int_0^1\mathrm e^t\sin t\,\mathrm dt
+      =\left.\tfrac12\mathrm e^t(\sin t-\cos t)\right|_0^1.
+    \]
+
+  \item \textbf{$2\,\mathrm dx$。} $z_x=yx^{y-1}$、$z_y=x^y\ln x$，
+    在 $(1,2)$ 处分别为 $2$、$0$。
+
+  \item \textbf{$[-\dfrac12,+\infty)$。} 将不等式左端除以 $x<0$ 后令 $x\to0^-$，
+    得 $-2a-1\le0$，即 $a\ge-1/2$。
+    反过来，若 $a\ge-1/2$，则 $-2ax\ge x$。又由泰勒公式，
+    当 $x<0$ 时有 $\mathrm e^x\le1+x+x^2/2$，故原不等式左端至少为 $x^2/2$。
+
+  \item \textbf{$E/2$。} 所给矩阵多项式因式分解为 $(E-2A)(E+A^2)=O$。
+    因 $A$ 为实对称矩阵，$E+A^2$ 的特征值均形如 $1+\lambda^2>0$，故可逆。
+    于是 $E-2A=O$。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 代入 $x=0$ 得 $f'(0)=\frac12 f(0)=1/2$。由 $f(0)-1=0$，
+    $f(x)-1$ 在 $x=0$ 的充分小邻域内仍落在 $f$ 可导的范围内。
+    对原等式用链式法则，得 $f''(x)=\frac12 f'[f(x)-1]f'(x)$。
+    因此 $f''(0)=\frac12[f'(0)]^2=1/8$。
+
+  \item
+    \begin{enumerate}
+      \item 在 $[0,\pi/2]$ 上，$\arcsin(\sin x)=x$；在 $[\pi/2,\pi]$ 上，
+        $\arcsin(\sin x)=\pi-x$。两段的值均非负，故
+        \[
+          f(x)=\begin{cases}
+            x,&0\le x\le\pi/2,\\
+            \pi-x,&\pi/2<x\le\pi.
+          \end{cases}
+        \]
+      \item 由 $\sin(x+\pi)=-\sin x$ 及 $\arcsin$ 的奇性，$f$ 以 $\pi$ 为周期。
+        \begin{center}
+          \input{../figures/s18.tex}
+        \end{center}
+        单周期的积分为 $\pi^2/4$。写 $x=n\pi+r$，其中 $0\le r<\pi$，
+        则 $S(x)=n\pi^2/4+S(r)$。$S(r)$ 有界，所以 $S(x)/x\to\pi/4$。
+        再用 $x/\sqrt{1+x^2}\to1$，得所求极限为 $\pi/4$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 令 $H(u)=(\mathrm e^u-1)/u$（$u\ne0$）、$H(0)=1$，则 $H$ 在 $0$ 连续。
+        对 $x\ne0$ 有
+        \[
+          \frac{f(x,y)}{x^2}=2yH(x^2y)-\frac{\mathrm e^x+\mathrm e^{-x}-2}{x^2}.
+        \]
+        第二项中的商趋于 $1$，故固定 $y$ 时原极限为 $2y-1$。
+      \item 同一等式表明，在 $x\ne0$ 下令 $(x,y)\to(0,0)$，该商趋于 $-1$。
+        因而在原点的充分小邻域内，$x\ne0$ 时 $f(x,y)<0$，而 $f(0,y)=0$。
+        所以在 $(0,0)$ 处取得非严格极大值 $0$。
+    \end{enumerate}
+
+  \item 区域关于 $y=x$ 对称，只需计算 $0\le\theta\le\pi/4$ 的部分再乘以 $2$。
+    此部分的径向范围为 $0\le r\le2\sin\theta$，且 $x\ge y$。
+    \begin{center}
+      \input{../figures/s20.tex}
+    \end{center}
+    因此
+    \[
+      \iint_D\max\{x,y\}\,\mathrm d\sigma
+        =2\int_0^{\pi/4}\!\int_0^{2\sin\theta}r^2\cos\theta\,\mathrm dr\,\mathrm d\theta
+        =\frac{16}{3}\left.\frac{\sin^4\theta}{4}\right|_0^{\pi/4}
+        =\frac13.
+    \]
+
+  \item
+    \begin{enumerate}
+      \item 对 $f'$ 分别在 $[-a,x]$ 和 $[x,a]$ 上使用中值定理。
+        由端点处的导数为零且 $|f''|\le1$，得 $|f'(x)|\le x+a$、$|f'(x)|\le a-x$，
+        因此 $f'(x)\le a-|x|$，端点处同样成立。
+      \item $f'$ 在原点可导，而 $a-|x|$ 在原点不可导，两函数不可能在整个区间上恒等。
+        两者连续，故其差在某个非空开区间上严格为正。因而
+        \[
+          2=f(a)-f(-a)=\int_{-a}^a f'(x)\,\mathrm dx
+            <\int_{-a}^a(a-|x|)\,\mathrm dx=a^2.
+        \]
+        由 $a>0$ 得 $a>\sqrt2$。
+    \end{enumerate}
+
+  \item 先作变换 $\boldsymbol x=C\boldsymbol u$，其中
+    $C=\begin{pmatrix}1&-1\\0&1\end{pmatrix}$。则 $f=u_1^2+u_2^2$，
+    $g=-u_1^2+4u_1u_2-u_2^2$，后者的对称矩阵为
+    $\begin{pmatrix}-1&2\\2&-1\end{pmatrix}$。
+    将特征值 $-3,1$ 对应的单位特征向量按列组成
+    $Q=\frac1{\sqrt2}\begin{pmatrix}1&1\\-1&1\end{pmatrix}$，再令 $\boldsymbol u=Q\boldsymbol y$。
+    此正交变换保持 $f=y_1^2+y_2^2$，并给出 $g=-3y_1^2+y_2^2$。
+    故可取
+    \[
+      P=CQ=\begin{pmatrix}\sqrt2&0\\-1/\sqrt2&1/\sqrt2\end{pmatrix},
+      \qquad k_1=-3,\quad k_2=1.
+    \]
+\end{enumerate}

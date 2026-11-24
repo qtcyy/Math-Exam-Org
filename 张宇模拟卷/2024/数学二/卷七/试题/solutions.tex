@@ -1,0 +1,207 @@
+% 据《24张宇八套卷-数二.pdf》第 100--107 页核对，并按项目版式整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{A。} 当 $x>0$ 时，$|f(x)|=1$，且
+    $\left|\displaystyle\int_0^{1/x}f(x)\mathrm e^{-t^2}\,\mathrm dt\right|\le1/x$，
+    故所求极限为 $0$。
+
+  \item \textbf{C。} 方程乘以积分因子 $\mathrm e^{x^2/2}$，得
+    $(y\mathrm e^{x^2/2})'=1$。由 $y(0)=0$，有 $y=x\mathrm e^{-x^2/2}$，进而
+    \[
+      y'=(1-x^2)\mathrm e^{-x^2/2},\qquad
+      y''=x(x^2-3)\mathrm e^{-x^2/2}.
+    \]
+    $y''$ 恰在 $x=-\sqrt3,0,\sqrt3$ 三点两侧变号，所以有三个拐点。
+
+  \item \textbf{B。} 对每个固定的 $x$，有 $\lim_{y\to0}f(x,y)=\sin x$，再令 $x\to0$ 得 $0$。
+    沿坐标轴分别算得 $f_x'(0,0)=1$、$f_y'(0,0)=0$。
+    由于 $f_y'(x,0)=0$ 对所有 $x$ 成立，对 $x$ 求导可得 $f_{yx}''(0,0)=0$，因此其余选项均不成立。
+
+  \item \textbf{C。} $x=1$ 处的分子趋于 $\pi/4$，分母趋于 $0$，故有竖直渐近线 $x=1$。
+    当 $x\to\pm\infty$ 时，分别有
+    $\arctan x=\pm\pi/2-\arctan(1/x)=\pm\pi/2-1/x+O(x^{-3})$。
+    结合 $x^2/(x-1)=x+1+1/(x-1)$，可得两条斜渐近线
+    $y=\frac\pi2x+\frac\pi2-1$ 和 $y=-\frac\pi2x-\frac\pi2-1$。
+    因此共有三条渐近线。
+
+  \item \textbf{B。} 初始时刻速度为零，三条曲线中只有 $y_2(0)=0$，因此 $f_1=y_2$。
+    $y_2$ 先上升后下降，故加速度 $f_2=f_1'$ 先正后负，对应 $y_3$。
+    剩下的 $y_1$ 对应平均速度 $f_3(x)=\int_x^{x+1}f_1(t)\,\mathrm dt$。
+
+  \item \textbf{B。} 在 $(1,-1)$ 附近以 $y=y(x)$ 表示曲线。连续两次隐式求导得
+    \[
+      2x+y+(x+2y)y'=0,\qquad
+      2+2y'+2(y')^2+(x+2y)y''=0.
+    \]
+    代入 $(x,y)=(1,-1)$，先后求得 $y'=1$、$y''=6$。
+    所求曲率为 $|y''|/(1+(y')^2)^{3/2}=3\sqrt2/2$。
+
+  \item \textbf{D。} 积分区域由 $y\ge0$、$y\le x\le2y$ 给出，等价于 $x\ge0$、$x/2\le y\le x$。
+    被积函数非负，交换积分次序得
+    \[
+      \int_0^{+\infty}\!\mathrm dx\int_{x/2}^x\mathrm e^{-x^2}\,\mathrm dy
+       =\frac12\int_0^{+\infty}x\mathrm e^{-x^2}\,\mathrm dx=\frac14.
+    \]
+    \begin{center}
+      \input{../figures/s07.tex}
+    \end{center}
+
+  \item \textbf{A。} 将方程组的增广矩阵行化简为
+    \[
+      \left(\begin{array}{ccc|c}
+        1&2&1&1\\
+        0&-1&a&1\\
+        0&0&(a-3)(a+1)&a-3
+      \end{array}\right).
+    \]
+    方程组无解等价于 $(a-3)(a+1)=0$ 且 $a-3\ne0$，即 $a=-1$。
+    另一方面，$\ker(A^{\mathsf T}A)=\ker(A)$，所以 $A^{\mathsf T}A$ 与 $A^{\mathsf T}$ 同秩。
+    前者的列空间包含于后者的列空间，因此二者列空间相等，法方程总有解。
+
+  \item \textbf{D。} 记题给矩阵为 $M$，选项中的四个矩阵分别为 $M_A,M_B,M_C,M_D$。
+    $\operatorname{tr}(M_B)=1$，而 $\operatorname{tr}(M)=2$；$M_A-E$、$M_C-E$ 的秩均为 $2$，
+    而 $M-E$ 的秩为 $3$，据此排除前三项。
+    令 $e_{41}$ 为仅第 $(4,1)$ 元是 $1$ 的矩阵，则
+    \[
+      (E+e_{41})M_D(E-e_{41})=M.
+    \]
+    该等式可由先将第一列减去第四列、再将第一行加到第四行得到。
+    两侧因子互为逆矩阵，故 $M_D$ 与 $M$ 相似。
+
+  \item \textbf{A。} 记 $D=\operatorname{diag}(1,2,a)$。由 $Q^{-1}A^*Q=D^{-1}$ 可知 $A^*$ 可逆，
+    故 $A$ 可逆，且 $A^*=(\det A)A^{-1}$，从而 $Q^{-1}AQ=(\det A)D$。
+    又 $Q$ 为正交矩阵，变换后的二次型已给为 $\boldsymbol y^{\mathsf T}D\boldsymbol y$，
+    比较 $y_1^2$ 系数得 $\det A=1$。于是 $1=\det D=2a$，即 $a=1/2$。
+    三个平方项的系数全为正，任意非零 $\boldsymbol x$ 都有 $f(\boldsymbol x)>0$，
+    所以 A 给出的严格不等式最符合题意。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\dfrac\pi6$。} 由 $f(x)>0$ 得 $f(x)=\sqrt{4-(x-1)^2}$。令 $u=x-1$，则
+    $\displaystyle\int_{-1}^0\frac{\mathrm du}{\sqrt{4-u^2}}
+      =\left.\arcsin(u/2)\right|_{-1}^0=\pi/6$。
+
+  \item \textbf{$\dfrac32$。} 被取极限的式子是 $x[(1+1/x)^{3/2}-1]$。
+    由 $(1+t)^{3/2}-1\sim(3/2)t$（$t\to0$），得极限 $3/2$。
+
+  \item \textbf{$\mathrm e^{-x}\sin x$。} 记 $F(x)=\int_0^x f(t)\,\mathrm dt$、
+    $R(x)=(x-\mathrm e^{-x}\sin x)/2$。
+    在第二个积分令 $u=x-t$，再分部积分得
+    $\int_0^x(x-u)f(u)\,\mathrm du=\int_0^x F(u)\,\mathrm du$。
+    因而原式为 $F(x)+\int_0^x F(u)\,\mathrm du=R(x)$。
+    先求导得到 $f(x)+F(x)=R'(x)$，这也说明 $f$ 可导且 $f(0)=R'(0)=0$。
+    再求导得 $f'(x)+f(x)=R''(x)=\mathrm e^{-x}\cos x$。
+    由 $(\mathrm e^xf(x))'=\cos x$ 及初值，解得 $f(x)=\mathrm e^{-x}\sin x$。
+    反向积分时两式的初值均相同，故该解满足原积分方程。
+
+  \item \textbf{$2+2\ln2$。} $f(x)=(x^22^x)'=(2x+x^2\ln2)2^x$。由分部积分，
+    \[
+      \int_0^1 xf'(x)\,\mathrm dx
+        =\bigl[xf(x)-x^22^x\bigr]_0^1
+        =2+2\ln2.
+    \]
+
+  \item \textbf{$\sqrt2$。} 由基本不等式，$\mathrm e^x+\mathrm e^{-x}/2\ge2\sqrt{1/2}=\sqrt2$，
+    且在 $x=-\tfrac12\ln2$ 时等号成立，故极小值为 $\sqrt2$。
+
+  \item \textbf{$-2$。} 设 $J$ 为各元素均为 $1$ 的三阶矩阵。系数矩阵 $(a-1)E+J$
+    的特征值为 $a-1$（二重）和 $a+2$，有无穷多解必有 $a=1$ 或 $a=-2$。
+    $a=1$ 时三个方程左端相同而右端不同，因此无解；$a=-2$ 时零空间由 $(1,1,1)^{\mathsf T}$
+    张成，右端 $(1,1,-2)^{\mathsf T}$ 与其正交，故方程组相容且有无穷多解。
+\end{enumerate}
+
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 按原题，当 $n$ 为偶数时，$i=n/2$ 对应的分母为零，和式未定义，
+    所写的全序列极限不存在。原参考答案对应 $n$ 取奇数的子序列。
+
+    若 $n$ 只取奇数，令 $h=2/n$、$x_i=ih$，和式为
+    $\tfrac12 h\sum_{i=1}^n[x_i|1-x_i|]^{-1/2}$。
+    除去 $0$、$1$ 的 $\delta$ 邻域后，和式收敛到相应的定积分。
+    在两个邻域内，被积函数分别为 $O(x^{-1/2})$ 和 $O(|x-1|^{-1/2})$；
+    采样点到奇点的距离分别从 $h$ 和 $h/2$ 起算、以 $h$ 递增。
+    由 $\sum_{j=1}^m j^{-1/2}\le2\sqrt m$，邻域内和式的贡献
+    为 $O(\sqrt\delta+\sqrt h)$。因此奇数子序列的极限等于反常积分
+    \[
+      \frac12\left(\int_0^1\frac{\mathrm dx}{\sqrt{x-x^2}}
+        +\int_1^2\frac{\mathrm dx}{\sqrt{x^2-x}}\right)
+      =\frac12\left[\pi+\ln(3+2\sqrt2)\right]
+      =\frac\pi2+\ln(1+\sqrt2).
+    \]
+
+  \item 驻点满足 $3x^2+6y=0$、$2y+6x=0$。消去 $y$ 得 $x(x-6)=0$，
+    故驻点只有 $(0,0)$ 与 $(6,-18)$。函数二阶导数矩阵为
+    $\begin{pmatrix}6x&6\\6&2\end{pmatrix}$。
+    在 $(0,0)$，行列式为 $-36$，故该点为鞍点；在 $(6,-18)$，行列式为 $36$，
+    且 $f_{xx}''=36>0$，故该点为严格极小值点，极小值为 $f(6,-18)=-108$。
+    函数无极大值。
+
+  \item 按原参考解析所用的积分求导条件，取
+    $F(x)=\displaystyle\int_0^x f(t)\,\mathrm dt-x^2$，则 $F''(x)=f'(x)-2$。
+    若允许 $f$ 为任意可积函数，需补充 $\bigl(\int_0^x f(t)\,\mathrm dt\bigr)'=f(x)$
+    的条件，例如 $f$ 连续。
+    \begin{enumerate}
+      \item $F(0)=F(1)=0$，且 $F(1/2)>0$。
+        由中值定理，存在 $u\in(0,1/2)$、$v\in(1/2,1)$，使
+        $F'(u)=2F(1/2)>0$、$F'(v)=-2F(1/2)<0$。
+        对 $F'$ 再用中值定理，得某 $\xi\in(u,v)$ 使 $F''(\xi)<0$，即 $f'(\xi)<2$。
+      \item 若在 $(0,1)$ 上处处有 $f'(x)\ne2$，由 $F''$ 连续且某点取负值，
+        可知 $F''$ 在 $(0,1)$ 上处处为负。故 $F$ 严格凹，
+        在 $0<x<1$ 时有 $F(x)>(1-x)F(0)+xF(1)=0$，即得所证结论。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 在 $0<x<1$ 上有 $0<1-x^2<1$，所以
+        $(1-x^2)^{(n+1)/2}<(1-x^2)^{n/2}<(1-x^2)^{(n-1)/2}$。
+        两端积分得 $a_{n+1}<a_n<a_{n-1}$，其中 $a_0$ 按同一积分公式取 $1$。
+      \item 令 $x=\sin\theta$，则 $a_n=\int_0^{\pi/2}\cos^{n+1}\theta\,\mathrm d\theta$。
+        分部积分给出 $a_{n+1}=(n+1)a_{n-1}/(n+2)$（$n\ge1$），所以
+        $(n+2)a_{n+1}a_n=(n+1)a_{n-1}a_n$。
+        由 $a_0=1$、$a_1=\pi/4$，可知 $(n+1)a_{n-1}a_n=\pi/2$ 对所有 $n\ge1$ 成立。
+        结合第一问，有
+        \[
+          \frac{\pi}{2(n+2)}=a_{n+1}a_n<a_n^2<a_{n-1}a_n=\frac{\pi}{2(n+1)}.
+        \]
+        乘以 $n$ 后用夹逼定理，得 $\displaystyle\lim_{n\to\infty}na_n^2=\pi/2$。
+    \end{enumerate}
+
+  \item 以原水面为深度零点，向下为 $y$ 的正方向。平板高 $\sqrt3$，深度 $y$ 处的水平宽度为
+    $2(1-y/\sqrt3)$，如下图所示。
+    \begin{center}
+      \input{../figures/s21.tex}
+    \end{center}
+    \begin{enumerate}
+      \item 初始时水深 $y$ 处的压强为 $\rho gy$，单侧所受水压力为
+        \[
+          F_0=\rho g\int_0^{\sqrt3}2y\left(1-\frac y{\sqrt3}\right)\mathrm dy=\rho g.
+        \]
+      \item 若水面上涨高度为 $h(t)$，平板上各点的深度同时增加 $h(t)$，压强一致增加 $\rho gh(t)$。
+        平板面积为 $\sqrt3$，故 $F(t)=F_0+\sqrt3\rho gh(t)$。
+        因 $h'(t)=0.1$，所求变化率为 $F'(t)=\sqrt3\rho g/10$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 令 $B=aE+A$，$M=B^2$。由 $BM=MB$，$B$ 保持 $M$ 的各特征子空间不变。
+        $M$ 对应特征值 $0,2$ 的特征子空间分别为
+        \[
+          \operatorname{span}\{(1,0,-1)^{\mathsf T}\},\qquad
+          \operatorname{span}\{(1,0,1)^{\mathsf T},(0,1,0)^{\mathsf T}\}.
+        \]
+        $B$ 在一维零特征子空间上必为零，在二维子空间上的限制满足 $B^2=2E$，
+        因而在该子空间上可对角化，特征值为 $\pm\sqrt2$ 中的值。
+        由 $\operatorname{tr}(B)=2\sqrt2$，两个特征值均为 $\sqrt2$。
+        因此 $B=M/\sqrt2$，从而
+        \[
+          A=\begin{pmatrix}
+            \dfrac{1}{\sqrt2}-a&0&\dfrac1{\sqrt2}\\
+            0&\sqrt2-a&0\\
+            \dfrac1{\sqrt2}&0&\dfrac1{\sqrt2}-a
+          \end{pmatrix}.
+        \]
+      \item $A$ 为实对称矩阵，特征值为 $-a$、$\sqrt2-a$（二重）。
+        三个特征值都为正等价于 $a<0$，即为所求范围。
+    \end{enumerate}
+\end{enumerate}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.21]
+  \fill[black!15] (0,0) --
+    plot[domain=45:90,samples=36] ({2*cos(\x)/(1+cos(\x)^2)},{2*sin(\x)/(1+cos(\x)^2)})
+    -- cycle;
+  \draw[->] (-0.24,0) -- (1.91,0) node[right] {$x$};
+  \draw[->] (0,-0.18) -- (0,2.38) node[above] {$y$};
+  \draw (0,0) -- (1.21,1.21) node[right] {$y=x$};
+  \draw[thick] plot[domain=45:90,samples=36] ({2*cos(\x)/(1+cos(\x)^2)},
+                                              {2*sin(\x)/(1+cos(\x)^2)});
+  \node[left] at (0,2) {$2$};
+  \node[below left,inner sep=1pt] at (0,0) {$O$};
+  \node at (0.36,1.25) {$D$};
+\end{tikzpicture}

@@ -1,0 +1,208 @@
+% 对照《24张宇八套卷-数二.pdf》第 94--100 页，按题号整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{原参考答案 C。按题面，不正确的是 \textcircled{2}\textcircled{3}\textcircled{4}，无对应选项。}
+
+    对于 \textcircled{1}，由前提和可导性得 $f(0)=f'(0)=0$。
+    二阶泰勒公式给出 $f''(0)/2=1$，所以
+    \[
+      \lim_{x\to0}\frac{f'(x)}{x}=f''(0)=2.
+    \]
+    对于 \textcircled{2} 和 \textcircled{4}，分别取 $f(x)=1+x^2$ 和 $f(x)=1+x^3$，
+    即可满足前提而不满足结论。
+    对于 \textcircled{3}，令 $f(0)=0$，且在 $x\ne0$ 时取
+    $f(x)=x^3+x^4\sin(1/x)$。有 $f(x)/x^3\to1$、$f'(0)=0$，
+    且
+    \[
+      f'(x)=x^2\bigl[3+4x\sin(1/x)-\cos(1/x)\bigr]\quad(x\ne0).
+    \]
+    因此 $f''(0)=0$ 存在，然而 $f'(x)/x^2$ 因余弦项振荡而无极限。
+    原参考解析从函数比值极限反推导数比值极限，洛必达法则不支持这一反推。
+
+  \item \textbf{B。} $f(0)=0$。当 $x\to0^-$，差商 $(\cos x-1)/x\to0$；
+    当 $x\to0^+$，差商 $\ln x\to-\infty$，故 $f$ 在原点不可导。
+    当 $x$ 非零且充分接近 $0$ 时，两段函数值均为负，所以原点是严格极大值点。
+
+  \item \textbf{A。} 当 $x\to+\infty$ 时，
+    $x^2/\sqrt{1+x^2}=x(1+1/x^2)^{-1/2}=x+O(x^{-1})$，
+    且 $1/x\to0$，故 $y-x\to0$，斜渐近线为 $y=x$。
+
+  \item \textbf{C。} $f$ 严格递增、$g$ 严格递减，故在 $0<x\le1$ 时
+    $f[g(-x)]>f[g(x)]$。对 $[-1,0]$ 上的积分换元，即得 C。
+    取 $f(x)=\mathrm e^x$、$g(x)=\mathrm e^{-x}$，A、B 的两侧积分均为 $1$。
+    取 $f(x)=x$、$g(x)=-x$，D 的左右两侧分别为 $-1/2$ 和 $1/2$。
+
+  \item \textbf{A。} 配方得
+    \[
+      f(x,y)=\frac12(x+\mathrm e^{\cos y})^2+\frac12(\mathrm e^2-\mathrm e^{2\cos y})\ge0.
+    \]
+    在 $(-\mathrm e,2\pi)$ 处取到 $0$，故该点是极小值点。
+    在 $(-\mathrm e^{-1},3\pi)$ 附近，固定 $y=3\pi$ 改变 $x$ 会使函数值增大，
+    沿 $x=-\mathrm e^{\cos y}$ 改变 $y$ 则会使函数值减小，故该点不是极值点。
+
+  \item \textbf{A。} $P,Q,R$ 共线，且 $P\ne Q$、$|PR|=|RQ|$，
+    所以 $R$ 是 $PQ$ 的中点。因 $R$ 在 $y$ 轴上，有 $Q=(-x,0)$。
+    $\overrightarrow{PQ}=(-2x,-y)$ 与切向量 $(1,y')$ 垂直，
+    所以 $2x+yy'=0$。积分得 $2x^2+y^2=C$。
+
+  \item \textbf{D。} 交换 $x,y$ 后，$D_1$ 不变而被积函数变号，故 $I_1=0$。
+    $D_2$ 的内部位于 $y<x$，被积函数为负，故 $I_2<0$。
+    $D_3$ 的内部位于 $y>x$，被积函数为正，故 $I_3>0$。
+    因此 $I_2<I_1<I_3$。
+    \begin{center}
+      \input{../figures/s07.tex}
+    \end{center}
+
+  \item \textbf{D。} 对 D 中的矩阵相乘，前两列为
+    $(1,1,0)^{\mathsf T}$ 和 $(1,-1,1)^{\mathsf T}$，第三列为
+    \[
+      \begin{pmatrix}\frac12+\frac23-\frac16\\
+                      \frac12-\frac23+\frac16\\
+                      \frac23+\frac26\end{pmatrix}
+      =\begin{pmatrix}1\\0\\1\end{pmatrix}.
+    \]
+    因此 $BC=A$。参考解析指出 A 中乘积的 $(1,1)$ 元为 $1-1/\sqrt{12}$，
+    B、C 中乘积的 $(3,1)$ 元均为 $1/\sqrt3$，均与 $A$ 的对应元素不符。
+
+  \item \textbf{C。} 实对称矩阵可正交对角化，所以有 $3$ 个相互正交的实特征向量。
+    反之，将 $3$ 个相互正交的实特征向量单位化后组成正交矩阵 $Q$，
+    可得 $A=Q\Lambda Q^{\mathsf T}$，其中 $\Lambda$ 是实对角矩阵，故 $A$ 对称。
+
+  \item \textbf{B。} 展开并配方得
+    \[
+      f=x_1^2+x_2^2+x_3^2+x_1x_2+x_2x_3
+       =\left(x_1+\frac{x_2}{2}\right)^2+
+        \left(x_3+\frac{x_2}{2}\right)^2+\frac{x_2^2}{2}.
+    \]
+    三个平方项中的线性形式相互独立，规范形为 $y_1^2+y_2^2+y_3^2$。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\mathrm e^{1/2}$。} 原式取对数后为
+    \[
+      \frac{1}{\sin x}\ln\left(1+\frac{\mathrm e^x-1}{2}\right)
+      \longrightarrow \frac12,
+    \]
+    因为 $\ln(1+u)\sim u$、$\mathrm e^x-1\sim x$、$\sin x\sim x$。
+    由指数函数连续性得所求极限。
+
+  \item \textbf{$(\mathrm e,1-4/\mathrm e)$。} $x>0$ 时，
+    $y''=2(1-\ln x)/x^2$，它在 $x=\mathrm e$ 处由正变负。
+    代入曲线方程得到拐点坐标 $(\mathrm e,1-4/\mathrm e)$。
+
+  \item \textbf{$-\dfrac{2\sqrt3\,\pi}{9}$。} 写 $4x-3=2(2x-1)-1$，
+    含 $2x-1$ 的部分积分等于 $2[\ln(x^2-x+1)]_0^1=0$。
+    余下积分为
+    \[
+      -\int_0^1\frac{\mathrm dx}{(x-1/2)^2+3/4}
+       =-\frac2{\sqrt3}\left[\arctan\frac{2x-1}{\sqrt3}\right]_0^1
+       =-\frac{2\sqrt3\,\pi}{9}.
+    \]
+
+  \item \textbf{$\ln(\cos 1)$。} 反转内层积分上下限，区域为 $0\le x\le y\le1$。
+    $\tan y/y$ 在 $y=0$ 处可连续延拓，交换积分次序得
+    \[
+      -\int_0^1\frac{\tan y}{y}\left(\int_0^y\mathrm dx\right)\mathrm dy
+        =-\int_0^1\tan y\,\mathrm dy=\ln(\cos 1).
+    \]
+
+  \item \textbf{$17/12$。} 以 $y\in[1,2]$ 为参数，有
+    $x=y^3/6+1/(2y)$、$x'(y)=(y^2-y^{-2})/2$。
+    利用 $1+(y^2-y^{-2})^2/4=(y^2+y^{-2})^2/4$，
+    弧长为
+    \[
+      \int_1^2\sqrt{1+[x'(y)]^2}\,\mathrm dy
+       =\frac12\int_1^2(y^2+y^{-2})\,\mathrm dy=\frac{17}{12}.
+    \]
+
+  \item \textbf{$-\dfrac83$。} $\det A=3$、$\det B=1$，故
+    $A^*=3A^{-1}$、$B^*=B^{-1}$。所求为
+    $\det(-2A^{-1}B^{-1})=(-2)^3/3=-8/3$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由链式法则和微积分基本定理，
+    \[
+      z_{xy}=af''(x+ay),\qquad z_{yy}=2y\mathrm e^{y^2}+a^2f''(x+ay).
+    \]
+    因 $f$ 任意，$z_{xy}+z_{yy}=2y\mathrm e^{y^2}$ 恒成立当且仅当
+    $a+a^2=0$，故 $a=0$ 或 $a=-1$。
+
+  \item 实数定义域为各段 $[2k\pi,(2k+1)\pi]$（$k=0,1,2,\ldots$）。
+    第 $k$ 段旋转体的体积为
+    \[
+      V_k=\pi\int_{2k\pi}^{(2k+1)\pi}\mathrm e^{-x}\sin x\,\mathrm dx
+      =\pi\mathrm e^{-2k\pi}\int_0^\pi\mathrm e^{-u}\sin u\,\mathrm du
+      =\frac{\pi}{2}(1+\mathrm e^{-\pi})\mathrm e^{-2k\pi}.
+    \]
+    对等比数列求和得
+    $V=\dfrac{\pi(1+\mathrm e^{-\pi})}{2(1-\mathrm e^{-2\pi})}
+        =\dfrac{\pi}{2(1-\mathrm e^{-\pi})}$。
+
+  \item \begin{enumerate}
+      \item 用极坐标，$D$ 表示为 $\pi/4\le\theta\le\pi/2$、
+        $0\le r\le 2/(1+\cos^2\theta)$。
+        此时 $x\le 2\sqrt2/3<1$，因为 $2c/(1+c^2)$ 在 $0\le c\le1/\sqrt2$ 上递增。
+        \begin{center}
+          \input{../figures/s19.tex}
+        \end{center}
+        记所求积分为 $J$。对 $\theta<\pi/2$，令 $c=\cos\theta$，则
+        \[
+          \int_0^{2/(1+c^2)}\frac{r\,\mathrm dr}{\sqrt{1-r^2c^2}}
+           =\frac{1-(1-c^2)/(1+c^2)}{c^2}=\frac{2}{1+c^2}.
+        \]
+        在 $\theta=\pi/2$ 时内层积分直接为 $2$。
+        再令 $u=\tan\theta$，得
+        \[
+          J=2\int_{\pi/4}^{\pi/2}\frac{\mathrm d\theta}{1+\cos^2\theta}
+           =2\int_1^\infty\frac{\mathrm du}{2+u^2}
+           =\sqrt2\left(\frac\pi2-\arctan\frac1{\sqrt2}\right).
+        \]
+      \item $D$ 闭且有界，$f$ 连续，故 $|f|$ 在某一点 $(\xi,\eta)\in D$
+        达到最大值 $M$。由权函数为正，
+        \[
+          a\le\iint_D\frac{|f(x,y)|}{\sqrt{1-x^2}}\,\mathrm d\sigma\le MJ.
+        \]
+        由（1）知 $0<J<\pi/\sqrt2$，所以
+        $|f(\xi,\eta)|=M\ge a/J>\sqrt2\,a/\pi$，结论成立。
+    \end{enumerate}
+
+  \item 正项条件给出 $x_{n+1}=2^{x_n/2}$。因 $1<x_1<2$，
+    由递推式归纳得 $1<x_n<2$。令 $h(t)=2^{t/2}-t$，则在 $[1,2]$ 上
+    $h'(t)=(\ln2)2^{t/2}/2-1\le\ln2-1<0$，且 $h(2)=0$。
+    因此 $x_{n+1}-x_n=h(x_n)>0$。数列递增有上界，故存在极限
+    $L\in[1,2]$。对递推式取极限，得到 $h(L)=0$，于是 $L=2$。
+
+  \item 题给关系式的右端连续可导，从而 $f''$ 存在。
+    两边求导得 $f''+af'+f=0$，特征方程为 $r^2+ar+1=0$。
+    当 $a>2$ 时两实根均为负；当 $a=2$ 时是重根 $-1$；
+    当 $0<a<2$ 时两根共轭且实部为 $-a/2<0$。
+    因此常系数方程的解及其一阶导数在 $x\to+\infty$ 时均趋于 $0$
+    （重根下的 $x\mathrm e^{-x}$ 项也趋于 $0$）。
+    再用原式得
+    \[
+      \int_0^{+\infty}f(x)\,\mathrm dx
+      =-\lim_{R\to+\infty}\bigl(f'(R)+af(R)\bigr)=0.
+    \]
+
+  \item \begin{enumerate}
+      \item 由 $P^{\mathsf T}AP=B=B^{\mathsf T}$ 和 $P$ 可逆，知 $A=A^{\mathsf T}$，
+        故 $a=2$。由 $\det B=(\det P)^2\det A<0$，有 $2b-4<0$，
+        因此正整数 $b=1$。此时两个二次型为
+        \[
+          \boldsymbol x^{\mathsf T}A\boldsymbol x=(2x_1+x_2)^2-(2x_2)^2,\qquad
+          \boldsymbol y^{\mathsf T}B\boldsymbol y=2(y_1+y_2)^2-y_2^2.
+        \]
+        令 $2x_1+x_2=\sqrt2(y_1+y_2)$、$2x_2=y_2$，得 $\boldsymbol x=P\boldsymbol y$，
+        其中可取
+        \[
+          P=\begin{pmatrix}\dfrac{\sqrt2}{2}&\dfrac{2\sqrt2-1}{4}\\[0.4em]
+                            0&\dfrac12\end{pmatrix}.
+        \]
+      \item 若 $Q$ 正交，则 $Q^{\mathsf T}AQ=Q^{-1}AQ$ 与 $A$ 相似，行列式相同。
+        但 $\det A=-16$、$\det B=-2$，故不存在这样的 $Q$。
+    \end{enumerate}
+\end{enumerate}

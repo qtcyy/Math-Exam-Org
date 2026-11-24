@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1.23,>=Stealth]
+  \draw[thick] (-1,0) -- (0,-1.732) -- (1,0) -- cycle;
+  \draw[->] (-1.62,0) -- (1.55,0) node[right] {$x$};
+  \draw[->] (0,0.82) -- (0,-2.02) node[below] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw (-1.62,0.54) -- (1.20,0.54) node[right] {上涨后的水面};
+  \draw[<->] (-1.38,0) -- (-1.38,0.54) node[midway,left] {$h$};
+  \fill[gray!25] (-0.71,-0.51) -- (0.71,-0.51) -- (0.65,-0.61) -- (-0.65,-0.61) -- cycle;
+  \draw (-0.71,-0.51) -- (0.71,-0.51) (-0.65,-0.61) -- (0.65,-0.61);
+  \node[below left] at (-0.65,-0.61) {$\mathrm dy$};
+  \node[right] at (0,-1.732) {$\sqrt 3$};
+\end{tikzpicture}

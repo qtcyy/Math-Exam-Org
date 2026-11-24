@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=0.92cm,y=0.92cm,>=Stealth]
+  \foreach \offset in {0,3.6,7.4} {
+    \begin{scope}[xshift=\offset cm]
+      \draw[->] (-0.3,0) -- (2.85,0) node[below] {$x$};
+      \draw[->] (0,-0.35) -- (0,1.48) node[left] {$y$};
+      \node[below left] at (0,0) {$O$};
+    \end{scope}
+  }
+  \draw[thick] (0,0.27) .. controls (0.83,1.04) and (1.25,0.37) .. (2.36,0.27);
+  \node[above] at (0.91,0.59) {$y_1(x)$};
+  \begin{scope}[xshift=3.6cm]
+    \draw[thick] (0,0) .. controls (1.01,1.33) and (1.75,0.56) .. (2.25,0.35);
+    \node[above] at (1.48,0.73) {$y_2(x)$};
+  \end{scope}
+  \begin{scope}[xshift=7.4cm]
+    \draw[thick] (0,0.94) .. controls (0.55,0.82) and (0.91,0.33) .. (1.18,0)
+      .. controls (1.51,-0.35) and (1.95,-0.44) .. (2.12,-0.41);
+    \node[above] at (0.78,0.58) {$y_3(x)$};
+  \end{scope}
+\end{tikzpicture}
