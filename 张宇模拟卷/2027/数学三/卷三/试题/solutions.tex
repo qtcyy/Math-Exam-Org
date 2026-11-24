@@ -1,0 +1,291 @@
+\section*{一、选择题}
+\begin{enumerate}
+\item \textbf{答案：B。}
+积分上限 $|\sin x|$、$|x|$ 均为偶函数，故 $f,g$ 均为偶函数。两者在
+$(-\pi,\pi)\setminus\{0\}$ 内可导。由微积分基本定理或洛必达法则，
+\[
+f'_+(0)=\lim_{x\to0^+}e^{\sin^2 x}\cos x=1,\qquad
+f'_-(0)=-1.
+\]
+同理 $g'_+(0)=\lim_{x\to0^+}\sin x^2=0$，$g'_-(0)=0$，所以 $g$ 在 $0$ 处也可导。
+
+\item \textbf{答案：B。}
+展开被积函数，利用 $n\in\mathbb{N}_+$ 及 $\int_{-\pi}^{\pi}\cos^2nx\,dx=\pi$，得
+\[
+F(a)=\int_{-\pi}^{\pi}f^2(x)\,dx
+-2a\int_{-\pi}^{\pi}f(x)\cos nx\,dx+\pi a^2 .
+\]
+因 $F''(a)=2\pi>0$，$F'(a)=0$ 时取得极小值，即
+$a=\pi^{-1}\int_{-\pi}^{\pi}f(x)\cos nx\,dx$。
+
+\item \textbf{答案：C。}
+将分母写为 $x^{h(x)}$，其中 $h(x)=(\ln x)^{p-1}\ln\ln x$。
+当 $p\ge1$ 时，$h(x)\to+\infty$，充分大的 $x$ 上被积函数不大于 $x^{-2}$，故收敛。
+当 $0<p<1$ 时，$h(x)\to0$，充分大的 $x$ 上被积函数大于 $x^{-1/2}$，故发散。
+
+\item \textbf{答案：D。}
+由 $\sum_{n=1}^\infty a_n$ 收敛可知 $a_n\to0$。当 $|r|<1$ 时，$\sum a_nr^n$ 绝对收敛，
+因此奇数项级数 $\sum a_{2n-1}r^{2n-1}$ 也绝对收敛。
+其逆否命题即 (D)。条件收敛还表明幂级数 $\sum a_nx^n$ 的收敛半径为 $1$。
+
+\item \textbf{答案：A。}
+由题设得 $A^*=-A^{\mathrm T}$，其中 $A^*$ 是伴随矩阵。于是
+$AA^{\mathrm T}=-|A|E$。因 $A\ne O$，某一行非零，沿该行展开行列式，
+可知 $|A|$ 为该行各元素平方和的相反数，故 $|A|\ne0$。
+取行列式得 $|A|^2=-|A|^3$，从而 $|A|=-1$、$AA^{\mathrm T}=E$。又
+\[
+|A+E|=|A+AA^{\mathrm T}|=|A|\,|E+A^{\mathrm T}|=-|E+A|.
+\]
+故 $|A+E|=0$。若 $x\ne0$ 满足 $(A+E)x=0$，则同样有 $(A+E)^2x=0$、
+$(A^2-E)x=0$，所以 (B)、(C)、(D) 正确。取 $A=-E$，有 $A_{ij}+a_{ij}=0$，
+而 $A-E=-2E$ 可逆，故 (A) 不正确。
+
+\item \textbf{答案：A。}
+$Q^{\mathrm T}=Q^{-1}$，且 $QB$ 可逆，因此
+\[
+B^{-1}Q^{\mathrm T}AQB=(QB)^{-1}A(QB)
+\]
+与 $A$ 相似，特征值相同。举例取 $A=Q=E$、$B=2E$，可排除 (B)、(C)。
+取 $A=Q=E$、$B=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ 时，
+(D) 的矩阵为 $\begin{pmatrix}0&1\\-1&1\end{pmatrix}$，迹与 $E$ 不同。
+
+\item \textbf{答案：C。}
+若 $\alpha_1,\alpha_2,\alpha_3$ 线性无关，则张成三维空间，与题设矛盾。故
+\[
+\begin{vmatrix}1&1&a\\1&a&1\\a&1&1\end{vmatrix}=-(a-1)^2(a+2)=0,
+\]
+即 $a=1$ 或 $a=-2$。当 $a=1$ 时，三支 $\alpha_i$ 均等于 $\beta_1=(1,1,1)^{\mathrm T}$，
+而 $\beta_2=(-2,1,4)^{\mathrm T}$ 不能由它们线性表示，符合题设。
+当 $a=-2$ 时，各 $\beta_i$ 的前两个分量相等，但 $\alpha_2=(1,-2,1)^{\mathrm T}$ 的前两个分量不等，舍去。
+
+\item \textbf{答案：B。}
+由 $DX_i=1$，当 $i\ne j$ 时有 $\operatorname{Cov}(X_i,X_j)=\rho$。因此
+\[
+\begin{aligned}
+\operatorname{Cov}(\xi,\eta)&=\sum_{i=1}^n\sum_{j=n+1}^{2n}\operatorname{Cov}(X_i,X_j)=n^2\rho,\\
+D\xi=D\eta&=n+2\binom{n}{2}\rho=n+n(n-1)\rho .
+\end{aligned}
+\]
+故 $\rho_{\xi\eta}=n\rho/[1+(n-1)\rho]$。
+
+\item \textbf{答案：C。}
+由 $\overline X-\mu\sim N(0,4/n)$，令 $Z=\sqrt n(\overline X-\mu)/2\sim N(0,1)$。则
+\[
+E|\overline X-\mu|=\frac2{\sqrt n}E|Z|
+=\frac4{\sqrt{2\pi n}}\int_0^\infty t e^{-t^2/2}\,dt
+=\frac4{\sqrt{2\pi n}}.
+\]
+由 $\frac4{\sqrt{2\pi n}}\le0.1$ 得 $n\ge800/\pi$，故最小整数 $n=255$。
+
+\item \textbf{答案：D。}
+样本值 $x_i>0$ 时，似然函数为
+\[
+L(\sigma)=\frac{2^n\prod_{i=1}^nx_i}{\sigma^n}
+\exp\left(-\frac{\sum_{i=1}^nx_i^2}{\sigma}\right),
+\]
+所以 $\dfrac{d\ln L}{d\sigma}=-\dfrac n\sigma+\dfrac{\sum x_i^2}{\sigma^2}$。
+导数在 $\sigma=\sum x_i^2/n$ 的两侧由正变负，得
+$\widehat\sigma=\frac1n\sum_{i=1}^nX_i^2$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[start=11]
+\item \textbf{答案：}$\dfrac1{\sin1}$。
+由 $f(1)=0$ 得 $g(0)=1$，且
+$f'(x)=2x\sin(x^2)/(1+x^2)$，所以 $g'(0)=1/f'(1)=1/\sin1$。
+
+\item \textbf{答案：}$a=1$。
+当 $x<0$，被积函数为 $(a-1)xe^{-x}$，且 $\int_{-\infty}^0xe^{-x}\,dx=-\infty$，所以积分收敛要求 $a=1$。
+当 $a=1$ 时，负半轴上被积函数恒为零，正半轴上的积分为
+$2\int_0^\infty xe^{-x}\,dx=2$。
+
+\item \textbf{答案：}$\dfrac13$。
+令 $u=x+y$，则 $u'=1+u^2$ 且 $u(0)=0$。分离变量得 $\arctan u=x$，所以在原点附近
+$y=\tan x-x$。由 $\tan x=x+x^3/3+o(x^3)$，所求极限为 $1/3$。
+
+\item \textbf{答案：}$60$。
+利润为
+\[
+L(x)=(200-3x)x-C(x)=-2x^2+(120-T)x-75.
+\]
+它在 $x=30-T/4\in[0,30]$ 时取最大值。此时税收
+$G(T)=Tx=30T-T^2/4$，在 $[0,120]$ 上于 $T=60$ 取得最大值。
+
+\item \textbf{答案：}$4$。
+$A$ 是对角元均为 $1$ 的上三角矩阵，故 $A^{-1}$ 和 $(A^{-1})^3$ 仍是对角元均为 $1$ 的上三角矩阵，迹为 $4$。
+
+\item \textbf{原解析答案：}$(3,2)$。
+将切比雪夫不等式应用于 $P\{|X-EX|<\varepsilon\}$，按题目的中心取
+$EX=(a-1)/2=1$，故 $a=3$，$DX=(a+1)^2/12=4/3$。
+此时
+\[
+P\{|X-1|<\varepsilon\}\ge1-\frac{4}{3\varepsilon^2}.
+\]
+令下界恰为 $2/3$，得最小的 $\varepsilon=2$。若只要求这个下界不小于 $2/3$，
+则在 $a=3$ 时任意 $\varepsilon\ge2$ 都符合。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[start=17]
+\item 将被积函数分解：
+\[
+\frac{2x^2+2x+13}{(x-2)(1+x^2)^2}
+=\frac A{x-2}+\frac{Bx+C}{1+x^2}+\frac{Dx+E}{(1+x^2)^2}.\tag*{（2 分）}
+\]
+通分后比较各次幂的系数，得 $A=1$、$B=-1$、$C=-2$、$D=-3$、$E=-4$。因此
+\begin{align*}
+I&=\int\frac{dx}{x-2}-\int\frac{x+2}{1+x^2}\,dx
+     -\int\frac{3x+4}{(1+x^2)^2}\,dx\tag*{（4 分）}\\
+ &=\ln|x-2|-\tfrac12\ln(1+x^2)-2\arctan x
+ +\frac{3}{2(1+x^2)}-4\int\frac{dx}{(1+x^2)^2}.\tag*{（6 分）}
+\end{align*}
+最后一项令 $x=\tan t$，有
+\[
+\int\frac{dx}{(1+x^2)^2}
+=\int\cos^2t\,dt
+=\frac12\arctan x+\frac{x}{2(1+x^2)}+C_1.\tag*{（8 分）}
+\]
+故
+\[
+I=\frac12\ln\frac{(x-2)^2}{1+x^2}
+-4\arctan x+\frac{-4x+3}{2(1+x^2)}+C_2.\tag*{（10 分）}
+\]
+
+\item 令
+\[
+f_x=e^{2x}(2x+2y^2+4y+1)=0,\qquad f_y=e^{2x}(2y+2)=0.\tag*{（2 分）}
+\]
+得唯一驻点 $(\frac12,-1)$。 \hfill（4 分）
+\[
+f_{xx}=e^{2x}(4x+4y^2+8y+4),\quad
+f_{xy}=e^{2x}(4y+4),\quad f_{yy}=2e^{2x}.\tag*{（7 分）}
+\]
+在该点，$A=f_{xx}=2e$、$B=f_{xy}=0$、$C=f_{yy}=2e$。 \hfill（9 分）
+
+由 $AC-B^2=4e^2>0$ 且 $A>0$，知该点为极小值点，
+极小值为 $f(\frac12,-1)=-e/2$。 \hfill（12 分）
+
+\item 设幂级数 $S(x)=\sum_{n=0}^\infty(n+1)^2x^n/n!$，由比值判别法知它对任意实数 $x$ 收敛。 \hfill（2 分）
+\begin{align*}
+S(x)
+&=\sum_{n=0}^\infty\frac{n(n-1)+3n+1}{n!}x^n\tag*{（4 分）}\\
+&=\sum_{n=2}^\infty\frac{x^n}{(n-2)!}
+  +3\sum_{n=1}^\infty\frac{x^n}{(n-1)!}
+  +\sum_{n=0}^\infty\frac{x^n}{n!}\tag*{（6 分）}\\
+&=(x^2+3x+1)\sum_{n=0}^\infty\frac{x^n}{n!}\tag*{（8 分）}\\
+&=(x^2+3x+1)e^x.\tag*{（10 分）}
+\end{align*}
+故原级数的和为 $S(1)=5e$。 \hfill（12 分）
+
+\item \textbf{法一。} 令 $u=\sqrt x+\sqrt y$、$v=y/x$。 \hfill（3 分）
+
+原区域化为 $D'=\{(u,v)\mid 1\le u\le2,\ 0\le v\le1\}$。 \hfill（5 分）
+
+在区域内部，计算雅可比行列式：
+\[
+\frac{\partial(u,v)}{\partial(x,y)}
+=\begin{vmatrix}
+\frac1{2\sqrt x}&\frac1{2\sqrt y}\\[2pt]
+-\frac{y}{x^2}&\frac1x
+\end{vmatrix}
+=\frac{\sqrt x+\sqrt y}{2x^2}=\frac{u}{2x^2}.
+\tag*{（8 分）}
+\]
+因此
+\[
+\iint_D\frac{(\sqrt x+\sqrt y)^4}{x^2}\,dx\,dy
+=\iint_{D'}\frac{u^4}{x^2}\frac{2x^2}{u}\,du\,dv
+=\int_0^1dv\int_1^2 2u^3\,du=\frac{15}{2}.\tag*{（12 分）}
+\]
+
+\Needspace{13\baselineskip}
+\textbf{法二。} 积分区域如下图所示。
+\begin{center}
+\begin{tikzpicture}[x=1.1cm,y=0.78cm]
+  \fill[black!19] (0.25,0.25) -- (1,1)
+    -- plot[domain=1:4,samples=70] (\x,{(2-sqrt(\x))^2})
+    -- (1,0) -- plot[domain=1:0.25,samples=45] (\x,{(1-sqrt(\x))^2})
+    -- cycle;
+  \draw[->] (-0.45,0) -- (4.65,0) node[right] {$x$};
+  \draw[->] (0,-0.37) -- (0,4.42) node[above] {$y$};
+  \draw plot[domain=0:1,samples=80] (\x,{(1-sqrt(\x))^2});
+  \draw plot[domain=0:4,samples=100] (\x,{(2-sqrt(\x))^2});
+  \draw (0,0) -- (1.83,1.83) node[right] {$y=x$};
+  \draw[densely dashed] (0.25,0.25) -- (0.25,0) node[below] {$\tfrac14$};
+  \draw[densely dashed] (1,1) -- (1,0) node[below] {$1$};
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (0,1) {$1$};
+  \node[left] at (0,4) {$4$};
+  \node[below] at (4,0) {$4$};
+\end{tikzpicture}
+\end{center}
+\begin{align*}
+I={}&\int_{1/4}^1 dx\int_{(1-\sqrt x)^2}^x
+  \left(1+\sqrt{y/x}\right)^4\,dy\\
+ &+\int_1^4 dx\int_0^{(2-\sqrt x)^2}\left(1+\sqrt{y/x}\right)^4\,dy .
+\tag*{（4 分）}
+\end{align*}
+在两个内层积分中令 $u=1+\sqrt{y/x}$，得 $dy=2x(u-1)\,du$。于是
+\begin{align*}
+\int_{(1-\sqrt x)^2}^x\left(1+\sqrt{y/x}\right)^4\,dy
+&=2x\int_{1/\sqrt x}^{2}u^4(u-1)\,du\\
+&=\frac{128}{15}x-\frac13x^{-2}+\frac25x^{-3/2},\tag*{（7 分）}\\
+\int_0^{(2-\sqrt x)^2}\left(1+\sqrt{y/x}\right)^4\,dy
+&=2x\int_1^{2/\sqrt x}u^4(u-1)\,du\\
+&=\frac{64}3x^{-2}-\frac{64}5x^{-3/2}+\frac{x}{15}.\tag*{（10 分）}
+\end{align*}
+按相应区间对 $x$ 积分，得 $I=19/5+37/10=15/2$。 \hfill（12 分）
+
+\item
+\begin{enumerate}
+\item 直接计算得
+\[
+A^2=\begin{pmatrix}1&0&0\\1&1&0\\1&0&1\end{pmatrix},\qquad
+A^3=\begin{pmatrix}1&0&0\\2&0&1\\1&1&0\end{pmatrix}=A+A^2-E.\tag*{（2 分）}
+\]
+当 $n=k\ge3$ 时，假设 $A^k=A^{k-2}+A^2-E$，则
+$A^{k+1}=A^{k-1}+A^3-A=A^{k-1}+A^2-E$。
+由数学归纳法，递推式成立。 \hfill（4 分）
+
+\item 由递推式对 $n=4,6,\ldots,100$ 求和，得
+$A^{100}-A^2=49(A^2-E)$。 \hfill（6 分）
+\[
+A^{100}=\begin{pmatrix}1&0&0\\50&1&0\\50&0&1\end{pmatrix}.
+\]
+由 $A^{-1}=\begin{pmatrix}1&0&0\\0&0&1\\-1&1&0\end{pmatrix}$，得
+\[
+A^{99}=A^{100}A^{-1}=\begin{pmatrix}1&0&0\\50&0&1\\49&1&0\end{pmatrix}.\tag*{（8 分）}
+\]
+
+\item 令 $n=102$，由递推式知 $A^{102}-A^{100}-(A^2-E)=O$，即
+\[
+(A^{100}-E)(A^2-E)=O.\tag*{（10 分）}
+\]
+两因子均非零，且都是 $A$ 的多项式，乘积也可交换顺序，故两矩阵为零因子。 \hfill（12 分）
+\end{enumerate}
+
+\item 设三人的打包时间分别为 $X_1,X_2,X_3$，相互独立，且密度均为
+\[
+f_X(x)=\begin{cases}\lambda e^{-\lambda x},&x>0,\\0,&x\le0.\end{cases}\tag*{（4 分）}
+\]
+记 $W=\min\{X_1,X_2\}$，则 $T=W+X_3$。当 $t>0$ 时，
+\[
+P(W\le t)=1-P(X_1>t)P(X_2>t)=1-e^{-2\lambda t}.
+\]
+所以 $W$ 的密度为 $2\lambda e^{-2\lambda t}$（$t>0$），在 $t\le0$ 时取零。 \hfill（8 分）
+
+由 $W$ 与 $X_3$ 独立，当 $t>0$ 时，卷积给出
+\[
+f_T(t)=\int_0^t 2\lambda e^{-2\lambda x}\lambda e^{-\lambda(t-x)}\,dx
+=2\lambda e^{-\lambda t}(1-e^{-\lambda t}).
+\]
+因此
+\[
+f_T(t)=\begin{cases}
+2\lambda e^{-\lambda t}(1-e^{-\lambda t}),& t>0,\\
+0,&t\le0.
+\end{cases}\tag*{（12 分）}
+\]
+\end{enumerate}
