@@ -1,0 +1,398 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2017 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 若函数
+    $f(x)=\begin{cases}\dfrac{1-\cos\sqrt x}{ax},&x>0,\\[0.3em]b,&x\le0\end{cases}$
+    在 $x=0$ 处连续，则下列哪项成立？（\qquad）
+    \choices{$ab=\dfrac12$}{$ab=-\dfrac12$}{$ab=0$}{$ab=2$}
+
+  \item 设 $f$ 可导，且 $f(x)f'(x)>0$。以下哪个不等式成立？（\qquad）
+    \choices{$f(1)>f(-1)$}{$f(1)<f(-1)$}
+            {$|f(1)|>|f(-1)|$}{$|f(1)|<|f(-1)|$}
+
+  \item 求 $f(x,y,z)=x^2y+z^2$ 在 $(1,2,0)$ 处沿向量
+    $\boldsymbol n=(1,2,2)$ 的方向导数。（\qquad）
+    \choices{$12$}{$6$}{$4$}{$2$}
+
+  \Needspace{15\baselineskip}
+  \item 甲、乙赛跑，计时开始时甲领先乙 $10\,\mathrm m$。
+    图中实线 $v_1(t)$ 和虚线 $v_2(t)$ 分别表示甲、乙的速度，
+    三块阴影的面积从左到右依次为 $10,20,3$。若乙在 $t_0$ 秒追上甲，
+    则下列哪项成立？（\qquad）
+    \begin{center}
+      \input{figures/q04.tex}
+    \end{center}
+    \choices{$t_0=10$}{$15<t_0<20$}{$t_0=25$}{$t_0>25$}
+
+  \item 设 $\alpha$ 为 $n$ 维单位列向量，$E$ 为 $n$ 阶单位矩阵。
+    以下哪个矩阵不可逆？（\qquad）
+    \choices{$E-\alpha\alpha^{\mathsf T}$}{$E+\alpha\alpha^{\mathsf T}$}
+            {$E+2\alpha\alpha^{\mathsf T}$}{$E-2\alpha\alpha^{\mathsf T}$}
+
+  \Needspace{8\baselineskip}
+  \item 设
+    \[
+      A=\begin{pmatrix}2&0&0\\0&2&1\\0&0&1\end{pmatrix},\quad
+      B=\begin{pmatrix}2&1&0\\0&2&0\\0&0&1\end{pmatrix},\quad
+      C=\begin{pmatrix}1&0&0\\0&2&0\\0&0&2\end{pmatrix}.
+    \]
+    以下哪项关于相似的判断正确？（\qquad）
+    \choices{$A$ 与 $C$ 相似，$B$ 与 $C$ 相似}{$A$ 与 $C$ 相似，$B$ 与 $C$ 不相似}
+            {$A$ 与 $C$ 不相似，$B$ 与 $C$ 相似}{$A$ 与 $C$ 不相似，$B$ 与 $C$ 不相似}
+
+  \item 设随机事件 $A,B$ 满足 $0<P(A)<1$、$0<P(B)<1$。
+    $P(A\mid B)>P(A\mid\overline B)$ 的充要条件是哪一项？（\qquad）
+    \choices{$P(B\mid A)>P(B\mid\overline A)$}{$P(B\mid A)<P(B\mid\overline A)$}
+            {$P(\overline B\mid A)>P(B\mid\overline A)$}{$P(\overline B\mid A)<P(B\mid\overline A)$}
+
+  \Needspace{7\baselineskip}
+  \item 从总体 $N(\mu,1)$ 抽取简单随机样本 $X_1,\ldots,X_n$（$n\ge2$），
+    记样本均值为 $\overline X=\frac1n\sum_{i=1}^nX_i$。
+    关于下列统计量服从 $\chi^2$ 分布的说法，哪项错误？（\qquad）
+    \choices[0.5em]{$\displaystyle\sum_{i=1}^n(X_i-\mu)^2$}
+            {$2(X_n-X_1)^2$}
+            {$\displaystyle\sum_{i=1}^n(X_i-\overline X)^2$}
+            {$n(\overline X-\mu)^2$}
+\end{enumerate}
+
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 若 $f(x)=1/(1+x^2)$，则 $f^{(3)}(0)=\blank$。
+
+  \item 微分方程 $y''+2y'+3y=0$ 的通解为 $y=\blank$。
+
+  \item 若曲线积分 $\displaystyle\int_L
+    \frac{x\,\mathrm{d}x-ay\,\mathrm{d}y}{x^2+y^2-1}$ 在
+    $D=\{(x,y):x^2+y^2<1\}$ 内与路径无关，则 $a=\blank$。
+
+  \item 幂级数 $\displaystyle\sum_{n=1}^\infty(-1)^{n-1}nx^{n-1}$ 在
+    $(-1,1)$ 内的和函数 $S(x)=\blank$。
+
+  \item 设 $A=\begin{pmatrix}1&0&1\\1&1&2\\0&1&1\end{pmatrix}$，
+    $\alpha_1,\alpha_2,\alpha_3$ 是三个线性无关的三维列向量。
+    向量组 $A\alpha_1,A\alpha_2,A\alpha_3$ 的秩为 $\blank$。
+
+  \item 随机变量 $X$ 的分布函数为
+    $F(x)=0.5\Phi(x)+0.5\Phi\bigl((x-4)/2\bigr)$，
+    其中 $\Phi$ 是标准正态分布函数。则 $E(X)=\blank$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）设 $f(u,v)$ 有连续的二阶偏导数，且 $y=f(\mathrm{e}^x,\cos x)$。
+    求 $y'(0)$ 和 $y''(0)$。
+
+  \item （10 分）求极限
+    $\displaystyle\lim_{n\to\infty}\sum_{k=1}^n\frac{k}{n^2}\ln\left(1+\frac{k}{n}\right)$。
+
+  \item （10 分）函数 $y(x)$ 由方程 $x^3+y^3-3x+3y-2=0$ 确定。
+    求 $y(x)$ 的极值。
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设 $f$ 在 $[0,1]$ 上二阶可导，且 $f(1)>0$、
+    $\displaystyle\lim_{x\to0^+}\frac{f(x)}x<0$。证明
+    \begin{enumerate}
+      \item $f(x)=0$ 在 $(0,1)$ 内至少有一个实根。
+      \item $f(x)f''(x)+[f'(x)]^2=0$ 在 $(0,1)$ 内至少有两个不同的实根。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （10 分）薄片 $S$ 为柱面 $z^2=2x$ 从圆锥面 $z=\sqrt{x^2+y^2}$ 上
+    截下的有限部分，其面密度为 $\mu(x,y,z)=9\sqrt{x^2+y^2+z^2}$。
+    记两曲面的交线为 $C$。
+    \begin{enumerate}
+      \item 求 $C$ 在 $xOy$ 平面上的投影曲线方程。
+      \item 求薄片 $S$ 的质量 $M$。
+    \end{enumerate}
+
+  \Needspace{6\baselineskip}
+  \item （11 分）三阶矩阵 $A=(\alpha_1,\alpha_2,\alpha_3)$ 有三个不同的特征值，
+    且 $\alpha_3=\alpha_1+2\alpha_2$。
+    \begin{enumerate}
+      \item 证明 $r(A)=2$。
+      \item 设 $\beta=\alpha_1+\alpha_2+\alpha_3$，求 $Ax=\beta$ 的通解。
+    \end{enumerate}
+
+  \item （11 分）设二次型
+    \[
+      f(x_1,x_2,x_3)=2x_1^2-x_2^2+ax_3^2+2x_1x_2-8x_1x_3+2x_2x_3
+    \]
+    在正交变换 $\boldsymbol x=Q\boldsymbol y$ 下的标准形是
+    $\lambda_1y_1^2+\lambda_2y_2^2$。求 $a$，并给出一个符合条件的正交矩阵 $Q$。
+
+  \Needspace{8\baselineskip}
+  \item （11 分）随机变量 $X,Y$ 独立，且 $P\{X=0\}=P\{X=2\}=1/2$，
+    $Y$ 的密度为 $f(y)=\begin{cases}2y,&0<y<1,\\0,&\text{其他}.\end{cases}$
+    \begin{enumerate}
+      \item 求 $P\{Y\le E(Y)\}$。
+      \item 求 $Z=X+Y$ 的概率密度。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）为估计天平的测量误差，工程师对质量 $\mu$ 已知的物体称量 $n$ 次。
+    测量值 $X_1,\ldots,X_n$ 相互独立，均服从 $N(\mu,\sigma^2)$。
+    工程师记录绝对误差 $Z_i=|X_i-\mu|$（$i=1,\ldots,n$），用它们估计 $\sigma$。
+    \begin{enumerate}
+      \item 求 $Z_1$ 的概率密度。
+      \item 用一阶矩求 $\sigma$ 的矩估计量。
+      \item 求 $\sigma$ 的最大似然估计量。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{A。} 由于 $1-\cos\sqrt{x}\sim x/2$（$x\to0^+$），
+    右极限为 $1/(2a)$。连续性要求它等于 $f(0)=b$，故 $ab=1/2$。
+
+  \item \textbf{C。} $(f^2)'=2ff'>0$，所以 $f(1)^2>f(-1)^2$，
+    开方得 $|f(1)|>|f(-1)|$。取 $f(x)=\mathrm{e}^x$ 或
+    $f(x)=-\mathrm{e}^x$，可见 $f(1)$ 与 $f(-1)$ 的大小不能确定。
+
+  \item \textbf{D。} 梯度 $\nabla f=(2xy,x^2,2z)$ 在 $(1,2,0)$ 处为 $(4,1,0)$。
+    向量 $\boldsymbol n$ 的模为 $3$，故方向导数为
+    $(4,1,0)\cdot(1,2,2)/3=2$。
+
+  \item \textbf{C。} 乙追上甲时，两人的位移差 $\int_0^t(v_2-v_1)\,\mathrm{d}s$
+    应等于甲的起跑优势 $10\,\mathrm m$。实线在前 $10$ 秒位于虚线上方，
+    故乙的位移差为 $-10\,\mathrm m$；从第 $10$ 秒到第 $25$ 秒，虚线在实线上方，
+    位移差严格增加 $20\,\mathrm m$，到第 $25$ 秒首次达到 $10\,\mathrm m$。
+    因此 $t_0=25$。
+
+  \item \textbf{A。} 矩阵 $\alpha\alpha^{\mathsf T}$ 是到
+    $\operatorname{span}(\alpha)$ 的正交投影，在 $\alpha$ 方向上作用为乘以 $1$，
+    在正交补上作用为乘以 $0$。
+    因此 $E+c\alpha\alpha^{\mathsf T}$ 只可能在 $1+c=0$ 时不可逆，对应选项 A。
+
+  \item \textbf{B。} 三个矩阵的特征值都是 $1,2,2$。
+    $A-2E$ 的秩为 $1$，所以 $A$ 在特征值 $2$ 处有两个线性无关的特征向量，
+    可对角化为 $C$。而 $B-2E$ 的秩为 $2$，特征值 $2$ 的特征空间仅一维，
+    所以 $B$ 与 $C$ 不相似。
+
+  \item \textbf{A。} 令 $p=P(A)$、$q=P(B)$、$r=P(A\cap B)$。
+    两种条件概率差可以统一写为
+    \[
+      P(A\mid B)-P(A\mid\overline B)=\frac{r-pq}{q(1-q)},\qquad
+      P(B\mid A)-P(B\mid\overline A)=\frac{r-pq}{p(1-p)}.
+    \]
+    分母均为正，两式同号，所以 A 成立而 B 不成立。
+    若 $A,B$ 独立，$P(\overline B\mid A)=1-q$、$P(B\mid\overline A)=q$，
+    取 $q=1/4$ 或 $q=3/4$ 可分别排除 C、D 作为充分条件。
+
+  \item \textbf{B。} A 项是 $n$ 个独立标准正态变量的平方和，服从 $\chi_n^2$。
+    把样本标准化向量正交分解为均值方向和与其正交的 $n-1$ 个方向，
+    C 项是这些正交方向上独立标准正态分量的平方和，服从 $\chi_{n-1}^2$，
+    D 项则是均值方向上的平方，服从 $\chi_1^2$。
+    B 项中 $X_n-X_1\sim N(0,2)$，所以 $(X_n-X_1)^2/2\sim\chi_1^2$，
+    原统计量等于它的 $4$ 倍，方差为 $32$ 而均值为 $4$，
+    不满足卡方分布的方差等于均值两倍的关系。
+\end{enumerate}
+
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$0$。} $f$ 是光滑偶函数。将 $f(-x)=f(x)$ 求三次导数，
+    得 $-f^{(3)}(-x)=f^{(3)}(x)$，在 $x=0$ 处即有 $f^{(3)}(0)=0$。
+
+  \item \textbf{$\mathrm{e}^{-x}(C_1\cos\sqrt2\,x+C_2\sin\sqrt2\,x)$。}
+    特征方程 $r^2+2r+3=0$ 的两根是 $-1\pm\sqrt2\,\mathrm{i}$，
+    因此通解为上述形式，其中 $C_1,C_2$ 是任意常数。
+
+  \item \textbf{$-1$。} 记 $h=x^2+y^2-1$，
+    则 $P=x/h$、$Q=-ay/h$，有 $\partial_yP=-2xy/h^2$、
+    $\partial_xQ=2axy/h^2$。二者在单连通区域 $D$ 上恒等当且仅当 $a=-1$。
+    此时被积式也可写为 $\tfrac12\,\mathrm{d}\ln(1-x^2-y^2)$。
+
+  \item \textbf{$(1+x)^{-2}$。} 由几何级数
+    $\sum_{n=0}^{\infty}(-1)^nx^n=(1+x)^{-1}$，
+    在收敛区间 $|x|<1$ 内逐项求导并变号，即得到 $S(x)=(1+x)^{-2}$。
+
+  \item \textbf{$2$。} 以 $\alpha_1,\alpha_2,\alpha_3$ 为列组成的矩阵可逆，
+    右乘该矩阵不改变 $A$ 的秩。$A$ 的前两列独立，第三列是前两列之和，
+    所以所求秩为 $2$。
+
+  \item \textbf{$2$。} $F$ 是 $N(0,1)$ 与 $N(4,4)$ 的分布函数按等权混合的结果。
+    由对 $F$ 求导可见，密度也按同样的权重混合，因此 $E(X)=0/2+4/2=2$。
+\end{enumerate}
+
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \item 记 $u=\mathrm{e}^x$、$v=\cos x$。链式法则给出
+    \[
+      y'=f_u u'+f_v v',\qquad
+      y''=f_{uu}(u')^2+2f_{uv}u'v'+f_{vv}(v')^2+f_u u''+f_v v''.
+    \]
+    在 $x=0$ 处，$(u,v)=(1,1)$，$(u',v')=(1,0)$，$(u'',v'')=(1,-1)$。
+    因而
+    \[
+      \boxed{y'(0)=f_u(1,1)},\qquad
+      \boxed{y''(0)=f_{uu}(1,1)+f_u(1,1)-f_v(1,1)}.
+    \]
+
+  \item 和式是 $x\ln(1+x)$ 在 $[0,1]$ 上按等距分割取右端点得到的黎曼和。
+    分部积分后得到
+    \[
+      \begin{aligned}
+        \int_0^1 x\ln(1+x)\,\mathrm{d}x
+        &=\frac12\ln 2-\frac12\int_0^1\frac{x^2}{1+x}\,\mathrm{d}x\\
+        &=\frac12\ln 2-\frac12\int_0^1
+          \left(x-1+\frac1{1+x}\right)\,\mathrm{d}x
+        =\boxed{\frac14}.
+      \end{aligned}
+    \]
+
+  \item 由于 $y^3+3y$ 在实轴上严格递增且值域为 $\mathbb R$，
+    每个 $x$ 都对应唯一的 $y$。隐式求导得
+    $y'=(1-x^2)/(1+y^2)$，所以 $y$ 在 $(-1,1)$ 上递增，
+    在 $(-\infty,-1)$ 与 $(1,+\infty)$ 上递减。
+    将 $x=-1$、$x=1$ 分别代回原式，得到极小值 $\boxed{y(-1)=0}$、
+    极大值 $\boxed{y(1)=1}$。
+
+  \item
+    \begin{enumerate}
+      \item 设题给的右极限为 $L<0$。由 $f(x)=x[f(x)/x]$ 及连续性可得 $f(0)=0$，
+        且 $x>0$ 充分小时 $f(x)<0$。
+        再用 $f(1)>0$ 和零点定理，得到某个 $c\in(0,1)$ 满足 $f(c)=0$。
+      \item 由 $f(0)=f(c)=0$，罗尔定理给出某个 $d\in(0,c)$ 满足 $f'(d)=0$。
+        令 $g=ff'$，则 $g(0)=g(d)=g(c)=0$。
+        对 $g$ 在 $[0,d]$ 与 $[d,c]$ 上分别应用罗尔定理，
+        得到两个不同的点使 $g'=ff''+(f')^2$ 为零。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 由 $z^2=x^2+y^2$ 和 $z^2=2x$ 消元，投影曲线为
+        $\boxed{(x-1)^2+y^2=1}$。该圆上每个点都可用 $z=\sqrt{x^2+y^2}$ 提升到交线。
+      \item 投影区域为圆盘 $(x-1)^2+y^2\le1$。采用极坐标，
+        $-\pi/2\le\theta\le\pi/2$、$0\le r\le 2\cos\theta$。
+        在锥面上 $z=r$，面密度为 $9\sqrt2\,r$，面积元为
+        $\mathrm{d}S=\sqrt2\,r\,\mathrm{d}r\,\mathrm{d}\theta$。
+        因此
+        \[
+          M=18\int_{-\pi/2}^{\pi/2}\int_0^{2\cos\theta}
+            r^2\,\mathrm{d}r\,\mathrm{d}\theta
+           =48\int_{-\pi/2}^{\pi/2}\cos^3\theta\,\mathrm{d}\theta
+           =\boxed{64}.
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 第三列是前两列的线性组合，所以 $r(A)\le2$，且 $0$ 是一个特征值。
+        另外两个特征值互异且非零，对应的特征向量线性无关，两者均属于 $A$ 的像空间，
+        所以 $r(A)\ge2$，故 $r(A)=2$。
+      \item 由秩为 $2$ 知 $\alpha_1,\alpha_2$ 线性无关。
+        将 $\alpha_3=\alpha_1+2\alpha_2$ 代入 $Ax=\beta$ 得
+        $x_1+x_3=2$、$x_2+2x_3=3$。于是通解为
+        \[
+          \boxed{x=(2,3,0)^{\mathsf T}+t(-1,-2,1)^{\mathsf T}},\qquad t\in\mathbb R.
+        \]
+    \end{enumerate}
+
+  \item 二次型的对称矩阵为
+    $H=\begin{pmatrix}2&1&-4\\1&-1&1\\-4&1&a\end{pmatrix}$。
+    标准形缺少 $y_3^2$ 项，故 $\det H=6-3a=0$，得到 $\boxed{a=2}$。
+    代入后，$H$ 对向量 $(1,0,-1)^{\mathsf T}$、$(1,-1,1)^{\mathsf T}$、
+    $(1,2,1)^{\mathsf T}$ 的作用分别为乘以 $6,-3,0$。
+    将这三个两两正交的向量单位化并作为列，得到
+    \[
+      Q=\begin{pmatrix}
+        1/\sqrt2 & 1/\sqrt3 & 1/\sqrt6\\
+        0 & -1/\sqrt3 & 2/\sqrt6\\
+        -1/\sqrt2 & 1/\sqrt3 & 1/\sqrt6
+      \end{pmatrix},\qquad Q^{\mathsf T}HQ=\operatorname{diag}(6,-3,0).
+    \]
+
+  \item
+    \begin{enumerate}
+      \item $E(Y)=\int_0^1 y\cdot 2y\,\mathrm{d}y=2/3$，所以
+        $P\{Y\le E(Y)\}=\int_0^{2/3}2y\,\mathrm{d}y=\boxed{4/9}$。
+      \item 根据 $X$ 的取值条件化，并用 $X,Y$ 的独立性，得
+        $f_Z(z)=\tfrac12 f(z)+\tfrac12f(z-2)$，即
+        \[
+          f_Z(z)=\begin{cases}
+            z,&0<z<1,\\
+            z-2,&2<z<3,\\
+            0,&\text{其他}.
+          \end{cases}
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $X_1-\mu\sim N(0,\sigma^2)$。对于 $z>0$，
+        $P\{Z_1\le z\}=2\Phi(z/\sigma)-1$，而 $z\le0$ 时分布函数为 $0$。
+        求导得到
+        \[
+          f_{Z_1}(z)=\begin{cases}
+            \dfrac{\sqrt{2/\pi}}{\sigma}\,\mathrm{e}^{-z^2/(2\sigma^2)},&z>0,\\
+            0,&z\le0.
+          \end{cases}
+        \]
+      \item 积分可得 $E(Z_1)=\sigma\sqrt{2/\pi}$。
+        用样本均值 $\overline Z$ 替代一阶矩，得到矩估计量
+        \[
+          \boxed{\widehat\sigma_{\mathrm{MOM}}=\sqrt{\pi/2}\,\overline Z}.
+        \]
+      \item 由于 $Z_i$ 独立，令 $T=\sum_{i=1}^n Z_i^2$，对数似然为
+        $\ell(\sigma)=\text{常数}-n\ln\sigma-T/(2\sigma^2)$。
+        当 $T>0$ 时，$\ell'(\sigma)=(T-n\sigma^2)/\sigma^3$ 在
+        $\sigma=\sqrt{T/n}$ 两侧由正变负，故最大似然估计量为
+        $\boxed{\sqrt{\frac1n\sum_{i=1}^n Z_i^2}}$。$T=0$ 的概率为零。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
