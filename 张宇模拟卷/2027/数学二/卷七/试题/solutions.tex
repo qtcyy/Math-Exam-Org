@@ -1,0 +1,168 @@
+% 据解析分册（数学二）卷（七）第 73--87 页整理。
+\section*{一、选择题}
+\begin{enumerate}[series=answers]
+  \item \textbf{D。} 分母在 $x=-\ln2$ 处为零而分子不为零，故有一条铅直渐近线 $x=-\ln2$。
+    当 $x\to+\infty$ 时 $y\to1/2$，当 $x\to-\infty$ 时 $y\to-1$，
+    故还有两条水平渐近线，共三条。
+
+  \item \textbf{C（必然可微的函数）。} 记位移为 $h$、长度为 $r=\lVert h\rVert$。
+    由假设 $f(P_0+h)=L(h)+o(r)$，其中 $L$ 为线性函数，且 $g(P_0+h)=g(P_0)+o(1)$。
+    因而 $F_1=O(r^2)$，$F_2=g(P_0)L(h)+o(r)$，$F_3=|g(P_0)|L(h)+o(r)$，
+    三者均在 $P_0$ 处可微。
+    取 $P_0=(0,0)$、$f(x,y)=x$、$g(x,y)=1+|x|$，
+    则 $F_4=|x|(1+|x|)$ 在原点连关于 $x$ 的偏导数也不存在。
+    若改取 $g(x,y)=|x|$，则 $F_4=x^2$ 可微，因此题中「只有」指必然可微的情形。
+
+  \item \textbf{B。} 积分 \textcircled{1} 在 $0<x\le1$ 时，因 $|\sin x|\le x$，被积函数不大于 $x^{-1/2}$。
+    在 $x\ge1$ 时则不大于 $x^{-3/2}$，两端均收敛。
+    积分 \textcircled{2} 在 $x\ge1$ 时，被积函数不小于 $(1+\sqrt x)^{-1}\ge(2\sqrt x)^{-1}$，故发散。
+
+  \item \textbf{A。} 写成 $0\le y\le1$、$1\le x\le\mathrm e^y$。用水平圆柱壳计算，
+    \[
+      \begin{aligned}
+        V_1&=2\pi\int_0^1 y(\mathrm e^y-1)\,\mathrm dy=\pi,\\
+        V_2&=2\pi\int_0^1(1-y)(\mathrm e^y-1)\,\mathrm dy=\pi(2\mathrm e-5).
+      \end{aligned}
+    \]
+    由指数级数，$\mathrm e<1+1+\tfrac12+\tfrac16\sum_{j=0}^{\infty}3^{-j}=11/4$，
+    所以 $V_1>\pi/2>V_2$。
+
+  \item \textbf{B。} 取 $G'=g$，则 $u=(f+G)(x+y)+(f-G)(x-y)$。
+    对 $x$ 或 $y$ 各求两次偏导，所得到的两项系数均为 $1$，
+    故 $u_{xx}=u_{yy}=(f+G)''(x+y)+(f-G)''(x-y)$。
+
+  \item \textbf{A。} 换元得 $\overline f(x)=\int_0^1 f(xs)\,\mathrm ds$，可在 $x=0$ 处连续延拓。
+    若 $f$ 为奇函数，则 $\overline f(-x)=-\overline f(x)$，故 \textcircled{1} 成立。
+    按原卷凹凸约定，$f(x)=x^2$ 是凹函数，其平均值函数 $x^2/3$ 仍是凹函数，排除 \textcircled{2}。
+    对周期函数 $f(x)=\sin x$，其平均值函数 $(1-\cos x)/x$ 在 $x\to+\infty$ 时趋于零，
+    且非常函数，故不具有周期性，排除 \textcircled{3}。
+
+  \item \textbf{D。} 对 $y=x/\ln x$ 求导得 $y'=1/\ln x-1/(\ln x)^2$。
+    又 $y/x=1/\ln x$、$x/y=\ln x$，故 $f(\ln x)=-1/(\ln x)^2$，
+    即 $f(t)=-1/t^2$（$t\ne0$）。
+
+  \item \textbf{B。} 记分块矩阵为 $M$。交换两组各 $3$ 列得到下三角分块矩阵，
+    列置换的符号为 $(-1)^9=-1$，故 $\det M=-|A||B|$。
+    直接作分块乘法可验证
+    \[
+      M^{-1}=\begin{pmatrix}-B^{-1}CA^{-1}&B^{-1}\\A^{-1}&O\end{pmatrix}.
+    \]
+    因此 $M^*=(\det M)M^{-1}
+    =\begin{pmatrix}B^*CA^*&-|A|B^*\\-|B|A^*&O\end{pmatrix}$。
+
+  \item \textbf{C。} 由 $Q\boldsymbol y=P\boldsymbol z
+    =z_1\boldsymbol e_2-z_2\boldsymbol e_3+z_3\boldsymbol e_1$，
+    得 $y_1=z_3$、$y_2=z_1$、$y_3=-z_2$。代入 $y_1^2-y_2^2$ 即得 $-z_1^2+z_3^2$。
+
+  \item \textbf{A。} 实对称矩阵 $C$ 与 $E$ 合同，当且仅当 $C$ 正定。
+    而 $\boldsymbol x^{\mathsf T}C\boldsymbol x=(B\boldsymbol x)^{\mathsf T}A(B\boldsymbol x)$，
+    因 $A$ 正定，此式对所有 $\boldsymbol x\ne\boldsymbol 0$ 为正，
+    当且仅当 $B\boldsymbol x=\boldsymbol 0$ 只有零解。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=answers]
+  \item \textbf{$\dfrac{\mathrm e^x}{\mathrm e^x-x}+C$。} 直接对 $\mathrm e^x/(\mathrm e^x-x)$ 求导，
+    得 $\mathrm e^x(1-x)/(\mathrm e^x-x)^2$，即题给被积函数。
+
+  \item \textbf{$a<-\mathrm e/6$ 或 $a>0$。} 有 $y''=\mathrm e^x+6ax$。
+    若 $a>0$，$y''$ 严格递增，且在负无穷处趋于负无穷、在 $0$ 处为正，故有一处变号。
+    若 $a=0$，则恒正。若 $a<0$，在 $x\le0$ 时恒正，
+    在 $x>0$ 时其符号由 $\mathrm e^x/x+6a$ 决定。
+    函数 $\mathrm e^x/x$ 在 $x=1$ 处有唯一最小值 $\mathrm e$，两端趋于正无穷。
+    因此只有 $-6a>\mathrm e$ 时存在变号点，等号时二阶导数在 $x=1$ 处只接触零。
+
+  \item \textbf{$4\,\mathrm{cm/s}$。} 设距离为 $r$，则 $r^2=x^2+x^3$。
+    对时间求导得 $2r\,r'=(2x+3x^2)x'$。代入 $x=3$、$r=6$、$r'=11$，得 $x'=4$。
+
+  \item \textbf{$4$。} 从 $0$ 出发使积分为实值且连续的区间是 $[0,\pi]$。
+    由变上限积分求导及弧长公式，
+    \[
+      L=\int_0^\pi\sqrt{1+\sin x}\,\mathrm dx
+        =\int_0^\pi\left(\sin\frac x2+\cos\frac x2\right)\,\mathrm dx=4.
+    \]
+
+  \item \textbf{$x^2$。} 因 $\int_0^1 x^4\,\mathrm dx=1/5$，将题给不等式移项得
+    $\int_0^1[f(x)-x^2]^2\,\mathrm dx\le0$。
+    被积函数连续且非负，故恒为零，即 $f(x)=x^2$。
+
+  \item \textbf{$k<0$ 且 $k\ne-2$。} $A$ 的特征值为 $-3,-2,3$，$B$ 的特征值为 $-3,3,k$。
+    两个实对称矩阵合同当且仅当惯性指数一致，故需 $k<0$。
+    两者可正交对角化，故相似当且仅当特征值及重数一致，即 $k=-2$。排除此值即得结果。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=answers]
+  \item 由 $f(0)=0$ 及可导性，$f(t)=f'(0)t+o(|t|)$，从而
+    \[
+      \int_0^x t f(t)\,\mathrm dt=\frac{f'(0)}{3}x^3+o(|x|^3).
+    \]
+    因此 $(g(x)-g(0))/x\to f'(0)/3$，即 $g'(0)=f'(0)/3$。
+    对 $x\ne0$，由 $f$ 连续，变上限积分可导，故
+    \[
+      g'(x)=\frac{f(x)}x-\frac{2}{x^3}\int_0^x t f(t)\,\mathrm dt
+      \longrightarrow f'(0)-\frac{2f'(0)}3=g'(0).
+    \]
+    所以 $g'$ 在 $0$ 处连续。
+
+  \item
+    \begin{enumerate}
+      \item 换元得 $\int_{-1}^0 f(x)\,\mathrm dx=\int_0^1 f(t-1)\,\mathrm dt
+        =-\int_0^1 f(t)\,\mathrm dt$，所以 $\int_{-1}^1 f(x)\,\mathrm dx=0$。
+      \item 由 $F$ 的定义及（1），有 $F(-1)=F(0)=F(1)=0$。
+        在 $[-1,0]$ 和 $[0,1]$ 上分别应用罗尔定理，得
+        $\xi_1\in(-1,0)$、$\xi_2\in(0,1)$ 使 $F'(\xi_1)=F'(\xi_2)=0$。
+        对 $F'$ 在 $[\xi_1,\xi_2]$ 上再用罗尔定理，得某个 $\xi\in(-1,1)$ 使 $F''(\xi)=0$。
+    \end{enumerate}
+
+  \item 移项得 $\iint_D(z_x-xz)^2\,\mathrm dx\,\mathrm dy=0$，对任意有界区域 $D$ 成立。
+    若被积函数在某点为正，由连续性可取该点附近的小圆盘使积分为正，矛盾。
+    因此 $z_x=xz$ 处处成立，即 $\partial_x(z\mathrm e^{-x^2/2})=0$。
+    由 $z(0,y)=y^2$ 得 $z(x,y)=y^2\mathrm e^{x^2/2}$。
+
+  \item
+    \begin{enumerate}
+      \item 令 $u=x-2y$、$v=x+3y$。链式法则给出
+        $\partial_x=\partial_u+\partial_v$、$\partial_y=-2\partial_u+3\partial_v$。
+        因混合偏导数可交换，
+        \[
+          6\partial_x^2+\partial_x\partial_y-\partial_y^2=25\partial_u\partial_v,
+          \qquad 3\partial_x-\partial_y=5\partial_u.
+        \]
+        故 $z_{uv}=z_u/5$。
+      \item 由（1），$\partial_u(z_v-z/5)=0$，所以 $z_v-z/5$ 仅依赖 $v$。
+        取 $u=0$，由边界条件知它等于 $\mathrm e^v$。
+        对 $v$ 求解，得 $z(u,v)=\frac54\mathrm e^v+C(u)\mathrm e^{v/5}$。
+        再用 $z(u,0)=u^2$，得到
+        \[
+          z(u,v)=u^2\mathrm e^{v/5}+\frac54\bigl(\mathrm e^v-\mathrm e^{v/5}\bigr).
+        \]
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item 由 $f''>0$ 和曲率半径为 $1$，有
+        $\dfrac{\mathrm d}{\mathrm dx}\bigl[f'/\sqrt{1+(f')^2}\bigr]=1$。
+        用 $f'(1)=0$ 得 $f'/\sqrt{1+(f')^2}=x-1$，所以
+        $f'=(x-1)/\sqrt{1-(x-1)^2}$。
+        积分并由连续性及 $f(0)=1$ 定常数，得 $f(x)=1-\sqrt{2x-x^2}$（$0\le x\le2$）。
+      \item $D$ 是圆心 $(1,1)$、半径 $1$ 的下半圆盘，面积为 $\pi/2$，由对称性得 $\bar x=1$。
+        令 $v=1-y$，则横截面宽度为 $2\sqrt{1-v^2}$，
+        故 $1-\bar y=\dfrac{1}{\pi/2}\int_0^1 2v\sqrt{1-v^2}\,\mathrm dv=\dfrac{4}{3\pi}$。
+        形心为 $\left(1,1-\dfrac{4}{3\pi}\right)$。
+    \end{enumerate}
+
+  \item
+    \begin{enumerate}
+      \item $g(x_1,x_2)=(x_1-x_2)^2+x_2^2$，故可取
+        $D=\begin{pmatrix}1&-1\\0&1\end{pmatrix}$。其行列式为 $1$，且 $D^{\mathsf T}D=B$。
+      \item 令 $u=x_1-x_2$、$v=x_2$，则
+        \[
+          \frac{f(\boldsymbol x)}{g(\boldsymbol x)}=\frac{(x_1-2x_2)^2}{(x_1-x_2)^2+x_2^2}
+            =\frac{(u-v)^2}{u^2+v^2}\le2.
+        \]
+        当 $u=-v\ne0$（即 $x_1=0$、$x_2\ne0$）时取等号，故最大值为 $2$。
+    \end{enumerate}
+\end{enumerate}
