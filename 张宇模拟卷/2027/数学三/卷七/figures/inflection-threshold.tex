@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1.65cm,y=0.67cm,>=stealth]
+  \draw[->] (-1.53,0) -- (1.65,0) node[right] {$x$};
+  \draw[->] (0,-0.48) -- (0,4.18) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick,domain=-1.48:1.40,samples=50] plot (\x,{exp(\x)})
+    node[above right,inner sep=1pt] {$y=e^x$};
+  \draw (0,0) -- (1.39,3.779) node[right] {$T$};
+  \fill (1,2.718) circle[radius=1.15pt] node[right=3pt] {$M(1,e)$};
+  \draw[dashed] (-1.25,2.25) -- (0.23,-0.414);
+  \node[above left,align=center,inner sep=1pt] at (-0.85,1.53) {$y=-6ax$\\$(a>0)$};
+\end{tikzpicture}
