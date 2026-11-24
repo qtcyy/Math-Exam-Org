@@ -18,28 +18,30 @@ yearly-paper/
 │   ├── 2018/main.tex
 │   ├── 2019/main.tex
 │   └── 2020/main.tex
-└── math-2/
-    ├── 2009/main.tex
-    ├── 2010/main.tex
-    ├── 2011/main.tex
-    ├── 2012/main.tex
-    ├── 2013/main.tex
-    ├── 2014/main.tex
-    ├── 2015/main.tex
-    ├── 2016/main.tex
-    ├── 2017/main.tex
-    ├── 2018/main.tex
-    ├── 2019/main.tex
-    ├── 2020/main.tex
-    ├── 2021/main.tex
-    ├── 2022/main.tex
-    ├── 2023/main.tex
-    ├── 2024/main.tex
-    ├── 2025/main.tex
-    └── 2026/main.tex
+├── math-2/
+│   ├── 2009/main.tex
+│   ├── 2010/main.tex
+│   ├── 2011/main.tex
+│   ├── 2012/main.tex
+│   ├── 2013/main.tex
+│   ├── 2014/main.tex
+│   ├── 2015/main.tex
+│   ├── 2016/main.tex
+│   ├── 2017/main.tex
+│   ├── 2018/main.tex
+│   ├── 2019/main.tex
+│   ├── 2020/main.tex
+│   ├── 2021/main.tex
+│   ├── 2022/main.tex
+│   ├── 2023/main.tex
+│   ├── 2024/main.tex
+│   ├── 2025/main.tex
+│   └── 2026/main.tex
+└── math-3/
+    └── 2009/main.tex
 ```
 
-数学一使用 `math-1`，数学二使用 `math-2`。试卷和做题本均采用这两级科目目录。
+数学一、数学二、数学三分别使用 `math-1`、`math-2`、`math-3`。试卷和做题本均采用这两级科目目录。
 
 ## 编译
 
@@ -54,7 +56,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009–2015、2018–2020 年的做题本，数学二已整理 2009–2026 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009–2015、2018–2020 年的做题本，数学二已整理 2009–2026 年，数学三已整理 2009 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -133,6 +135,10 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 | 2024 | 第 18 题采用 $x^2y''+xy'-9y=0$。[中国教育在线同期图版](https://kaoyan.eol.cn/shiti/shuxue/202312/t20231226_2551145.shtml) · [天津仁爱学院存档](https://www.tjrac.edu.cn/sxjxb/info/1340/1482.htm) |
 | 2025 | 校对第 7 题四个极限的绝对值位置，第 22 题保留为同一解答题的两问。[完整题卷](https://images.eduego.com/Uploads/file/20250408/e1698c659b970657caf1f84289461d39.pdf) · [西安外事学院存档](https://edu.xaiu.edu.cn/__local/3/0D/19/B4D5520F03FC57305C10AE7A14F_A8C628A7_45CE3.pdf) |
 | 2026 | 第 6 题积分上限采用 $x^3$，第 7 题积分区域采用单位正方形，第 17 题内层积分下限采用 $|x|$，第 22 题 $\alpha_4$ 的末项采用 $+1$。[环球网校完整题解](https://oss-hqwx-video.hqwx.com/%E3%80%90%E5%AE%8C%E6%95%B4%E3%80%912026%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%88%E4%BA%8C%EF%BC%89%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90_b66a6384117a91413863746ed9bec2997330fdb1.pdf) · [掌上考研题卷](https://static.kaoyan.cn/file/question/2025/12/27/f2d851eb315f540c31acc1b434c494c0.pdf) |
+
+## 2009 年数学（三）来源
+
+按完整图版录入 23 道题，并与历年题解核对分值和答案。第 4 题重绘题干图及四幅选项图。第 5 题采用图版的选项顺序，第 7 题保留 A、D 项中两个事件各自的补集，第 12 题按收入对价格的变化率估算，第 20 题给出两组方程的完整解集。 [2009 年数学三图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2009) · [历年题解 PDF](https://lvjr.bitbucket.io/course/kysx/Math3Solution.pdf)
 
 ## 新增试卷
 
