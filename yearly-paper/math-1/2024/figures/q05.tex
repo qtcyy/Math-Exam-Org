@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1.03cm,y=1.03cm,line join=round]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (2,0);
+  \coordinate (C3) at (2.4,2.45);
+  \coordinate (D3) at (4.4,2.45);
+  \coordinate (C2) at (5.4,2.38);
+  \coordinate (D2) at (7.4,2.38);
+  \coordinate (C1) at (7.1,1.87);
+  \coordinate (D1) at (9.1,1.87);
+
+  % The front edges of the other planes hide these parts of the left edges.
+  \draw[densely dashed] (A) -- (3.52,1.55) (A) -- (4.97,1.31);
+  \draw (3.52,1.55) -- (C2) -- (D2) -- (B);
+  \draw (4.97,1.31) -- (C1) -- (D1) -- (B);
+  \draw (A) -- (C3) -- (D3) -- (B) -- cycle;
+
+  \node at (3.13,2.05) {$\pi_3$};
+  \node at (5.70,2.02) {$\pi_2$};
+  \node at (7.11,1.62) {$\pi_1$};
+\end{tikzpicture}

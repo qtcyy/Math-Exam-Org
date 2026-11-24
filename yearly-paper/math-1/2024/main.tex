@@ -1,0 +1,416 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2024 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 设 $f(x)=\displaystyle\int_0^x\mathrm{e}^{\cos t}\,\mathrm{d}t$，
+    $g(x)=\displaystyle\int_0^{\sin x}\mathrm{e}^{t^2}\,\mathrm{d}t$。
+    下列哪项正确？（\qquad）
+    \choices{$f$ 为奇函数，$g$ 为偶函数}{$f$ 为偶函数，$g$ 为奇函数}
+            {$f,g$ 均为奇函数}{$f,g$ 均为偶函数}
+
+  \Needspace{10\baselineskip}
+  \item 设 $P(x,y,z),Q(x,y,z)$ 连续，$\Sigma$ 为曲面
+    $z=\sqrt{1-x^2-y^2}$（$x\ge0,\ y\ge0$）的上侧，记 $D$ 为其在 $xOy$ 平面上的投影。
+    $\displaystyle\iint_\Sigma P\,\mathrm{d}y\,\mathrm{d}z+Q\,\mathrm{d}z\,\mathrm{d}x$
+    等于下列哪一项？（\qquad）
+    \choices[0.3em]
+      {$\displaystyle\iint_D\left(\frac{x}{z}P+\frac{y}{z}Q\right)\mathrm{d}x\,\mathrm{d}y$}
+      {$\displaystyle\iint_D\left(-\frac{x}{z}P+\frac{y}{z}Q\right)\mathrm{d}x\,\mathrm{d}y$}
+      {$\displaystyle\iint_D\left(\frac{x}{z}P-\frac{y}{z}Q\right)\mathrm{d}x\,\mathrm{d}y$}
+      {$\displaystyle\iint_D\left(-\frac{x}{z}P-\frac{y}{z}Q\right)\mathrm{d}x\,\mathrm{d}y$}
+
+  \item 已知幂级数 $\displaystyle\sum_{n=0}^\infty a_nx^n$ 的和函数为 $\ln(2+x)$，
+    则 $\displaystyle\sum_{n=0}^\infty n a_{2n}=$（\qquad）
+    \choices{$-\dfrac16$}{$-\dfrac13$}{$\dfrac16$}{$\dfrac13$}
+
+  \Needspace{11\baselineskip}
+  \item 设 $f$ 在 $(-1,1)$ 内有定义，且 $\displaystyle\lim_{x\to0}f(x)=0$。
+    下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.35em]
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{x}=m$，则 $f'(0)=m$。
+      \item 若 $f'(0)=m$，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{x}=m$。
+      \item 若 $\displaystyle\lim_{x\to0}f'(x)=m$，则 $f'(0)=m$。
+      \item 若 $f'(0)=m$，则 $\displaystyle\lim_{x\to0}f'(x)=m$。
+    \end{enumerate}
+
+  \Needspace{17\baselineskip}
+  \item 空间中三个平面 $\pi_i:a_ix+b_iy+c_iz=d_i$（$i=1,2,3$）的位置关系如图。
+    记 $\alpha_i=(a_i,b_i,c_i)$、$\beta_i=(a_i,b_i,c_i,d_i)$。若
+    $\displaystyle r\begin{pmatrix}\alpha_1\\\alpha_2\\\alpha_3\end{pmatrix}=m$、
+    $\displaystyle r\begin{pmatrix}\beta_1\\\beta_2\\\beta_3\end{pmatrix}=n$，
+    则 $m,n$ 满足（\qquad）
+    \begin{center}
+      \input{figures/q05.tex}
+    \end{center}
+    \choices{$m=1,\ n=2$}{$m=n=2$}{$m=2,\ n=3$}{$m=n=3$}
+
+  \Needspace{11\baselineskip}
+  \item 设
+    \[
+      \alpha_1=\begin{pmatrix}a\\1\\-1\\1\end{pmatrix},\qquad
+      \alpha_2=\begin{pmatrix}1\\1\\b\\a\end{pmatrix},\qquad
+      \alpha_3=\begin{pmatrix}1\\a\\-1\\1\end{pmatrix}.
+    \]
+    若 $\alpha_1,\alpha_2,\alpha_3$ 线性相关，且任意两个都线性无关，则（\qquad）
+    \choices{$a=1,\ b\ne-1$}{$a=1,\ b=-1$}
+            {$a\ne-2,\ b=2$}{$a=-2,\ b=2$}
+
+  \Needspace{7\baselineskip}
+  \item 三阶矩阵 $A$ 的秩为 $2$，非零列向量 $\alpha$ 满足 $A\alpha=0$。
+    对任意满足 $\beta^{\mathsf T}\alpha=0$ 的列向量 $\beta$，均有 $A\beta=\beta$。
+    下列哪项正确？（\qquad）
+    \choices{$A^3$ 的迹为 $2$}{$A^3$ 的迹为 $5$}{$A^5$ 的迹为 $7$}{$A^5$ 的迹为 $9$}
+
+  \Needspace{6\baselineskip}
+  \item 设 $X,Y$ 独立，且 $X\sim N(0,2)$、$Y\sim N(-2,2)$。
+    若 $P\{2X+Y<a\}=P\{X>Y\}$，则 $a=$（\qquad）
+    \choices{$-2-\sqrt{10}$}{$-2+\sqrt{10}$}{$-2-\sqrt6$}{$-2+\sqrt6$}
+
+  \Needspace{9\baselineskip}
+  \item 设 $X$ 的密度为 $f(x)=\begin{cases}2(1-x),&0<x<1,\\0,&\text{其他}.\end{cases}$
+    给定 $X=x$ 时，$Y$ 在 $(x,1)$ 上服从均匀分布。
+    则 $\operatorname{Cov}(X,Y)=$（\qquad）
+    \choices{$-\dfrac1{36}$}{$-\dfrac1{72}$}{$\dfrac1{72}$}{$\dfrac1{36}$}
+
+  \item 设 $X,Y$ 独立，且均服从参数为 $\lambda$ 的指数分布，令 $Z=|X-Y|$。
+    下列哪个变量与 $Z$ 同分布？（\qquad）
+    \choices{$X+Y$}{$\dfrac{X+Y}{2}$}{$2X$}{$X$}
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item 若 $\displaystyle\lim_{x\to0}\frac{(1+ax^2)^{\sin x}-1}{x^3}=6$，则 $a=\blank$。
+
+  \item 设 $f(u,v)$ 有连续的二阶偏导数，且
+    $\left.\mathrm{d}f\right|_{(1,1)}=3\,\mathrm{d}u+4\,\mathrm{d}v$。
+    若 $y=f(\cos x,1+x^2)$，则
+    $\left.\dfrac{\mathrm{d}^2y}{\mathrm{d}x^2}\right|_{x=0}=\blank$。
+
+  \item 函数 $f(x)=x+1$ 在 $[0,\pi]$ 上的余弦展开为
+    $f(x)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos(nx)$。
+    则 $\displaystyle\lim_{n\to\infty}n^2\sin(a_{2n-1})=\blank$。
+
+  \item 微分方程 $y'=\dfrac1{(x+y)^2}$ 满足初值 $y(1)=0$ 的解为 $\blank$。
+
+  \Needspace{7\baselineskip}
+  \item 设实矩阵 $A=\begin{pmatrix}a+1&a\\a&a\end{pmatrix}$。
+    若对任意两个二维实列向量 $\alpha,\beta$，都有
+    \[
+      (\alpha^{\mathsf T}A\beta)^2
+        \le(\alpha^{\mathsf T}A\alpha)(\beta^{\mathsf T}A\beta),
+    \]
+    则 $a$ 的取值范围为 $\blank$。
+
+  \item 每次试验的成功概率为 $p$。独立重复三次，在至少成功一次的条件下，
+    三次全部成功的概率为 $4/13$，则 $p=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）设 $D=\{(x,y):\sqrt{1-y^2}\le x\le1,\ -1\le y\le1\}$。计算
+    \[
+      \iint_D\frac{x}{\sqrt{x^2+y^2}}\,\mathrm{d}x\,\mathrm{d}y.
+    \]
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设 $f(x,y)=x^3+y^3-(x+y)^2+3$。
+    曲面 $z=f(x,y)$ 在 $(1,1,1)$ 处的切平面为 $T$。
+    $T$ 和三个坐标平面围成的有界区域在 $xOy$ 平面上的投影为 $D$。
+    \begin{enumerate}
+      \item 求平面 $T$ 的方程。
+      \item 求 $f(x,y)$ 在 $D$ 上的最大值和最小值。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （12 分）设 $f$ 二阶可导，且 $f'(0)=f'(1)$、$|f''(x)|\le1$。证明
+    \begin{enumerate}
+      \item 当 $0<x<1$ 时，
+        $\left|f(x)-(1-x)f(0)-xf(1)\right|\le\dfrac{x(1-x)}2$。
+      \item $\displaystyle\left|\int_0^1f(x)\,\mathrm{d}x-\frac{f(0)+f(1)}2\right|\le\frac1{12}$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （12 分）$L$ 为球面 $x^2+y^2+z^2=2x$ 与平面 $2x-z-1=0$ 的交线。
+    从 $z$ 轴正向朝负向看，$L$ 取逆时针方向。计算
+    \[
+      \oint_L(6xyz-yz^2)\,\mathrm{d}x+2x^2z\,\mathrm{d}y+xyz\,\mathrm{d}z.
+    \]
+
+  \Needspace{10\baselineskip}
+  \item （12 分）三个数列的初值为 $x_0=-1$、$y_0=0$、$z_0=2$，且
+    \[
+      \begin{cases}
+        x_n=-2x_{n-1}+2z_{n-1},\\
+        y_n=-2y_{n-1}-2z_{n-1},\\
+        z_n=-6x_{n-1}-3y_{n-1}+3z_{n-1}.
+      \end{cases}
+    \]
+    记 $\alpha_n=(x_n,y_n,z_n)^{\mathsf T}$。写出使 $\alpha_n=A\alpha_{n-1}$ 成立的矩阵 $A$，
+    并求 $A^n$ 及 $x_n,y_n,z_n$（$n=1,2,\ldots$）。
+
+  \Needspace{9\baselineskip}
+  \item （12 分）设 $X_1,\ldots,X_n$ 为来自均匀总体 $U(0,\theta)$ 的简单随机样本，
+    其中 $\theta>0$ 未知。令 $X_{(n)}=\max\{X_1,\ldots,X_n\}$、$T_c=cX_{(n)}$。
+    \begin{enumerate}
+      \item 求 $c$ 使 $T_c$ 为 $\theta$ 的无偏估计量。
+      \item 令 $h(c)=E[(T_c-\theta)^2]$，求使 $h(c)$ 最小的 $c$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{C。} 两个被积函数均为偶函数。从 $0$ 积分到变量上限所得的函数为奇函数，
+    所以 $f$ 是奇函数。$g$ 是第二个积分函数与奇函数 $\sin x$ 的复合，也是奇函数。
+
+  \item \textbf{A。} 写 $z=\varphi(x,y)$。在投影区域内部，上向有向面积元为
+    $(-\varphi_x,-\varphi_y,1)\,\mathrm{d}x\,\mathrm{d}y$。
+    这里 $\varphi_x=-x/z$、$\varphi_y=-y/z$，故所求通量为
+    $\displaystyle\iint_D(Px/z+Qy/z)\,\mathrm{d}x\,\mathrm{d}y$。
+
+  \item \textbf{A。} 由 $\ln(2+x)=\ln2+\ln(1+x/2)$，对 $k\ge1$ 有
+    $a_k=(-1)^{k-1}/(k2^k)$。于是 $n a_{2n}=-1/(2\cdot4^n)$（$n\ge1$），
+    加上 $n=0$ 的零项，和为 $-\tfrac12\cdot\tfrac{1/4}{1-1/4}=-1/6$。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{B。} 若 $f'(0)=m$，则 $f$ 在 $0$ 连续，由已知极限得到 $f(0)=0$，
+    所以 $f(x)/x$ 正是导数定义中的差商，极限为 $m$。
+    取 $f(x)=mx$（$x\ne0$）且 $f(0)=1$，可同时排除 A、C。
+    对 D，取 $f(x)=mx+x^2\sin(1/x)$（$x\ne0$）且 $f(0)=0$，
+    则 $f'(0)=m$，但 $f'(x)$ 中的 $-\cos(1/x)$ 使其在 $0$ 处无极限。
+
+  \item \textbf{B。} 三个平面的公共交集是一条直线。
+    因此以三个平面方程组成的线性方程组有解，且解集只有一个自由变量。
+    三个未知量给出系数矩阵的秩为 $3-1=2$。方程组相容，增广矩阵与系数矩阵同秩，
+    所以 $m=n=2$。
+
+  \Needspace{10\baselineskip}
+  \item \textbf{D。} 当 $a=1$ 时 $\alpha_1=\alpha_3$，与任意两个都线性无关矛盾。
+    设非零系数向量 $(p,q,r)$ 满足 $p\alpha_1+q\alpha_2+r\alpha_3=0$。
+    第二、四个分量相减得 $(1-a)(q-r)=0$，故 $q=r$。
+    第一、二个分量给出 $ap+2q=0$ 与 $p+(1+a)q=0$，其中 $q\ne0$。
+    消去 $p$ 得 $a(a+1)=2$，排除 $a=1$ 后得 $a=-2$，从而 $p=q=r$。
+    第三个分量给出 $-p+bq-r=0$，故 $b=2$。
+    代回可见三向量之和为零，且任意两个均不成比例，符合题设。
+
+  \item \textbf{A。} 取 $\alpha$ 与其正交补的一组基形成三维空间的基。
+    在这组基下 $A$ 为 $\operatorname{diag}(0,1,1)$，其任意正整数次幂的迹均为 $2$。
+
+  \item \textbf{B。} 独立性给出 $2X+Y\sim N(-2,10)$、$X-Y\sim N(2,4)$。
+    设 $\Phi$ 为标准正态分布函数，则题设化为
+    $\Phi((a+2)/\sqrt{10})=1-\Phi(-1)=\Phi(1)$。
+    由 $\Phi$ 严格递增，得 $a=-2+\sqrt{10}$。
+
+  \item \textbf{D。} $E(Y\mid X)=(X+1)/2$，因此
+    $\operatorname{Cov}(X,Y)=\operatorname{Cov}(X,E(Y\mid X))=D(X)/2$。
+    由密度积分得 $E(X)=1/3$、$E(X^2)=1/6$，所以协方差为
+    $\tfrac12(1/6-1/9)=1/36$。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{D。} 用 $\lambda$ 表示指数分布的率参数。对 $z\ge0$，
+    利用独立性和对称性，
+    \[
+      P(Z>z)=2P(X>Y+z)
+        =2\int_0^\infty \mathrm{e}^{-\lambda(y+z)}
+                         \lambda\mathrm{e}^{-\lambda y}\,\mathrm{d}y
+        =\mathrm{e}^{-\lambda z}.
+    \]
+    所以 $Z$ 与 $X$ 同分布。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$6$。} 令 $u(x)=\sin x\,\ln(1+ax^2)$。
+    则 $u(x)\to0$，且 $u(x)/x^3\to a$。
+    由 $\mathrm{e}^{u(x)}-1=u(x)(1+o(1))$，原极限为 $a$，得 $a=6$。
+
+  \item \textbf{$5$。} 记 $u=\cos x$、$v=1+x^2$。在 $x=0$ 处，
+    $(u,v)=(1,1)$、$u'=v'=0$、$u''=-1$、$v''=2$。
+    二阶链式法则中含一阶导数 $u',v'$ 的项都消失，故
+    $y''(0)=-f_u(1,1)+2f_v(1,1)=-3+8=5$。
+
+  \item \textbf{$-1/\pi$。} 对 $k\ge1$，由余弦系数公式和分部积分，
+    \[
+      a_k=\frac2\pi\int_0^\pi(x+1)\cos(kx)\,\mathrm{d}x
+          =\frac{2[(-1)^k-1]}{\pi k^2}.
+    \]
+    所以 $a_{2n-1}=-4/[\pi(2n-1)^2]\to0$。
+    由 $\sin t\sim t$ 得 $n^2\sin(a_{2n-1})\to-1/\pi$。
+
+  \item \textbf{$x=\tan(y+\pi/4)-y$。} 令 $u=x+y$，则
+    $\mathrm{d}u/\mathrm{d}x=1+1/u^2$，
+    所以 $\mathrm{d}y/\mathrm{d}u=1/(1+u^2)$。
+    由 $y(1)=0$ 对应 $u=1$，得 $y=\arctan(x+y)-\pi/4$。
+    取经过 $(1,0)$ 且满足 $x+y>0$ 的分支，即得所求隐式解。
+
+  \item \textbf{$[0,+\infty)$。} 令 $M=(\alpha,\beta)$ 为以两向量作列的矩阵。
+    题给不等式等价于 $\det(M^{\mathsf T}AM)\ge0$。
+    由于 $\det A=a$，该行列式为 $a(\det M)^2$。
+    $a\ge0$ 时对一切 $M$ 成立，取 $M=E$ 即知 $a\ge0$ 也是必要条件。
+
+  \item \textbf{$2/3$。} 由条件概率定义，$p>0$ 且
+    $p^3/[1-(1-p)^3]=4/13$。整理得 $3p^2+4p-4=0$，
+    在 $(0,1]$ 内唯一的根是 $p=2/3$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \Needspace{10\baselineskip}
+  \item 先对 $x$ 积分，利用区域关于 $y=0$ 的对称性，
+    \[
+      I=\int_{-1}^1\left[\sqrt{x^2+y^2}\right]_{\sqrt{1-y^2}}^{1}\,\mathrm{d}y
+        =2\int_0^1\bigl(\sqrt{1+y^2}-1\bigr)\,\mathrm{d}y.
+    \]
+    由原函数 $\frac12[y\sqrt{1+y^2}+\ln(y+\sqrt{1+y^2})]$，得到
+    $\boxed{I=\sqrt2+\ln(1+\sqrt2)-2}$。
+
+  \Needspace{14\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $f_x(1,1)=f_y(1,1)=-1$，故
+        $z-1=-(x-1)-(y-1)$，即 $\boxed{T:x+y+z=3}$。
+      \item 投影 $D=\{x\ge0,\ y\ge0,\ x+y\le3\}$。记 $s=x+y\in[0,3]$，
+        则 $0\le xy\le s^2/4$，两端分别在一坐标为零和 $x=y$ 时达到。
+        由 $f=s^3-s^2+3-3sxy$ 得
+        \[
+          \frac{s^3}{4}-s^2+3\le f(x,y)\le s^3-s^2+3.
+        \]
+        上界函数的导数为 $s(3s-2)$，比较区间端点得最大值 $21$，
+        在 $(3,0)$ 与 $(0,3)$ 达到。
+        下界函数的导数为 $s(3s/4-2)$，最小值在 $s=8/3$ 处取得，
+        此时 $x=y=4/3$，所以最小值为 $17/27$。
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $0<x<1$，分别在 $0$ 与 $1$ 处作带拉格朗日余项的泰勒展开，
+        得到 $\xi\in(0,x)$、$\eta\in(x,1)$，使
+        \[
+          \begin{aligned}
+          f(x)&=f(0)+f'(0)x+\tfrac12 f''(\xi)x^2,\\
+          f(x)&=f(1)+f'(1)(x-1)+\tfrac12 f''(\eta)(x-1)^2.
+          \end{aligned}
+        \]
+        两式分别乘 $1-x$ 与 $x$ 后相加。由 $f'(0)=f'(1)$，一次导数项抵消，
+        再利用 $|f''|\le1$，得
+        \[
+          |f(x)-(1-x)f(0)-xf(1)|
+          \le\tfrac12\bigl[(1-x)x^2+x(1-x)^2\bigr]=\frac{x(1-x)}2.
+        \]
+      \item 对第一问的上界积分，由积分的三角不等式得
+        \[
+          \left|\int_0^1 f(x)\,\mathrm{d}x-\frac{f(0)+f(1)}2\right|
+          \le\int_0^1\frac{x(1-x)}2\,\mathrm{d}x=\frac1{12}.
+        \]
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item 取 $L$ 围成的平面圆盘，向上取法向，与题给方向相符。
+    被积向量场的旋度为
+    \[
+      (xz-2x^2,\ 6xy-3yz,\ z^2-2xz).
+    \]
+    在平面 $z=2x-1$ 上，有向面积元是 $(-2,0,1)\,\mathrm{d}x\,\mathrm{d}y$。
+    旋度与该向量点乘得到 $(z-2x)^2=1$。
+    因此由斯托克斯公式，积分等于圆盘在 $xOy$ 平面上的投影面积。
+
+    球心 $(1,0,0)$ 到平面的距离为 $1/\sqrt5$，所以圆盘半径为 $2/\sqrt5$。
+    圆盘的单位法向量与 $z$ 轴正向的夹角余弦为 $1/\sqrt5$，投影面积为
+    $\boxed{4\pi/(5\sqrt5)}$。
+
+  \Needspace{16\baselineskip}
+  \item 由递推系数读出
+    \[
+      A=\begin{pmatrix}-2&0&2\\0&-2&-2\\-6&-3&3\end{pmatrix},
+      \qquad \det(\lambda E-A)=\lambda(\lambda-1)(\lambda+2).
+    \]
+    三个特征值不同，故 $A$ 可对角化。
+    令 $B=A(A+2E)/3$、$C=A(A-E)/6$，它们在 $A$ 的特征基下分别
+    投影到特征值为 $1$ 与 $-2$ 的方向。
+    因此对 $n\ge1$，记 $s=(-2)^n$，有
+    \[
+      A^n=B+sC=
+      \begin{pmatrix}
+        -4-s&-2-s&2\\
+        4+2s&2+2s&-2\\
+        -6&-3&3
+      \end{pmatrix}.
+    \]
+    用 $A^n$ 乘初值列向量 $(-1,0,2)^{\mathsf T}$，得
+    \[
+      \boxed{x_n=8+(-2)^n,\qquad y_n=-8-2(-2)^n,\qquad z_n=12}.
+    \]
+
+  \Needspace{13\baselineskip}
+  \item 令 $M=X_{(n)}$。对 $0<t<\theta$，
+    $P(M\le t)=(t/\theta)^n$，所以密度为 $nt^{n-1}/\theta^n$。
+    由积分得
+    \[
+      E(M)=\frac{n}{n+1}\theta,\qquad E(M^2)=\frac{n}{n+2}\theta^2.
+    \]
+    \begin{enumerate}
+      \item 由 $cE(M)=\theta$，得无偏估计对应 $\boxed{c=(n+1)/n}$。
+      \item $h(c)=c^2E(M^2)-2c\theta E(M)+\theta^2$ 是开口向上的二次函数，
+        最小值在
+        $\displaystyle c=\frac{\theta E(M)}{E(M^2)}=\boxed{\frac{n+2}{n+1}}$
+        处取得。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}
