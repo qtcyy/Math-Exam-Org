@@ -1,0 +1,434 @@
+% 题面来源与版本差异见项目 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2023 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(22)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 求曲线 $y=x\ln\left(\mathrm{e}+\dfrac{1}{x-1}\right)$ 的斜渐近线方程。（\qquad）
+    \choices{$y=x+\mathrm{e}$}{$y=x+\dfrac1{\mathrm e}$}
+            {$y=x$}{$y=x-\dfrac1{\mathrm e}$}
+
+  \item 若微分方程 $y''+ay'+by=0$ 的所有解在 $\mathbb R$ 上均有界，
+    则下列哪项成立？（\qquad）
+    \choices{$a<0,\ b>0$}{$a>0,\ b>0$}
+            {$a=0,\ b>0$}{$a=0,\ b<0$}
+
+  \Needspace{11\baselineskip}
+  \item 设 $y=f(x)$ 由参数方程
+    $\begin{cases}x=2t+|t|,\\y=|t|\sin t\end{cases}$
+    确定。下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.3em]
+      \item $f(x)$ 连续，$f'(0)$ 不存在。
+      \item $f'(0)$ 存在，$f'(x)$ 在 $x=0$ 处不连续。
+      \item $f'(x)$ 连续，$f''(0)$ 不存在。
+      \item $f''(0)$ 存在，$f''(x)$ 在 $x=0$ 处不连续。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item 设 $a_n<b_n$（$n=1,2,\ldots$），且 $\sum_{n=1}^\infty a_n$、$\sum_{n=1}^\infty b_n$
+    均收敛。前一个级数绝对收敛是后一个级数绝对收敛的什么条件？（\qquad）
+    \choices{充分必要条件}{充分非必要条件}{必要非充分条件}{既非充分也非必要条件}
+
+  \Needspace{8\baselineskip}
+  \item 设 $n$ 阶矩阵 $A,B,C$ 满足 $ABC=O$，$E$ 为 $n$ 阶单位矩阵。
+    下列三个分块矩阵的秩依次记为 $r_1,r_2,r_3$。
+    \[
+      \begin{pmatrix}O&A\\BC&E\end{pmatrix},\qquad
+      \begin{pmatrix}AB&C\\O&E\end{pmatrix},\qquad
+      \begin{pmatrix}E&AB\\AB&O\end{pmatrix}.
+    \]
+    下列哪个关系一定成立？（\qquad）
+    \choices{$r_1\le r_2\le r_3$}{$r_1\le r_3\le r_2$}
+            {$r_3\le r_1\le r_2$}{$r_2\le r_1\le r_3$}
+
+  \Needspace{10\baselineskip}
+  \item 下列矩阵中，哪一个不能相似对角化？（\qquad）
+    \choices[0.5em]
+      {$\begin{pmatrix}1&1&a\\0&2&2\\0&0&3\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&a\\1&2&0\\a&0&3\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&a\\0&2&0\\0&0&2\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&a\\0&2&2\\0&0&2\end{pmatrix}$}
+
+  \Needspace{13\baselineskip}
+  \item 已知
+    \[
+      \alpha_1=\begin{pmatrix}1\\2\\3\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}2\\1\\1\end{pmatrix},\quad
+      \beta_1=\begin{pmatrix}2\\5\\9\end{pmatrix},\quad
+      \beta_2=\begin{pmatrix}1\\0\\1\end{pmatrix}.
+    \]
+    若 $\gamma$ 既能由 $\alpha_1,\alpha_2$ 线性表示，也能由 $\beta_1,\beta_2$ 线性表示，
+    则 $\gamma$ 的全体可能取值为哪一项？（\qquad）
+    \choices[0.5em]
+      {$k\begin{pmatrix}3\\3\\4\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}3\\5\\10\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}-1\\1\\2\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}1\\5\\8\end{pmatrix},\ k\in\mathbb R$}
+
+  \Needspace{5\baselineskip}
+  \item 若 $X$ 服从参数为 $1$ 的泊松分布，则 $E(|X-E(X)|)=$（\qquad）
+    \choices{$\dfrac1{\mathrm e}$}{$\dfrac12$}{$\dfrac2{\mathrm e}$}{$1$}
+
+  \Needspace{11\baselineskip}
+  \item 从总体 $N(\mu_1,\sigma^2)$ 和 $N(\mu_2,2\sigma^2)$ 分别抽取简单随机样本
+    $X_1,\ldots,X_n$ 和 $Y_1,\ldots,Y_m$，两组样本独立。记
+    \[
+      \begin{aligned}
+        \overline X&=\frac1n\sum_{i=1}^n X_i,&
+        \overline Y&=\frac1m\sum_{i=1}^m Y_i,\\
+        S_1^2&=\frac1{n-1}\sum_{i=1}^n(X_i-\overline X)^2,&
+        S_2^2&=\frac1{m-1}\sum_{i=1}^m(Y_i-\overline Y)^2 .
+      \end{aligned}
+    \]
+    以下哪项成立？（\qquad）
+    \choices[0.5em]
+      {$\dfrac{S_1^2}{S_2^2}\sim F(n,m)$}
+      {$\dfrac{S_1^2}{S_2^2}\sim F(n-1,m-1)$}
+      {$\dfrac{2S_1^2}{S_2^2}\sim F(n,m)$}
+      {$\dfrac{2S_1^2}{S_2^2}\sim F(n-1,m-1)$}
+
+  \Needspace{7\baselineskip}
+  \item 设 $X_1,X_2$ 为来自 $N(\mu,\sigma^2)$ 的简单随机样本，$\sigma>0$ 为未知参数。
+    若 $\widehat\sigma=a|X_1-X_2|$ 是 $\sigma$ 的无偏估计量，则 $a=$（\qquad）
+    \choices{$\dfrac{\sqrt\pi}{2}$}{$\dfrac{\sqrt{2\pi}}{2}$}
+            {$\sqrt\pi$}{$\sqrt{2\pi}$}
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\begin{enumerate}[resume=questions]
+  \item 当 $x\to0$ 时，若 $f(x)=ax+bx^2+\ln(1+x)$ 与
+    $g(x)=\mathrm{e}^{x^2}-\cos x$ 是等价无穷小，则 $ab=\blank$。
+
+  \item 曲面 $z=x+2y+\ln(1+x^2+y^2)$ 在点 $(0,0,0)$ 处的切平面方程为 $\blank$。
+
+  \item 设 $f$ 是周期为 $2$ 的函数，且在 $[0,1]$ 上有 $f(x)=1-x$。
+    它的余弦展开为 $f(x)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos(n\pi x)$。
+    求 $\displaystyle\sum_{n=1}^\infty a_{2n}=\blank$。
+
+  \item 若连续函数 $f$ 满足 $f(x+2)-f(x)=x$，
+    且 $\displaystyle\int_0^2 f(x)\,\mathrm{d}x=0$，
+    则 $\displaystyle\int_1^3 f(x)\,\mathrm{d}x=\blank$。
+
+  \Needspace{9\baselineskip}
+  \item 已知
+    \[
+      \alpha_1=\begin{pmatrix}1\\0\\1\\1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}-1\\-1\\0\\1\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}0\\1\\-1\\1\end{pmatrix},\quad
+      \beta=\begin{pmatrix}1\\1\\1\\-1\end{pmatrix}.
+    \]
+    令 $\gamma=k_1\alpha_1+k_2\alpha_2+k_3\alpha_3$。
+    若 $\gamma^{\mathsf T}\alpha_i=\beta^{\mathsf T}\alpha_i$（$i=1,2,3$），
+    则 $k_1^2+k_2^2+k_3^2=\blank$。
+
+  \item 随机变量 $X,Y$ 相互独立，且 $X\sim B(1,1/3)$、$Y\sim B(2,1/2)$，
+    则 $P\{X=Y\}=\blank$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）曲线 $y=y(x)$（$x>0$）经过 $(1,2)$。
+    曲线上任一点 $(x,y)$ 到 $y$ 轴的距离等于该点处切线在 $y$ 轴上的截距。
+    \begin{enumerate}
+      \item 求 $y(x)$。
+      \item 求 $f(x)=\displaystyle\int_1^x y(t)\,\mathrm{d}t$ 在 $(0,+\infty)$ 上的最大值。
+    \end{enumerate}
+
+  \item （12 分）求函数 $f(x,y)=(y-x^2)(y-x^3)$ 的极值。
+
+  \Needspace{8\baselineskip}
+  \item （12 分）有界区域 $\Omega$ 由柱面 $x^2+y^2=1$ 与平面 $z=0$、$x+z=1$ 围成。
+    取 $\Omega$ 边界曲面的外侧为 $\Sigma$，计算
+    \[
+      I=\iint_\Sigma 2xz\,\mathrm{d}y\,\mathrm{d}z+
+        xz\cos y\,\mathrm{d}z\,\mathrm{d}x+3yz\sin x\,\mathrm{d}x\,\mathrm{d}y.
+    \]
+
+  \Needspace{9\baselineskip}
+  \item （12 分）设 $f$ 在 $[-a,a]$ 上具有连续的二阶导数。证明
+    \begin{enumerate}
+      \item 若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使
+        $f''(\xi)=\dfrac{f(a)+f(-a)}{a^2}$。
+      \item 若 $f$ 在 $(-a,a)$ 内取得极值，则存在 $\eta\in(-a,a)$，使
+        $\left|f''(\eta)\right|\ge\dfrac{|f(a)-f(-a)|}{2a^2}$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （12 分）设二次型
+    \[
+      \begin{aligned}
+        f(x_1,x_2,x_3)&=x_1^2+2x_2^2+2x_3^2+2x_1x_2-2x_1x_3,\\
+        g(y_1,y_2,y_3)&=y_1^2+y_2^2+y_3^2+2y_2y_3 .
+      \end{aligned}
+    \]
+    \begin{enumerate}
+      \item 求一个将 $f$ 化为 $g$ 的可逆变换 $\boldsymbol x=P\boldsymbol y$。
+      \item 能否通过正交变换 $\boldsymbol x=Q\boldsymbol y$ 将 $f$ 化为 $g$？
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （12 分）二维随机变量 $(X,Y)$ 的联合概率密度为
+    \[
+      f(x,y)=\begin{cases}
+        \dfrac{2}{\pi}(x^2+y^2),& x^2+y^2\le1,\\[0.3em]
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $X,Y$ 的协方差。
+      \item 判断 $X,Y$ 是否相互独立。
+      \item 求 $Z=X^2+Y^2$ 的概率密度。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{solution}{question}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.9em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,itemsep=0.35em}
+
+\section*{一、选择题}
+
+\begin{enumerate}[series=solutions]
+  \item \textbf{B。} 当 $x\to\pm\infty$ 时，$y/x\to\ln\mathrm e=1$。
+    再由 $\ln(1+u)\sim u$（$u\to0$），
+    \[
+      y-x=x\ln\left(1+\frac{1}{\mathrm e(x-1)}\right)\longrightarrow\frac{1}{\mathrm e}.
+    \]
+    因此斜渐近线为 $y=x+1/\mathrm e$。
+
+  \item \textbf{C。} 特征方程为 $r^2+ar+b=0$。
+    若有非零实根，指数解会在某个无穷远方向发散；若两个根都是 $0$，则有无界解 $y=x$。
+    对一对共轭根 $\alpha\pm\mathrm i\beta$（$\beta\ne0$），通解为
+    $\mathrm{e}^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)$。
+    所有解在整个实轴上均有界，当且仅当 $\alpha=0$，即 $a=0,b=\beta^2>0$。
+
+  \item \textbf{C。} 当 $t<0$ 时 $x=t$、$f(x)=-x\sin x$；
+    当 $t\ge0$ 时 $x=3t$、$f(x)=\frac{x}{3}\sin\frac{x}{3}$。
+    由 $f(0)=0$ 得 $f'(0)=0$。分别对两段求导可见
+    $f'(x)$ 在两侧都趋于 $0$，所以它连续。
+    但当 $x\to0^-$ 时 $f'(x)/x\to-2$，当 $x\to0^+$ 时 $f'(x)/x\to2/9$，
+    因此 $f''(0)$ 不存在。
+
+  \item \textbf{A。} 因为两个级数都收敛，$\sum_{n=1}^{\infty}(b_n-a_n)$ 收敛。
+    它的各项为正，所以也绝对收敛。
+    将 $\sum a_n$ 与这个绝对收敛级数相加得到 $\sum b_n$，
+    将 $\sum b_n$ 减去它又得到 $\sum a_n$，因此两者的绝对收敛性等价。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{B。} 对第一个矩阵，从上方分块行减去 $A$ 左乘下方分块行，
+    得到上方两个零块，故 $r_1=n$。
+    对第二个矩阵，以同样方式用 $C$ 消去右上块，得 $r_2=n+r(AB)$。
+    将第三个矩阵的左下块和右上块依次消去，剩下对角块 $E,-(AB)^2$，
+    所以 $r_3=n+r((AB)^2)$。由 $0\le r((AB)^2)\le r(AB)$，得 $r_1\le r_3\le r_2$。
+
+  \item \textbf{D。} A 有三个不同的特征值，B 是实对称矩阵，均可对角化。
+    C 与 D 的特征值都是 $1,2,2$。分别减去 $2E$ 后，
+    C 的秩为 $1$，D 的秩为 $2$。因此 C 的特征值 $2$ 有二维特征空间，
+    D 的特征值 $2$ 只有一维特征空间，故 D 不能相似对角化。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{D。} 两组向量各张成一个平面。它们的法向量分别可取
+    $(-1,5,-3)^{\mathsf T}$ 与 $(5,7,-5)^{\mathsf T}$，由各组两个向量的叉积得到。
+    两法向量不平行，交集是一条过原点的直线。
+    向量 $(1,5,8)^{\mathsf T}$ 与两个法向量都垂直，故交集恰为它的所有实数倍。
+
+  \item \textbf{C。} $E(X)=1$，且泊松变量只取非负整数。
+    对 $X\ge1$，$|X-1|=X-1$；对 $X=0$，两者相差 $2$。
+    所以 $E(|X-1|)=E(X-1)+2P(X=0)=2/\mathrm e$。
+
+  \Needspace{8\baselineskip}
+  \item \textbf{D。} 正态总体的样本方差满足
+    \[
+      \frac{(n-1)S_1^2}{\sigma^2}\sim\chi^2_{n-1},\qquad
+      \frac{(m-1)S_2^2}{2\sigma^2}\sim\chi^2_{m-1}.
+    \]
+    两组样本独立，上述统计量也独立。
+    分别除以各自的自由度后取比，得到 $2S_1^2/S_2^2\sim F(n-1,m-1)$。
+
+  \item \textbf{A。} 由独立性，$X_1-X_2\sim N(0,2\sigma^2)$。
+    标准正态变量 $U$ 满足 $E|U|=\sqrt{2/\pi}$，故
+    $E|X_1-X_2|=\sqrt2\sigma E|U|=2\sigma/\sqrt\pi$。
+    令 $E(\widehat\sigma)=\sigma$，得 $a=\sqrt\pi/2$。
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+
+\begin{enumerate}[resume=solutions]
+  \item \textbf{$-2$。} 当 $x\to0$ 时，
+    $f(x)=(a+1)x+(b-\frac12)x^2+O(x^3)$，
+    $g(x)=\frac32x^2+O(x^4)$。
+    要使 $f(x)/g(x)\to1$，须 $a=-1,\ b-\frac12=\frac32$，
+    所以 $b=2$、$ab=-2$。
+
+  \item \textbf{$z=x+2y$。} 将曲面写作 $z=h(x,y)$，则在原点
+    $h_x(0,0)=1$、$h_y(0,0)=2$。切平面是 $h$ 的一次线性近似 $z=x+2y$。
+
+  \item \textbf{$0$。} $f$ 由余弦级数表示，因此是偶函数。
+    利用余弦系数公式并分部积分，对 $n\ge1$ 有
+    \[
+      a_n=2\int_0^1(1-x)\cos(n\pi x)\,\mathrm{d}x
+          =\frac{2[1-(-1)^n]}{n^2\pi^2}.
+    \]
+    每个偶数下标的系数都为零，所以所求和为零。
+
+  \item \textbf{$1/2$。} 由 $\int_0^2f(x)\,\mathrm{d}x=0$，
+    \[
+      \int_1^3f(x)\,\mathrm{d}x
+        =\int_2^3f(x)\,\mathrm{d}x-\int_0^1f(x)\,\mathrm{d}x
+        =\int_0^1[f(x+2)-f(x)]\,\mathrm{d}x=\frac12.
+    \]
+
+  \item \textbf{$11/9$。} $\alpha_1,\alpha_2,\alpha_3$ 两两正交，模的平方均为 $3$，
+    因此 $3k_i=\beta^{\mathsf T}\alpha_i$。三个内积依次为 $1,-3,1$，
+    故 $(k_1,k_2,k_3)=(1/3,-1,1/3)$，平方和为 $11/9$。
+
+  \item \textbf{$1/3$。} 两变量相等只可能同时取 $0$ 或同时取 $1$。
+    由独立性，所求概率为 $\frac23\cdot\frac14+\frac13\cdot\frac12=\frac13$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{三、解答题}
+
+\begin{enumerate}[resume=solutions]
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 切线与 $y$ 轴交于纵坐标 $y-xy'$ 处。因 $x>0$，题设给出 $y-xy'=x$，
+        即 $(y/x)'=-1/x$。积分并代入 $y(1)=2$，得 $\boxed{y(x)=x(2-\ln x)}$。
+      \item 由 $f'(x)=x(2-\ln x)$，$f$ 在 $(0,\mathrm e^2)$ 上递增，
+        在 $(\mathrm e^2,+\infty)$ 上递减。最大值为
+        \[
+          f(\mathrm e^2)=\int_1^{\mathrm e^2}t(2-\ln t)\,\mathrm{d}t
+            =\left[\frac{t^2}{4}(5-2\ln t)\right]_1^{\mathrm e^2}
+            =\boxed{\frac{\mathrm e^4-5}{4}}.
+        \]
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item 令 $m(x)=(x^2+x^3)/2$、$d(x)=x^2-x^3$，则
+    \[
+      f(x,y)=[y-m(x)]^2-\frac14d(x)^2.
+    \]
+    驻点必须满足 $y=m(x)$ 以及 $d(x)d'(x)=0$。
+    由 $d'(x)=x(2-3x)$，候选点为 $(0,0)$、$(1,1)$ 与 $(2/3,10/27)$。
+
+    在前两个点附近，沿 $y=m(x)$ 可取得负值，固定 $x$ 改变 $y$ 又可取得正值，
+    它们都不是极值点。在 $x=2/3$ 附近，$d(x)>0$，且 $d$ 在该点取得严格局部最大值，
+    所以 $-d(x)^2/4$ 在该点取得严格局部最小值。
+    再加上非负项 $[y-m(x)]^2$，得唯一的极小值
+    $\boxed{f(2/3,10/27)=-4/729}$。函数没有极大值。
+
+  \Needspace{12\baselineskip}
+  \item 由高斯公式，
+    \[
+      I=\iiint_\Omega(2z-xz\sin y+3y\sin x)\,\mathrm{d}V,\qquad
+      \Omega=\{x^2+y^2\le1,\ 0\le z\le1-x\}.
+    \]
+    区域关于 $y=0$ 对称，后两项对 $y$ 为奇函数，故只需积分 $2z$。
+    先对 $z$ 积分，得到
+    \[
+      I=\iint_{x^2+y^2\le1}(1-x)^2\,\mathrm{d}x\,\mathrm{d}y
+        =\pi+\int_0^{2\pi}\cos^2\theta\,\mathrm{d}\theta\int_0^1 r^3\,\mathrm{d}r
+        =\boxed{\frac{5\pi}{4}}.
+    \]
+
+  \Needspace{15\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $a,-a$ 分别在 $0$ 处作带拉格朗日余项的二阶泰勒展开。
+        因 $f(0)=0$，相加消去一次项，得到
+        \[
+          f(a)+f(-a)=\frac{a^2}{2}\bigl[f''(\xi_+)+f''(\xi_-)\bigr],
+          \qquad \xi_+\in(0,a),\quad \xi_-\in(-a,0).
+        \]
+        由 $f''$ 连续，两数的平均值是 $f''$ 在二点之间某处的值，结论成立。
+      \item 设 $c\in(-a,a)$ 是极值点，则 $f'(c)=0$。
+        在 $c$ 处对 $f(a),f(-a)$ 分别作泰勒展开后相减，得到
+        \[
+          f(a)-f(-a)
+          =\tfrac12 f''(u)(a-c)^2-\tfrac12 f''(v)(a+c)^2,
+          \quad u\in(c,a),\quad v\in(-a,c).
+        \]
+        令 $\eta$ 为 $u,v$ 中使 $|f''|$ 较大的点，则
+        $|f(a)-f(-a)|\le(a^2+c^2)|f''(\eta)|\le2a^2|f''(\eta)|$，得所证结论。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 配方可得 $f=(x_1+x_2-x_3)^2+(x_2+x_3)^2$，
+        而 $g=y_1^2+(y_2+y_3)^2$。
+        取 $x_1=y_1-y_2+y_3$、$x_2=y_2$、$x_3=y_3$，即
+        \[
+          P=\begin{pmatrix}1&-1&1\\0&1&0\\0&0&1\end{pmatrix}.
+        \]
+        因 $\det P=1$，变换可逆，代入恰得 $g$。
+      \item $f$ 的矩阵对角元为 $1,2,2$，迹为 $5$；$g$ 的矩阵迹为 $3$。
+        若能经正交变换相互转化，两矩阵会因 $Q^{\mathsf T}=Q^{-1}$ 而相似，迹应相同。
+        因此这种正交变换不存在。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 由密度的轴对称性，$E(X)=E(Y)=E(XY)=0$，
+        所以 $\operatorname{Cov}(X,Y)=0$。
+      \item $P(X>3/4)$ 与 $P(Y>3/4)$ 都为正，因为各自事件在圆内都有正面积。
+        但若同时满足 $X>3/4$、$Y>3/4$，则 $X^2+Y^2>9/8$，超出密度的支撑范围。
+        因此联合概率为零，与两个边缘概率的乘积不等，故 $X,Y$ 不独立。
+      \item 当 $0<z<1$ 时，$\{X^2+Y^2\le z\}$ 对应半径为 $\sqrt z$ 的圆盘。
+        由极坐标变换，
+        \[
+          F_Z(z)=\int_0^{2\pi}\int_0^{\sqrt z}\frac{2}{\pi}r^3\,\mathrm{d}r\,\mathrm{d}\theta=z^2.
+        \]
+        分布函数在 $z\le0$ 时为 $0$、在 $z\ge1$ 时为 $1$，并在端点连续。
+        故密度为 $f_Z(z)=\begin{cases}2z,&0<z<1,\\0,&\text{其他}.\end{cases}$
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,212 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../preamble.tex}
+
+\title{2023 年考研数学（一）做题本}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{一、选择题}
+第 1--10 题，每题 5 分，共 50 分。每题只有一个选项符合要求。
+
+\setlength{\draftspace}{25mm}
+
+\begin{enumerate}[series=questions]
+  \begin{practicequestion} 求曲线 $y=x\ln\left(\mathrm{e}+\dfrac{1}{x-1}\right)$ 的斜渐近线方程。（\qquad）
+    \choices{$y=x+\mathrm{e}$}{$y=x+\dfrac1{\mathrm e}$}
+            {$y=x$}{$y=x-\dfrac1{\mathrm e}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 若微分方程 $y''+ay'+by=0$ 的所有解在 $\mathbb R$ 上均有界，
+    则下列哪项成立？（\qquad）
+    \choices{$a<0,\ b>0$}{$a>0,\ b>0$}
+            {$a=0,\ b>0$}{$a=0,\ b<0$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $y=f(x)$ 由参数方程
+    $\begin{cases}x=2t+|t|,\\y=|t|\sin t\end{cases}$
+    确定。下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.3em]
+      \item $f(x)$ 连续，$f'(0)$ 不存在。
+      \item $f'(0)$ 存在，$f'(x)$ 在 $x=0$ 处不连续。
+      \item $f'(x)$ 连续，$f''(0)$ 不存在。
+      \item $f''(0)$ 存在，$f''(x)$ 在 $x=0$ 处不连续。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $a_n<b_n$（$n=1,2,\ldots$），且 $\sum_{n=1}^\infty a_n$、$\sum_{n=1}^\infty b_n$
+    均收敛。前一个级数绝对收敛是后一个级数绝对收敛的什么条件？（\qquad）
+    \choices{充分必要条件}{充分非必要条件}{必要非充分条件}{既非充分也非必要条件}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $n$ 阶矩阵 $A,B,C$ 满足 $ABC=O$，$E$ 为 $n$ 阶单位矩阵。
+    下列三个分块矩阵的秩依次记为 $r_1,r_2,r_3$。
+    \[
+      \begin{pmatrix}O&A\\BC&E\end{pmatrix},\qquad
+      \begin{pmatrix}AB&C\\O&E\end{pmatrix},\qquad
+      \begin{pmatrix}E&AB\\AB&O\end{pmatrix}.
+    \]
+    下列哪个关系一定成立？（\qquad）
+    \choices{$r_1\le r_2\le r_3$}{$r_1\le r_3\le r_2$}
+            {$r_3\le r_1\le r_2$}{$r_2\le r_1\le r_3$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 下列矩阵中，哪一个不能相似对角化？（\qquad）
+    \choices[0.5em]
+      {$\begin{pmatrix}1&1&a\\0&2&2\\0&0&3\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&a\\1&2&0\\a&0&3\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&a\\0&2&0\\0&0&2\end{pmatrix}$}
+      {$\begin{pmatrix}1&1&a\\0&2&2\\0&0&2\end{pmatrix}$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知
+    \[
+      \alpha_1=\begin{pmatrix}1\\2\\3\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}2\\1\\1\end{pmatrix},\quad
+      \beta_1=\begin{pmatrix}2\\5\\9\end{pmatrix},\quad
+      \beta_2=\begin{pmatrix}1\\0\\1\end{pmatrix}.
+    \]
+    若 $\gamma$ 既能由 $\alpha_1,\alpha_2$ 线性表示，也能由 $\beta_1,\beta_2$ 线性表示，
+    则 $\gamma$ 的全体可能取值为哪一项？（\qquad）
+    \choices[0.5em]
+      {$k\begin{pmatrix}3\\3\\4\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}3\\5\\10\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}-1\\1\\2\end{pmatrix},\ k\in\mathbb R$}
+      {$k\begin{pmatrix}1\\5\\8\end{pmatrix},\ k\in\mathbb R$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 若 $X$ 服从参数为 $1$ 的泊松分布，则 $E(|X-E(X)|)=$（\qquad）
+    \choices{$\dfrac1{\mathrm e}$}{$\dfrac12$}{$\dfrac2{\mathrm e}$}{$1$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 从总体 $N(\mu_1,\sigma^2)$ 和 $N(\mu_2,2\sigma^2)$ 分别抽取简单随机样本
+    $X_1,\ldots,X_n$ 和 $Y_1,\ldots,Y_m$，两组样本独立。记
+    \[
+      \begin{aligned}
+        \overline X&=\frac1n\sum_{i=1}^n X_i,&
+        \overline Y&=\frac1m\sum_{i=1}^m Y_i,\\
+        S_1^2&=\frac1{n-1}\sum_{i=1}^n(X_i-\overline X)^2,&
+        S_2^2&=\frac1{m-1}\sum_{i=1}^m(Y_i-\overline Y)^2 .
+      \end{aligned}
+    \]
+    以下哪项成立？（\qquad）
+    \choices[0.5em]
+      {$\dfrac{S_1^2}{S_2^2}\sim F(n,m)$}
+      {$\dfrac{S_1^2}{S_2^2}\sim F(n-1,m-1)$}
+      {$\dfrac{2S_1^2}{S_2^2}\sim F(n,m)$}
+      {$\dfrac{2S_1^2}{S_2^2}\sim F(n-1,m-1)$}
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $X_1,X_2$ 为来自 $N(\mu,\sigma^2)$ 的简单随机样本，$\sigma>0$ 为未知参数。
+    若 $\widehat\sigma=a|X_1-X_2|$ 是 $\sigma$ 的无偏估计量，则 $a=$（\qquad）
+    \choices{$\dfrac{\sqrt\pi}{2}$}{$\dfrac{\sqrt{2\pi}}{2}$}
+            {$\sqrt\pi$}{$\sqrt{2\pi}$}
+  \end{practicequestion}
+\end{enumerate}
+
+\section*{二、填空题}
+第 11--16 题，每题 5 分，共 30 分。
+
+\setlength{\draftspace}{22mm}
+
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} 当 $x\to0$ 时，若 $f(x)=ax+bx^2+\ln(1+x)$ 与
+    $g(x)=\mathrm{e}^{x^2}-\cos x$ 是等价无穷小，则 $ab=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 曲面 $z=x+2y+\ln(1+x^2+y^2)$ 在点 $(0,0,0)$ 处的切平面方程为 $\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 设 $f$ 是周期为 $2$ 的函数，且在 $[0,1]$ 上有 $f(x)=1-x$。
+    它的余弦展开为 $f(x)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos(n\pi x)$。
+    求 $\displaystyle\sum_{n=1}^\infty a_{2n}=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 若连续函数 $f$ 满足 $f(x+2)-f(x)=x$，
+    且 $\displaystyle\int_0^2 f(x)\,\mathrm{d}x=0$，
+    则 $\displaystyle\int_1^3 f(x)\,\mathrm{d}x=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 已知
+    \[
+      \alpha_1=\begin{pmatrix}1\\0\\1\\1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}-1\\-1\\0\\1\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}0\\1\\-1\\1\end{pmatrix},\quad
+      \beta=\begin{pmatrix}1\\1\\1\\-1\end{pmatrix}.
+    \]
+    令 $\gamma=k_1\alpha_1+k_2\alpha_2+k_3\alpha_3$。
+    若 $\gamma^{\mathsf T}\alpha_i=\beta^{\mathsf T}\alpha_i$（$i=1,2,3$），
+    则 $k_1^2+k_2^2+k_3^2=\blank$。
+  \end{practicequestion}
+
+  \begin{practicequestion} 随机变量 $X,Y$ 相互独立，且 $X\sim B(1,1/3)$、$Y\sim B(2,1/2)$，
+    则 $P\{X=Y\}=\blank$。
+  \end{practicequestion}
+\end{enumerate}
+
+\Needspace{10cm}
+\section*{三、解答题}
+第 17--22 题，共 70 分。请写出必要的说明、推导或证明。
+
+\setlength{\draftspace}{65mm}
+
+\begin{enumerate}[resume=questions]
+  \begin{practicequestion} （10 分）曲线 $y=y(x)$（$x>0$）经过 $(1,2)$。
+    曲线上任一点 $(x,y)$ 到 $y$ 轴的距离等于该点处切线在 $y$ 轴上的截距。
+    \begin{enumerate}
+      \item 求 $y(x)$。
+      \item 求 $f(x)=\displaystyle\int_1^x y(t)\,\mathrm{d}t$ 在 $(0,+\infty)$ 上的最大值。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）求函数 $f(x,y)=(y-x^2)(y-x^3)$ 的极值。
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）有界区域 $\Omega$ 由柱面 $x^2+y^2=1$ 与平面 $z=0$、$x+z=1$ 围成。
+    取 $\Omega$ 边界曲面的外侧为 $\Sigma$，计算
+    \[
+      I=\iint_\Sigma 2xz\,\mathrm{d}y\,\mathrm{d}z+
+        xz\cos y\,\mathrm{d}z\,\mathrm{d}x+3yz\sin x\,\mathrm{d}x\,\mathrm{d}y.
+    \]
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设 $f$ 在 $[-a,a]$ 上具有连续的二阶导数。证明
+    \begin{enumerate}
+      \item 若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使
+        $f''(\xi)=\dfrac{f(a)+f(-a)}{a^2}$。
+      \item 若 $f$ 在 $(-a,a)$ 内取得极值，则存在 $\eta\in(-a,a)$，使
+        $\left|f''(\eta)\right|\ge\dfrac{|f(a)-f(-a)|}{2a^2}$。
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）设二次型
+    \[
+      \begin{aligned}
+        f(x_1,x_2,x_3)&=x_1^2+2x_2^2+2x_3^2+2x_1x_2-2x_1x_3,\\
+        g(y_1,y_2,y_3)&=y_1^2+y_2^2+y_3^2+2y_2y_3 .
+      \end{aligned}
+    \]
+    \begin{enumerate}
+      \item 求一个将 $f$ 化为 $g$ 的可逆变换 $\boldsymbol x=P\boldsymbol y$。
+      \item 能否通过正交变换 $\boldsymbol x=Q\boldsymbol y$ 将 $f$ 化为 $g$？
+    \end{enumerate}
+  \end{practicequestion}
+
+  \begin{practicequestion} （12 分）二维随机变量 $(X,Y)$ 的联合概率密度为
+    \[
+      f(x,y)=\begin{cases}
+        \dfrac{2}{\pi}(x^2+y^2),& x^2+y^2\le1,\\[0.3em]
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $X,Y$ 的协方差。
+      \item 判断 $X,Y$ 是否相互独立。
+      \item 求 $Z=X^2+Y^2$ 的概率密度。
+    \end{enumerate}
+  \end{practicequestion}
+\end{enumerate}
+
+\end{document}
