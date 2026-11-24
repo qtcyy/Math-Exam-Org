@@ -1,0 +1,389 @@
+% 题面以新东方图版为底本，题源校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2017 年全国硕士研究生入学统一考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 若函数
+    \[
+      f(x)=\begin{cases}
+        \dfrac{1-\cos\sqrt{x}}{ax},&x>0,\\
+        b,&x\le0
+      \end{cases}
+    \]
+    在 $x=0$ 处连续，则（\qquad）
+    \choices{$ab=\dfrac12$}{$ab=-\dfrac12$}{$ab=0$}{$ab=2$}
+
+  \item 二元函数 $z=xy(3-x-y)$ 的极值点是（\qquad）
+    \choices{$(0,0)$}{$(0,3)$}{$(3,0)$}{$(1,1)$}
+
+  \Needspace{6\baselineskip}
+  \item 设 $f(x)$ 可导，且 $f(x)f'(x)>0$，则（\qquad）
+    \choices{$f(1)>f(-1)$}{$f(1)<f(-1)$}
+            {$|f(1)|>|f(-1)|$}{$|f(1)|<|f(-1)|$}
+
+  \Needspace{7\baselineskip}
+  \item 若级数 $\displaystyle\sum_{n=2}^{\infty}
+    \left[\sin\frac1n-k\ln\left(1-\frac1n\right)\right]$ 收敛，则 $k=$（\qquad）
+    \choices{$1$}{$2$}{$-1$}{$-2$}
+
+  \Needspace{6\baselineskip}
+  \item 设 $\alpha$ 为 $n$ 维单位列向量，$E$ 为 $n$ 阶单位矩阵，则（\qquad）
+    \choices{$E-\alpha\alpha^{\mathsf T}$ 不可逆}{$E+\alpha\alpha^{\mathsf T}$ 不可逆}
+            {$E+2\alpha\alpha^{\mathsf T}$ 不可逆}{$E-2\alpha\alpha^{\mathsf T}$ 不可逆}
+
+  \Needspace{10\baselineskip}
+  \item 设
+    \[
+      A=\begin{pmatrix}2&0&0\\0&2&1\\0&0&1\end{pmatrix},\qquad
+      B=\begin{pmatrix}2&1&0\\0&2&0\\0&0&1\end{pmatrix},\qquad
+      C=\begin{pmatrix}1&0&0\\0&2&0\\0&0&2\end{pmatrix},
+    \]
+    则（\qquad）
+    \choices{$A$ 与 $C$ 相似，$B$ 与 $C$ 相似}
+            {$A$ 与 $C$ 相似，$B$ 与 $C$ 不相似}
+            {$A$ 与 $C$ 不相似，$B$ 与 $C$ 相似}
+            {$A$ 与 $C$ 不相似，$B$ 与 $C$ 不相似}
+
+  \Needspace{6\baselineskip}
+  \item 设 $A,B,C$ 为三个随机事件，且 $A$ 与 $C$ 相互独立，$B$ 与 $C$ 相互独立。
+    则 $A\cup B$ 与 $C$ 相互独立的充分必要条件是（\qquad）
+    \choices{$A$ 与 $B$ 相互独立}{$A$ 与 $B$ 互不相容}
+            {$AB$ 与 $C$ 相互独立}{$AB$ 与 $C$ 互不相容}
+
+  \Needspace{8\baselineskip}
+  \item 设 $X_1,\ldots,X_n$（$n\ge2$）为来自总体 $N(\mu,1)$ 的简单随机样本，
+    记 $\displaystyle\overline X=\frac1n\sum_{i=1}^nX_i$。下列结论中不正确的是（\qquad）
+    \choices[0.4em]{$\displaystyle\sum_{i=1}^n(X_i-\mu)^2$ 服从 $\chi^2$ 分布}
+                    {$2(X_n-X_1)^2$ 服从 $\chi^2$ 分布}
+                    {$\displaystyle\sum_{i=1}^n(X_i-\overline X)^2$ 服从 $\chi^2$ 分布}
+                    {$n(\overline X-\mu)^2$ 服从 $\chi^2$ 分布}
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\int_{-\pi}^{\pi}\left(\sin^3x+\sqrt{\pi^2-x^2}\right)\mathrm dx=\blank$。
+
+  \item 差分方程 $y_{t+1}-2y_t=2^t$ 的通解 $y_t=\blank$。
+
+  \item 某产品的平均成本为 $\overline C(Q)=1+\mathrm e^{-Q}$，其中 $Q$ 为产量。
+    则边际成本为 \blank。
+
+  \item 设 $f(x,y)$ 具有一阶连续偏导数，且
+    \[
+      \mathrm df(x,y)=y\mathrm e^y\,\mathrm dx+x(1+y)\mathrm e^y\,\mathrm dy,\qquad
+      f(0,0)=0.
+    \]
+    则 $f(x,y)=\blank$。
+
+  \Needspace{6\baselineskip}
+  \item 设 $A=\begin{pmatrix}1&0&1\\1&1&2\\0&1&1\end{pmatrix}$，
+    $\alpha_1,\alpha_2,\alpha_3$ 为线性无关的三维列向量。
+    则向量组 $A\alpha_1,A\alpha_2,A\alpha_3$ 的秩为 \blank。
+
+  \item 设随机变量 $X$ 的概率分布为 $P(X=-2)=1/2$、$P(X=1)=a$、$P(X=3)=b$。
+    若 $E(X)=0$，则 $D(X)=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求极限
+    \[
+      \lim_{x\to0^+}\frac{\displaystyle\int_0^x\sqrt{x-t}\,\mathrm e^t\,\mathrm dt}{\sqrt{x^3}}.
+    \]
+
+  \Needspace{7\baselineskip}
+  \item （10 分）计算积分
+    \[
+      \iint_D\frac{y^3}{(1+x^2+y^4)^2}\,\mathrm dx\,\mathrm dy,
+    \]
+    其中 $D$ 是第一象限中以曲线 $y=\sqrt x$ 与 $x$ 轴为边界的无界区域。
+
+  \item （10 分）求极限
+    $\displaystyle\lim_{n\to\infty}\sum_{k=1}^n\frac{k}{n^2}\ln\left(1+\frac{k}{n}\right)$。
+
+  \item （10 分）已知方程 $\displaystyle\frac1{\ln(1+x)}-\frac1x=k$
+    在区间 $(0,1)$ 内有实根，确定常数 $k$ 的取值范围。
+
+  \Needspace{10\baselineskip}
+  \item （10 分）设 $a_0=1$，$a_1=0$，
+    $\displaystyle a_{n+1}=\frac{na_n+a_{n-1}}{n+1}$（$n=1,2,\ldots$），
+    $S(x)$ 为幂级数 $\displaystyle\sum_{n=0}^{\infty}a_nx^n$ 的和函数。
+    \begin{enumerate}
+      \item 证明该幂级数的收敛半径不小于 $1$。
+      \item 证明 $(1-x)S'(x)-xS(x)=0$（$x\in(-1,1)$），并求 $S(x)$ 的表达式。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （11 分）设三阶矩阵 $A=(\alpha_1,\alpha_2,\alpha_3)$ 有三个不同的特征值，
+    且 $\alpha_3=\alpha_1+2\alpha_2$。
+    \begin{enumerate}
+      \item 证明 $r(A)=2$。
+      \item 若 $\beta=\alpha_1+\alpha_2+\alpha_3$，求方程组 $Ax=\beta$ 的解。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设二次型
+    \[
+      f(x_1,x_2,x_3)=2x_1^2-x_2^2+ax_3^2+2x_1x_2-8x_1x_3+2x_2x_3
+    \]
+    在正交变换 $x=Qy$ 下的标准形为 $\lambda_1y_1^2+\lambda_2y_2^2$。
+    求 $a$ 的值及一个正交矩阵 $Q$。
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设随机变量 $X,Y$ 相互独立，且 $P(X=0)=P(X=2)=1/2$，$Y$ 的概率密度为
+    \[
+      f(y)=\begin{cases}
+        2y,&0<y<1,\\
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $P(Y\le E(Y))$。
+      \item 求 $Z=X+Y$ 的概率密度。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item （11 分）某工程师为了了解一台天平的精度，用该天平对一个已知质量为 $\mu$ 的物体称量 $n$ 次。
+    测量结果 $X_1,\ldots,X_n$ 相互独立，且均服从 $N(\mu,\sigma^2)$。
+    工程师记录各次测量的绝对误差 $Z_i=|X_i-\mu|$（$i=1,\ldots,n$），用 $Z_1,\ldots,Z_n$ 估计 $\sigma$。
+    \begin{enumerate}
+      \item 求 $Z_1$ 的概率密度。
+      \item 利用一阶矩求 $\sigma$ 的矩估计量。
+      \item 求 $\sigma$ 的最大似然估计量。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{A。}
+    $x$ 从右侧趋于 $0$ 时，$(1-\cos\sqrt{x})/x\to1/2$，故右极限为 $1/(2a)$。
+    连续要求此极限等于 $f(0)=b$，所以 $ab=1/2$。
+
+  \item \textbf{D。}
+    令 $z_x=y(3-2x-y)$ 和 $z_y=x(3-x-2y)$ 同时为零，得到四个候选点。
+    海森矩阵的对角元为 $-2y$ 与 $-2x$，非对角元为 $3-2x-2y$。
+    在 $(1,1)$ 处行列式为 $3$，且 $z_{xx}=-2$，故为极大值点。
+    其余三处行列式均为 $-9$，都是鞍点。
+
+  \item \textbf{C。}
+    $\bigl(f(x)^2\bigr)'=2f(x)f'(x)>0$，所以 $f(1)^2>f(-1)^2$。
+    两边取非负平方根即可。
+
+  \item \textbf{C。}
+    $\sin(1/n)=1/n+O(n^{-3})$，而 $\ln(1-1/n)=-1/n+O(n^{-2})$。
+    通项为 $(1+k)/n+O(n^{-2})$，误差项可绝对求和。
+    由调和级数发散知，一次项系数必须为零，因此 $k=-1$。
+
+  \item \textbf{A。}
+    $\alpha\alpha^{\mathsf T}$ 把 $\alpha$ 映为自身，把与 $\alpha$ 正交的向量映为零。
+    所以 $E+c\alpha\alpha^{\mathsf T}$ 在 $\alpha$ 方向的特征值为 $1+c$，
+    在正交补上的特征值均为 $1$。只有 $c=-1$ 时不可逆。
+
+  \item \textbf{B。}
+    三个矩阵的特征值均为 $1,2,2$。$A-2E$ 的秩为 $1$，故 $A$ 对应特征值 $2$
+    的特征空间维数为 $2$。配上特征值 $1$ 的特征向量，$A$ 可对角化为 $C$。
+    $B-2E$ 的秩为 $2$，特征值 $2$ 的特征空间只有一维，故 $B$ 无法对角化。
+
+  \item \textbf{C。}
+    将 $P((A\cup B)\cap C)-P(A\cup B)P(C)$ 按容斥公式展开。
+    由两组已知的独立性，余下的差为 $P(AB)P(C)-P(ABC)$。
+    它等于零恰好表明 $AB$ 与 $C$ 独立。
+
+  \item \textbf{B。}
+    A、C、D 三个统计量的分布依次为 $\chi^2(n)$、$\chi^2(n-1)$、$\chi^2(1)$。
+    因为 $X_n-X_1\sim N(0,2)$，所以 $(X_n-X_1)^2/2\sim\chi^2(1)$。
+    B 项的统计量是这一卡方变量的四倍，其均值为 $4$ 而方差为 $32$，不满足卡方分布的方差是均值的两倍。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$\pi^3/2$。}
+    $\sin^3x$ 是奇函数，在对称区间上积分为零。
+    剩下的积分是半径为 $\pi$ 的上半圆面积。
+
+  \item \textbf{$2^t(C+t/2)$。}
+    两边除以 $2^{t+1}$，令 $u_t=y_t/2^t$，则 $u_{t+1}-u_t=1/2$。
+    因此 $u_t=C+t/2$，其中 $C$ 是任意常数。
+
+  \item \textbf{$1+(1-Q)\mathrm e^{-Q}$。}
+    总成本为 $C(Q)=Q\overline C(Q)$，对产量 $Q$ 求导即得。
+
+  \item \textbf{$xy\mathrm e^y$。}
+    观察到 $y\mathrm e^y$ 与 $x(1+y)\mathrm e^y$ 分别是 $xy\mathrm e^y$ 对 $x,y$ 的偏导数。
+    故 $f(x,y)$ 与该式相差一个常数，由 $f(0,0)=0$ 知该常数为零。
+
+  \item \textbf{$2$。}
+    以 $\alpha_1,\alpha_2,\alpha_3$ 为列的矩阵可逆，故右乘它不改变 $A$ 的秩。
+    $A$ 的第三列是前两列之和，而前两列线性无关，所以 $r(A)=2$。
+
+  \item \textbf{$9/2$。}
+    归一化及零均值分别给出 $a+b=1/2$ 与 $a+3b=1$，得 $a=b=1/4$。
+    于是 $D(X)=E(X^2)=4/2+1/4+9/4=9/2$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 在 $0\le t\le x$ 上有 $1\le\mathrm e^t\le\mathrm e^x$，且
+    $\displaystyle\int_0^x\sqrt{x-t}\,\mathrm dt=\tfrac23 x^{3/2}$。
+    原式中的商始终介于 $2/3$ 和 $(2/3)\mathrm e^x$ 之间，由夹逼定理得极限为 $2/3$。
+
+  \Needspace{11\baselineskip}
+  \item 区域可写为 $x\ge0$、$0\le y\le\sqrt x$。先对 $y$ 积分，取 $u=y^4$，得到
+    \[
+      \int_0^\infty\int_0^{\sqrt{x}}\frac{y^3\,\mathrm dy}{(1+x^2+y^4)^2}\,\mathrm dx
+      =\frac14\int_0^\infty\left(\frac1{1+x^2}-\frac1{1+2x^2}\right)\mathrm dx
+      =\frac\pi8\left(1-\frac1{\sqrt2}\right).
+    \]
+    最后一步使用 $\displaystyle\int_0^\infty(1+c^2x^2)^{-1}\,\mathrm dx=\pi/(2c)$（$c>0$）。
+
+  \Needspace{8\baselineskip}
+  \item 和式是 $u\ln(1+u)$ 在 $[0,1]$ 上取各等分区间右端点得到的黎曼和，极限为
+    \[
+      \int_0^1u\ln(1+u)\,\mathrm du
+      =\frac12\ln2-\frac12\int_0^1\left(u-1+\frac1{1+u}\right)\mathrm du
+      =\frac14 .
+    \]
+
+  \Needspace{12\baselineskip}
+  \item 设 $F(x)=1/\ln(1+x)-1/x$。对 $x>0$，
+    函数 $h(x)=x/\sqrt{1+x}-\ln(1+x)$ 从 $h(0)=0$ 单调上升，因为
+    \[
+      h'(x)=\frac{(\sqrt{1+x}-1)^2}{2(1+x)^{3/2}}>0.
+    \]
+    因此 $(1+x)\ln^2(1+x)<x^2$，而
+    $F'(x)=1/x^2-1/\bigl[(1+x)\ln^2(1+x)\bigr]<0$。
+    又由 $\ln(1+x)=x-x^2/2+O(x^3)$，知 $\lim_{x\to0^+}F(x)=1/2$，
+    且 $\lim_{x\to1^-}F(x)=1/\ln2-1$。
+    $F$ 连续且严格递减，所以 $k$ 的取值范围是
+    $\bigl(1/\ln2-1,\ 1/2\bigr)$。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 递推式表明 $a_{n+1}$ 是 $a_n,a_{n-1}$ 的加权平均。
+        由初值递推得 $0\le a_n\le1$，故当 $|x|<1$ 时与几何级数比较可知绝对收敛，
+        从而收敛半径至少为 $1$。
+      \item 在 $|x|<1$ 逐项求导。$(1-x)S'(x)-xS(x)$ 的常数项为 $a_1=0$，
+        而 $x^n$（$n\ge1$）的系数是 $(n+1)a_{n+1}-na_n-a_{n-1}=0$。
+        故所给微分方程成立。它等价于 $\bigl[(1-x)\mathrm e^x S(x)\bigr]'=0$，
+        又 $S(0)=a_0=1$，所以 $S(x)=\mathrm e^{-x}/(1-x)$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 三列线性相关，$0$ 是 $A$ 的一个特征值，且 $r(A)\le2$。
+        两个非零特征值的特征向量线性无关，且都在 $A$ 的列空间内，
+        从而 $r(A)\ge2$。
+      \item 由 $r(A)=2$ 及第三列的关系，$\alpha_1,\alpha_2$ 线性无关。
+        对比 $Ax=\alpha_1(x_1+x_3)+\alpha_2(x_2+2x_3)$ 与 $\beta=2\alpha_1+3\alpha_2$，
+        得 $x_1=2-x_3$、$x_2=3-2x_3$。所有解是
+        \[
+          x=(2,3,0)^{\mathsf T}+t(-1,-2,1)^{\mathsf T},\qquad t\in\mathbb R.
+        \]
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item 二次型的实对称矩阵为
+    $H=\begin{pmatrix}2&1&-4\\1&-1&1\\-4&1&a\end{pmatrix}$。
+    所给标准形有零特征值，故 $\det H=6-3a=0$，解得 $a=2$。
+    此时 $H$ 在向量 $(1,0,-1)^{\mathsf T}$、$(1,-1,1)^{\mathsf T}$、
+    $(1,2,1)^{\mathsf T}$ 上的特征值依次为 $6,-3,0$。
+    取它们单位化后作为列，得到一个满足要求的正交矩阵
+    \[
+      Q=\begin{pmatrix}
+        1/\sqrt2 & 1/\sqrt3 & 1/\sqrt6\\
+        0 & -1/\sqrt3 & 2/\sqrt6\\
+        -1/\sqrt2 & 1/\sqrt3 & 1/\sqrt6
+      \end{pmatrix}.
+    \]
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $E(Y)=\int_0^1 2y^2\,\mathrm dy=2/3$，于是
+        $P(Y\le E(Y))=\int_0^{2/3}2y\,\mathrm dy=4/9$。
+      \item 按 $X$ 的取值分类，利用独立性得
+        $F_Z(z)=\tfrac12 F_Y(z)+\tfrac12 F_Y(z-2)$。
+        对分布函数求导，一份密度可取
+        \[
+          f_Z(z)=\begin{cases}
+            z,&0<z<1,\\
+            z-2,&2<z<3,\\
+            0,&\text{其他}.
+          \end{cases}
+        \]
+    \end{enumerate}
+
+  \Needspace{14\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 当 $z>0$ 时，$P(Z_1\le z)=P(-z\le X_1-\mu\le z)=2\Phi(z/\sigma)-1$，
+        当 $z\le0$ 时概率为零。求导得
+        \[
+          f_{Z_1}(z)=\begin{cases}
+            \dfrac{\sqrt{2/\pi}}{\sigma}\mathrm e^{-z^2/(2\sigma^2)},&z>0,\\
+            0,&z\le0.
+          \end{cases}
+        \]
+      \item 在 $\int_0^\infty z f_{Z_1}(z)\,\mathrm dz$ 中令 $u=z^2/(2\sigma^2)$，
+        得 $E(Z_1)=\sigma\sqrt{2/\pi}$。用样本均值代替这个一阶矩，得到
+        $\widehat\sigma_{\mathrm{MOM}}=\sqrt{\pi/2}\,\overline Z$。
+      \item 记观测平方和为 $T=\sum_{i=1}^n z_i^2$。
+        由独立性，$\ell(\sigma)=\text{常数}-n\ln\sigma-T/(2\sigma^2)$，
+        故 $\ell'(\sigma)=(T-n\sigma^2)/\sigma^3$。
+        当 $T>0$ 时，导数由正变负，最大似然估计量为
+        \[
+          \widehat\sigma_{\mathrm{MLE}}=\sqrt{\frac1n\sum_{i=1}^n Z_i^2}.
+        \]
+        $T=0$ 是零概率情形。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,389 @@
+% 以新东方图版为底本，题源校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2015 年全国硕士研究生入学统一考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 设 $\{x_n\}$ 是数列，下列命题中不正确的是（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=2em,itemsep=0.4em]
+      \item 若 $\lim_{n\to\infty}x_n=a$，则 $\lim_{n\to\infty}x_{2n+1}=\lim_{n\to\infty}x_{2n}=a$。
+      \item 若 $\lim_{n\to\infty}x_{2n+1}=\lim_{n\to\infty}x_{2n}=a$，则 $\lim_{n\to\infty}x_n=a$。
+      \item 若 $\lim_{n\to\infty}x_n=a$，则 $\lim_{n\to\infty}x_{3n}=\lim_{n\to\infty}x_{3n+1}=a$。
+      \item 若 $\lim_{n\to\infty}x_{3n}=\lim_{n\to\infty}x_{3n+1}=a$，则 $\lim_{n\to\infty}x_n=a$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item 设函数 $f(x)$ 在 $(-\infty,+\infty)$ 内连续，其二阶导函数 $f''(x)$ 的图形如下。
+    曲线 $y=f(x)$ 的拐点个数为（\qquad）
+    \begin{center}
+      \input{figures/question-02}
+    \end{center}
+    \choices{$0$}{$1$}{$2$}{$3$}
+
+  \Needspace{12\baselineskip}
+  \item 设 $D=\{(x,y)\mid x^2+y^2\le2x,\ x^2+y^2\le2y\}$。
+    函数 $f(x,y)$ 在 $D$ 上连续，则 $\displaystyle\iint_D f(x,y)\,\mathrm dx\,\mathrm dy=$（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=2em,itemsep=0.55em]
+      \item $\displaystyle\int_0^{\pi/4}\mathrm d\theta\int_0^{2\cos\theta}
+        f(r\cos\theta,r\sin\theta)r\,\mathrm dr+
+        \int_{\pi/4}^{\pi/2}\mathrm d\theta\int_0^{2\sin\theta}
+        f(r\cos\theta,r\sin\theta)r\,\mathrm dr$
+      \item $\displaystyle\int_0^{\pi/4}\mathrm d\theta\int_0^{2\sin\theta}
+        f(r\cos\theta,r\sin\theta)r\,\mathrm dr+
+        \int_{\pi/4}^{\pi/2}\mathrm d\theta\int_0^{2\cos\theta}
+        f(r\cos\theta,r\sin\theta)r\,\mathrm dr$
+      \item $\displaystyle 2\int_0^1\mathrm dx\int_{1-\sqrt{1-x^2}}^x f(x,y)\,\mathrm dy$
+      \item $\displaystyle 2\int_0^1\mathrm dx\int_x^{\sqrt{2x-x^2}} f(x,y)\,\mathrm dy$
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item 下列级数中发散的是（\qquad）
+    \choices[0.5em]
+      {$\displaystyle\sum_{n=1}^{\infty}\frac{n}{3^n}$}
+      {$\displaystyle\sum_{n=1}^{\infty}\frac{1}{\sqrt n}\ln\left(1+\frac1n\right)$}
+      {$\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n+1}{\ln n}$}
+      {$\displaystyle\sum_{n=1}^{\infty}\frac{n!}{n^n}$}
+
+  \Needspace{9\baselineskip}
+  \item 设矩阵
+    $\displaystyle A=\begin{pmatrix}1&1&1\\1&2&a\\1&4&a^2\end{pmatrix}$，
+    $\displaystyle b=\begin{pmatrix}1\\d\\d^2\end{pmatrix}$，集合 $\Omega=\{1,2\}$。
+    线性方程组 $Ax=b$ 有无穷多解的充分必要条件为（\qquad）
+    \choices{$a\notin\Omega,\ d\notin\Omega$}{$a\notin\Omega,\ d\in\Omega$}
+      {$a\in\Omega,\ d\notin\Omega$}{$a\in\Omega,\ d\in\Omega$}
+
+  \Needspace{8\baselineskip}
+  \item 二次型 $f(x_1,x_2,x_3)$ 在正交变换 $x=Py$ 下的标准形为 $2y_1^2+y_2^2-y_3^2$，
+    其中 $P=(e_1,e_2,e_3)$。若 $Q=(e_1,-e_3,e_2)$，则二次型在正交变换 $x=Qy$ 下的标准形为（\qquad）
+    \choices{$2y_1^2-y_2^2+y_3^2$}{$2y_1^2+y_2^2-y_3^2$}
+      {$2y_1^2-y_2^2-y_3^2$}{$2y_1^2+y_2^2+y_3^2$}
+
+  \Needspace{7\baselineskip}
+  \item 若 $A,B$ 为任意两个随机事件，则（\qquad）
+    \choices[0.4em]{$P(AB)\le P(A)P(B)$}{$P(AB)\ge P(A)P(B)$}
+      {$P(AB)\le\dfrac{P(A)+P(B)}2$}{$P(AB)\ge\dfrac{P(A)+P(B)}2$}
+
+  \Needspace{8\baselineskip}
+  \item 设总体 $X\sim B(m,\theta)$，$X_1,X_2,\ldots,X_n$ 是来自该总体的简单随机样本，
+    $\overline X$ 为样本均值。则 $\displaystyle E\left[\sum_{i=1}^n (X_i-\overline X)^2\right]=$（\qquad）
+    \choices{$(m-1)n\theta(1-\theta)$}{$m(n-1)\theta(1-\theta)$}
+      {$(m-1)(n-1)\theta(1-\theta)$}{$mn\theta(1-\theta)$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item $\displaystyle\lim_{x\to0}\frac{\ln(\cos x)}{x^2}=$\blank。
+
+  \item 设函数 $f(x)$ 连续，$\displaystyle\varphi(x)=\int_0^{x^2}xf(t)\,\mathrm dt$。
+    若 $\varphi(1)=1$，$\varphi'(1)=5$，则 $f(1)=$\blank。
+
+  \item 若函数 $z=z(x,y)$ 由方程 $\mathrm e^{x+2y+3z}+xyz=1$ 确定，则
+    $\left.\mathrm dz\right|_{(0,0)}=$\blank。
+
+  \item 设函数 $y=y(x)$ 是微分方程 $y''+y'-2y=0$ 的解，且在 $x=0$ 处取得极值 $3$，则 $y(x)=$\blank。
+
+  \item 三阶矩阵 $A$ 的特征值为 $2,-2,1$，$B=A^2-A+E$，其中 $E$ 为三阶单位矩阵。
+    则行列式 $|B|=$\blank。
+
+  \item 设二维随机变量 $(X,Y)$ 服从正态分布 $N(1,0;1,1;0)$，则 $P(XY-Y<0)=$\blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）设 $f(x)=x+a\ln(1+x)+bx\sin x$，$g(x)=kx^3$。
+    若 $f(x)$ 与 $g(x)$ 在 $x\to0$ 时是等价无穷小，求 $a,b,k$ 的值。
+
+  \Needspace{6\baselineskip}
+  \item （10 分）计算二重积分 $\displaystyle\iint_D x(x+y)\,\mathrm dx\,\mathrm dy$，
+    其中 $D=\{(x,y)\mid x^2+y^2\le2,\ y\ge x^2\}$。
+
+  \Needspace{10\baselineskip}
+  \item （10 分）厂商希望通过定价使某商品的利润最大。设 $Q$ 为需求量，$p$ 为价格，
+    $MC$ 为边际成本，$\eta$ 为需求弹性（$\eta>0$）。
+    \begin{enumerate}
+      \item 证明定价模型为 $\displaystyle p=\frac{MC}{1-1/\eta}$。
+      \item 若成本函数为 $C(Q)=1600+Q^2$，需求函数为 $Q=40-p$，用第 (1) 问的模型求该商品的价格。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设函数 $f(x)$ 在定义域 $I$ 上的导数大于零。
+    对任意 $x_0\in I$，曲线 $y=f(x)$ 在点 $(x_0,f(x_0))$ 处的切线与直线 $x=x_0$ 及 $x$ 轴所围区域的面积恒为 $4$。
+    已知 $f(0)=2$，求 $f(x)$ 的表达式。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）
+    \begin{enumerate}
+      \item 设 $u(x),v(x)$ 可导，利用导数定义证明
+        $[u(x)v(x)]'=u'(x)v(x)+u(x)v'(x)$。
+      \item 设 $u_1(x),u_2(x),\ldots,u_n(x)$ 可导，$f(x)=u_1(x)u_2(x)\cdots u_n(x)$，
+        写出 $f(x)$ 的求导公式。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）设矩阵
+    $\displaystyle A=\begin{pmatrix}a&1&0\\1&a&-1\\0&1&a\end{pmatrix}$，且 $A^3=O$。
+    \begin{enumerate}
+      \item 求 $a$ 的值。
+      \item 若矩阵 $X$ 满足 $X-XA^2-AX+AXA^2=E$，其中 $E$ 为三阶单位矩阵，求 $X$。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）矩阵
+    $\displaystyle A=\begin{pmatrix}0&2&-3\\-1&3&-3\\1&-2&a\end{pmatrix}$
+    相似于矩阵 $\displaystyle B=\begin{pmatrix}1&-2&0\\0&b&0\\0&3&1\end{pmatrix}$。
+    \begin{enumerate}
+      \item 求 $a,b$ 的值。
+      \item 求可逆矩阵 $P$，使 $P^{-1}AP$ 为对角矩阵。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item （11 分）设随机变量 $X$ 的概率密度为
+    \[
+      f(x)=\begin{cases}
+        2^{-x}\ln 2,&x>0,\\
+        0,&x\le0.
+      \end{cases}
+    \]
+    对 $X$ 进行独立重复观测，直到第二个大于 $3$ 的观测值出现时停止，记 $Y$ 为观测次数。
+    \begin{enumerate}
+      \item 求 $Y$ 的概率分布。
+      \item 求 $E(Y)$。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item （11 分）总体 $X$ 的概率密度为
+    \[
+      f(x;\theta)=\begin{cases}
+        \dfrac{1}{1-\theta},&\theta\le x\le1,\\
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    其中 $\theta$ 为未知参数，$X_1,X_2,\ldots,X_n$ 为来自该总体的简单随机样本。
+    \begin{enumerate}
+      \item 求 $\theta$ 的矩估计量。
+      \item 求 $\theta$ 的最大似然估计量。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{D。}
+    收敛数列的各子列有同一极限，故 A、C 正确。B 中奇、偶两支覆盖全体项，且极限相同。
+    D 未限制下标为 $3n+2$ 的子列，例如令 $x_{3n+2}=a+1$，其余项均为 $a$，原数列便不收敛。
+
+  \item \textbf{C。}
+    左支与横轴相切，$f''$ 在切点两侧都为正。$x=0$ 两侧的 $f''$ 由正变负，
+    右支穿过横轴处又由负变正。函数在两处连续且凹凸性发生改变，故有两个拐点。
+
+  \item \textbf{B。}
+    $D$ 位于第一象限。使用极坐标得到 $0\le r\le
+    \min(2\cos\theta,2\sin\theta)$，两个上限在 $\theta=\pi/4$ 处相等。
+    前半段取 $2\sin\theta$，后半段取 $2\cos\theta$，面积元为 $r\,\mathrm dr\,\mathrm d\theta$。
+    C、D 的加倍做法还需要 $f(x,y)=f(y,x)$ 的额外条件。
+
+  \item \textbf{C。}
+    C 项去掉为零的奇数项后为 $\sum_{k\ge1}2/\ln(2k)$，由 $\ln(2k)\le 2k$，
+    与调和级数比较知其发散。A、D 的相邻项之比分别趋于 $1/3$ 和 $\mathrm e^{-1}$，
+    B 的通项不超过 $n^{-3/2}$，这三项均收敛。
+
+  \item \textbf{D。}
+    $|A|=(a-1)(a-2)$，故无穷多解要求 $a\in\Omega$。
+    此时前两列独立，第三列为前两列之一。$b$ 在它们张成的空间内等价于
+    \[
+      \begin{vmatrix}1&1&1\\1&2&d\\1&4&d^2\end{vmatrix}=(d-1)(d-2)=0,
+    \]
+    即 $d\in\Omega$。满足时，系数矩阵和增广矩阵的秩同为 $2$。
+
+  \item \textbf{A。}
+    $Qy=y_1e_1+y_3e_2-y_2e_3=P(y_1,y_3,-y_2)^{\mathsf T}$。
+    代入原标准形便得 $2y_1^2+y_3^2-y_2^2$。
+
+  \item \textbf{C。}
+    $P(AB)\le \min(P(A),P(B))\le [P(A)+P(B)]/2$。
+    取同一个概率介于 $0$ 和 $1$ 的事件可以排除 A；取互斥且均有正概率的事件可以排除 B、D。
+
+  \item \textbf{B。}
+    记 $\sigma^2=m\theta(1-\theta)$、$\mu=E(X)$。由
+    $\sum(X_i-\overline X)^2=\sum(X_i-\mu)^2-n(\overline X-\mu)^2$，
+    期望为 $n\sigma^2-n\operatorname{Var}(\overline X)=(n-1)\sigma^2$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$-1/2$。}
+    $\cos x-1\sim -x^2/2$，而 $\ln(\cos x)\sim \cos x-1$，故所求极限为 $-1/2$。
+
+  \item \textbf{$2$。}
+    $\varphi(x)=x\int_0^{x^2}f(t)\,\mathrm dt$，所以
+    $\varphi'(x)=\int_0^{x^2}f(t)\,\mathrm dt+2x^2f(x^2)$。
+    在 $x=1$ 处有 $5=1+2f(1)$。
+
+  \item \textbf{$-\dfrac13\,\mathrm dx-\dfrac23\,\mathrm dy$。}
+    $(x,y)=(0,0)$ 时 $z=0$。将两边求全微分后代入该点，得到
+    $\mathrm dx+2\,\mathrm dy+3\,\mathrm dz=0$。
+
+  \item \textbf{$2\mathrm e^x+\mathrm e^{-2x}$。}
+    特征根为 $1,-2$，通解是 $C_1\mathrm e^x+C_2\mathrm e^{-2x}$。
+    由 $y(0)=3$、$y'(0)=0$ 得 $C_1=2,C_2=1$，且 $y''(0)=6>0$。
+
+  \item \textbf{$21$。}
+    多项式 $\lambda^2-\lambda+1$ 在 $2,-2,1$ 处的值是 $3,7,1$，
+    即为 $B$ 的特征值，行列式是它们的乘积。
+
+  \item \textbf{$1/2$。}
+    由二维正态分布且相关系数为零，$X-1,Y$ 独立且均为标准正态变量。
+    $(X-1)Y<0$ 等价于二者异号，两种符号组合各有概率 $1/4$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 展开至三次项，
+    \[
+      f(x)=(1+a)x+(b-a/2)x^2+(a/3)x^3+o(x^3).
+    \]
+    等价于 $kx^3$ 要求 $1+a=0$、$b-a/2=0$、$k=a/3$，故
+    $a=-1,\ b=-1/2,\ k=-1/3$。
+
+  \Needspace{11\baselineskip}
+  \item 区域 $D$ 关于 $y$ 轴对称，$xy$ 项积分为零。两条边界在 $x=\pm1$ 处相交，故
+    \[
+      \iint_D x(x+y)\,\mathrm dx\,\mathrm dy
+      =\int_{-1}^1 x^2\sqrt{2-x^2}\,\mathrm dx-\int_{-1}^1x^4\,\mathrm dx .
+    \]
+    第一项作代换 $x=\sqrt2\sin t$，得到 $\int_{-\pi/4}^{\pi/4}\sin^2(2t)\,\mathrm dt=\pi/4$。
+    第二项为 $2/5$，所以结果为 $\pi/4-2/5$。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 按需求弹性定义，$\eta=-(p/Q)(\mathrm dQ/\mathrm dp)$，故
+        $Q\,\mathrm dp/\mathrm dQ=-p/\eta$。利润 $\Pi(Q)=p(Q)Q-C(Q)$ 在内点取得最大值时，
+        \[
+          0=\Pi'(Q)=p+Q\frac{\mathrm dp}{\mathrm dQ}-MC
+          =p(1-1/\eta)-MC ,
+        \]
+        得到所述定价模型。
+      \item 此处 $MC=2Q=2(40-p)$，$\eta=p/(40-p)$。
+        代入 $p(1-1/\eta)=MC$ 得 $2p-40=80-2p$，故 $p=30$。
+        利润为 $40Q-2Q^2-1600$，是严格凹的二次函数，故对应的 $Q=10$ 确为最大点。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item 在任意 $x_0$ 处，切线与 $x$ 轴的交点横坐标为
+    $x_0-f(x_0)/f'(x_0)$。三角形面积为 $f(x_0)^2/[2f'(x_0)]$，
+    故 $f'=f^2/8$，且 $f$ 不为零。积分得
+    \[
+      \frac{1}{f(x)}-\frac{1}{f(0)}=-\frac{x}{8},\qquad
+      f(x)=\frac{8}{4-x}.
+    \]
+    包含 $0$ 的解区间不能跨过 $x=4$，上式在 $x<4$ 上满足面积条件。
+
+  \Needspace{10\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 加减 $u(x+h)v(x)$，得
+        \[
+          \frac{u(x+h)v(x+h)-u(x)v(x)}{h}
+          =u(x+h)\frac{v(x+h)-v(x)}{h}
+            +v(x)\frac{u(x+h)-u(x)}{h}.
+        \]
+        可导性保证 $u(x+h)\to u(x)$，取极限即得乘积法则。
+      \item 重复应用两因子乘积法则，得到
+        $\displaystyle f'(x)=\sum_{i=1}^n u_i'(x)\prod_{j\ne i}u_j(x)$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $A^3=O$ 蕴含 $|A|^3=0$。展开得到 $|A|=a^3$，所以 $a=0$。
+      \item 方程可写成 $(E-A)X(E-A^2)=E$。利用 $A^3=O$，
+        两侧因子可逆，逆矩阵分别为 $E+A+A^2$ 和 $E+A^2$，从而
+        \[
+          X=(E+A+A^2)(E+A^2)=E+A+2A^2
+           =\begin{pmatrix}3&1&-2\\1&1&-1\\2&1&-1\end{pmatrix}.
+        \]
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 相似矩阵的迹和行列式相等，故 $3+a=2+b$、$2a-3=b$，
+        解得 $a=4,b=5$。
+      \item 代入后，$(2,1,0)^{\mathsf T}$ 和 $(-3,0,1)^{\mathsf T}$ 是特征值 $1$ 的独立特征向量，
+        $(-1,-1,1)^{\mathsf T}$ 是特征值 $5$ 的特征向量。因此可取
+        \[
+          P=\begin{pmatrix}2&-3&-1\\1&0&-1\\0&1&1\end{pmatrix},\qquad
+          P^{-1}AP=\operatorname{diag}(1,1,5).
+        \]
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 把一次观测大于 $3$ 记为成功，则
+        $p=\int_3^{+\infty}2^{-x}\ln 2\,\mathrm dx=1/8$。
+        $Y=k$ 表示前 $k-1$ 次恰有一次成功，第 $k$ 次成功，故
+        \[
+          P(Y=k)=(k-1)(1/8)^2(7/8)^{k-2},\qquad k=2,3,\ldots .
+        \]
+      \item $Y$ 是两段独立的几何等待时间之和，每段的均值为 $1/p=8$，
+        所以 $E(Y)=16$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $X$ 在 $[\theta,1]$ 上均匀分布，$E(X)=(1+\theta)/2$。
+        令该值等于 $\overline X$，得到矩估计量 $2\overline X-1$。
+      \item 设观测值的最小值为 $x_{(1)}$。在 $\theta\le x_{(1)}$ 时似然为 $(1-\theta)^{-n}$，
+        随 $\theta$ 增加而增加，超过 $x_{(1)}$ 后似然为零。
+        因此最大似然估计量是 $X_{(1)}=\min(X_1,\ldots,X_n)$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

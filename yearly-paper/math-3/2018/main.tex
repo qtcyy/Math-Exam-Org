@@ -1,0 +1,386 @@
+% 题面以新东方图版为底本，题源校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2018 年全国硕士研究生入学统一考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 下列函数中，在 $x=0$ 处不可导的是（\qquad）
+    \choices{$f(x)=|x|\sin|x|$}{$f(x)=|x|\sin\sqrt{|x|}$}
+            {$f(x)=\cos|x|$}{$f(x)=\cos\sqrt{|x|}$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $f$ 在 $[0,1]$ 上二阶可导，且 $\displaystyle\int_0^1 f(x)\,\mathrm dx=0$，则（\qquad）
+    \choices[0.4em]{若 $f'(x)<0$，则 $f\left(\dfrac12\right)<0$}
+                    {若 $f''(x)<0$，则 $f\left(\dfrac12\right)<0$}
+                    {若 $f'(x)>0$，则 $f\left(\dfrac12\right)<0$}
+                    {若 $f''(x)>0$，则 $f\left(\dfrac12\right)<0$}
+
+  \Needspace{9\baselineskip}
+  \item 设
+    \[
+      \begin{aligned}
+        M&=\int_{-\pi/2}^{\pi/2}\frac{(1+x)^2}{1+x^2}\,\mathrm dx,&
+        N&=\int_{-\pi/2}^{\pi/2}\frac{1+x}{\mathrm e^x}\,\mathrm dx,\\
+        K&=\int_{-\pi/2}^{\pi/2}(1+\sqrt{\cos x})\,\mathrm dx,
+      \end{aligned}
+    \]
+    则（\qquad）
+    \choices{$M>N>K$}{$M>K>N$}{$K>M>N$}{$K>N>M$}
+
+  \Needspace{6\baselineskip}
+  \item 某产品的成本函数 $C(Q)$ 可导，其中 $Q$ 为产量。
+    若产量为 $Q_0$ 时平均成本最小，则（\qquad）
+    \choices{$C'(Q_0)=0$}{$C'(Q_0)=C(Q_0)$}
+            {$C'(Q_0)=Q_0C(Q_0)$}{$Q_0C'(Q_0)=C(Q_0)$}
+
+  \Needspace{13\baselineskip}
+  \item 下列矩阵中，与 $\begin{pmatrix}1&1&0\\0&1&1\\0&0&1\end{pmatrix}$ 相似的是（\qquad）
+    \choices[0.6em]{$\begin{pmatrix}1&1&-1\\0&1&1\\0&0&1\end{pmatrix}$}
+                    {$\begin{pmatrix}1&0&-1\\0&1&1\\0&0&1\end{pmatrix}$}
+                    {$\begin{pmatrix}1&1&-1\\0&1&0\\0&0&1\end{pmatrix}$}
+                    {$\begin{pmatrix}1&0&-1\\0&1&0\\0&0&1\end{pmatrix}$}
+
+  \Needspace{7\baselineskip}
+  \item 设 $A,B$ 为 $n$ 阶矩阵，$r(X)$ 表示矩阵 $X$ 的秩，$(X\quad Y)$ 表示横向拼接的分块矩阵。
+    则（\qquad）
+    \choices{$r(A\quad AB)=r(A)$}{$r(A\quad BA)=r(A)$}
+            {$r(A\quad B)=\max\{r(A),r(B)\}$}
+            {$r(A\quad B)=r(A^{\mathsf T}\quad B^{\mathsf T})$}
+
+  \Needspace{6\baselineskip}
+  \item 随机变量 $X$ 的概率密度 $f(x)$ 满足 $f(1+x)=f(1-x)$，且
+    $\displaystyle\int_0^2 f(x)\,\mathrm dx=0.6$。则 $P(X<0)=$（\qquad）
+    \choices{$0.2$}{$0.3$}{$0.4$}{$0.6$}
+
+  \Needspace{12\baselineskip}
+  \item 设 $X_1,\ldots,X_n$（$n\ge2$）为来自总体 $N(\mu,\sigma^2)$（$\sigma>0$）的简单随机样本。
+    令
+    \[
+      \overline X=\frac1n\sum_{i=1}^n X_i,\qquad
+      S=\sqrt{\frac1{n-1}\sum_{i=1}^n(X_i-\overline X)^2},\qquad
+      S^*=\sqrt{\frac1n\sum_{i=1}^n(X_i-\mu)^2}.
+    \]
+    则（\qquad）
+    \choices[0.4em]{$\dfrac{\sqrt n(\overline X-\mu)}{S}\sim t(n)$}
+                    {$\dfrac{\sqrt n(\overline X-\mu)}{S}\sim t(n-1)$}
+                    {$\dfrac{\sqrt n(\overline X-\mu)}{S^*}\sim t(n)$}
+                    {$\dfrac{\sqrt n(\overline X-\mu)}{S^*}\sim t(n-1)$}
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 曲线 $y=x^2+2\ln x$ 在其拐点处的切线方程为 \blank。
+
+  \item $\displaystyle\int\mathrm e^x\arcsin\sqrt{1-\mathrm e^{2x}}\,\mathrm dx=\blank$。
+
+  \item 差分方程 $\Delta^2 y_x-y_x=5$ 的通解为 \blank。
+
+  \item 设函数 $f(x)$ 满足
+    \[
+      f(x+\Delta x)-f(x)=2xf(x)\Delta x+o(\Delta x)\qquad(\Delta x\to0),
+    \]
+    且 $f(0)=2$，则 $f(1)=\blank$。
+
+  \Needspace{7\baselineskip}
+  \item 设 $A$ 为三阶矩阵，$\alpha_1,\alpha_2,\alpha_3$ 为线性无关的向量组。若
+    \[
+      A\alpha_1=2\alpha_1+\alpha_2+\alpha_3,\qquad
+      A\alpha_2=\alpha_2+2\alpha_3,\qquad
+      A\alpha_3=-\alpha_2+\alpha_3,
+    \]
+    则 $A$ 的实特征值为 \blank。
+
+  \item 设随机事件 $A,B,C$ 相互独立，且 $P(A)=P(B)=P(C)=1/2$。
+    则 $P(AC\mid A\cup B)=\blank$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）已知实数 $a,b$ 满足
+    $\displaystyle\lim_{x\to+\infty}\bigl[(ax+b)\mathrm e^{1/x}-x\bigr]=2$，
+    求 $a,b$ 的值。
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设平面区域 $D$ 由曲线 $y=\sqrt{3(1-x^2)}$ 与直线 $y=\sqrt3\,x$
+    及 $y$ 轴围成。计算 $\displaystyle\iint_D x^2\,\mathrm dx\,\mathrm dy$。
+
+  \item （10 分）将长为 $2\,\mathrm m$ 的铁丝分成三段，依次围成圆、正方形与正三角形。
+    三个图形的面积之和是否存在最小值？若存在，求出最小值。
+
+  \Needspace{6\baselineskip}
+  \item （10 分）已知
+    $\displaystyle\cos 2x-\frac1{(1+x)^2}=\sum_{n=0}^{\infty}a_nx^n$（$-1<x<1$），求 $a_n$。
+
+  \item （10 分）设数列 $\{x_n\}$ 满足 $x_1>0$，
+    $x_n\mathrm e^{x_{n+1}}=\mathrm e^{x_n}-1$（$n=1,2,\ldots$）。
+    证明 $\{x_n\}$ 收敛，并求 $\displaystyle\lim_{n\to\infty}x_n$。
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设实二次型
+    \[
+      f(x_1,x_2,x_3)=(x_1-x_2+x_3)^2+(x_2+x_3)^2+(x_1+ax_3)^2,
+    \]
+    其中 $a$ 是参数。
+    \begin{enumerate}
+      \item 求方程 $f(x_1,x_2,x_3)=0$ 的解。
+      \item 求二次型 $f(x_1,x_2,x_3)$ 的规范形。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）已知常数 $a$ 使矩阵 $A$ 可经初等列变换化为矩阵 $B$，其中
+    \[
+      A=\begin{pmatrix}1&2&a\\1&3&0\\2&7&-a\end{pmatrix},
+      \qquad
+      B=\begin{pmatrix}1&a&2\\0&1&1\\-1&1&1\end{pmatrix}.
+    \]
+    \begin{enumerate}
+      \item 求 $a$。
+      \item 求满足 $AP=B$ 的可逆矩阵 $P$。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （11 分）设 $X,Y$ 相互独立。$X$ 的分布为 $P(X=1)=P(X=-1)=1/2$，
+    $Y$ 服从参数为 $\lambda$ 的泊松分布。令 $Z=XY$。
+    \begin{enumerate}
+      \item 求 $\operatorname{Cov}(X,Z)$。
+      \item 求 $Z$ 的概率分布。
+    \end{enumerate}
+
+  \Needspace{9\baselineskip}
+  \item （11 分）总体 $X$ 的概率密度为
+    \[
+      f(x;\sigma)=\frac{1}{2\sigma}\mathrm e^{-|x|/\sigma},\qquad -\infty<x<+\infty,
+    \]
+    其中 $\sigma\in(0,+\infty)$ 为未知参数。$X_1,\ldots,X_n$ 为来自总体 $X$ 的简单随机样本。
+    记 $\sigma$ 的最大似然估计量为 $\widehat\sigma$。
+    \begin{enumerate}
+      \item 求 $\widehat\sigma$。
+      \item 求 $E(\widehat\sigma)$ 与 $D(\widehat\sigma)$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{D。}
+    A、B 两项的差商绝对值分别不超过 $|\sin|x||$ 与 $|\sin\sqrt{|x|}|$，都趋于零。
+    C 项的函数就是 $\cos x$，处处可导。
+    D 项在零点附近有 $\cos\sqrt{|x|}=1-|x|/2+O(x^2)$，
+    左、右导数分别为 $1/2$ 与 $-1/2$。
+
+  \item \textbf{D。}
+    $f''>0$ 时，$f$ 严格凸。对 $x\in(0,1)$ 且 $x\ne1/2$，由中点不等式得
+    $f(1/2)<[f(x)+f(1-x)]/2$。两边在 $[0,1]$ 上积分便有
+    $f(1/2)<\int_0^1 f(x)\,\mathrm dx=0$。
+    若 $f''<0$ 则不等号反向。递减函数 $1/2-x$ 和递增函数 $x-1/2$ 都满足积分条件，
+    但在 $1/2$ 处取值为零，故 A、C 项也不成立。
+
+  \item \textbf{C。}
+    $M$ 的被积函数为 $1+2x/(1+x^2)$，奇函数部分积分为零，故 $M=\pi$。
+    因为 $\mathrm e^x\ge1+x$ 且仅在 $x=0$ 取等号，$N$ 的被积函数小于等于 $1$，
+    且几乎处处严格小于 $1$，所以 $N<\pi$。
+    $K$ 的被积函数在积分区间内部大于 $1$，故 $K>\pi$。
+
+  \item \textbf{D。}
+    平均成本 $C(Q)/Q$ 在 $Q_0$ 处导数为零，故
+    $Q_0 C'(Q_0)-C(Q_0)=0$。
+
+  \item \textbf{A。}
+    题给矩阵减去单位矩阵后的平方非零，B、C、D 三项对应的平方却为零，不能相似。
+    对 A 项矩阵，记它减去单位矩阵为 $N$。向量 $N^2e_3,Ne_3,e_3$ 构成一组基，
+    其中 $e_3=(0,0,1)^{\mathsf T}$。$N$ 在这组基下依次将它们映为 $0,N^2e_3,Ne_3$，
+    加回单位矩阵后即得到题给矩阵。
+
+  \item \textbf{A。}
+    $AB$ 的列是 $A$ 的列的线性组合，所以拼接 $AB$ 不扩大列空间。
+    取 $A=\begin{pmatrix}1&0\\0&0\end{pmatrix}$、
+    $B=\begin{pmatrix}0&0\\1&0\end{pmatrix}$，则 $BA=B$ 且 $r(A\quad B)=2$，
+    可排除 B、C 两项。此时 $A^{\mathsf T}$ 与 $B^{\mathsf T}$ 的列都平行于 $(1,0)^{\mathsf T}$，
+    右侧秩为 $1$，故 D 项也不成立。
+
+  \item \textbf{A。}
+    密度关于 $x=1$ 对称，因此 $P(X<0)=P(X>2)$。
+    二者之和为 $1-\int_0^2 f(x)\,\mathrm dx=0.4$，各为 $0.2$。
+
+  \item \textbf{B。}
+    $\sqrt n(\overline X-\mu)/\sigma$ 为标准正态变量，
+    与 $(n-1)S^2/\sigma^2\sim\chi^2(n-1)$ 相互独立，
+    所以用 $S$ 作分母的比值服从 $t(n-1)$。
+    以 $S^*$ 为分母时，由柯西不等式 $|\overline X-\mu|\le S^*$，
+    比值有界在 $[-\sqrt n,\sqrt n]$ 内，不能服从 $t$ 分布。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$y=4x-3$。}
+    在定义域 $x>0$ 上，$y''=2-2/x^2$ 在 $x=1$ 的两侧变号。
+    该处 $y(1)=1$，且 $y'(1)=4$，故切线为 $y-1=4(x-1)$。
+
+  \item \textbf{$\mathrm e^x\arcsin\sqrt{1-\mathrm e^{2x}}-\sqrt{1-\mathrm e^{2x}}+C$。}
+    令 $u=\mathrm e^x$，原积分化为 $\int\arccos u\,\mathrm du$
+    （$0<u\le1$）。分部积分得 $u\arccos u-\sqrt{1-u^2}+C$，换回 $x$ 即得。
+
+  \item \textbf{$C\,2^x-5$。}
+    展开二阶差分，得 $y_{x+2}-2y_{x+1}=5$，移位后即 $y_{x+1}-2y_x=5$。
+    写作 $y_{x+1}+5=2(y_x+5)$，说明 $y_x+5=C\,2^x$，其中 $C$ 为任意常数。
+
+  \item \textbf{$2\mathrm e$。}
+    差商条件给出 $f'(x)=2xf(x)$。于是 $\bigl(\mathrm e^{-x^2}f(x)\bigr)'=0$，
+    由初值得 $f(x)=2\mathrm e^{x^2}$。
+
+  \item \textbf{$2$。}
+    在基 $(\alpha_1,\alpha_2,\alpha_3)$ 下，$A$ 对应矩阵
+    $M=\begin{pmatrix}2&0&0\\1&1&-1\\1&2&1\end{pmatrix}$。
+    其特征多项式为 $(\lambda-2)\bigl[(\lambda-1)^2+2\bigr]$，
+    只有一个实根 $\lambda=2$。
+
+  \item \textbf{$1/3$。}
+    $AC\subseteq A\cup B$，所以所求值是 $P(AC)/P(A\cup B)$。
+    由独立性，分子为 $1/4$，分母为 $1/2+1/2-1/4=3/4$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 利用 $\mathrm e^{1/x}=1+1/x+O(x^{-2})$，得
+    $(ax+b)\mathrm e^{1/x}-x=(a-1)x+(a+b)+O(x^{-1})$。
+    极限有限要求 $a=1$，再由 $a+b=2$ 得 $b=1$。
+
+  \Needspace{10\baselineskip}
+  \item 令 $v=y/\sqrt3$。变换后的区域是单位圆内 $\pi/4\le\theta\le\pi/2$ 的扇形，
+    且 $\mathrm dx\,\mathrm dy=\sqrt3\,\mathrm dx\,\mathrm dv$。
+    在 $(x,v)$ 平面用极坐标得
+    \[
+      \iint_D x^2\,\mathrm dx\,\mathrm dy
+        =\sqrt3\int_{\pi/4}^{\pi/2}\cos^2\theta\,\mathrm d\theta
+                 \int_0^1 r^3\,\mathrm dr
+        =\frac{\sqrt3(\pi-2)}{32}.
+    \]
+
+  \Needspace{12\baselineskip}
+  \item 设圆、正方形、正三角形的周长依次为 $x,y,z$。它们均为正，且 $x+y+z=2$。
+    面积之和为 $S=x^2/(4\pi)+y^2/16+z^2/(12\sqrt3)$。
+    由柯西不等式，
+    \[
+      4=(x+y+z)^2\le(4\pi+16+12\sqrt3)S.
+    \]
+    等号当且仅当 $x/(4\pi)=y/16=z/(12\sqrt3)$。
+    按 $4\pi:16:12\sqrt3$ 分配总长可实现这个条件，三段都为正。
+    因此存在最小值 $1/(\pi+4+3\sqrt3)\,\mathrm{m}^2$。
+
+  \Needspace{12\baselineskip}
+  \item 在 $|x|<1$ 时，对 $(1+x)^{-1}$ 的几何级数展开式逐项求导，得到
+    \[
+      -\frac1{(1+x)^2}=\sum_{n=0}^{\infty}(-1)^{n+1}(n+1)x^n.
+    \]
+    再与 $\cos 2x$ 的麦克劳林展开式比较系数，得
+    \[
+      a_{2k}=\frac{(-1)^k 4^k}{(2k)!}-(2k+1),\qquad
+      a_{2k+1}=2k+2,\qquad k=0,1,2,\ldots.
+    \]
+
+  \Needspace{11\baselineskip}
+  \item 当 $x_n>0$ 时，$\mathrm e^{x_{n+1}}=(\mathrm e^{x_n}-1)/x_n$
+    是 $\mathrm e^t$ 在 $[0,x_n]$ 上的平均值，严格介于 $1$ 和 $\mathrm e^{x_n}$ 之间。
+    所以 $0<x_{n+1}<x_n$。由初值归纳，数列递减且下有界，收敛到 $L\ge0$。
+    若 $L>0$，取极限将得到 $\mathrm e^L=(\mathrm e^L-1)/L$，
+    与 $\mathrm e^t$ 在 $[0,L]$ 的平均值严格小于 $\mathrm e^L$ 矛盾，故 $L=0$。
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 平方和为零当且仅当三个线性式全为零。前两个式子给出
+        $x_2=-x_3$、$x_1=-2x_3$，第三个式子化为 $(a-2)x_3=0$。
+        当 $a\ne2$ 时只有零解，当 $a=2$ 时全部解为
+        $(x_1,x_2,x_3)=t(-2,-1,1)$，其中 $t\in\mathbb R$。
+      \item 记三个线性式的系数矩阵为 $T$，则二次型矩阵为 $T^{\mathsf T}T$。
+        它半正定，且 $\ker(T^{\mathsf T}T)=\ker T$。
+        由第 (1) 问知其秩在 $a\ne2$ 时为 $3$，在 $a=2$ 时为 $2$。
+        对应规范形依次为 $y_1^2+y_2^2+y_3^2$ 与 $y_1^2+y_2^2$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 向量 $(1,-3,1)$ 乘 $A$ 得零。因初等列变换是右乘可逆矩阵，
+        该向量乘 $B$ 也应得零。计算其与 $B$ 第二列的乘积为 $a-2$，故 $a=2$。
+      \item 代入 $a=2$，记 $A$ 的列为 $u_1,u_2,u_3$，则 $u_1,u_2$ 无关，
+        且 $u_3=6u_1-2u_2$。$B$ 的三列是 $3u_1-u_2,4u_1-u_2,4u_1-u_2$。
+        因此 $AP=B$ 的一般解为
+        \[
+          P=\begin{pmatrix}3&4&4\\-1&-1&-1\\0&0&0\end{pmatrix}
+            +\begin{pmatrix}-6\\2\\1\end{pmatrix}
+             \begin{pmatrix}t_1&t_2&t_3\end{pmatrix}.
+        \]
+        $\det P=t_3-t_2$，故取任意实数 $t_1,t_2,t_3$ 满足 $t_3\ne t_2$ 即可。
+        这也给出了从 $A$ 到 $B$ 的可逆列变换。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item $E(X)=0$，且 $XZ=X^2Y=Y$，于是 $\operatorname{Cov}(X,Z)=E(Y)=\lambda$。
+      \item $Z=0$ 恰在 $Y=0$ 时发生，所以 $P(Z=0)=\mathrm e^{-\lambda}$。
+        当整数 $k\ge1$ 时，$Z=k$ 要求 $X=1,Y=k$，而 $Z=-k$ 要求 $X=-1,Y=k$。
+        由独立性，两者的概率都是 $\mathrm e^{-\lambda}\lambda^k/(2k!)$。
+        $Z$ 不取其他值。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 设 $T=\sum_{i=1}^n|x_i|$，对数似然为 $\ell(\sigma)=-n\ln(2\sigma)-T/\sigma$。
+        若 $T>0$，则 $\ell'(\sigma)=(T-n\sigma)/\sigma^2$ 在 $T/n$ 两侧由正变负。
+        忽略事件 $T=0$（其概率为零），最大似然估计量为
+        $\widehat\sigma=n^{-1}\sum_{i=1}^n|X_i|$。
+      \item 对 $u>0$，$|X_i|$ 的密度为
+        $f(u;\sigma)+f(-u;\sigma)=\sigma^{-1}\mathrm e^{-u/\sigma}$。
+        其均值为 $\sigma$，方差为 $\sigma^2$。
+        由样本独立性，$E(\widehat\sigma)=\sigma$，$D(\widehat\sigma)=\sigma^2/n$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

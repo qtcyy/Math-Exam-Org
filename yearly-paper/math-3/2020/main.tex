@@ -1,0 +1,387 @@
+% 以新东方图版为底本，题源校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace}
+\usepackage[hidelinks]{hyperref}
+
+\title{2020 年全国硕士研究生入学统一考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 设 $\displaystyle\lim_{x\to a}\frac{f(x)-a}{x-a}=b$，则
+    $\displaystyle\lim_{x\to a}\frac{\sin f(x)-\sin a}{x-a}=$（\qquad）
+    \choices{$b\sin a$}{$b\cos a$}{$b\sin f(a)$}{$b\cos f(a)$}
+
+  \Needspace{7\baselineskip}
+  \item 函数 $\displaystyle f(x)=\frac{\mathrm e^{1/(x-1)}\ln|1+x|}{(\mathrm e^x-1)(x-2)}$
+    的第二类间断点个数为（\qquad）
+    \choices{$1$}{$2$}{$3$}{$4$}
+
+  \Needspace{10\baselineskip}
+  \item 设奇函数 $f(x)$ 在 $(-\infty,+\infty)$ 上有连续导数，则（\qquad）
+    \choices[0.45em]
+      {$\displaystyle\int_0^x[\cos f(t)+f'(t)]\,\mathrm dt$ 是奇函数}
+      {$\displaystyle\int_0^x[\cos f(t)+f'(t)]\,\mathrm dt$ 是偶函数}
+      {$\displaystyle\int_0^x[\cos f'(t)+f(t)]\,\mathrm dt$ 是奇函数}
+      {$\displaystyle\int_0^x[\cos f'(t)+f(t)]\,\mathrm dt$ 是偶函数}
+
+  \Needspace{8\baselineskip}
+  \item 幂级数 $\displaystyle\sum_{n=1}^\infty na_n(x-2)^n$ 的收敛区间为 $(-2,6)$，
+    则 $\displaystyle\sum_{n=1}^\infty a_n(x+1)^{2n}$ 的收敛区间为（\qquad）
+    \choices{$(-2,6)$}{$(-3,1)$}{$(-5,3)$}{$(-17,15)$}
+
+  \Needspace{10\baselineskip}
+  \item 四阶矩阵 $A=(a_{ij})$ 不可逆，$a_{12}$ 的代数余子式 $A_{12}\ne0$。
+    设 $\alpha_1,\alpha_2,\alpha_3,\alpha_4$ 是 $A$ 的列向量，$A^*$ 是其伴随矩阵。
+    则 $A^*x=0$ 的通解为（各项中 $k_1,k_2,k_3$ 为任意常数）（\qquad）
+    \choices{$x=k_1\alpha_1+k_2\alpha_2+k_3\alpha_3$}
+            {$x=k_1\alpha_1+k_2\alpha_2+k_3\alpha_4$}
+            {$x=k_1\alpha_1+k_2\alpha_3+k_3\alpha_4$}
+            {$x=k_1\alpha_2+k_2\alpha_3+k_3\alpha_4$}
+
+  \Needspace{9\baselineskip}
+  \item 设 $A$ 为三阶矩阵，$\alpha_1,\alpha_2$ 是 $A$ 对应特征值 $1$ 的两个线性无关的特征向量，
+    $\alpha_3$ 是 $A$ 对应特征值 $-1$ 的特征向量。
+    若可逆矩阵 $P$ 满足 $P^{-1}AP=\operatorname{diag}(1,-1,1)$，则 $P$ 可为（\qquad）
+    \choices{$(\alpha_1+\alpha_3,\alpha_2,-\alpha_3)$}{$(\alpha_1+\alpha_2,\alpha_2,-\alpha_3)$}
+            {$(\alpha_1+\alpha_3,-\alpha_3,\alpha_2)$}{$(\alpha_1+\alpha_2,-\alpha_3,\alpha_2)$}
+
+  \Needspace{7\baselineskip}
+  \item 随机事件 $A,B,C$ 满足 $P(A)=P(B)=P(C)=1/4$，$P(AB)=0$，$P(AC)=P(BC)=1/12$。
+    则 $A,B,C$ 恰好发生一个的概率为（\qquad）
+    \choices[0.45em]{$\dfrac34$}{$\dfrac23$}{$\dfrac12$}{$\dfrac5{12}$}
+
+  \Needspace{8\baselineskip}
+  \item 二维随机变量 $(X,Y)$ 服从 $N(0,0;\,1,4;\,-1/2)$，
+    则下列随机变量中服从标准正态分布且与 $X$ 独立的是（\qquad）
+    \choices[0.45em]{$\dfrac{\sqrt5}{5}(X+Y)$}{$\dfrac{\sqrt5}{5}(X-Y)$}
+                   {$\dfrac{\sqrt3}{3}(X+Y)$}{$\dfrac{\sqrt3}{3}(X-Y)$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 设 $z=\arctan[xy+\sin(x+y)]$，则 $\left.\mathrm dz\right|_{(0,\pi)}=$\blank。
+
+  \item 曲线 $x+y+\mathrm e^{2xy}=0$ 在点 $(0,-1)$ 处的切线方程为 \blank。
+
+  \item 某产品的产量为 $Q$，成本为 $C(Q)=100+13Q$。设单价为 $P$，
+    需求量为 $\displaystyle Q(P)=\frac{800}{P+3}-2$，则利润最大时的产量为 \blank。
+
+  \Needspace{6\baselineskip}
+  \item 平面区域 $D=\bigl\{(x,y)\mid x/2\le y\le 1/(1+x^2),\ 0\le x\le1\bigr\}$。
+    则 $D$ 绕 $y$ 轴旋转所得旋转体的体积为 \blank。
+
+  \Needspace{7\baselineskip}
+  \item 行列式 $\begin{vmatrix}
+    a&0&-1&1\\0&a&1&-1\\-1&1&a&0\\1&-1&0&a
+    \end{vmatrix}=$\blank。
+
+  \item 随机变量 $X$ 的分布律为 $P(X=k)=1/2^k$（$k=1,2,\ldots$）。
+    设 $Y$ 为 $X$ 除以 $3$ 的余数，则 $E(Y)=$\blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）设 $a,b$ 为常数。当 $n\to\infty$ 时，
+    $\displaystyle\left(1+\frac1n\right)^n-\mathrm e$ 与 $\displaystyle\frac{b}{n^a}$ 为等价无穷小。
+    求 $a,b$。
+
+  \item （10 分）求函数 $f(x,y)=x^3+8y^3-xy$ 的极值。
+
+  \Needspace{8\baselineskip}
+  \item （10 分）设函数 $y=f(x)$ 满足 $y''+2y'+5y=0$，且 $f(0)=1,\ f'(0)=-1$。
+    \begin{enumerate}
+      \item 求 $f(x)$ 的表达式。
+      \item 设 $\displaystyle a_n=\int_{n\pi}^{+\infty}f(x)\,\mathrm dx$，
+        求 $\displaystyle\sum_{n=1}^\infty a_n$。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设 $D=\{(x,y)\mid x^2+y^2\le1,\ y\ge0\}$，连续函数 $f(x,y)$ 满足
+    \[
+      f(x,y)=y\sqrt{1-x^2}+x\iint_D f(u,v)\,\mathrm du\,\mathrm dv.
+    \]
+    求 $\displaystyle\iint_D xf(x,y)\,\mathrm dx\,\mathrm dy$。
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设函数 $f(x)$ 在 $[0,2]$ 上具有连续导数，$f(0)=f(2)=0$，
+    记 $\displaystyle M=\max_{x\in[0,2]}|f(x)|$。证明
+    \begin{enumerate}
+      \item 存在 $\xi\in(0,2)$ 使 $|f'(\xi)|\ge M$。
+      \item 若对任意 $x\in(0,2)$ 都有 $|f'(x)|\le M$，则 $M=0$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）二次型 $f(x_1,x_2)=x_1^2-4x_1x_2+4x_2^2$ 经正交变换
+    $\begin{pmatrix}x_1\\x_2\end{pmatrix}=Q\begin{pmatrix}y_1\\y_2\end{pmatrix}$
+    化为 $g(y_1,y_2)=ay_1^2+4y_1y_2+by_2^2$，其中 $a\ge b$。
+    \begin{enumerate}
+      \item 求 $a,b$ 的值。
+      \item 求正交矩阵 $Q$。
+    \end{enumerate}
+
+  \Needspace{8\baselineskip}
+  \item （11 分）设 $A$ 为二阶矩阵，$P=(\alpha,A\alpha)$，其中 $\alpha$ 为非零向量，
+    且不是 $A$ 的特征向量。
+    \begin{enumerate}
+      \item 证明 $P$ 可逆。
+      \item 若 $A^2\alpha+A\alpha-6\alpha=0$，求 $P^{-1}AP$，并判断 $A$ 是否相似于对角矩阵。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item （11 分）二维随机变量 $(X,Y)$ 在区域
+    $D=\{(x,y)\mid 0<y<\sqrt{1-x^2}\}$ 上服从均匀分布，且
+    \[
+      Z_1=\begin{cases}1,&X-Y>0,\\0,&X-Y\le0,\end{cases}
+      \qquad
+      Z_2=\begin{cases}1,&X+Y>0,\\0,&X+Y\le0.\end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $(Z_1,Z_2)$ 的联合概率分布。
+      \item 求 $Z_1,Z_2$ 的相关系数。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item （11 分）某种元件的使用寿命 $T$ 的分布函数为
+    \[
+      F(t)=\begin{cases}
+        1-\mathrm e^{-(t/\theta)^m},&t\ge0,\\
+        0,&t<0,
+      \end{cases}
+    \]
+    其中 $\theta,m>0$。
+    \begin{enumerate}
+      \item 求 $P(T>t)$ 与 $P(T>s+t\mid T>s)$，其中 $s>0,\ t>0$。
+      \item 任取 $n$ 个元件进行寿命试验，测得寿命为 $t_1,t_2,\ldots,t_n$。
+        若 $m$ 已知，求 $\theta$ 的最大似然估计值。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{B。} 条件给出 $f(x)\to a$。由正弦函数在 $a$ 处的一阶展开，
+    $\sin f(x)-\sin a=(\cos a+\varepsilon(x))(f(x)-a)$，其中 $\varepsilon(x)\to0$。
+    除以 $x-a$ 后取极限，得 $b\cos a$。
+
+  \item \textbf{C。} 可能的间断点是 $-1,0,1,2$。
+    $x=0$ 处由 $\ln(1+x)\sim x$、$\mathrm e^x-1\sim x$ 得有限极限 $-1/(2\mathrm e)$，
+    是可去间断点。$x=-1$ 处对数发散，$x=1$ 处右极限无穷，$x=2$ 处有不消去的分母零因子。
+    这三处均为第二类间断点。
+
+  \item \textbf{A。} $f$ 为奇函数，因而 $f'$ 与 $\cos f$ 都是偶函数。
+    偶函数从 $0$ 到 $x$ 的积分是奇函数。对 C、D 取 $f(t)=t$，积分为
+    $x\cos1+x^2/2$，既非奇函数也非偶函数。
+
+  \item \textbf{B。} 原级数的收敛半径为 $4$。由 $n^{1/n}\to1$，
+    $\sum a_nu^n$ 的收敛半径也为 $4$。令 $u=(x+1)^2$，
+    则 $(x+1)^2<4$，即开收敛区间 $(-3,1)$。端点是否收敛需另行判断。
+
+  \item \textbf{C。} $A^*A=0$，因此 $A$ 的每个列向量均为解。
+    $A_{12}\ne0$ 意味着删去第 $2$ 列和第 $1$ 行所得三阶子式非零，
+    故 $\alpha_1,\alpha_3,\alpha_4$ 线性无关。又 $A^*\ne0$，其零空间至多三维，
+    这三个向量恰好构成基础解系。
+
+  \item \textbf{D。} $AP=P\operatorname{diag}(1,-1,1)$ 要求 $P$ 的列向量
+    依次对应特征值 $1,-1,1$。D 中 $\alpha_1+\alpha_2,\alpha_2$ 仍是特征值 $1$ 的两个线性无关向量，
+    而 $-\alpha_3$ 属于特征值 $-1$，故三列线性无关且顺序正确。
+
+  \item \textbf{D。} $P(ABC)=0$。三事件概率之和把恰有两个发生的情形计了两次，
+    因此所求为 $P(A)+P(B)+P(C)-2[P(AB)+P(AC)+P(BC)]=3/4-1/3=5/12$。
+
+  \item \textbf{C。} $\operatorname{Cov}(X,Y)=-(1/2)\cdot1\cdot2=-1$，
+    故 $\operatorname{Cov}(X,X+Y)=0$，且 $\operatorname{Var}(X+Y)=1+4-2=3$。
+    $X$ 与 $(X+Y)/\sqrt3$ 联合正态，协方差为零即独立，后者也已标准化。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$(\pi-1)\,\mathrm dx-\mathrm dy$。}
+    记 $u=xy+\sin(x+y)$。在 $(0,\pi)$ 处 $u=0$，所以 $\mathrm dz=\mathrm du$。
+    此处 $u_x=\pi-1,\ u_y=-1$。
+
+  \item \textbf{$y=x-1$。} 对等式求导得
+    $1+y'+2\mathrm e^{2xy}(y+xy')=0$。代入该点得 $y'=1$，故切线为 $y=x-1$。
+
+  \item \textbf{$8$。} 由需求函数得 $P=800/(Q+2)-3$。
+    利润 $L(Q)=800Q/(Q+2)-16Q-100$，
+    因而 $L'(Q)=1600/(Q+2)^2-16$。在非负产量范围内，导数在 $Q=8$ 处由正变负。
+
+  \Needspace{7\baselineskip}
+  \item \textbf{$\pi(\ln2-1/3)$。} 圆柱壳法给出
+    \[
+      V=2\pi\int_0^1 x\left(\frac1{1+x^2}-\frac x2\right)\mathrm dx
+       =2\pi\left(\frac{\ln2}{2}-\frac16\right).
+    \]
+
+  \item \textbf{$a^2(a^2-4)$。}
+    将矩阵写成分块形式 $\begin{pmatrix}aI&B\\B&aI\end{pmatrix}$，
+    其中 $B=\begin{pmatrix}-1&1\\1&-1\end{pmatrix}$，特征值为 $0,-2$。
+    对称和反对称分块子空间分别给出 $aI+B$ 与 $aI-B$，故行列式为 $a(a-2)a(a+2)$。
+
+  \item \textbf{$8/7$。} $Y=1$ 对应 $X=1,4,7,\ldots$，$Y=2$ 对应 $X=2,5,8,\ldots$。
+    两个等比级数的和分别为 $(1/2)/(1-1/8)=4/7$ 和 $(1/4)/(1-1/8)=2/7$，
+    因此 $E(Y)=4/7+2\cdot2/7=8/7$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 展开对数得
+    $n\ln(1+1/n)=1-1/(2n)+O(n^{-2})$。因此
+    \[
+      (1+1/n)^n-\mathrm e
+      =\mathrm e\left[\exp\bigl(-1/(2n)+O(n^{-2})\bigr)-1\right]
+      \sim-\frac{\mathrm e}{2n}.
+    \]
+    所以 $a=1,b=-\mathrm e/2$。
+
+  \Needspace{9\baselineskip}
+  \item 驻点满足 $y=3x^2$、$x=24y^2$，故为 $(0,0)$ 与 $(1/6,1/12)$。
+    Hessian 矩阵为
+    $\begin{pmatrix}6x&-1\\-1&48y\end{pmatrix}$。
+    在原点其行列式为负，故为鞍点。
+    在 $(1/6,1/12)$ 处，其首个顺序主子式为 $1$、行列式为 $3$，
+    因而有极小值 $-1/216$。函数无极大值。
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 特征根为 $-1\pm2\mathrm i$，故 $f(x)=\mathrm e^{-x}(C_1\cos2x+C_2\sin2x)$。
+        初值给出 $C_1=1,C_2=0$，即 $f(x)=\mathrm e^{-x}\cos2x$。
+      \item $\mathrm e^{-x}(-\cos2x+2\sin2x)/5$ 是 $f(x)$ 的原函数。
+        因此 $a_n=\mathrm e^{-n\pi}/5$，所求等比级数的和为
+        $\displaystyle\frac1{5(\mathrm e^\pi-1)}$。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item 记 $I=\iint_D f\,\mathrm dx\,\mathrm dy$。区域关于 $y$ 轴对称，
+    故对题给等式积分时，右端的 $xI$ 积分为零，因此
+    \[
+      I=\int_{-1}^1\int_0^{\sqrt{1-x^2}}y\sqrt{1-x^2}\,\mathrm dy\,\mathrm dx
+        =\frac12\int_{-1}^1(1-x^2)^{3/2}\,\mathrm dx
+        =\frac{3\pi}{16}.
+    \]
+    最后一步用 $x=\sin t$ 换元。再乘 $x$ 积分时，
+    $xy\sqrt{1-x^2}$ 的积分为零，故所求为
+    \[
+      I\iint_Dx^2\,\mathrm dx\,\mathrm dy
+       =\frac{3\pi}{16}\int_0^\pi\cos^2\theta\,\mathrm d\theta\int_0^1r^3\,\mathrm dr
+       =\frac{3\pi^2}{128}.
+    \]
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 若 $M=0$，结论显然。若 $M>0$，取 $c\in(0,2)$ 使 $|f(c)|=M$，
+        取距 $c$ 较近的端点 $d\in\{0,2\}$，有 $|c-d|\le1$。
+        对 $c,d$ 之间的区间应用中值定理，得某个 $\xi$ 满足
+        $|f'(\xi)|=M/|c-d|\ge M$。
+      \item 假设 $M>0$。由 $c$ 为 $f$ 的内点极值点，$f'(c)=0$。
+        利用 $f'$ 的连续性，在 $c$ 附近的一段区间上有 $|f'|<M$。
+        在连接 $c,d$ 的区间上积分，并用其余各处 $|f'|\le M$，得
+        \[
+          |f(c)-f(d)|\le\int_{\min(c,d)}^{\max(c,d)}|f'(x)|\,\mathrm dx
+          <M|c-d|\le M,
+        \]
+        与 $|f(c)|=M$ 矛盾。因此 $M=0$。
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 正交变换使两二次型矩阵相似，故迹相同、行列式相同。
+        得 $a+b=5$、$ab-4=0$。结合 $a\ge b$，得 $a=4,b=1$。
+      \item $f=(x_1-2x_2)^2$，$g=(2y_1+y_2)^2$。
+        取 $x_1=y_2,\ x_2=-y_1$，即可得到 $g$，
+        对应的正交矩阵为 $\displaystyle Q=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 若 $\alpha,A\alpha$ 线性相关，由 $\alpha\ne0$ 可得 $A\alpha=\lambda\alpha$，
+        与题意矛盾。因此 $P$ 的两列线性无关，$P$ 可逆。
+      \item $A\alpha$、$A^2\alpha=6\alpha-A\alpha$ 在列基 $(\alpha,A\alpha)$ 下的坐标
+        分别为 $(0,1)^{\mathsf T},(6,-1)^{\mathsf T}$，故
+        $\displaystyle P^{-1}AP=\begin{pmatrix}0&6\\1&-1\end{pmatrix}$。
+        特征多项式 $\lambda^2+\lambda-6=(\lambda-2)(\lambda+3)$ 有两个不同实根，
+        所以 $A$ 可对角化。
+    \end{enumerate}
+
+  \Needspace{14\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 上半单位圆按极角划分：$0<\theta<\pi/4$ 时 $(Z_1,Z_2)=(1,1)$，
+        $\pi/4<\theta<3\pi/4$ 时为 $(0,1)$，$3\pi/4<\theta<\pi$ 时为 $(0,0)$。
+        均匀分布的扇形概率等于角度占比，联合分布为
+        \[
+          \begin{array}{c|cc}
+            Z_1\backslash Z_2&0&1\\\hline
+            0&1/4&1/2\\
+            1&0&1/4
+          \end{array}
+        \]
+      \item $E(Z_1)=1/4$、$E(Z_2)=3/4$、$E(Z_1Z_2)=1/4$。二者方差同为 $3/16$，
+        协方差为 $1/4-(1/4)(3/4)=1/16$，所以相关系数为 $1/3$。
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 生存概率为 $P(T>t)=\mathrm e^{-(t/\theta)^m}$。
+        由 $\{T>s+t\}\subset\{T>s\}$，条件概率为
+        \[
+          P(T>s+t\mid T>s)=
+            \exp\left(-\frac{(s+t)^m-s^m}{\theta^m}\right).
+        \]
+      \item 对正寿命观测值，密度为
+        $f(t;\theta)=m t^{m-1}\theta^{-m}\exp[-(t/\theta)^m]$。
+        令 $v=\theta^m$、$S=\sum_{i=1}^n t_i^m$，则对数似然中含 $v$ 的部分为
+        $-n\ln v-S/v$。导数 $(S-nv)/v^2$ 在 $S/n$ 处由正变负，得到
+        \[
+          \widehat\theta=\left(\frac1n\sum_{i=1}^n t_i^m\right)^{1/m}.
+        \]
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

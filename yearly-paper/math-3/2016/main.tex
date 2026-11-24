@@ -1,0 +1,418 @@
+% 以新东方图版为底本，题源校对见 readme.md。
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\input{../../math-1/preamble.tex}
+\usepackage{enumitem,needspace,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{2016 年全国硕士研究生入学统一考试\\数学（三）试题及答案解析}
+\author{}
+\date{}
+
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\DeclareRobustCommand{\linkednumber}[3]{%
+  \raisebox{\ht\strutbox}[0pt][0pt]{\hypertarget{#1-#3}{}}%
+  \hyperlink{#2-#3}{#3}%
+}
+
+\newlength{\questionlabelwidth}
+\settowidth{\questionlabelwidth}{(23)}
+
+\setlist[enumerate,1]{
+  label={(\linkednumber{question}{solution}{\arabic*})},
+  ref=\arabic*,labelwidth=\questionlabelwidth,leftmargin=!,itemsep=0.85em
+}
+\setlist[enumerate,2]{label=(\arabic*),leftmargin=*,nosep}
+
+\begin{document}
+\maketitle
+\part*{试题}
+
+\section*{一、选择题}
+第 1--8 题，每题 4 分，共 32 分。每题只有一个选项符合要求。
+
+\begin{enumerate}[series=questions]
+  \item 设函数 $f(x)$ 在 $(-\infty,+\infty)$ 内连续，其导函数的图形如下，则（\qquad）
+    \begin{center}
+      \input{figures/question-01}
+    \end{center}
+    \begin{enumerate}[label=(\Alph*),leftmargin=2em,itemsep=0.35em]
+      \item 函数 $f(x)$ 有 $2$ 个极值点，曲线 $y=f(x)$ 有 $2$ 个拐点。
+      \item 函数 $f(x)$ 有 $2$ 个极值点，曲线 $y=f(x)$ 有 $3$ 个拐点。
+      \item 函数 $f(x)$ 有 $3$ 个极值点，曲线 $y=f(x)$ 有 $1$ 个拐点。
+      \item 函数 $f(x)$ 有 $3$ 个极值点，曲线 $y=f(x)$ 有 $2$ 个拐点。
+    \end{enumerate}
+
+  \Needspace{7\baselineskip}
+  \item 已知函数 $\displaystyle f(x,y)=\frac{\mathrm e^x}{x-y}$，则（\qquad）
+    \choices{$f_x'-f_y'=0$}{$f_x'+f_y'=0$}{$f_x'-f_y'=f$}{$f_x'+f_y'=f$}
+
+  \Needspace{11\baselineskip}
+  \item 设 $\displaystyle T_i=\iint_{D_i}\sqrt[3]{x-y}\,\mathrm dx\,\mathrm dy$（$i=1,2,3$），其中
+    \[
+      \begin{aligned}
+        D_1&=\{(x,y)\mid 0\le x\le1,\ 0\le y\le1\},\\
+        D_2&=\{(x,y)\mid 0\le x\le1,\ 0\le y\le\sqrt x\},\\
+        D_3&=\{(x,y)\mid 0\le x\le1,\ x^2\le y\le1\}.
+      \end{aligned}
+    \]
+    则（\qquad）
+    \choices{$T_1<T_2<T_3$}{$T_3<T_1<T_2$}{$T_2<T_3<T_1$}{$T_2<T_1<T_3$}
+
+  \Needspace{8\baselineskip}
+  \item 级数 $\displaystyle\sum_{n=1}^\infty
+    \left(\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\right)\sin(n+k)$（$k$ 为常数）（\qquad）
+    \choices{绝对收敛}{条件收敛}{发散}{收敛性与 $k$ 有关}
+
+  \Needspace{7\baselineskip}
+  \item 设 $A,B$ 是可逆矩阵，且 $A$ 与 $B$ 相似。下列结论错误的是（\qquad）
+    \choices{$A^{\mathsf T}$ 与 $B^{\mathsf T}$ 相似}
+      {$A^{-1}$ 与 $B^{-1}$ 相似}
+      {$A+A^{\mathsf T}$ 与 $B+B^{\mathsf T}$ 相似}
+      {$A+A^{-1}$ 与 $B+B^{-1}$ 相似}
+
+  \Needspace{8\baselineskip}
+  \item 设二次型
+    $f(x_1,x_2,x_3)=a(x_1^2+x_2^2+x_3^2)+2x_1x_2+2x_2x_3+2x_1x_3$
+    的正、负惯性指数分别为 $1,2$，则（\qquad）
+    \choices{$a>1$}{$a<-2$}{$-2<a<1$}{$a=1$ 或 $a=-2$}
+
+  \Needspace{8\baselineskip}
+  \item 设 $A,B$ 为两个随机事件，且 $0<P(A)<1$，$0<P(B)<1$。
+    若 $P(A\mid B)=1$，则下列结论正确的是（\qquad）
+    \choices{$P(\overline B\mid\overline A)=1$}{$P(A\mid\overline B)=0$}
+      {$P(A+B)=1$}{$P(B\mid A)=1$}
+
+  \Needspace{7\baselineskip}
+  \item 设随机变量 $X,Y$ 相互独立，且 $X\sim N(1,2)$，$Y\sim N(1,4)$。
+    则 $D(XY)=$（\qquad）
+    \choices{$6$}{$8$}{$14$}{$15$}
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+第 9--14 题，每题 4 分，共 24 分。
+
+\begin{enumerate}[resume=questions]
+  \item 已知函数 $f(x)$ 满足
+    $\displaystyle\lim_{x\to0}\frac{\sqrt{1+f(x)\sin 2x}-1}{\mathrm e^{3x}-1}=2$。
+    则 $\displaystyle\lim_{x\to0}f(x)=$\blank。
+
+  \item $\displaystyle\lim_{n\to\infty}\frac1{n^2}
+    \left(\sin\frac1n+2\sin\frac2n+\cdots+n\sin\frac nn\right)=$\blank。
+
+  \item 设函数 $f(u,v)$ 可微，$z=z(x,y)$ 由方程 $(x+1)z-y^2=x^2 f(x-z,y)$ 确定。
+    则 $\left.\mathrm dz\right|_{(0,1)}=$\blank。
+
+  \item 设 $D=\{(x,y)\mid |x|\le y\le1,\ -1\le x\le1\}$，则
+    $\displaystyle\iint_D x^2\mathrm e^{-y^2}\,\mathrm dx\,\mathrm dy=$\blank。
+
+  \Needspace{6\baselineskip}
+  \item 行列式
+    $\displaystyle\begin{vmatrix}
+      \lambda&-1&0&0\\0&\lambda&-1&0\\0&0&\lambda&-1\\4&3&2&\lambda+1
+    \end{vmatrix}=$\blank。
+
+  \item 袋中有红、白、黑球各一个，每次随机取一个，取后放回，直到三种颜色的球都取到时停止。
+    取球次数恰为 $4$ 的概率为 \blank。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+第 15--23 题，共 94 分。请写出必要的说明、推导或证明。
+
+\begin{enumerate}[resume=questions]
+  \item （10 分）求极限
+    $\displaystyle\lim_{x\to0}(\cos 2x+2x\sin x)^{1/x^4}$。
+
+  \Needspace{10\baselineskip}
+  \item （10 分）某商品的最大需求量为 $1200$ 件，需求函数为 $Q=Q(p)$，需求弹性为
+    $\displaystyle\eta=\frac{p}{120-p}$（$\eta>0$），其中 $p$ 为单价，单位为万元。
+    \begin{enumerate}
+      \item 求需求函数的表达式。
+      \item 求 $p=100$ 万元时的边际收益，并说明其经济意义。
+    \end{enumerate}
+
+  \Needspace{6\baselineskip}
+  \item （10 分）设 $\displaystyle f(x)=\int_0^1 |t^2-x^2|\,\mathrm dt$（$x>0$）。
+    求 $f'(x)$，并求 $f(x)$ 的最小值。
+
+  \Needspace{7\baselineskip}
+  \item （10 分）设函数 $f(x)$ 连续，且满足
+    \[
+      \int_0^x f(x-t)\,\mathrm dt=\int_0^x(x-t)f(t)\,\mathrm dt+\mathrm e^{-x}-1.
+    \]
+    求 $f(x)$。
+
+  \Needspace{6\baselineskip}
+  \item （10 分）求幂级数
+    $\displaystyle\sum_{n=0}^{\infty}\frac{x^{2n+2}}{(n+1)(2n+1)}$ 的收敛域及和函数。
+
+  \Needspace{9\baselineskip}
+  \item （11 分）设矩阵
+    $\displaystyle A=\begin{pmatrix}1&1&1-a\\1&0&a\\a+1&1&a+1\end{pmatrix}$，
+    $\displaystyle\beta=\begin{pmatrix}0\\1\\2a-2\end{pmatrix}$，且方程组 $Ax=\beta$ 无解。
+    \begin{enumerate}
+      \item 求 $a$ 的值。
+      \item 求方程组 $A^{\mathsf T}Ax=A^{\mathsf T}\beta$ 的通解。
+    \end{enumerate}
+
+  \Needspace{10\baselineskip}
+  \item （11 分）已知矩阵 $\displaystyle A=\begin{pmatrix}0&-1&1\\2&-3&0\\0&0&0\end{pmatrix}$。
+    \begin{enumerate}
+      \item 求 $A^{99}$。
+      \item 设三阶矩阵 $B=(\alpha_1,\alpha_2,\alpha_3)$ 满足 $B^2=BA$。
+        记 $B^{100}=(\beta_1,\beta_2,\beta_3)$，将 $\beta_1,\beta_2,\beta_3$ 分别表示为
+        $\alpha_1,\alpha_2,\alpha_3$ 的线性组合。
+    \end{enumerate}
+
+  \Needspace{13\baselineskip}
+  \item （11 分）设二维随机变量 $(X,Y)$ 在区域 $D=\{(x,y)\mid 0<x<1,\ x^2<y<\sqrt{x}\}$ 上服从均匀分布，令
+    \[
+      U=\begin{cases}
+        1,&X\le Y,\\
+        0,&X>Y.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 写出 $(X,Y)$ 的概率密度 $f(x,y)$。
+      \item 问 $U$ 与 $X$ 是否相互独立，并说明理由。
+      \item 求 $Z=U+X$ 的分布函数 $F(z)$。
+    \end{enumerate}
+
+  \Needspace{11\baselineskip}
+  \item （11 分）总体 $X$ 的概率密度为
+    \[
+      f(x;\theta)=\begin{cases}
+        \dfrac{3x^2}{\theta^3},&0<x<\theta,\\
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    其中 $\theta\in(0,+\infty)$ 为未知参数，$X_1,X_2,X_3$ 为来自总体 $X$ 的简单随机样本。
+    令 $T=\max(X_1,X_2,X_3)$。
+    \begin{enumerate}
+      \item 求 $T$ 的概率密度。
+      \item 确定 $a$，使 $E(aT)=\theta$。
+    \end{enumerate}
+\end{enumerate}
+
+\clearpage
+\part*{答案解析}
+
+\section*{一、选择题}
+\begin{enumerate}[series=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{B。}
+    图中 $f'$ 两次穿越横轴，分别由正变负、由负变正，故 $f$ 有两个极值点。
+    与横轴相切处及虚线两侧的 $f'$ 均不变号。
+    $f'$ 在虚线两侧由减变增，在右支的最高点由增变减，在相切处由减变增，
+    所以连续曲线 $y=f(x)$ 在这三处改变凹凸性。
+
+  \item \textbf{D。}
+    在 $x\ne y$ 时，
+    $f_x'=\mathrm e^x/(x-y)-\mathrm e^x/(x-y)^2$，
+    $f_y'=\mathrm e^x/(x-y)^2$，相加得 $f$。
+
+  \item \textbf{B。}
+    $D_1$ 关于 $y=x$ 对称，而交换 $x,y$ 使被积函数变号，所以 $T_1=0$。
+    从 $D_1$ 删去 $y>\sqrt x$ 的部分得到 $D_2$，删去的是负积分，因此 $T_2>0$。
+    从 $D_1$ 删去 $y<x^2$ 的部分得到 $D_3$，删去的是正积分，因此 $T_3<0$。
+
+  \item \textbf{A。}
+    通项绝对值不超过 $n^{-1/2}-(n+1)^{-1/2}$。
+    这个裂项级数的部分和为 $1-(N+1)^{-1/2}$，故原级数绝对收敛。
+
+  \item \textbf{C。}
+    从 $B=P^{-1}AP$ 分别转置、求逆，以及同 $B^{-1}$ 相加，便能验证 A、B、D。
+    取 $A=\operatorname{diag}(1,2)$、$B=\begin{pmatrix}1&1\\0&2\end{pmatrix}$，
+    二者有相同的两个互异特征值，故相似。但 $A+A^{\mathsf T}$、$B+B^{\mathsf T}$ 的行列式分别为 $8,7$。
+
+  \item \textbf{C。}
+    二次型矩阵等于 $(a-1)E+J$，$J$ 为元素全为 $1$ 的三阶矩阵。
+    $J$ 的特征值为 $3,0,0$，故二次型矩阵的特征值为 $a+2,a-1,a-1$。
+    恰有一正两负要求 $a+2>0$ 且 $a-1<0$。
+
+  \item \textbf{A。}
+    $P(A\mid B)=1$ 蕴含 $P(\overline A B)=0$，故 $P(B\mid\overline A)=0$，
+    其补事件的条件概率为 $1$。
+
+  \item \textbf{C。}
+    由独立性，$E(XY)=1$，$E(X^2Y^2)=E(X^2)E(Y^2)=(2+1)(4+1)=15$。
+    因此 $D(XY)=15-1=14$。
+\end{enumerate}
+
+\Needspace{7\baselineskip}
+\section*{二、填空题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item \textbf{$6$。}
+    题设比值有有限极限而分母趋于零，故 $\sqrt{1+f(x)\sin2x}\to1$。
+    将分子与共轭式相乘，可得
+    \[
+      f(x)=\frac{\sqrt{1+f(x)\sin2x}-1}{\mathrm e^{3x}-1}
+      \cdot(\sqrt{1+f(x)\sin2x}+1)\cdot\frac{\mathrm e^{3x}-1}{\sin2x}
+      \longrightarrow 2\cdot 2\cdot\frac32=6.
+    \]
+
+  \item \textbf{$\sin1-\cos1$。}
+    和式写成 $n^{-1}\sum_{k=1}^n(k/n)\sin(k/n)$，极限为
+    $\displaystyle\int_0^1 t\sin t\,\mathrm dt=[-t\cos t+\sin t]_0^1$。
+
+  \item \textbf{$-\mathrm dx+2\,\mathrm dy$。}
+    在 $(x,y)=(0,1)$ 时 $z=1$，右侧 $x^2 f(x-z,y)$ 的全微分为零。
+    左侧的全微分为 $\mathrm dz+\mathrm dx-2\,\mathrm dy$，从而得到所求。
+
+  \item \textbf{$\dfrac13-\dfrac{2}{3\mathrm e}$。}
+    写成 $0\le y\le1,\ -y\le x\le y$，先对 $x$ 积分得
+    $\displaystyle\frac23\int_0^1y^3\mathrm e^{-y^2}\,\mathrm dy
+    =\frac13\int_0^1 t\mathrm e^{-t}\,\mathrm dt=\frac13-\frac{2}{3\mathrm e}$，
+    其中 $t=y^2$。
+
+  \item \textbf{$\lambda^4+\lambda^3+2\lambda^2+3\lambda+4$。}
+    沿最后一行展开，对应四个元素的代数余子式依次是 $1,\lambda,\lambda^2,\lambda^3$。
+
+  \item \textbf{$2/9$。}
+    前三次要恰好出现两种颜色，第四次取到缺少的那种颜色。
+    选择缺少的颜色有 $3$ 种，前三次有 $2^3-2=6$ 种次序，第四次的颜色随之确定，
+    因此概率为 $3\cdot6/3^4=2/9$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[resume=solutions,label={(\linkednumber{solution}{question}{\arabic*})}]
+  \item 四阶展开给出
+    $\cos2x=1-2x^2+\frac23x^4+o(x^4)$，
+    $2x\sin x=2x^2-\frac13x^4+o(x^4)$，所以底数为 $1+\frac13x^4+o(x^4)$。
+    取对数后，极限为 $1/3$，于是原极限为 $\mathrm e^{1/3}$。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 需求弹性满足 $\eta=-pQ'(p)/Q(p)$，故 $Q'/Q=-1/(120-p)$，
+        积分得 $Q(p)=C(120-p)$。需求随价格递减，最大需求量在 $p=0$ 时取得，
+        $Q(0)=1200$，因而 $Q(p)=1200-10p$。
+      \item 反需求函数为 $p=120-Q/10$，收益为 $R(Q)=120Q-Q^2/10$，
+        故 $R'(Q)=120-Q/5$。当 $p=100$ 时 $Q=200$，
+        边际收益为 $80$ 万元/件，表示销量在 $200$ 件附近每增加一件，收益约增加 $80$ 万元。
+    \end{enumerate}
+
+  \Needspace{15\baselineskip}
+  \item 当 $0<x<1$ 时在 $t=x$ 处分段积分，得
+    \[
+      f(x)=\int_0^x(x^2-t^2)\,\mathrm dt+
+      \int_x^1(t^2-x^2)\,\mathrm dt=\frac13-x^2+\frac43x^3.
+    \]
+    当 $x\ge1$ 时，$f(x)=x^2-1/3$。两段导数在 $x=1$ 处相同，故
+    \[
+      f'(x)=\begin{cases}
+        2x(2x-1),&0<x<1,\\
+        2x,&x\ge1.
+      \end{cases}
+    \]
+    $f'$ 在 $x=1/2$ 处由负变正，故最小值为 $f(1/2)=1/4$。
+
+  \Needspace{13\baselineskip}
+  \item 令 $F(x)=\int_0^x f(t)\,\mathrm dt$，则 $F(0)=0$。
+    对左端换元，对右端的积分分部积分，原式化为
+    \[
+      F(x)=\int_0^x F(t)\,\mathrm dt+\mathrm e^{-x}-1.
+    \]
+    求导得 $F'-F=-\mathrm e^{-x}$，于是 $(\mathrm e^{-x}F(x))'=-\mathrm e^{-2x}$。
+    利用 $F(0)=0$ 得 $F(x)=(\mathrm e^{-x}-\mathrm e^x)/2$，
+    所以 $f(x)=-(\mathrm e^x+\mathrm e^{-x})/2$。
+
+  \Needspace{15\baselineskip}
+  \item 由比值判别法，$|x|<1$ 时绝对收敛，$|x|>1$ 时发散。
+    在 $x=\pm1$，通项与 $1/(2n^2)$ 等价，故收敛域为 $[-1,1]$。
+    对和函数 $S(x)$ 在 $(-1,1)$ 内逐项求导两次，得
+    \[
+      S''(x)=2\sum_{n=0}^\infty x^{2n}=\frac{2}{1-x^2},\qquad S(0)=S'(0)=0.
+    \]
+    两次积分得到
+    \[
+      S(x)=(1+x)\ln(1+x)+(1-x)\ln(1-x),\qquad |x|<1 .
+    \]
+    原级数在 $[-1,1]$ 上由收敛的正项级数控制，因而一致收敛。
+    由和函数连续性得 $S(\pm1)=2\ln2$。
+
+  \Needspace{13\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 将增广矩阵第三行减去第一行及第二行的 $a$ 倍，得第三行
+        $(0,0,a(2-a)\mid a-2)$。前两行独立，故恰在 $a=0$ 时出现矛盾，所求 $a=0$。
+      \item 令 $s=x_1+x_2+x_3$。当 $a=0$ 时，
+        $Ax-\beta=(s,x_1-1,s+2)^{\mathsf T}$。
+        方程 $A^{\mathsf T}(Ax-\beta)=0$ 给出 $2s+2=0$、$2s+x_1+1=0$，
+        即 $s=-1,x_1=1$，通解为
+        \[
+          x=(1,-2,0)^{\mathsf T}+t(0,-1,1)^{\mathsf T},\qquad t\in\mathbb R .
+        \]
+    \end{enumerate}
+
+  \Needspace{17\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 特征多项式为 $\lambda(\lambda+1)(\lambda+2)$，三个特征值互异，故 $A$ 可对角化。
+        令 $q=2^{98}$，多项式 $(1-q)\lambda^2+(2-q)\lambda$ 在 $0,-1,-2$ 处均等于 $\lambda^{99}$。
+        因而
+        \[
+          A^{99}=(1-q)A^2+(2-q)A
+          =\begin{pmatrix}
+            2q-2&1-2q&2-q\\
+            4q-2&1-4q&2-2q\\
+            0&0&0
+          \end{pmatrix}.
+        \]
+      \item $B^2=BA$，并且若 $B^k=BA^{k-1}$，则
+        $B^{k+1}=B\,B^k=B^2A^{k-1}=BA^k$。因此 $B^{100}=BA^{99}$，逐列写为
+        \[
+          \begin{aligned}
+            \beta_1&=(2q-2)\alpha_1+(4q-2)\alpha_2,\\
+            \beta_2&=(1-2q)\alpha_1+(1-4q)\alpha_2,\\
+            \beta_3&=(2-q)\alpha_1+(2-2q)\alpha_2.
+          \end{aligned}
+        \]
+    \end{enumerate}
+
+  \Needspace{19\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 区域面积为 $\int_0^1(\sqrt x-x^2)\,\mathrm dx=1/3$。
+        所以在 $D$ 上 $f(x,y)=3$，其他位置为 $0$。
+      \item 对 $0<x<1$，给定 $X=x$ 时，$Y$ 在 $(x^2,\sqrt x)$ 上均匀分布。
+        因而 $P(U=1\mid X=x)=(\sqrt x-x)/(\sqrt x-x^2)=1/(1+\sqrt x+x)$。
+        该条件概率随 $x$ 变化，故 $U$ 与 $X$ 不独立。
+      \item 当 $0<z\le1$，只计 $U=0$ 且 $X\le z$，
+        概率为 $\int_0^z 3(x-x^2)\,\mathrm dx$。
+        当 $1<z<2$，还需加上 $U=1$ 且 $X\le z-1$ 的概率
+        $\int_0^{z-1}3(\sqrt x-x)\,\mathrm dx$。因此
+        \[
+          F(z)=\begin{cases}
+            0,&z\le0,\\
+            \dfrac32 z^2-z^3,&0<z\le1,\\
+            \dfrac12+2(z-1)^{3/2}-\dfrac32(z-1)^2,&1<z<2,\\
+            1,&z\ge2.
+          \end{cases}
+        \]
+    \end{enumerate}
+
+  \Needspace{12\baselineskip}
+  \item
+    \begin{enumerate}
+      \item 对 $0<t<\theta$，$F_X(t)=t^3/\theta^3$。
+        由独立性，$F_T(t)=[F_X(t)]^3=t^9/\theta^9$，故
+        \[
+          f_T(t)=\begin{cases}
+            \dfrac{9t^8}{\theta^9},&0<t<\theta,\\
+            0,&\text{其他}.
+          \end{cases}
+        \]
+      \item $E(T)=\int_0^\theta 9t^9/\theta^9\,\mathrm dt=9\theta/10$，因此 $a=10/9$。
+    \end{enumerate}
+\end{enumerate}
+
+\end{document}

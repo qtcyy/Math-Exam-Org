@@ -45,7 +45,13 @@ yearly-paper/
     ├── 2011/main.tex
     ├── 2012/main.tex
     ├── 2013/main.tex
-    └── 2014/main.tex
+    ├── 2014/main.tex
+    ├── 2015/main.tex
+    ├── 2016/main.tex
+    ├── 2017/main.tex
+    ├── 2018/main.tex
+    ├── 2019/main.tex
+    └── 2020/main.tex
 ```
 
 数学一、数学二、数学三分别使用 `math-1`、`math-2`、`math-3`。试卷和做题本均采用这两级科目目录。
@@ -63,7 +69,7 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 
 ## 做题本
 
-数学一已整理 2009–2020 年的做题本，数学二已整理 2009–2026 年，数学三已整理 2009–2014 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
+数学一已整理 2009–2020 年的做题本，数学二已整理 2009–2026 年，数学三已整理 2009–2020 年。源码位于 `yearly-practice-version/<科目>/<年份>/main.tex`。选择题、填空题和解答题下方分别留有约 2.5、2.2 和 6.5 厘米的空白。在对应年份目录用同一命令编译，PDF 和 SyncTeX 文件均生成在源码同级。
 
 ## 2009 年数学（一）来源
 
@@ -174,6 +180,19 @@ PDF、SyncTeX 和辅助文件生成在对应年份的 `main.tex` 同级目录。
 ## 2014 年数学（三）来源
 
 以新东方图版为底本，对照逐题图版补全第 4、16、19、23 题的不等号。第 1 题 D 项保留 $a_n<a+1/n$。第 17 题等式右端按两份图版采用 $(4z+\mathrm e^x\cos y)\mathrm e^x$，历年题解的这一因子采用 $\mathrm e^{2x}$。 [新东方图版](https://kaoyan.xdf.cn/202310/13540601.html) · [逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2014) · [历年题解](https://lvjr.bitbucket.io/course/kysx/Math3Solution.pdf)
+
+## 2015–2020 年数学（三）来源
+
+各卷收录 23 题，共 150 分，解析逐题推导。题面以新东方图版为底本，公式、条件及选项与同期题卷和逐题图版交叉核对。 [历年逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89)
+
+| 年份 | 交叉核对来源与版本说明 |
+| --- | --- |
+| 2015 | 重绘第 2 题二阶导函数图。第 4 题 B 项采用 $1/\sqrt n$，C 项分子采用 $(-1)^n+1$，第 9 题在 $x\to0$ 时取极限。[新东方图版](https://kaoyan.xdf.cn/202310/13540588.html) · [闽南师范大学存档](https://math.mnnu.edu.cn/__local/D/A1/DA/A84718DB997AF16E6FD59E8382C_7BA1EC3D_73895.pdf?e=.pdf) |
+| 2016 | 重绘第 1 题导函数图，补全第 3、12 题的区域不等号及第 22 题 $U=1$ 的条件 $X\le Y$。[新东方图版](https://kaoyan.xdf.cn/202310/13540585.html) · [2016 年逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2016) |
+| 2017 | 补全第 1 题 $x\le0$、第 8 题 $n\ge2$、第 22 题 $Y\le E(Y)$。第 15 题被积函数采用 $\sqrt{x-t}\,\mathrm e^t$。[新东方图版](https://kaoyan.xdf.cn/202310/13540583.html) · [2017 年逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2017) |
+| 2018 | 第 7 题 D 项采用 $0.6$，第 8 题 $S^*$ 定义中根号内的分母采用 $n$。第 13 题按新东方图版求实特征值，同期点评也记载线代填空考查特征值。文都版第 13 题给出另一组条件并求行列式。[新东方图版](https://kaoyan.xdf.cn/202310/13540578.html) · [文都同期题解](https://www.wendu.com/uploadfile/2017/1225/20171225045335466.pdf) · [沈阳新东方同期点评](https://kaoyan.xdf.cn/201712/10746897.html) |
+| 2019 | 第 8 题保留 $P(\lvert X-Y\rvert<1)$ 的绝对值。第 17 题采用 $y(1)=\sqrt{\mathrm e}$。第 20 题末问将 $\beta_3$ 用 $\alpha_1,\alpha_2,\alpha_3$ 线性表示。[新东方图版](https://kaoyan.xdf.cn/202310/13540576.html) · [新东方同期题解](https://kaoyan.xdf.cn/201812/10837291.html) · [2019 年逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2019) |
+| 2020 | 第 1 题取 $x\to a$。第 4 题保留「收敛区间」，解析说明端点需另行判断。第 11 题采用成本函数 $C(Q)=100+13Q$，并核对第 12、19、20 题的不等号。[新东方图版](https://kaoyan.xdf.cn/202310/13540570.html) · [新东方题解 PDF](https://file.xdf.cn/uploads/200428/675_200428103252CO1UX48uYO9PQhvu.pdf) · [2020 年逐题图版](https://github.com/lx-ruc/kaoyanshuxue/tree/main/kaoyan_math_images/%E6%95%B0%E5%AD%A6%E4%B8%89/2020) |
 
 ## 新增试卷
 
