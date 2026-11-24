@@ -1,0 +1,303 @@
+\section*{一、选择题}
+\begin{enumerate}
+\item \textbf{答案：B。}
+对 \statementnumber{1}，取 $f(x)=(\sqrt[3]{x})^2$，则 $f(x)/\sqrt[3]{x}=\sqrt[3]{x}\to0$，
+而 $[f(x)-f(0)]/x=1/\sqrt[3]{x}$ 无有限极限，故 $f$ 在 $0$ 处不可导。
+对 \statementnumber{2}，由 $f(x)=o(x^2)$ 和连续性得 $f(0)=0$，故
+$f'(0)=\lim_{x\to0}f(x)/x=\lim_{x\to0}[f(x)/x^2]\cdot x=0$。
+对 \statementnumber{3}，取 $f(x)\equiv1$，则 $f$ 在 $0$ 处可导，但
+$1/\sqrt[3]{x}$ 的左右极限分别为 $-\infty$、$+\infty$，不趋于 $0$。
+
+\item \textbf{答案：A。}
+记 $F(x,y,z)=e^{z+1}+xy+yz+zx$。有 $F(1,1,-1)=0$，且
+\[
+F_x=y+z,\qquad F_y=x+z,\qquad F_z=e^{z+1}+y+x.
+\]
+在 $(1,1,-1)$ 处，$F_z=3\ne0$，故由隐函数存在定理，可确定 $z=z(x,y)$。
+固定 $(y,z)=(1,-1)$ 时，方程对任意邻近的 $x$ 均成立，故不能唯一确定 $x=x(y,z)$。
+同理，固定 $(x,z)=(1,-1)$ 时，任意邻近的 $y$ 都满足方程，故不能唯一确定 $y=y(z,x)$。
+
+\item \textbf{答案：C。}
+设所求级数的一般项为 $u_n$。因 $\cos\alpha\ge-1$，有
+\[
+|u_n|=\frac{\sqrt{a_{n+2}}}{\sqrt{n^2+1+\cos\alpha}}
+\le\frac{\sqrt{a_{n+2}}}{n}
+\le\frac12\left(a_{n+2}+\frac1{n^2}\right).
+\]
+由于 $\sum a_{n+2}$ 与 $\sum 1/n^2$ 都收敛，由比较判别法知原级数绝对收敛。
+
+\item \textbf{答案：C。}
+取 $f(x)=e^x,\ g(x)=e^{-x}$，则两区间上 $f(x)g(x)=|f(x)g(x)|=1$，
+(A)、(B) 中的严格不等式均不成立。取 $f(x)=x,\ g(x)=-x$，(D) 左、右两端
+分别为 $\int_{-1}^0x\,dx=-\frac12$ 和 $\int_0^1x\,dx=\frac12$，故 (D) 也不成立。
+对 (C)，作代换可得
+\[
+\int_{-1}^0 f[g(x)]\,dx-\int_0^1 f[g(x)]\,dx
+=\int_0^1\{f[g(-x)]-f[g(x)]\}\,dx>0.
+\]
+严格不等式来自 $g$ 严格递减、$f$ 严格递增，故 $x>0$ 时 $f[g(-x)]>f[g(x)]$。
+
+\item \textbf{答案：A。}
+设 $\alpha_1=(1,1,1)^{\mathrm T}$、$\alpha_2=(1,2,1)^{\mathrm T}$，
+则题中等式为 $(\alpha_1,\alpha_2,\alpha_1)=(\alpha_1,\alpha_2)A$。
+$\alpha_1,\alpha_2$ 线性无关，因此各列的表示系数唯一，得
+$A=\begin{pmatrix}1&0&1\\0&1&0\end{pmatrix}$。
+
+\item \textbf{答案：A。}
+$A\alpha_1=\lambda_1\alpha_1$，$A\alpha_2=\lambda_1\alpha_2$，
+$A\alpha_3=\lambda_2\alpha_3$。三向量 $\alpha_1,\alpha_2,\alpha_3$ 线性无关，且
+\[
+(\alpha_1+A\alpha_3,\ A(\alpha_2-\alpha_3),\ A\alpha_1+\alpha_3)
+=(\alpha_1,\alpha_2,\alpha_3)
+\begin{pmatrix}1&0&\lambda_1\\0&\lambda_1&0\\\lambda_2&-\lambda_2&1\end{pmatrix}.
+\]
+系数矩阵的行列式为 $\lambda_1(1-\lambda_1\lambda_2)$，令其为零即得所求条件。
+
+\item \textbf{答案：D。}
+由 $(E+A)(2E-A)=O$，得 $r(E+A)+r(2E-A)\le n$。
+而 $(E+A)+(2E-A)=3E$，故 $r(E+A)+r(2E-A)\ge n$，两秩之和恰为 $n$。
+因此 $A$ 对应 $-1$、$2$ 的两个特征子空间维数之和为
+\[
+[n-r(E+A)]+[n-r(2E-A)]=n.
+\]
+两个特征子空间的交集为零，因而可取 $n$ 个线性无关的特征向量，$A$ 可相似对角化。
+
+\item \textbf{答案：B。}
+协方差的双线性和对称性给出
+\[
+\operatorname{Cov}(U,V)=\operatorname{Cov}(X+Y,X-Y)=DX-DY=1-1=0.
+\]
+
+\item \textbf{答案：C。}
+由于 $X_1-1$ 与 $X_2-1$ 是相互独立的标准正态变量，
+$(X_2-1)^2\sim\chi^2(1)$ 且与 $X_1-1$ 独立。由 $t$ 分布的定义，
+\[
+\frac{X_1-1}{|1-X_2|}=\frac{X_1-1}{\sqrt{(X_2-1)^2/1}}\sim t(1).
+\]
+
+\item \textbf{答案：D。}
+有 $EY_i=0$、$D\overline X=\sigma^2/n$，且
+$\operatorname{Cov}(X_i,\overline X)=\sigma^2/n$，故 $DY_i=(1-1/n)\sigma^2$。
+当 $n\ge2$ 时，由 $X_1$ 与 $X_n$ 独立，
+\[
+\operatorname{Cov}(Y_1,Y_n)=0-\frac{\sigma^2}{n}-\frac{\sigma^2}{n}+\frac{\sigma^2}{n}
+=-\frac{\sigma^2}{n}.
+\]
+因此 $E[(Y_1+Y_n)^2]=D(Y_1+Y_n)=(2-4/n)\sigma^2$，
+由题设得 $c=n/(2n-4)$。在通常的 $\sigma^2>0$ 情形，等式要求 $n\ge3$：
+$n=1$ 或 $n=2$ 时，$Y_1+Y_n$ 恒为零。
+\end{enumerate}
+
+\section*{二、填空题}
+\begin{enumerate}[start=11]
+\item \textbf{答案：}$[\sqrt2-2,\sqrt2]$。
+$f'(x)=1/(1-\sin x)>0$，故在所给区间上单调递增。计算
+\[
+f(x)=\int_0^x\frac{1+\sin t}{\cos^2t}\,dt=\tan x+\sec x-1.
+\]
+$x=-\pi/4$、$\pi/4$ 时分别取最小值 $\sqrt2-2$ 和最大值 $\sqrt2$。
+
+\item \textbf{答案：}$a^2$。
+由于 $\lim_{x\to a}(\ln x-\ln a)/(x-a)=1/a$，原极限为
+\[
+\lim_{x\to a}x\cdot\frac{f(x)-f(a)}{x-a}\cdot\frac{x-a}{\ln x-\ln a}
+=a\cdot f'(a)\cdot a=a^2.
+\]
+
+\item \textbf{答案：}$y'''-4y''+4y'=3e^{3x}$。
+两特解之差 $xe^{2x}+2$ 为齐次方程的解。若首项系数化为 1 后的特征多项式为 $P(r)$，
+则对应算子 $P(\frac{d}{dx})$ 作用于 $xe^{2x}+2$ 得
+$e^{2x}[xP(2)+P'(2)]+2P(0)=0$。
+从而 $2$ 为二重根、$0$ 为单根，$P(r)=r(r-2)^2$。代入特解 $e^{3x}-1$，算得右端为 $3e^{3x}$。
+
+\item \textbf{答案：}$y_t=-5^t+2t-1$。
+齐次方程的通解为 $C5^t$。对非齐次方程 $y_{t+1}-5y_t=-8t+6$，
+设一个特解为 $At+B$，代入得 $-4A=-8,\ A-4B=6$，故 $A=2,\ B=-1$。
+由 $y_1=-4$ 得 $5C+1=-4$，即 $C=-1$。
+
+\item \textbf{答案：}$x=(k,-k,0)^{\mathrm T}$，其中 $k$ 为任意常数。
+二次型的矩阵为
+\[
+A=\begin{pmatrix}1-a&1+a&0\\1+a&1-a&0\\0&0&2\end{pmatrix}.
+\]
+由秩为 $2$ 得 $\det A=-8a=0$，故 $a=0$。
+此时 $f=(x_1+x_2)^2+2x_3^2$，所以 $f=0$ 等价于 $x_1+x_2=x_3=0$。
+
+\item \textbf{答案：}$\frac73$。
+由 $F$ 连续及概率积分变换，$F(X)\sim U(0,1)$，故
+$E[F^2(X)]=\frac1{12}+(\frac12)^2=\frac13$。
+又 $EX=DX=1$，故 $E(X^2)=DX+(EX)^2=2$，
+所以 $E[F^2(X)+X^2]=\frac13+2=\frac73$。
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{三、解答题}
+\begin{enumerate}[start=17]
+\item 当 $0<x<2$ 时，令 $u=x-1$，则 $|u|<1$，并有
+\begin{align*}
+f(x)&=\frac1{1+x}-\frac1{x^2}
+=\frac{1}{2(1+u/2)}+\frac{d}{du}\frac1{1+u}\\
+&=\sum_{n=0}^\infty\frac{(-1)^n}{2^{n+1}}u^n
++\sum_{n=0}^\infty(n+1)(-1)^{n+1}u^n.\tag*{（5 分）}
+\end{align*}
+由幂级数系数的唯一性，
+\[
+a_n=(-1)^n\left(\frac{1}{2^{n+1}}-n-1\right).\tag*{（7 分）}
+\]
+因此
+\[
+\lim_{n\to\infty}\frac{(-1)^n a_n}{\sqrt{n^2+1}}
+=\lim_{n\to\infty}\left(\frac{1}{2^{n+1}\sqrt{n^2+1}}-\frac{n+1}{\sqrt{n^2+1}}\right)
+=-1.\tag*{（10 分）}
+\]
+
+\item 令 $q=y+x^3/3$。由 $f_x=e^{x+y}(q+x^2)$、$f_y=e^{x+y}(q+1)$，
+求驻点即解 $q+x^2=q+1=0$。\hfill（2 分）
+
+故 $x^2=1$、$q=-1$，驻点为 $(1,-\frac43)$、$(-1,-\frac23)$。\hfill（4 分）
+\[
+f_{xx}=e^{x+y}(q+2x^2+2x),\quad
+f_{xy}=e^{x+y}(q+x^2+1),\quad
+f_{yy}=e^{x+y}(q+2).\tag*{（7 分）}
+\]
+在 $(1,-\frac43)$ 处，$(f_{xx},f_{xy},f_{yy})=e^{-1/3}(3,1,1)$，
+故 Hessian 行列式 $2e^{-2/3}>0$ 且 $f_{xx}>0$，极小值为 $-e^{-1/3}$。\hfill（10 分）
+
+在 $(-1,-\frac23)$ 处，$(f_{xx},f_{xy},f_{yy})=e^{-5/3}(-1,1,1)$，
+Hessian 行列式 $-2e^{-10/3}<0$，该点为鞍点。函数无极大值。\hfill（12 分）
+
+\item
+\begin{enumerate}
+\item 将 $I$ 按两个二阶偏导拆为 $I_x+I_y$。对 $x$ 分部积分得
+\[
+I_x=\int_{-1}^1\left(\bigl[f(x,y)f_x(x,y)\bigr]_{x=-1}^{x=1}
+-\int_{-1}^1 f_x(x,y)^2\,dx\right)dy.\tag*{（2 分）}
+\]
+由于 $f$ 与 $f_x$ 关于 $x$ 均以 1 为周期，边界项为零，故
+$I_x=-\iint_D f_x^2\,d\sigma$。\hfill（4 分）
+
+同理 $I_y=-\iint_D f_y^2\,d\sigma$，从而
+\[
+I=-\iint_D(f_x^2+f_y^2)\,d\sigma=-a.\tag*{（6 分）}
+\]
+
+\item 若 $I\ge0$，则 $a=-I\le0$。\hfill（7 分）
+
+由 $f_x^2+f_y^2$ 连续非负，得 $a\ge0$。故 $a=0$，积分为零迫使
+$f_x^2+f_y^2$ 在 $D$ 上恒为零。\hfill（10 分）
+
+因此 $f_x=f_y=0$ 在 $D$ 上成立。由这两个偏导数在 $x,y$ 两个方向均以 1 为周期，
+平移即可得它们在整个平面上恒为零，所以 $d[f(x,y)]=f_x\,dx+f_y\,dy=0$。\hfill（12 分）
+\end{enumerate}
+
+\Needspace{9\baselineskip}
+\item
+\begin{enumerate}
+\item 当 $x>0$ 时，$e^{ax}\to0$；当 $x<0$ 时，$e^{ax}\to+\infty$；
+当 $x=0$ 时，原分式恒等于 $0$。于是
+\[
+y(x)=
+\begin{cases}
+\dfrac{x}{1+x^2},&x\ge0,\\
+0,&x<0.
+\end{cases}\tag*{（4 分）}
+\]
+与 $y=x/2$ 相交于 $(0,0)$ 与 $(1,\frac12)$，且 $0<x<1$ 时曲线在直线上方。
+\begin{center}
+\input{../figures/curve-and-line.tex}
+\end{center}
+故阴影部分的面积为
+\[
+S=\int_0^1\left(\frac{x}{1+x^2}-\frac x2\right)dx
+=\left[\frac12\ln(1+x^2)-\frac{x^2}{4}\right]_0^1
+=\frac12\ln2-\frac14.\tag*{（8 分）}
+\]
+
+\item 用圆柱壳法求旋转体体积：
+\[
+V=2\pi\int_0^1 x\left(\frac{x}{1+x^2}-\frac x2\right)dx.\tag*{（10 分）}
+\]
+\[
+V=2\pi\int_0^1\left(1-\frac1{1+x^2}-\frac{x^2}{2}\right)dx
+=2\pi\left[x-\arctan x-\frac{x^3}{6}\right]_0^1
+=\pi\left(\frac53-\frac\pi2\right).\tag*{（12 分）}
+\]
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item 由题中恒等式知
+\[
+A=\begin{pmatrix}1&2\\1&-1\\2&a\end{pmatrix},\qquad
+B=\begin{pmatrix}1&2&3\\b&-2&-3\end{pmatrix}.\tag*{（2 分）}
+\]
+$A$ 的前两行已线性无关，故 $r(A^{\mathrm T})=2$。
+由 $\ker A^{\mathrm T}\subsetneq\ker B$ 得 $r(B)<2$，而 $B$ 有非零行，故 $r(B)=1$，
+由两行成比例得 $b=-1$。\hfill（3 分）
+
+又 $\ker\binom{A^{\mathrm T}}{B}=\ker A^{\mathrm T}$，所以该叠矩阵秩为 $2$。行变换得
+\[
+\begin{pmatrix}1&1&2\\2&-1&a\\1&2&3\\-1&-2&-3\end{pmatrix}
+\longrightarrow
+\begin{pmatrix}1&1&2\\0&-3&a-4\\0&1&1\\0&0&0\end{pmatrix}.
+\]
+由后两条非零候选行必须成比例，得 $a-4=-3$，即 $a=1$。\hfill（4 分）
+
+\item 代入得
+\[
+BA=\begin{pmatrix}9&3\\-9&-3\end{pmatrix},\qquad
+f(x_1,x_2)=x^{\mathrm T}(BA)x.\tag*{（5 分）}
+\]
+取 $C=\frac12[BA+(BA)^{\mathrm T}]=\begin{pmatrix}9&-3\\-3&-3\end{pmatrix}$，
+则 $x^{\mathrm T}(BA)x=x^{\mathrm T}Cx$。特征方程为
+$(\lambda-9)(\lambda+3)-9=\lambda^2-6\lambda-36=0$，故 $\lambda_\pm=3\pm3\sqrt5$。\hfill（6 分）
+
+当 $\lambda_+=3+3\sqrt5$ 时，$(\lambda_+E-C)x=0$ 的一个非零解为
+$\xi_+=(1,2-\sqrt5)^{\mathrm T}$。\hfill（8 分）
+
+当 $\lambda_-=3-3\sqrt5$ 时，同理得 $\xi_-=(1,2+\sqrt5)^{\mathrm T}$。\hfill（10 分）
+
+将两向量单位化并按列排成正交矩阵
+\[
+Q=
+\begin{pmatrix}
+\dfrac{1}{\sqrt{10-4\sqrt5}} & \dfrac{1}{\sqrt{10+4\sqrt5}}\\[0.6em]
+\dfrac{2-\sqrt5}{\sqrt{10-4\sqrt5}} & \dfrac{2+\sqrt5}{\sqrt{10+4\sqrt5}}
+\end{pmatrix}.
+\]
+令 $x=Qy$，则标准形为 $(3+3\sqrt5)y_1^2+(3-3\sqrt5)y_2^2$。\hfill（12 分）
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item 设 $X_i$ 是第 $i$ 个结点的延迟时间，三个 $X_i$ 相互独立且同服从速率为 $\lambda$ 的指数分布。
+令 $Y=X_1+X_2$。由卷积公式，当 $y\ge0$ 时，
+\[
+f_Y(y)=\int_0^y\lambda e^{-\lambda u}\lambda e^{-\lambda(y-u)}\,du
+=\lambda^2y e^{-\lambda y}.\tag*{（3 分）}
+\]
+当 $y<0$ 时，$f_Y(y)=0$。对 $X=Y+X_3$ 再用卷积公式，当 $x\ge0$ 时，
+\[
+f_X(x)=\int_0^x\lambda^2 y e^{-\lambda y}\lambda e^{-\lambda(x-y)}\,dy
+=\frac{\lambda^3x^2}{2}e^{-\lambda x}.\tag*{（6 分）}
+\]
+由 $1/\lambda=0.2$ 得 $\lambda=5$，故
+\[
+f_X(x)=\begin{cases}
+\dfrac{125}{2}x^2 e^{-5x},&x\ge0,\\
+0,&x<0.
+\end{cases}\tag*{（8 分）}
+\]
+
+\item 令 $t=5x$，则
+\[
+P\{X<0.5\}=\int_0^{0.5}\frac{125}{2}x^2e^{-5x}\,dx
+=\frac12\int_0^{5/2}t^2e^{-t}\,dt.\tag*{（9 分）}
+\]
+分部积分得
+\[
+P\{X<0.5\}=-\frac12\left[(t^2+2t+2)e^{-t}\right]_0^{5/2}
+=1-\frac{53}{8}e^{-5/2}.\tag*{（12 分）}
+\]
+\end{enumerate}
+\end{enumerate}

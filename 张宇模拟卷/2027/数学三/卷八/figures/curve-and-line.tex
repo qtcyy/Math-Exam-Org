@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=2.25cm,y=2.4cm,>=stealth]
+  \fill[black!15]
+    (0,0) -- plot[domain=0:1,samples=65] (\x,{\x/(1+\x*\x)}) -- cycle;
+  \draw[->] (-0.42,0) -- (2.45,0) node[right] {$x$};
+  \draw[->] (0,-0.25) -- (0,1.15) node[above] {$y$};
+  \draw[thick] (-0.38,0) -- (0,0);
+  \draw[thick] plot[domain=0:2.33,samples=90] (\x,{\x/(1+\x*\x)});
+  \draw (-0.38,-0.19) -- (2.17,1.085) node[above right] {$y=\frac12x$};
+  \draw[densely dashed] (1,0) -- (1,0.5);
+  \node[below right] at (0,0) {$O$};
+  \node[below] at (1,0) {$1$};
+  \node at (0.54,0.40) {\small $D$};
+\end{tikzpicture}
