@@ -1,0 +1,631 @@
+% !TeX program = xelatex
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+\usepackage[margin=20mm,headheight=16pt,headsep=5mm,footskip=10mm]{geometry}
+\usepackage{amsmath,amssymb,enumitem,tikz,fancyhdr,needspace,booktabs}
+\usepackage[unicode,hidelinks,bookmarksopen,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={数学（一）真题错题汇总（2018--2024）}}
+\usetikzlibrary{calc}
+\definecolor{ink}{HTML}{205769}
+\newcommand{\wrongmark}{\mbox{\textcolor{red!65!black}{\small\bfseries 错题}}\enspace\ignorespaces}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\bfseries 数学（一）\quad 真题错题汇总}
+\fancyhead[R]{\small 2018--2024\quad\hyperref[toc]{目录}}
+\fancyfoot[C]{\small\thepage}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlist[enumerate]{label=(\arabic*),leftmargin=*,nosep}
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+\newcounter{problem}
+\newcommand{\sourceof}[1]{\csname source@#1\endcsname}
+\newcommand{\questionlabel}{%
+  \textcolor{ink}{\bfseries\theproblem.\enspace【\sourceof{\theproblem}】}}
+\newenvironment{question}[1]{%
+  \par\addvspace{8pt}\noindent\begin{minipage}[t]{\linewidth}
+  \refstepcounter{problem}\label{q:\theproblem}\label{orig:#1}%
+  \expandafter\gdef\csname source@\theproblem\endcsname{#1}%
+  \ifcsname r@sol:\theproblem\endcsname
+    \hyperref[sol:\theproblem]{\questionlabel}%
+  \else
+    \questionlabel
+  \fi\ignorespaces
+}{\end{minipage}\par}
+
+% 目录与 PDF 书签由正文标题生成。解析沿用汇总题号，原卷出处取自题干。
+\makeatletter
+\renewcommand{\l@section}[2]{\par\addvspace{8mm}%
+  {\large\bfseries\color{ink}#1\par}\vspace{2mm}%
+  {\color{ink!55}\hrule height .6pt}\nobreak}
+\renewcommand{\l@subsection}[2]{\par\addvspace{5mm}%
+  \noindent#1\enspace\textcolor{ink!40}{\dotfill}\enspace
+  \makebox[1.5em][r]{\bfseries\color{ink}#2}\par}
+\newcommand{\printcontents}{\@starttoc{toc}}
+\makeatother
+% 索引只列原题号，箭头右侧的汇总题号随正文自动更新。
+\newcommand{\yearcell}[2]{%
+  \if\relax\detokenize{#2}\relax\textcolor{ink!55}{---}\else
+    \foreach \num [count=\idx] in {#2}{%
+      \ifnum\idx>1\hspace{1.2em}\fi
+      \edef\origkey{orig:#1 年 · 第 \num\space 题}%
+      \hyperref[\origkey]{$\num\mathbin{\color{ink!55}\to}\textcolor{ink}{\ref*{\origkey}}$}}%
+  \fi}
+\newcommand{\yearrow}[4]{#1 & \yearcell{#1}{#2} & \yearcell{#1}{#3} & \yearcell{#1}{#4}\\}
+\newcommand{\tocentry}[2]{\makebox[6.5em][l]{\bfseries #1}#2}
+\newcommand{\toctopic}[2]{\makebox[16em][l]{#1}{\small\color{ink}#2}}
+\pdfstringdefDisableCommands{%
+  \def\tocentry#1#2{#1\space #2}%
+  \def\toctopic#1#2{#1\space (#2)}}
+\newcommand{\parttitle}[2]{\par\Needspace{10\baselineskip}\addvspace{12pt}
+  \phantomsection\addcontentsline{toc}{subsection}{\protect\tocentry{#1}{#2}}%
+  {\large\bfseries\color{ink}#1\par}\nopagebreak}
+\newcommand{\solution}[3]{%
+  \par\Needspace{12\baselineskip}\addvspace{13pt}%
+  \phantomsection\label{sol:#1}%
+  \addcontentsline{toc}{subsection}{\protect\tocentry{第 #1 题}{\protect\toctopic{#2}{\sourceof{#1}}}}%
+  {\large\bfseries\color{ink}第 #1 题\quad #2}\hfill
+  \hyperref[q:#1]{\small\color{ink}\sourceof{#1}}\par\nobreak
+  \vspace{2pt}{\color{ink!45}\hrule}\nobreak\vspace{4pt}%
+  {\small\textcolor{ink}{\bfseries 知识点}\quad #3\par}\nobreak\smallskip}
+\newcommand{\stephead}[1]{\par\smallskip\textbf{#1}\enspace\ignorespaces}
+\newcommand{\answer}[1]{\textcolor{ink}{\bfseries 故选 #1。}}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+  \begin{scope}[shift={(current page.south west)},text=ink,
+    every node/.style={inner sep=0pt,anchor=west}]
+    \node[font=\sffamily\large] at (21,273) {全国硕士研究生招生考试};
+    \node[anchor=east,font=\sffamily\large\bfseries] at (189,273) {做题版};
+    \draw[ink,line width=0.8pt] (21,265)--(189,265);
+    \node[font=\fontsize{22}{28}\selectfont] at (21,236) {2018\,--\,2024};
+    \node[font=\heiti\fontsize{42}{50}\selectfont] at (20,210) {数学（一）};
+    \node[font=\heiti\fontsize{42}{50}\selectfont] at (20,189) {真题错题汇总};
+    % 双曲抛物面的两族截线
+    \begin{scope}[shift={(105,114)},line join=round]
+      \foreach \i in {-15,...,15}{
+        \draw[ink!65,line width=0.38pt] plot[domain=-1:1,samples=41]
+          ({42*(\x-\i/15)},{15*(\x+\i/15)+32*(\x*\x-(\i/15)^2)});
+        \draw[ink,line width=0.48pt] plot[domain=-1:1,samples=41]
+          ({42*(\i/15-\x)},{15*(\x+\i/15)+32*((\i/15)^2-\x*\x)});
+      }
+    \end{scope}
+    \draw[ink,line width=0.8pt] (21,48)--(189,48);
+    \foreach \pos/\kind/\count in {21/选择题/16,66/填空题/3,111/简答题/11,156/合计/30}{
+      \node[font=\sffamily] at (\pos,39) {\kind};
+      \node[font=\fontsize{21}{24}\selectfont] at (\pos,27) {\count\,{\normalsize 题}};
+    }
+  \end{scope}
+\end{tikzpicture}
+\end{titlepage}
+\pagenumbering{Roman}
+\hypersetup{pageanchor=true}
+\thispagestyle{empty}
+\phantomsection\label{toc}\pdfbookmark[1]{目录}{contents}
+\vspace*{6mm}
+{\color{ink}\heiti\zihao{1}目\quad 录}\hfill
+{\color{ink}\small 数学（一）\quad 2018--2024}\par
+\printcontents
+\par\bigskip
+\Needspace{16\baselineskip}
+{\large\bfseries\color{ink}按年份查题}\hfill
+{\small 原卷题号 $\rightarrow$ 汇总题号}\par
+\vspace{2mm}
+{\small\renewcommand{\arraystretch}{1.4}%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+  \toprule
+  年份 & 选择题 & 填空题 & 简答题\\
+  \midrule
+  \yearrow{2018}{1,2,4,6,8}{}{19,23}
+  \yearrow{2019}{6}{}{18,22}
+  \yearrow{2020}{2,3,4}{14}{17,19,22}
+  \yearrow{2021}{7}{}{}
+  \yearrow{2022}{5,7,10}{13}{18,20}
+  \yearrow{2023}{4,5}{13}{20,22}
+  \yearrow{2024}{9}{}{}
+  \bottomrule
+\end{tabular*}\par}
+\vfill
+{\small\color{ink}点击目录条目可跳转至对应页。已有详解的题目，点击年份和原题号可在试题与解析之间往返。}
+\clearpage
+\pagenumbering{arabic}
+\phantomsection\addcontentsline{toc}{section}{试题}
+\parttitle{一、选择题}{第 1--16 题}
+
+\begin{question}{2018 年 · 第 1 题}
+  以下哪个函数在 $x=0$ 处没有导数？（\qquad）
+    \choices{$f(x)=|x|\sin|x|$}{$f(x)=|x|\sin\sqrt{|x|}$}
+            {$f(x)=\cos|x|$}{$f(x)=\cos\sqrt{|x|}$}
+\end{question}
+
+\begin{question}{2018 年 · 第 2 题}
+  求曲面 $z=x^2+y^2$ 的所有经过 $(1,0,0)$ 和 $(0,1,0)$ 的切平面。（\qquad）
+    \choices{$z=0$ 与 $x+y-z=1$}{$z=0$ 与 $2x+2y-z=2$}
+            {$x=y$ 与 $x+y-z=1$}{$x=y$ 与 $2x+2y-z=2$}
+\end{question}
+
+\begin{question}{2018 年 · 第 4 题}
+  比较下列三个定积分的大小。（\qquad）
+    \[
+      \begin{aligned}
+        M&=\int_{-\pi/2}^{\pi/2}\frac{(1+x)^2}{1+x^2}\,\mathrm{d}x,&
+        N&=\int_{-\pi/2}^{\pi/2}\frac{1+x}{\mathrm{e}^x}\,\mathrm{d}x,\\
+        K&=\int_{-\pi/2}^{\pi/2}(1+\sqrt{\cos x})\,\mathrm{d}x.
+      \end{aligned}
+    \]
+    \choices{$M>N>K$}{$M>K>N$}{$K>M>N$}{$K>N>M$}
+\end{question}
+
+\begin{question}{2018 年 · 第 6 题}
+  对于 $n$ 阶矩阵 $A,B$，用 $r(X)$ 表示矩阵 $X$ 的秩，用 $(X,Y)$ 表示横向拼接的分块矩阵。
+    以下哪个等式一定成立？（\qquad）
+    \choices{$r(A,AB)=r(A)$}{$r(A,BA)=r(A)$}
+            {$r(A,B)=\max\{r(A),r(B)\}$}{$r(A,B)=r(A^{\mathsf T},B^{\mathsf T})$}
+\end{question}
+
+\begin{question}{2018 年 · 第 8 题}
+  从正态总体 $N(\mu,\sigma^2)$ 中抽取简单随机样本 $X_1,\ldots,X_n$，
+    检验 $H_0:\mu=\mu_0$ 对 $H_1:\mu\ne\mu_0$。对于同一样本，
+    比较显著性水平 $\alpha=0.05$ 和 $\alpha=0.01$ 下的结论，哪一项成立？（\qquad）
+    \choices{$0.05$ 下拒绝，$0.01$ 下必拒绝}
+            {$0.05$ 下拒绝，$0.01$ 下必接受}
+            {$0.05$ 下接受，$0.01$ 下必拒绝}
+            {$0.05$ 下接受，$0.01$ 下必接受}
+\end{question}
+
+\begin{question}{2019 年 · 第 6 题}
+  如图，三个平面两两相交，三条交线互相平行。将平面方程
+    $a_{i1}x+a_{i2}y+a_{i3}z=d_i$（$i=1,2,3$）组成线性方程组。
+    $A$ 为系数矩阵，$\overline A$ 为增广矩阵，两者的秩分别是多少？（\qquad）
+    \begin{center}
+      \begin{tikzpicture}[x=1.25cm,y=1cm,line join=round]
+        \coordinate (back) at (0,1.4);
+        \coordinate (left) at (-0.9,0.45);
+        \coordinate (right) at (0.9,0.45);
+        \foreach \first/\second in {back/left,back/right,left/right}{
+          \coordinate (start) at ($(\first)!-0.34!(\second)$);
+          \coordinate (end) at ($(\first)!1.34!(\second)$);
+          \draw[gray!75] (start) -- (end) -- ($(end)+(0,0.55)$)
+            -- ($(start)+(0,0.55)$) -- cycle;
+        }
+        \foreach \crossing in {back,left,right}{
+          \draw[semithick] (\crossing) -- ($(\crossing)+(0,0.55)$);
+        }
+      \end{tikzpicture}
+    \end{center}
+    \choices{$r(A)=2,\ r(\overline A)=3$}{$r(A)=2,\ r(\overline A)=2$}
+            {$r(A)=1,\ r(\overline A)=2$}{$r(A)=1,\ r(\overline A)=1$}
+\end{question}
+
+\begin{question}{2020 年 · 第 2 题}
+  函数 $f$ 在 $(-1,1)$ 上有定义，且 $\lim_{x\to0}f(x)=0$。
+    下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.55em]
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$，则 $f$ 在 $x=0$ 处可导。
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{x^2}=0$，则 $f$ 在 $x=0$ 处可导。
+      \item 若 $f$ 在 $x=0$ 处可导，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$。
+      \item 若 $f$ 在 $x=0$ 处可导，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{x^2}=0$。
+    \end{enumerate}
+\end{question}
+
+\begin{question}{2020 年 · 第 3 题}
+  设 $f(x,y)$ 在 $(0,0)$ 处可微，且 $f(0,0)=0$。记
+    \[
+      \boldsymbol n=\left(f_x(0,0),f_y(0,0),-1\right),\qquad
+      \boldsymbol v=(x,y,f(x,y)).
+    \]
+    若非零向量 $\boldsymbol\alpha$ 与 $\boldsymbol n$ 垂直，下列哪个极限一定存在？（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{|\boldsymbol n\cdot\boldsymbol v|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{\|\boldsymbol n\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{|\boldsymbol\alpha\cdot\boldsymbol v|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{\|\boldsymbol\alpha\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
+\end{question}
+
+\begin{question}{2020 年 · 第 4 题}
+  幂级数 $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 的收敛半径为 $R$，$r$ 为实数。
+    下列哪项成立？（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散 $\Rightarrow |r|\ge R$}
+      {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 收敛 $\Rightarrow |r|\le R$}
+      {$|r|\ge R\Rightarrow \displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散}
+      {$|r|\le R\Rightarrow \displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 收敛}
+\end{question}
+
+\begin{question}{2021 年 · 第 7 题}
+  设 $A,B$ 为 $n$ 阶实矩阵，用 $r$ 表示矩阵的秩。
+    以下哪个等式不一定成立？（\qquad）
+    \choices[0.5em]
+      {$r\begin{pmatrix}A&O\\O&A^{\mathsf T}A\end{pmatrix}=2r(A)$}
+      {$r\begin{pmatrix}A&AB\\O&A^{\mathsf T}\end{pmatrix}=2r(A)$}
+      {$r\begin{pmatrix}A&BA\\O&AA^{\mathsf T}\end{pmatrix}=2r(A)$}
+      {$r\begin{pmatrix}A&O\\BA&A^{\mathsf T}\end{pmatrix}=2r(A)$}
+\end{question}
+
+\begin{question}{2022 年 · 第 5 题}
+  以下哪个条件是三阶矩阵 $A$ 可相似对角化的充分非必要条件？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.3em]
+      \item $A$ 有三个互不相等的特征值。
+      \item $A$ 有三个线性无关的特征向量。
+      \item $A$ 有三个两两线性无关的特征向量。
+      \item $A$ 的属于不同特征值的特征向量相互正交。
+    \end{enumerate}
+\end{question}
+
+\begin{question}{2022 年 · 第 7 题}
+  设
+    \[
+      \alpha_1=\begin{pmatrix}\lambda\\1\\1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}1\\\lambda\\1\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}1\\1\\\lambda\end{pmatrix},\quad
+      \alpha_4=\begin{pmatrix}1\\\lambda\\\lambda^2\end{pmatrix}.
+    \]
+    若向量组 $(\alpha_1,\alpha_2,\alpha_3)$ 与 $(\alpha_1,\alpha_2,\alpha_4)$ 等价，
+    则 $\lambda$ 的取值范围是什么？（\qquad）
+    \choices{$\{0,1\}$}{$\{\lambda\in\mathbb R:\lambda\ne-2\}$}
+            {$\{\lambda\in\mathbb R:\lambda\ne-1,\ \lambda\ne-2\}$}
+            {$\{\lambda\in\mathbb R:\lambda\ne-1\}$}
+\end{question}
+
+\begin{question}{2022 年 · 第 10 题}
+  已知 $X\sim N(0,1)$，给定 $X=x$ 时，$Y$ 的条件分布为 $N(x,1)$。
+    求 $X,Y$ 的相关系数。（\qquad）
+    \choices{$\dfrac14$}{$\dfrac12$}{$\dfrac{\sqrt3}{3}$}{$\dfrac{\sqrt2}{2}$}
+\end{question}
+
+\begin{question}{2023 年 · 第 4 题}
+  设 $a_n<b_n$（$n=1,2,\ldots$），且 $\sum_{n=1}^\infty a_n$、$\sum_{n=1}^\infty b_n$
+    均收敛。前一个级数绝对收敛是后一个级数绝对收敛的什么条件？（\qquad）
+    \choices{充分必要条件}{充分非必要条件}{必要非充分条件}{既非充分也非必要条件}
+\end{question}
+
+\begin{question}{2023 年 · 第 5 题}
+  设 $n$ 阶矩阵 $A,B,C$ 满足 $ABC=O$，$E$ 为 $n$ 阶单位矩阵。
+    下列三个分块矩阵的秩依次记为 $r_1,r_2,r_3$。
+    \[
+      \begin{pmatrix}O&A\\BC&E\end{pmatrix},\qquad
+      \begin{pmatrix}AB&C\\O&E\end{pmatrix},\qquad
+      \begin{pmatrix}E&AB\\AB&O\end{pmatrix}.
+    \]
+    下列哪个关系一定成立？（\qquad）
+    \choices{$r_1\le r_2\le r_3$}{$r_1\le r_3\le r_2$}
+            {$r_3\le r_1\le r_2$}{$r_2\le r_1\le r_3$}
+\end{question}
+
+\begin{question}{2024 年 · 第 9 题}
+  设 $X$ 的密度为 $f(x)=\begin{cases}2(1-x),&0<x<1,\\0,&\text{其他}.\end{cases}$
+    给定 $X=x$ 时，$Y$ 在 $(x,1)$ 上服从均匀分布。
+    则 $\operatorname{Cov}(X,Y)=$（\qquad）
+    \choices{$-\dfrac1{36}$}{$-\dfrac1{72}$}{$\dfrac1{72}$}{$\dfrac1{36}$}
+\end{question}
+
+\parttitle{二、填空题}{第 17--19 题}
+
+\begin{question}{2020 年 · 第 14 题}
+  $X$ 在区间 $(-\pi/2,\pi/2)$ 上服从均匀分布。若 $Y=\sin X$，
+    则 $\operatorname{Cov}(X,Y)=\blank$。
+\end{question}
+
+\begin{question}{2022 年 · 第 13 题}
+  若对所有 $x\ge0,\ y\ge0$ 均有 $x^2+y^2\le k\mathrm{e}^{x+y}$，
+    则 $k$ 的取值范围为 $\blank$。
+\end{question}
+
+\begin{question}{2023 年 · 第 13 题}
+  设 $f$ 是周期为 $2$ 的函数，且在 $[0,1]$ 上有 $f(x)=1-x$。
+    它的余弦展开为 $f(x)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos(n\pi x)$。
+    求 $\displaystyle\sum_{n=1}^\infty a_{2n}=\blank$。
+\end{question}
+
+\parttitle{三、简答题}{第 20--30 题}
+
+\begin{question}{2018 年 · 第 19 题}
+  数列 $\{x_n\}$ 满足 $x_1>0$ 和
+    $x_n\mathrm{e}^{x_{n+1}}=\mathrm{e}^{x_n}-1$（$n=1,2,\ldots$）。
+    证明它收敛，并求其极限。
+\end{question}
+
+\begin{question}{2018 年 · 第 23 题}
+  总体 $X$ 的概率密度为
+    \[
+      f(x;\sigma)=\frac{1}{2\sigma}\mathrm{e}^{-|x|/\sigma},
+      \qquad x\in\mathbb R,\quad \sigma>0.
+    \]
+    设 $X_1,\ldots,X_n$ 是从该总体抽取的简单随机样本。
+    \begin{enumerate}
+      \item 求未知参数 $\sigma$ 的最大似然估计量 $\widehat\sigma$。
+      \item \wrongmark 求 $E(\widehat\sigma)$ 和 $D(\widehat\sigma)$。
+    \end{enumerate}
+\end{question}
+
+\begin{question}{2019 年 · 第 18 题}
+  定义
+    \[
+      a_n=\int_0^1 x^n\sqrt{1-x^2}\,\mathrm{d}x,\qquad n=0,1,2,\ldots
+    \]
+    \begin{enumerate}
+      \item 证明 $\{a_n\}$ 单调减少，且
+        $a_n=\dfrac{n-1}{n+2}a_{n-2}$（$n\ge 2$）。
+      \item 求 $\displaystyle\lim_{n\to\infty}\frac{a_n}{a_{n-1}}$。
+    \end{enumerate}
+\end{question}
+
+\begin{question}{2019 年 · 第 22 题}
+  设 $X,Y$ 相互独立。$X$ 服从参数为 $1$ 的指数分布，
+    且 $P\{Y=-1\}=p$、$P\{Y=1\}=1-p$，其中 $0<p<1$。令 $Z=XY$。
+    \begin{enumerate}
+      \item 求 $Z$ 的概率密度。
+      \item 求使 $X$ 和 $Z$ 不相关的 $p$。
+      \item \wrongmark 判断 $X$ 和 $Z$ 是否独立。
+    \end{enumerate}
+\end{question}
+
+\begin{question}{2020 年 · 第 17 题}
+  数列 $\{a_n\}$ 满足 $a_1=1$ 及
+    $(n+1)a_{n+1}=(n+\tfrac12)a_n$（$n\ge1$）。证明幂级数
+    $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 在 $|x|<1$ 时收敛，并求其和函数。
+\end{question}
+
+\begin{question}{2020 年 · 第 19 题}
+  设函数 $f(x)$ 在区间 $[0,2]$ 上具有连续导数，且 $f(0)=f(2)=0$。
+    记 $M=\max_{x\in[0,2]}|f(x)|$，即 $|f(x)|$ 在 $[0,2]$ 上的最大值。证明以下两点。
+    \begin{enumerate}
+      \item 存在一点 $\xi\in(0,2)$，使得 $|f'(\xi)|\ge M$。
+      \item \wrongmark 若对任意 $x\in(0,2)$ 都有 $|f'(x)|\le M$，则 $M=0$。
+    \end{enumerate}
+\end{question}
+
+\begin{question}{2020 年 · 第 22 题}
+  随机变量 $X_1,X_2,X_3$ 相互独立，$X_1,X_2$ 均服从标准正态分布，
+    且 $P(X_3=0)=P(X_3=1)=1/2$。令 $Y=X_3X_1+(1-X_3)X_2$。
+    \begin{enumerate}
+      \item \wrongmark 求 $(X_1,Y)$ 的联合分布函数，用标准正态分布函数 $\Phi$ 表示。
+      \item 证明 $Y$ 服从标准正态分布。
+    \end{enumerate}
+\end{question}
+
+\begin{question}{2022 年 · 第 18 题}
+  设平面区域
+    $D=\{(x,y):y-2\le x\le\sqrt{4-y^2},\ 0\le y\le2\}$。
+    计算
+    \[
+      I=\iint_D\frac{(x-y)^2}{x^2+y^2}\,\mathrm{d}x\,\mathrm{d}y.
+    \]
+\end{question}
+
+\begin{question}{2022 年 · 第 20 题}
+  设 $f$ 在 $\mathbb R$ 上具有连续的二阶导数。
+    证明 $f''(x)\ge0$ 对所有 $x$ 成立，当且仅当对任意不同的实数 $a,b$ 均有
+    \[
+      f\left(\frac{a+b}{2}\right)\le\frac1{b-a}\int_a^b f(x)\,\mathrm{d}x.
+    \]
+\end{question}
+
+\begin{question}{2023 年 · 第 20 题}
+  设 $f$ 在 $[-a,a]$ 上具有连续的二阶导数。证明
+    \begin{enumerate}
+      \item 若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使
+        $f''(\xi)=\dfrac{f(a)+f(-a)}{a^2}$。
+      \item 若 $f$ 在 $(-a,a)$ 内取得极值，则存在 $\eta\in(-a,a)$，使
+        $\left|f''(\eta)\right|\ge\dfrac{|f(a)-f(-a)|}{2a^2}$。
+    \end{enumerate}
+\end{question}
+
+\begin{question}{2023 年 · 第 22 题}
+  二维随机变量 $(X,Y)$ 的联合概率密度为
+    \[
+      f(x,y)=\begin{cases}
+        \dfrac{2}{\pi}(x^2+y^2),& x^2+y^2\le1,\\[0.3em]
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $X,Y$ 的协方差。
+      \item \wrongmark 判断 $X,Y$ 是否相互独立。
+      \item 求 $Z=X^2+Y^2$ 的概率密度。
+    \end{enumerate}
+\end{question}
+
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{选择题详解}
+\fancyhead[L]{\small\bfseries 数学（一）\quad 选择题详解}
+\setlength{\abovedisplayskip}{6pt plus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+
+\solution{1}{含绝对值的函数在原点是否可导}{导数的定义、偶函数的左右导数、三角函数的基本极限}
+四个函数都是偶函数。取 $t>0$，由 $f(-t)=f(t)$ 知
+\[
+  \frac{f(-t)-f(0)}{-t}=-\frac{f(t)-f(0)}{t}.
+\]
+左右差商互为相反数，所以只需算右导数。若右导数为 $0$，左右导数相等；
+若右导数存在且非零，左右导数就不相等。
+
+\stephead{A、B 两项}都有 $f(0)=0$。在 $t>0$ 时，分子中的 $|t|$ 恰好与分母 $t$ 约去，
+右差商分别为 $\sin t$ 和 $\sin\sqrt t$。当 $t\to0^+$ 时，两者都趋于 $0$，故两项均可导。
+
+\stephead{C、D 两项}都有 $f(0)=1$。利用 $1-\cos u=2\sin^2(u/2)$ 和
+$\lim_{v\to0}\sin v/v=1$，可得
+\[
+\begin{aligned}
+  \text{C}\quad \frac{\cos t-1}{t}
+   &=-\frac{t}{2}\left(\frac{\sin(t/2)}{t/2}\right)^2
+     \longrightarrow 0,\\[3pt]
+  \text{D}\quad \frac{\cos\sqrt t-1}{t}
+   &=-\frac12\left(\frac{\sin(\sqrt t/2)}{\sqrt t/2}\right)^2
+     \longrightarrow -\frac12 .
+\end{aligned}
+\]
+C 项可导。D 项的左导数为 $\tfrac12$，右导数为 $-\tfrac12$，故在原点不可导。\answer{D}
+
+\stephead{怎样快速区分 C 和 D}当 $u\to0$ 时，$1-\cos u\sim u^2/2$。代入 $u=|x|$ 和
+$u=\sqrt{|x|}$，分别得到
+\[
+  1-\cos|x|\sim \frac{x^2}{2},\qquad
+  1-\cos\sqrt{|x|}\sim \frac{|x|}{2}.
+\]
+前者除以 $x$ 后趋于 $0$，后者除以 $x$ 后仍含有随左右方向变号的 $|x|/x$。
+
+\solution{2}{过两定点的抛物面切平面}{二元函数的偏导数、曲面切平面方程、待定系数法}
+给定的两点都不在抛物面上，不能把它们当作切点。先用未知切点写出所有可能的切平面，
+再用两个已知点确定切点。
+
+\stephead{第一步\quad 写出切平面方程}设切点为 $P(a,b,a^2+b^2)$。对 $f(x,y)=x^2+y^2$，
+有 $f_x(a,b)=2a$，$f_y(a,b)=2b$。切平面方程为
+\[
+  z-(a^2+b^2)=2a(x-a)+2b(y-b),
+  \qquad\text{即}\quad z=2ax+2by-a^2-b^2.
+\]
+
+\stephead{第二步\quad 代入两点}令平面分别经过 $(1,0,0)$ 和 $(0,1,0)$，得
+\[
+  2a=a^2+b^2,\qquad 2b=a^2+b^2.
+\]
+两式相减得 $a=b$。代回得 $2a=2a^2$，即 $a(a-1)=0$。此处若直接约去 $a$，就会漏掉原点这个切点。
+\[
+  \begin{array}{ccl}
+    (a,b)=(0,0)&\Longrightarrow& P=(0,0,0),\quad z=0,\\
+    (a,b)=(1,1)&\Longrightarrow& P=(1,1,2),\quad 2x+2y-z=2.
+  \end{array}
+\]
+两个平面都经过题给两点，且方程组没有其他解。\answer{B}
+
+\stephead{核对其余选项}A 项的 $x+y-z=1$ 虽经过两点，但用曲面高度减去该平面在同一位置的高度，得
+\[
+  (x^2+y^2)-(x+y-1)=\left(x-\tfrac12\right)^2+\left(y-\tfrac12\right)^2+\tfrac12>0.
+\]
+这个平面始终在曲面下方，没有切点。C、D 项中的 $x=y$ 则不经过题给的任何一个点。
+
+\clearpage
+\solution{3}{用同一个基准比较三个定积分}{对称区间上奇函数的积分、指数函数不等式、定积分的保序性}
+三个积分的区间都是 $I=[-\pi/2,\pi/2]$，且 $K$ 的被积函数中有常数项 $1$。
+先把 $\int_I 1\,\mathrm{d}x=\pi$ 作为比较基准，就能避开 $\sqrt{\cos x}$ 的积分计算。
+
+\stephead{先算 $M$}展开分子，分出常数项与奇函数项。由于 $I$ 关于原点对称，
+\[
+  M=\int_I\left(1+\frac{2x}{1+x^2}\right)\mathrm{d}x
+    =\pi+\underbrace{\int_I\frac{2x}{1+x^2}\,\mathrm{d}x}_{=\,0}=\pi .
+\]
+
+\stephead{再看 $N$}要使 $(1+x)/\mathrm{e}^x\le 1$，只需证明 $1+x\le\mathrm{e}^x$。
+令 $g(x)=\mathrm{e}^x-1-x$，则 $g'(x)=\mathrm{e}^x-1$ 在 $x<0$ 时为负，在 $x>0$ 时为正。
+所以 $g$ 在 $0$ 处取得唯一最小值 $g(0)=0$。于是
+\[
+  \pi-N=\int_I\frac{\mathrm{e}^x-1-x}{\mathrm{e}^x}\,\mathrm{d}x>0 .
+\]
+分母恒正，分子只在 $x=0$ 时为零，故积分严格为正。即使在 $x<-1$ 的部分，比较也成立。
+
+\stephead{最后看 $K$}区间内部有 $\cos x>0$，仅两端为零，故
+\[
+  K-\pi=\int_I\sqrt{\cos x}\,\mathrm{d}x>0 .
+\]
+因此 $K>\pi=M>N$。A、B 两项把 $M$ 排在 $K$ 前面，D 项把 $N$ 排在 $M$ 前面。\answer{C}
+
+\solution{4}{横向拼接矩阵的秩}{列空间、矩阵乘法的列向量表示、矩阵转置、反例法}
+在 $A$ 的右侧添入若干列，秩是否增加，取决于新列中有没有向量落在 $A$ 的列空间之外。
+
+\stephead{证明 A 项恒成立}记 $A=(\boldsymbol a_1,\ldots,\boldsymbol a_n)$，$B=(b_{ij})$。
+将 $B$ 的第 $j$ 列记为 $\boldsymbol b_j$，则 $AB$ 的第 $j$ 列为
+\[
+   A\boldsymbol b_j=b_{1j}\boldsymbol a_1+\cdots+b_{nj}\boldsymbol a_n .
+\]
+因此 $AB$ 的每一列都能由 $A$ 的列向量线性表示。拼接后原来的列全部保留，列空间也没有扩大，
+所以 $r(A,AB)=r(A)$。
+
+\stephead{怎样构造反例}交换乘法顺序后，$BA$ 的列由 $B$ 的列线性表示，未必在 $A$ 的列空间内。
+让 $A,B$ 的第一列分别沿两个坐标轴，第二列都取零向量，就得到下面这组反例。
+\[
+ A=\begin{pmatrix}1&0\\0&0\end{pmatrix},\quad
+ B=\begin{pmatrix}0&0\\1&0\end{pmatrix},\quad
+ (A,B)=\begin{pmatrix}1&0&0&0\\0&0&1&0\end{pmatrix}.
+\]
+\begin{itemize}[leftmargin=2.1em,nosep,itemsep=3pt]
+  \item[\textbf{B}] 直接相乘得 $BA=B$。因此 $r(A,BA)=r(A,B)=2$，而 $r(A)=1$。
+  \item[\textbf{C}] 两矩阵各自的秩都是 $1$，但拼接后有两个线性无关的列，秩为 $2$，大于两者的最大值。
+  \item[\textbf{D}] 分别转置后再横向拼接，两个矩阵的非零列都沿第一坐标轴，拼接后的秩为 $1$。
+\end{itemize}
+
+\stephead{为什么 D 项不能直接用“转置不改变秩”}将两种运算的结果并排写出，
+\[
+  (A,B)^{\mathsf T}=\begin{pmatrix}A^{\mathsf T}\\B^{\mathsf T}\end{pmatrix}
+     =\begin{pmatrix}1&0\\0&0\\0&1\\0&0\end{pmatrix},\qquad
+  (A^{\mathsf T},B^{\mathsf T})=\begin{pmatrix}1&0&0&1\\0&0&0&0\end{pmatrix}.
+\]
+左边是整体转置，秩仍为 $2$。右边是 D 项中的矩阵，秩只有 $1$。\answer{A}
+
+\clearpage
+\solution{5}{显著性水平变化时的检验结论}{双侧假设检验、显著性水平、拒绝域的包含关系、$p$ 值}
+题目固定了样本和检验方法，只把显著性水平从 $0.05$ 降到 $0.01$。选项中的“接受 $H_0$”
+指在相应水平下未拒绝 $H_0$，这并不证明 $H_0$ 为真。
+
+\stephead{第一步\quad 明确什么量保持不变}总体方差已知时用标准正态统计量，未知时用 $t$ 统计量。
+把本题采用的统计量统一记作 $T$，其观测值记作 $t_0$。在 $H_0$ 成立时，$T$ 的分布关于 $0$ 对称。
+双侧检验的 $p$ 值是两端尾概率之和，即
+\[
+   p=P_{H_0}\bigl(|T|\ge |t_0|\bigr).
+\]
+同一样本按同一方法计算，$t_0$ 和 $p$ 值都不变。改变的是拒绝 $H_0$ 的门槛。
+按 $p\le\alpha$ 时拒绝 $H_0$ 的规则，两个水平的拒绝条件分别为
+\[
+  \alpha=0.05:\quad p\le0.05,\qquad
+  \alpha=0.01:\quad p\le0.01 .
+\]
+
+\stephead{第二步\quad 找出必然成立的推论}若在 $0.05$ 水平下未拒绝 $H_0$，则
+\[
+   p>0.05\quad\Longrightarrow\quad p>0.01
+   \quad\Longrightarrow\quad \text{在 }0.01\text{ 水平下也未拒绝 }H_0 .
+\]
+这正是 D 项的结论，同时排除了 C 项。
+
+\stephead{第三步\quad 检查反方向能否确定}若在 $0.05$ 水平下拒绝 $H_0$，只能知道 $p\le0.05$。
+把 $p$ 值的所有可能范围分成三段，就能看出为什么此时不能断定 $0.01$ 水平下的结论。
+\begin{center}
+  \renewcommand{\arraystretch}{1.36}
+  \begin{tabular*}{0.94\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+    \toprule
+    $p$ 值的范围 & 示例 & $\alpha=0.05$ & $\alpha=0.01$ \\
+    \midrule
+    $0\le p\le0.01$ & $0.005$ & 拒绝 $H_0$ & 拒绝 $H_0$ \\
+    $0.01<p\le0.05$ & $0.03$  & 拒绝 $H_0$ & 未拒绝 $H_0$ \\
+    $0.05<p\le1$    & $0.08$  & 未拒绝 $H_0$ & 未拒绝 $H_0$ \\
+    \bottomrule
+  \end{tabular*}
+\end{center}
+取 $p=0.03$，两个水平的结论不同，排除 A 项；取 $p=0.005$，两个水平下都拒绝，
+排除 B 项。只有 D 项对所有可能的样本都成立。\answer{D}
+
+\stephead{从拒绝域再看一遍}设正临界值 $c_\alpha$ 满足 $P_{H_0}(T\ge c_\alpha)=\alpha/2$。
+每端的尾概率由 $0.025$ 缩小到 $0.005$ 时，正临界值增大，即 $c_{0.01}>c_{0.05}$。
+下图用粗线表示拒绝域 $R_\alpha=\{t:|t|\ge c_\alpha\}$。
+\begin{center}
+  \begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+    \foreach \y/\level/\cut in {1.65/0.05/3.2,0/0.01/4.2}{
+      \node[anchor=east] at (-5.8,\y) {$\alpha=\level$};
+      \draw[ink!65,->] (-5.5,\y)--(5.7,\y) node[right] {$t$};
+      \draw (0,\y)--++(0,-.08) node[below] {$0$};
+      \foreach \s in {-1,1}{
+        \draw[ink,line width=2.4pt,->,>=stealth] (\s*\cut,\y)--(\s*5.5,\y);
+        \fill[ink] (\s*\cut,\y) circle (2pt)
+          node[below=3pt] {$\ifnum\s<0 -\fi c_{\level}$};
+      }
+    }
+    \foreach \x in {-3.2,3.2,-4.2,4.2}
+      \draw[densely dashed,ink!50] (\x,.07)--(\x,1.06);
+  \end{tikzpicture}
+\end{center}
+可见 $R_{0.01}\subset R_{0.05}$。若观测值已在较大的拒绝域之外，就必然也在较小的拒绝域之外。
+
+\end{document}
