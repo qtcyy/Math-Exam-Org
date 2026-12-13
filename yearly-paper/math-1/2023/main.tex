@@ -1,7 +1,7 @@
 % 题面来源与版本差异见项目 readme.md。
 \documentclass[UTF8,a4paper,12pt]{ctexart}
 \input{../preamble.tex}
-\usepackage{enumitem,needspace}
+\usepackage{enumitem,needspace,xcolor}
 \usepackage[hidelinks]{hyperref}
 
 \title{2023 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
@@ -9,6 +9,7 @@
 \date{}
 
 \newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\wrongmark}{\mbox{\textcolor{red!65!black}{\small\bfseries 错题}}\enspace\ignorespaces}
 \newcommand{\choices}[5][0pt]{%
   \par\smallskip
   \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
@@ -59,12 +60,12 @@
     \end{enumerate}
 
   \Needspace{7\baselineskip}
-  \item 设 $a_n<b_n$（$n=1,2,\ldots$），且 $\sum_{n=1}^\infty a_n$、$\sum_{n=1}^\infty b_n$
+  \item \wrongmark 设 $a_n<b_n$（$n=1,2,\ldots$），且 $\sum_{n=1}^\infty a_n$、$\sum_{n=1}^\infty b_n$
     均收敛。前一个级数绝对收敛是后一个级数绝对收敛的什么条件？（\qquad）
     \choices{充分必要条件}{充分非必要条件}{必要非充分条件}{既非充分也非必要条件}
 
   \Needspace{8\baselineskip}
-  \item 设 $n$ 阶矩阵 $A,B,C$ 满足 $ABC=O$，$E$ 为 $n$ 阶单位矩阵。
+  \item \wrongmark 设 $n$ 阶矩阵 $A,B,C$ 满足 $ABC=O$，$E$ 为 $n$ 阶单位矩阵。
     下列三个分块矩阵的秩依次记为 $r_1,r_2,r_3$。
     \[
       \begin{pmatrix}O&A\\BC&E\end{pmatrix},\qquad
@@ -138,7 +139,7 @@
 
   \item 曲面 $z=x+2y+\ln(1+x^2+y^2)$ 在点 $(0,0,0)$ 处的切平面方程为 $\blank$。
 
-  \item 设 $f$ 是周期为 $2$ 的函数，且在 $[0,1]$ 上有 $f(x)=1-x$。
+  \item \wrongmark 设 $f$ 是周期为 $2$ 的函数，且在 $[0,1]$ 上有 $f(x)=1-x$。
     它的余弦展开为 $f(x)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos(n\pi x)$。
     求 $\displaystyle\sum_{n=1}^\infty a_{2n}=\blank$。
 
@@ -185,7 +186,7 @@
     \]
 
   \Needspace{9\baselineskip}
-  \item （12 分）设 $f$ 在 $[-a,a]$ 上具有连续的二阶导数。证明
+  \item \wrongmark （12 分）设 $f$ 在 $[-a,a]$ 上具有连续的二阶导数。证明
     \begin{enumerate}
       \item 若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使
         $f''(\xi)=\dfrac{f(a)+f(-a)}{a^2}$。
@@ -216,7 +217,7 @@
     \]
     \begin{enumerate}
       \item 求 $X,Y$ 的协方差。
-      \item 判断 $X,Y$ 是否相互独立。
+      \item \wrongmark 判断 $X,Y$ 是否相互独立。
       \item 求 $Z=X^2+Y^2$ 的概率密度。
     \end{enumerate}
 \end{enumerate}
@@ -253,13 +254,13 @@
     但当 $x\to0^-$ 时 $f'(x)/x\to-2$，当 $x\to0^+$ 时 $f'(x)/x\to2/9$，
     因此 $f''(0)$ 不存在。
 
-  \item \textbf{A。} 因为两个级数都收敛，$\sum_{n=1}^{\infty}(b_n-a_n)$ 收敛。
+  \item \wrongmark \textbf{A。} 因为两个级数都收敛，$\sum_{n=1}^{\infty}(b_n-a_n)$ 收敛。
     它的各项为正，所以也绝对收敛。
     将 $\sum a_n$ 与这个绝对收敛级数相加得到 $\sum b_n$，
     将 $\sum b_n$ 减去它又得到 $\sum a_n$，因此两者的绝对收敛性等价。
 
   \Needspace{8\baselineskip}
-  \item \textbf{B。} 对第一个矩阵，从上方分块行减去 $A$ 左乘下方分块行，
+  \item \wrongmark \textbf{B。} 对第一个矩阵，从上方分块行减去 $A$ 左乘下方分块行，
     得到上方两个零块，故 $r_1=n$。
     对第二个矩阵，以同样方式用 $C$ 消去右上块，得 $r_2=n+r(AB)$。
     将第三个矩阵的左下块和右上块依次消去，剩下对角块 $E,-(AB)^2$，
@@ -308,7 +309,7 @@
   \item \textbf{$z=x+2y$。} 将曲面写作 $z=h(x,y)$，则在原点
     $h_x(0,0)=1$、$h_y(0,0)=2$。切平面是 $h$ 的一次线性近似 $z=x+2y$。
 
-  \item \textbf{$0$。} $f$ 由余弦级数表示，因此是偶函数。
+  \item \wrongmark \textbf{$0$。} $f$ 由余弦级数表示，因此是偶函数。
     利用余弦系数公式并分部积分，对 $n\ge1$ 有
     \[
       a_n=2\int_0^1(1-x)\cos(n\pi x)\,\mathrm{d}x
@@ -378,7 +379,7 @@
     \]
 
   \Needspace{15\baselineskip}
-  \item
+  \item \wrongmark
     \begin{enumerate}
       \item 对 $a,-a$ 分别在 $0$ 处作带拉格朗日余项的二阶泰勒展开。
         因 $f(0)=0$，相加消去一次项，得到
@@ -418,7 +419,7 @@
     \begin{enumerate}
       \item 由密度的轴对称性，$E(X)=E(Y)=E(XY)=0$，
         所以 $\operatorname{Cov}(X,Y)=0$。
-      \item $P(X>3/4)$ 与 $P(Y>3/4)$ 都为正，因为各自事件在圆内都有正面积。
+      \item \wrongmark $P(X>3/4)$ 与 $P(Y>3/4)$ 都为正，因为各自事件在圆内都有正面积。
         但若同时满足 $X>3/4$、$Y>3/4$，则 $X^2+Y^2>9/8$，超出密度的支撑范围。
         因此联合概率为零，与两个边缘概率的乘积不等，故 $X,Y$ 不独立。
       \item 当 $0<z<1$ 时，$\{X^2+Y^2\le z\}$ 对应半径为 $\sqrt z$ 的圆盘。

@@ -1,7 +1,7 @@
 % 题面来源与版本差异见项目 readme.md。
 \documentclass[UTF8,a4paper,12pt]{ctexart}
 \input{../preamble.tex}
-\usepackage{enumitem,needspace}
+\usepackage{enumitem,needspace,xcolor}
 \usepackage[hidelinks]{hyperref}
 
 \title{2021 年全国硕士研究生入学统一考试\\数学（一）试题及答案解析}
@@ -9,6 +9,7 @@
 \date{}
 
 \newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\wrongmark}{\mbox{\textcolor{red!65!black}{\small\bfseries 错题}}\enspace\ignorespaces}
 \newcommand{\choices}[5][0pt]{%
   \par\smallskip
   \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
@@ -82,7 +83,7 @@
             {$\dfrac52,\ -\dfrac12$}{$-\dfrac52,\ -\dfrac12$}
 
   \Needspace{11\baselineskip}
-  \item 设 $A,B$ 为 $n$ 阶实矩阵，用 $r$ 表示矩阵的秩。
+  \item \wrongmark 设 $A,B$ 为 $n$ 阶实矩阵，用 $r$ 表示矩阵的秩。
     以下哪个等式不一定成立？（\qquad）
     \choices[0.5em]
       {$r\begin{pmatrix}A&O\\O&A^{\mathsf T}A\end{pmatrix}=2r(A)$}
@@ -236,7 +237,7 @@
     $l_2=\alpha_3^{\mathsf T}\beta_2/\|\beta_2\|^2=2/4=1/2$。
 
   \Needspace{11\baselineskip}
-  \item \textbf{C。} A 项中 $\|Av\|^2=v^{\mathsf T}A^{\mathsf T}Av$，
+  \item \wrongmark \textbf{C。} A 项中 $\|Av\|^2=v^{\mathsf T}A^{\mathsf T}Av$，
     故 $A$ 与 $A^{\mathsf T}A$ 的零空间相同，秩相等。
     B 项用右侧分块列减去左侧分块列右乘 $B$，消去 $AB$；
     D 项用下方分块行减去 $B$ 左乘上方分块行，消去 $BA$。
