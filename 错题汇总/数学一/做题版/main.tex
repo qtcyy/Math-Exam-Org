@@ -40,18 +40,14 @@
 
 % 目录与 PDF 书签由正文标题生成。解析沿用汇总题号，原卷出处取自题干。
 \makeatletter
-\renewcommand{\l@section}[2]{\par\addvspace{6mm}%
-  {\large\bfseries\color{ink}#1\par}\vspace{2mm}%
+\renewcommand{\l@section}[2]{\par\addvspace{10mm}%
+  {\large\bfseries\color{ink}#1\hfill #2\par}\vspace{2mm}%
   {\color{ink!55}\hrule height .6pt}\nobreak}
-\renewcommand{\l@subsection}[2]{\par\addvspace{3mm}%
+\renewcommand{\l@subsection}[2]{\par\addvspace{6mm}%
   \noindent#1\enspace\textcolor{ink!40}{\dotfill}\enspace
   \makebox[1.5em][r]{\bfseries\color{ink}#2}\par}
 \newcommand{\printcontents}{\@starttoc{toc}}
 \makeatother
-\newcommand{\tocnext}{%
-  \vfill{\small\color{ink}下页为填空题详解、简答题详解与年份索引。\hfill\hyperref[moretoc]{查看下页}}\par
-  \clearpage\thispagestyle{empty}\phantomsection\label{moretoc}%
-  {\color{ink}\heiti\zihao{2}目录（续）}\hfill{\small\color{ink}\hyperref[toc]{返回目录首页}}\par}
 % 索引只列原题号，箭头右侧的汇总题号随正文自动更新。
 \newcommand{\yearcell}[2]{%
   \if\relax\detokenize{#2}\relax\textcolor{ink!55}{---}\else
@@ -62,17 +58,13 @@
   \fi}
 \newcommand{\yearrow}[4]{#1 & \yearcell{#1}{#2} & \yearcell{#1}{#3} & \yearcell{#1}{#4}\\}
 \newcommand{\tocentry}[2]{\makebox[6.5em][l]{\bfseries #1}#2}
-\newcommand{\toctopic}[2]{\makebox[19em][l]{#1}{\small\color{ink}#2}}
-\pdfstringdefDisableCommands{%
-  \def\tocentry#1#2{#1\space #2}%
-  \def\toctopic#1#2{#1\space (#2)}}
+\pdfstringdefDisableCommands{\def\tocentry#1#2{#1\space #2}}
 \newcommand{\parttitle}[2]{\par\Needspace{10\baselineskip}\addvspace{12pt}
   \phantomsection\addcontentsline{toc}{subsection}{\protect\tocentry{#1}{#2}}%
   {\large\bfseries\color{ink}#1\par}\nopagebreak}
 \newcommand{\solution}[3]{%
   \par\Needspace{12\baselineskip}\addvspace{13pt}%
   \phantomsection\label{sol:#1}%
-  \addcontentsline{toc}{subsection}{\protect\tocentry{第 #1 题}{\protect\toctopic{#2}{\sourceof{#1}}}}%
   {\large\bfseries\color{ink}第 #1 题\quad #2}\hfill
   \hyperref[q:#1]{\small\color{ink}\sourceof{#1}}\par\nobreak
   \vspace{2pt}{\color{ink!45}\hrule}\nobreak\vspace{4pt}%
@@ -80,7 +72,7 @@
 \newcommand{\stephead}[1]{\par\smallskip\textbf{#1}\enspace\ignorespaces}
 \newcommand{\answer}[1]{\textcolor{ink}{\bfseries 故选 #1。}}
 \newcommand{\solutionpart}[1]{%
-  \clearpage\phantomsection\addcontentsline{toc}{section}{#1详解}%
+  \clearpage
   \fancyhead[L]{\small\bfseries 数学（一）\quad #1详解}}
 \begin{document}
 \hypersetup{pageanchor=false}
@@ -120,12 +112,12 @@
 {\color{ink}\heiti\zihao{1}目\quad 录}\hfill
 {\color{ink}\small 数学（一）\quad 2018--2024}\par
 \printcontents
-\par\bigskip
+\par\vspace{15mm}
 \Needspace{12\baselineskip}
 {\large\bfseries\color{ink}按年份查题}\hfill
 {\small 原卷题号 $\rightarrow$ 汇总题号}\par
 \vspace{2mm}
-{\small\renewcommand{\arraystretch}{1.4}%
+{\small\renewcommand{\arraystretch}{1.8}%
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
   \toprule
   年份 & 选择题 & 填空题 & 简答题\\
@@ -445,6 +437,7 @@
 \end{question}
 
 \solutionpart{选择题}
+\phantomsection\addcontentsline{toc}{section}{答案解析}
 \setlength{\abovedisplayskip}{6pt plus 1pt}
 \setlength{\belowdisplayskip}{6pt plus 1pt}
 \setlength{\abovedisplayshortskip}{3pt}
@@ -981,7 +974,6 @@ $0<x<y<1$ 时，才有
 代回得 $\tfrac14-\tfrac13\cdot\tfrac23=\tfrac1{36}$，与方法一吻合。
 图中的竖线表示给定 $x$ 后 $Y$ 的取值范围。$x$ 增大时，区间中点也增大，与协方差为正相符。
 
-\addtocontents{toc}{\protect\tocnext}
 \solutionpart{填空题}
 \solution{17}{均匀分布下的三角函数协方差}{连续型随机变量函数的期望、奇偶性、分部积分}
 区间 $(-\pi/2,\pi/2)$ 长度为 $\pi$，故 $X$ 在区间内的密度为 $1/\pi$。由 $Y=\sin X$，
