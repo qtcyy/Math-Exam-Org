@@ -1,0 +1,1381 @@
+% !TeX program = xelatex
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\usepackage[margin=19mm,headheight=16pt,headsep=5mm,footskip=10mm]{geometry}
+\usepackage{amsmath,amssymb,enumitem,tikz,fancyhdr,booktabs}
+\usepackage[unicode,hidelinks,linktoc=all,bookmarksopen,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={数学（一）真题错题汇总 · 解析版（2018--2024）}}
+\usetikzlibrary{calc}
+\definecolor{ink}{HTML}{264F69}
+\newcommand{\wrongmark}{\mbox{\textcolor{red!65!black}{\small\bfseries 错题}}\enspace\ignorespaces}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\small\thepage}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlist[enumerate]{label=(\arabic*),leftmargin=*,nosep}
+\newcommand{\blank}{\rule{3em}{0.4pt}}
+\newcommand{\choices}[5][0pt]{%
+  \par\smallskip
+  \begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+    (A) #2 & (B) #3 \\[0.45em]\noalign{\vskip #1}
+    (C) #4 & (D) #5
+  \end{tabular}\par
+}
+
+\newcommand{\stephead}[1]{\par\smallskip\textbf{#1}\enspace\ignorespaces}
+\newcommand{\answer}[1]{\textcolor{ink}{\bfseries 故选 #1。}}
+
+% 目录使用各题的标题、出处和知识点，页码由交叉引用生成。
+\newcommand{\contentshead}[1]{%
+  \thispagestyle{empty}%
+  {\color{ink}\heiti\zihao{2}知识点目录}\hfill
+  {\color{ink}\small 数学（一）\quad 解析版\qquad #1\enspace / \enspace 2}\par
+  \vspace{2mm}}
+\newcommand{\contentsnext}{%
+  \vfill{\small\color{ink}点击题目或知识点可跳转至原题与详解。\hfill\hyperref[moretoc]{填空题与简答题\enspace$\rightarrow$}}\par
+  \clearpage\phantomsection\label{moretoc}\contentshead{2}}
+\newcommand{\tocitem}[4]{%
+  \begin{minipage}[t]{\dimexpr\linewidth-10mm\relax}
+    \fontsize{11.4}{14.1}\selectfont
+    \makebox[12mm][l]{\color{ink}\bfseries #1}\textbf{#3}\hfill{\small\color{ink}#2}\par
+    \vspace{1pt}%
+    {\fontsize{10}{13}\selectfont\color{black!80}%
+    \makebox[12mm][l]{\color{ink}知识点}#4\par}
+  \end{minipage}}
+\pdfstringdefDisableCommands{\def\tocitem#1#2#3#4{第 #1 题\space #3（#2）}}
+\makeatletter
+\renewcommand{\l@section}[2]{%
+  \par\addvspace{3mm}{\large\bfseries\color{ink}#1\hfill{\small 页码}\par}%
+  \vspace{1.4mm}{\color{ink!60}\hrule height .65pt}\nobreak}
+\renewcommand{\l@subsection}[2]{%
+  \par\addvspace{3.4mm}\noindent#1\hfill
+  \makebox[8mm][r]{\small\bfseries\color{ink}#2}\par}
+\newcommand{\printcontents}{\@starttoc{toc}}
+\makeatother
+
+% 每题一页，页眉返回所在的目录页。
+\newcounter{problem}
+\newcommand{\problemgroup}[2]{%
+  \phantomsection\addcontentsline{toc}{section}{#1}%
+  \fancyhead[L]{\small\bfseries 数学（一）\quad #1}%
+  \fancyhead[R]{\small 解析版\quad\textcolor{ink}{\hyperref[#2]{返回目录}}}}
+\newenvironment{exercise}[3]{%
+  \refstepcounter{problem}\label{q:\theproblem}%
+  \addcontentsline{toc}{subsection}{\protect\tocitem{\theproblem}{#1}{#2}{#3}}%
+  \def\topics{#3}%
+  {\color{ink}\heiti\zihao{3}第 \theproblem\ 题\quad #2}\hfill
+  {\small\color{ink}#1}\par
+  \vspace{3mm}%
+  \ignorespaces
+}{\par\clearpage}
+\newcommand{\compactpage}{%
+  \linespread{1.15}\selectfont
+  \setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}%
+  \setlength{\abovedisplayshortskip}{2pt}\setlength{\belowdisplayshortskip}{2pt}%
+  \setlength{\topsep}{3pt}}
+\newcommand{\analysisstart}{%
+  \par\vspace{4mm}{\color{ink!50}\hrule height .65pt}\vspace{3mm}%
+  {\color{ink}\bfseries 解析}\quad
+  {\small\textcolor{ink}{\bfseries 知识点}\enspace\topics\par}\medskip}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+  \begin{scope}[shift={(current page.south west)},text=ink,
+    every node/.style={inner sep=0pt,anchor=west}]
+    \node[font=\sffamily\large] at (21,273) {全国硕士研究生招生考试};
+    \node[anchor=east,font=\sffamily\large\bfseries] at (189,273) {解析版};
+    \draw[ink,line width=0.8pt] (21,265)--(189,265);
+    \node[font=\fontsize{22}{28}\selectfont] at (21,236) {2018\,--\,2024};
+    \node[font=\heiti\fontsize{42}{50}\selectfont] at (20,210) {数学（一）};
+    \node[font=\heiti\fontsize{42}{50}\selectfont] at (20,189) {真题错题汇总};
+    % 双曲抛物面的两族截线
+    \begin{scope}[shift={(105,114)},line join=round]
+      \foreach \i in {-15,...,15}{
+        \draw[ink!65,line width=0.38pt] plot[domain=-1:1,samples=41]
+          ({42*(\x-\i/15)},{15*(\x+\i/15)+32*(\x*\x-(\i/15)^2)});
+        \draw[ink,line width=0.48pt] plot[domain=-1:1,samples=41]
+          ({42*(\i/15-\x)},{15*(\x+\i/15)+32*((\i/15)^2-\x*\x)});
+      }
+    \end{scope}
+    \draw[ink,line width=0.8pt] (21,48)--(189,48);
+    \foreach \pos/\kind/\count in {21/选择题/16,66/填空题/3,111/简答题/11,156/合计/30}{
+      \node[font=\sffamily] at (\pos,39) {\kind};
+      \node[font=\fontsize{21}{24}\selectfont] at (\pos,27) {\count\,{\normalsize 题}};
+    }
+  \end{scope}
+\end{tikzpicture}
+\end{titlepage}
+\pagenumbering{Roman}
+\hypersetup{pageanchor=true}
+\phantomsection\label{toc}\pdfbookmark[1]{知识点目录}{contents}
+\contentshead{1}
+\printcontents
+\vfill{\small\color{ink}点击页眉的“返回目录”可回到对应的目录页。\hfill\hyperref[toc]{$\leftarrow$\enspace 选择题}}\par
+\clearpage
+\pagenumbering{arabic}
+\setlength{\abovedisplayskip}{7pt plus 1pt}
+\setlength{\belowdisplayskip}{7pt plus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+
+\problemgroup{一、选择题}{toc}
+
+\begin{exercise}{2018 年 · 第 1 题}{含绝对值的函数在原点是否可导}{导数的定义、偶函数的左右导数、三角函数的基本极限}
+以下哪个函数在 $x=0$ 处没有导数？（\qquad）
+    \choices{$f(x)=|x|\sin|x|$}{$f(x)=|x|\sin\sqrt{|x|}$}
+            {$f(x)=\cos|x|$}{$f(x)=\cos\sqrt{|x|}$}
+
+\analysisstart
+四个函数都是偶函数。取 $t>0$，由 $f(-t)=f(t)$ 知
+\[
+  \frac{f(-t)-f(0)}{-t}=-\frac{f(t)-f(0)}{t}.
+\]
+左右差商互为相反数，所以只需算右导数。若右导数为 $0$，左右导数相等；
+若右导数存在且非零，左右导数就不相等。
+
+\stephead{A、B 两项}都有 $f(0)=0$。在 $t>0$ 时，分子中的 $|t|$ 恰好与分母 $t$ 约去，
+右差商分别为 $\sin t$ 和 $\sin\sqrt t$。当 $t\to0^+$ 时，两者都趋于 $0$，故两项均可导。
+
+\stephead{C、D 两项}都有 $f(0)=1$。利用 $1-\cos u=2\sin^2(u/2)$ 和
+$\lim_{v\to0}\sin v/v=1$，可得
+\[
+\begin{aligned}
+  \text{C}\quad \frac{\cos t-1}{t}
+   &=-\frac{t}{2}\left(\frac{\sin(t/2)}{t/2}\right)^2
+     \longrightarrow 0,\\[3pt]
+  \text{D}\quad \frac{\cos\sqrt t-1}{t}
+   &=-\frac12\left(\frac{\sin(\sqrt t/2)}{\sqrt t/2}\right)^2
+     \longrightarrow -\frac12 .
+\end{aligned}
+\]
+C 项可导。D 项的左导数为 $\tfrac12$，右导数为 $-\tfrac12$，故在原点不可导。\answer{D}
+
+\stephead{怎样快速区分 C 和 D}当 $u\to0$ 时，$1-\cos u\sim u^2/2$。代入 $u=|x|$ 和
+$u=\sqrt{|x|}$，分别得到
+\[
+  1-\cos|x|\sim \frac{x^2}{2},\qquad
+  1-\cos\sqrt{|x|}\sim \frac{|x|}{2}.
+\]
+前者除以 $x$ 后趋于 $0$，后者除以 $x$ 后仍含有随左右方向变号的 $|x|/x$。
+\end{exercise}
+
+\begin{exercise}{2018 年 · 第 2 题}{过两定点的抛物面切平面}{二元函数的偏导数、曲面切平面方程、待定系数法}
+求曲面 $z=x^2+y^2$ 的所有经过 $(1,0,0)$ 和 $(0,1,0)$ 的切平面。（\qquad）
+    \choices{$z=0$ 与 $x+y-z=1$}{$z=0$ 与 $2x+2y-z=2$}
+            {$x=y$ 与 $x+y-z=1$}{$x=y$ 与 $2x+2y-z=2$}
+
+\analysisstart
+给定的两点都不在抛物面上，不能把它们当作切点。先用未知切点写出所有可能的切平面，
+再用两个已知点确定切点。
+
+\stephead{第一步\quad 写出切平面方程}设切点为 $P(a,b,a^2+b^2)$。对 $f(x,y)=x^2+y^2$，
+有 $f_x(a,b)=2a$，$f_y(a,b)=2b$。切平面方程为
+\[
+  z-(a^2+b^2)=2a(x-a)+2b(y-b),
+  \qquad\text{即}\quad z=2ax+2by-a^2-b^2.
+\]
+
+\stephead{第二步\quad 代入两点}令平面分别经过 $(1,0,0)$ 和 $(0,1,0)$，得
+\[
+  2a=a^2+b^2,\qquad 2b=a^2+b^2.
+\]
+两式相减得 $a=b$。代回得 $2a=2a^2$，即 $a(a-1)=0$。此处若直接约去 $a$，就会漏掉原点这个切点。
+\[
+  \begin{array}{ccl}
+    (a,b)=(0,0)&\Longrightarrow& P=(0,0,0),\quad z=0,\\
+    (a,b)=(1,1)&\Longrightarrow& P=(1,1,2),\quad 2x+2y-z=2.
+  \end{array}
+\]
+两个平面都经过题给两点，且方程组没有其他解。\answer{B}
+
+\stephead{核对其余选项}A 项的 $x+y-z=1$ 虽经过两点，但用曲面高度减去该平面在同一位置的高度，得
+\[
+  (x^2+y^2)-(x+y-1)=\left(x-\tfrac12\right)^2+\left(y-\tfrac12\right)^2+\tfrac12>0.
+\]
+这个平面始终在曲面下方，没有切点。C、D 项中的 $x=y$ 则不经过题给的任何一个点。
+\end{exercise}
+
+\begin{exercise}{2018 年 · 第 4 题}{用同一个基准比较三个定积分}{对称区间上奇函数的积分、指数函数不等式、定积分的保序性}
+比较下列三个定积分的大小。（\qquad）
+    \[
+      \begin{aligned}
+        M&=\int_{-\pi/2}^{\pi/2}\frac{(1+x)^2}{1+x^2}\,\mathrm{d}x,&
+        N&=\int_{-\pi/2}^{\pi/2}\frac{1+x}{\mathrm{e}^x}\,\mathrm{d}x,\\
+        K&=\int_{-\pi/2}^{\pi/2}(1+\sqrt{\cos x})\,\mathrm{d}x.
+      \end{aligned}
+    \]
+    \choices{$M>N>K$}{$M>K>N$}{$K>M>N$}{$K>N>M$}
+
+\analysisstart
+三个积分的区间都是 $I=[-\pi/2,\pi/2]$，且 $K$ 的被积函数中有常数项 $1$。
+先把 $\int_I 1\,\mathrm{d}x=\pi$ 作为比较基准，就能避开 $\sqrt{\cos x}$ 的积分计算。
+
+\stephead{先算 $M$}展开分子，分出常数项与奇函数项。由于 $I$ 关于原点对称，
+\[
+  M=\int_I\left(1+\frac{2x}{1+x^2}\right)\mathrm{d}x
+    =\pi+\underbrace{\int_I\frac{2x}{1+x^2}\,\mathrm{d}x}_{=\,0}=\pi .
+\]
+
+\stephead{再看 $N$}要使 $(1+x)/\mathrm{e}^x\le 1$，只需证明 $1+x\le\mathrm{e}^x$。
+令 $g(x)=\mathrm{e}^x-1-x$，则 $g'(x)=\mathrm{e}^x-1$ 在 $x<0$ 时为负，在 $x>0$ 时为正。
+所以 $g$ 在 $0$ 处取得唯一最小值 $g(0)=0$。于是
+\[
+  \pi-N=\int_I\frac{\mathrm{e}^x-1-x}{\mathrm{e}^x}\,\mathrm{d}x>0 .
+\]
+分母恒正，分子只在 $x=0$ 时为零，故积分严格为正。即使在 $x<-1$ 的部分，比较也成立。
+
+\stephead{最后看 $K$}区间内部有 $\cos x>0$，仅两端为零，故
+\[
+  K-\pi=\int_I\sqrt{\cos x}\,\mathrm{d}x>0 .
+\]
+因此 $K>\pi=M>N$。A、B 两项把 $M$ 排在 $K$ 前面，D 项把 $N$ 排在 $M$ 前面。\answer{C}
+\end{exercise}
+
+\begin{exercise}{2018 年 · 第 6 题}{横向拼接矩阵的秩}{列空间、矩阵乘法的列向量表示、矩阵转置、反例法}
+对于 $n$ 阶矩阵 $A,B$，用 $r(X)$ 表示矩阵 $X$ 的秩，用 $(X,Y)$ 表示横向拼接的分块矩阵。
+    以下哪个等式一定成立？（\qquad）
+    \choices{$r(A,AB)=r(A)$}{$r(A,BA)=r(A)$}
+            {$r(A,B)=\max\{r(A),r(B)\}$}{$r(A,B)=r(A^{\mathsf T},B^{\mathsf T})$}
+
+\analysisstart
+在 $A$ 的右侧添入若干列，秩是否增加，取决于新列中有没有向量落在 $A$ 的列空间之外。
+
+\stephead{证明 A 项恒成立}记 $A=(\boldsymbol a_1,\ldots,\boldsymbol a_n)$，$B=(b_{ij})$。
+将 $B$ 的第 $j$ 列记为 $\boldsymbol b_j$，则 $AB$ 的第 $j$ 列为
+\[
+   A\boldsymbol b_j=b_{1j}\boldsymbol a_1+\cdots+b_{nj}\boldsymbol a_n .
+\]
+因此 $AB$ 的每一列都能由 $A$ 的列向量线性表示。拼接后原来的列全部保留，列空间也没有扩大，
+所以 $r(A,AB)=r(A)$。
+
+\stephead{怎样构造反例}交换乘法顺序后，$BA$ 的列由 $B$ 的列线性表示，未必在 $A$ 的列空间内。
+让 $A,B$ 的第一列分别沿两个坐标轴，第二列都取零向量，就得到下面这组反例。
+\[
+ A=\begin{pmatrix}1&0\\0&0\end{pmatrix},\quad
+ B=\begin{pmatrix}0&0\\1&0\end{pmatrix},\quad
+ (A,B)=\begin{pmatrix}1&0&0&0\\0&0&1&0\end{pmatrix}.
+\]
+\begin{itemize}[leftmargin=2.1em,nosep,itemsep=3pt]
+  \item[\textbf{B}] 直接相乘得 $BA=B$。因此 $r(A,BA)=r(A,B)=2$，而 $r(A)=1$。
+  \item[\textbf{C}] 两矩阵各自的秩都是 $1$，但拼接后有两个线性无关的列，秩为 $2$，大于两者的最大值。
+  \item[\textbf{D}] 分别转置后再横向拼接，两个矩阵的非零列都沿第一坐标轴，拼接后的秩为 $1$。
+\end{itemize}
+
+\stephead{为什么 D 项不能直接用“转置不改变秩”}将两种运算的结果并排写出，
+\[
+  (A,B)^{\mathsf T}=\begin{pmatrix}A^{\mathsf T}\\B^{\mathsf T}\end{pmatrix}
+     =\begin{pmatrix}1&0\\0&0\\0&1\\0&0\end{pmatrix},\qquad
+  (A^{\mathsf T},B^{\mathsf T})=\begin{pmatrix}1&0&0&1\\0&0&0&0\end{pmatrix}.
+\]
+左边是整体转置，秩仍为 $2$。右边是 D 项中的矩阵，秩只有 $1$。\answer{A}
+\end{exercise}
+
+\begin{exercise}{2018 年 · 第 8 题}{显著性水平变化时的检验结论}{双侧假设检验、显著性水平、拒绝域的包含关系、$p$ 值}
+\compactpage
+从正态总体 $N(\mu,\sigma^2)$ 中抽取简单随机样本 $X_1,\ldots,X_n$，
+    检验 $H_0:\mu=\mu_0$ 对 $H_1:\mu\ne\mu_0$。对于同一样本，
+    比较显著性水平 $\alpha=0.05$ 和 $\alpha=0.01$ 下的结论，哪一项成立？（\qquad）
+    \choices{$0.05$ 下拒绝，$0.01$ 下必拒绝}
+            {$0.05$ 下拒绝，$0.01$ 下必接受}
+            {$0.05$ 下接受，$0.01$ 下必拒绝}
+            {$0.05$ 下接受，$0.01$ 下必接受}
+
+\analysisstart
+题目固定了样本和检验方法，只把显著性水平从 $0.05$ 降到 $0.01$。选项中的“接受 $H_0$”
+指在相应水平下未拒绝 $H_0$，这并不证明 $H_0$ 为真。
+
+\stephead{第一步\quad 明确什么量保持不变}总体方差已知时用标准正态统计量，未知时用 $t$ 统计量。
+把本题采用的统计量统一记作 $T$，其观测值记作 $t_0$。在 $H_0$ 成立时，$T$ 的分布关于 $0$ 对称。
+双侧检验的 $p$ 值是两端尾概率之和，即
+\[
+   p=P_{H_0}\bigl(|T|\ge |t_0|\bigr).
+\]
+同一样本按同一方法计算，$t_0$ 和 $p$ 值都不变。改变的是拒绝 $H_0$ 的门槛。
+按 $p\le\alpha$ 时拒绝 $H_0$ 的规则，两个水平的拒绝条件分别为
+\[
+  \alpha=0.05:\quad p\le0.05,\qquad
+  \alpha=0.01:\quad p\le0.01 .
+\]
+
+\stephead{第二步\quad 找出必然成立的推论}若在 $0.05$ 水平下未拒绝 $H_0$，则
+\[
+   p>0.05\quad\Longrightarrow\quad p>0.01
+   \quad\Longrightarrow\quad \text{在 }0.01\text{ 水平下也未拒绝 }H_0 .
+\]
+这正是 D 项的结论，同时排除了 C 项。
+
+\stephead{第三步\quad 检查反方向能否确定}若在 $0.05$ 水平下拒绝 $H_0$，只能知道 $p\le0.05$。
+把 $p$ 值的所有可能范围分成三段，就能看出为什么此时不能断定 $0.01$ 水平下的结论。
+\begin{center}
+  \renewcommand{\arraystretch}{1.36}
+  \begin{tabular*}{0.94\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+    \toprule
+    $p$ 值的范围 & 示例 & $\alpha=0.05$ & $\alpha=0.01$ \\
+    \midrule
+    $0\le p\le0.01$ & $0.005$ & 拒绝 $H_0$ & 拒绝 $H_0$ \\
+    $0.01<p\le0.05$ & $0.03$  & 拒绝 $H_0$ & 未拒绝 $H_0$ \\
+    $0.05<p\le1$    & $0.08$  & 未拒绝 $H_0$ & 未拒绝 $H_0$ \\
+    \bottomrule
+  \end{tabular*}
+\end{center}
+取 $p=0.03$，两个水平的结论不同，排除 A 项；取 $p=0.005$，两个水平下都拒绝，
+排除 B 项。只有 D 项对所有可能的样本都成立。\answer{D}
+
+\stephead{从拒绝域再看一遍}设正临界值 $c_\alpha$ 满足 $P_{H_0}(T\ge c_\alpha)=\alpha/2$。
+每端的尾概率由 $0.025$ 缩小到 $0.005$ 时，正临界值增大，即 $c_{0.01}>c_{0.05}$。
+下图用粗线表示拒绝域 $R_\alpha=\{t:|t|\ge c_\alpha\}$。
+\begin{center}
+  \begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+    \foreach \y/\level/\cut in {1.65/0.05/3.2,0/0.01/4.2}{
+      \node[anchor=east] at (-5.8,\y) {$\alpha=\level$};
+      \draw[ink!65,->] (-5.5,\y)--(5.7,\y) node[right] {$t$};
+      \draw (0,\y)--++(0,-.08) node[below] {$0$};
+      \foreach \s in {-1,1}{
+        \draw[ink,line width=2.4pt,->,>=stealth] (\s*\cut,\y)--(\s*5.5,\y);
+        \fill[ink] (\s*\cut,\y) circle (2pt)
+          node[below=3pt] {$\ifnum\s<0 -\fi c_{\level}$};
+      }
+    }
+    \foreach \x in {-3.2,3.2,-4.2,4.2}
+      \draw[densely dashed,ink!50] (\x,.07)--(\x,1.06);
+  \end{tikzpicture}
+\end{center}
+可见 $R_{0.01}\subset R_{0.05}$。若观测值已在较大的拒绝域之外，就必然也在较小的拒绝域之外。
+\end{exercise}
+
+\begin{exercise}{2019 年 · 第 6 题}{由三条交线判断方程组的秩}{平面法向量、齐次方程组的解空间、非齐次方程组的相容性}
+如图，三个平面两两相交，三条交线互相平行。将平面方程
+    $a_{i1}x+a_{i2}y+a_{i3}z=d_i$（$i=1,2,3$）组成线性方程组。
+    $A$ 为系数矩阵，$\overline A$ 为增广矩阵，两者的秩分别是多少？（\qquad）
+    \begin{center}
+      \begin{tikzpicture}[x=1.25cm,y=1cm,line join=round]
+        \coordinate (back) at (0,1.4);
+        \coordinate (left) at (-0.9,0.45);
+        \coordinate (right) at (0.9,0.45);
+        \foreach \first/\second in {back/left,back/right,left/right}{
+          \coordinate (start) at ($(\first)!-0.34!(\second)$);
+          \coordinate (end) at ($(\first)!1.34!(\second)$);
+          \draw[gray!75] (start) -- (end) -- ($(end)+(0,0.55)$)
+            -- ($(start)+(0,0.55)$) -- cycle;
+        }
+        \foreach \crossing in {back,left,right}{
+          \draw[semithick] (\crossing) -- ($(\crossing)+(0,0.55)$);
+        }
+      \end{tikzpicture}
+    \end{center}
+    \choices{$r(A)=2,\ r(\overline A)=3$}{$r(A)=2,\ r(\overline A)=2$}
+            {$r(A)=1,\ r(\overline A)=2$}{$r(A)=1,\ r(\overline A)=1$}
+
+\analysisstart
+把三个平面写成 $A\boldsymbol x=\boldsymbol d$。矩阵 $A$ 的三行是平面的法向量。
+先用交线的\textbf{方向}确定 $r(A)$，再用交线的\textbf{位置}判断原方程组能否同时成立。
+
+\stephead{第一步\quad 给 $r(A)$ 找到上、下界}任意两个平面相交成一条直线，它们的法向量不平行，
+所以至少有两行线性无关，$r(A)\ge2$。又因三条交线平行，可以取同一个非零方向向量 $\boldsymbol v$。
+每个平面都包含一条沿此方向的直线，故每个法向量都与 $\boldsymbol v$ 正交。这就给出
+\[
+   A\boldsymbol v=\boldsymbol0,\qquad \boldsymbol v\ne\boldsymbol0.
+\]
+三元齐次方程组有非零解，故 $r(A)<3$。结合下界得到 $r(A)=2$，排除 C、D。
+
+\stephead{第二步\quad 判断增广列能否由原来的列表示}若三平面有公共点，这个点应同时落在三条交线上。
+图中三条交线互相平行且不重合，没有这样的点。因此 $A\boldsymbol x=\boldsymbol d$ 无解，
+即 $\boldsymbol d$ 不在 $A$ 的列空间内。添入这一列使秩恰好增加 $1$，所以
+\[
+  r(\overline A)=r(A,\boldsymbol d)=2+1=3.
+\]
+B 项的两秩相等意味着方程组有解，与图形矛盾。\answer{A}
+
+\stephead{用具体方程验证}取 $x=0,\ y=0,\ x+y=1$。三条交线都平行于 $z$ 轴。
+第三个方程的左边是前两式左边的和，而右边 $1\ne0+0$，这正是增广后秩增加的原因。
+\end{exercise}
+
+\begin{exercise}{2020 年 · 第 2 题}{函数极限与原点处的可导性}{点值与极限、可导必连续、差商极限、反例法}
+函数 $f$ 在 $(-1,1)$ 上有定义，且 $\lim_{x\to0}f(x)=0$。
+    下列哪项成立？（\qquad）
+    \begin{enumerate}[label=(\Alph*),leftmargin=*,itemsep=0.55em]
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$，则 $f$ 在 $x=0$ 处可导。
+      \item 若 $\displaystyle\lim_{x\to0}\frac{f(x)}{x^2}=0$，则 $f$ 在 $x=0$ 处可导。
+      \item 若 $f$ 在 $x=0$ 处可导，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{\sqrt{|x|}}=0$。
+      \item 若 $f$ 在 $x=0$ 处可导，则 $\displaystyle\lim_{x\to0}\frac{f(x)}{x^2}=0$。
+    \end{enumerate}
+
+\analysisstart
+题设只给出 $\lim_{x\to0}f(x)=0$。改变单点 $f(0)$ 不影响这个极限，却会影响差商
+$\bigl(f(x)-f(0)\bigr)/x$。因此要先看各选项的前提能否确定 $f(0)$。
+
+\stephead{C 项}若 $f$ 在 $0$ 处可导，则它在该点连续，从而 $f(0)=0$。对 $x\ne0$ 分解得
+\[
+   \frac{f(x)}{\sqrt{|x|}}
+    =\frac{f(x)-f(0)}{x}\cdot\frac{x}{\sqrt{|x|}} .
+\]
+第一个因子趋于有限值 $f'(0)$，第二个因子的绝对值为 $\sqrt{|x|}\to0$，故乘积趋于 $0$。
+
+\stephead{A 项}取 $f(x)=|x|$，则 $f(x)/\sqrt{|x|}=\sqrt{|x|}\to0$，但差商 $|x|/x$
+在左、右两侧分别为 $-1$ 和 $1$，不可导。即使补上连续性，A 仍然不成立。
+
+\stephead{B 项}取 $f(0)=1$，而对 $x\ne0$ 令 $f(x)=0$。此时 $f(x)/x^2\to0$，但函数在原点
+不连续。若另有 $f(0)=0$，才能将差商写成 $x\cdot[f(x)/x^2]\to0$。这正是 B 缺少的条件。
+
+\stephead{D 项}取 $f(x)=x^2$。虽然 $f'(0)=0$，但 $f(x)/x^2$ 在去心邻域内恒为 $1$，
+不趋于 $0$。四项中只有 C 必然成立。\answer{C}
+\end{exercise}
+
+\begin{exercise}{2020 年 · 第 3 题}{可微条件下的向量极限}{全微分与高阶无穷小、向量的点积与叉积、二元极限的路径检验}
+设 $f(x,y)$ 在 $(0,0)$ 处可微，且 $f(0,0)=0$。记
+    \[
+      \boldsymbol n=\left(f_x(0,0),f_y(0,0),-1\right),\qquad
+      \boldsymbol v=(x,y,f(x,y)).
+    \]
+    若非零向量 $\boldsymbol\alpha$ 与 $\boldsymbol n$ 垂直，下列哪个极限一定存在？（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{|\boldsymbol n\cdot\boldsymbol v|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{\|\boldsymbol n\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{|\boldsymbol\alpha\cdot\boldsymbol v|}{\sqrt{x^2+y^2}}$}
+      {$\displaystyle\lim_{(x,y)\to(0,0)}
+        \frac{\|\boldsymbol\alpha\times\boldsymbol v\|}{\sqrt{x^2+y^2}}$}
+
+\analysisstart
+记 $r=\sqrt{x^2+y^2}$，$a=f_x(0,0)$，$b=f_y(0,0)$。根据可微的定义及 $f(0,0)=0$，
+\[
+  f(x,y)=ax+by+\varepsilon(x,y)r,\qquad \varepsilon(x,y)\longrightarrow0.
+\]
+分母是 $r$，若分子中的一次项能全部消去，就只剩比 $r$ 更高阶的部分。
+
+\stephead{A 项恰好消去全部一次项}法向量 $\boldsymbol n=(a,b,-1)$ 与 $\boldsymbol v$ 的点积为
+\[
+  \boldsymbol n\cdot\boldsymbol v=ax+by-f(x,y)=-\varepsilon(x,y)r,
+  \qquad \frac{|\boldsymbol n\cdot\boldsymbol v|}{r}=|\varepsilon(x,y)|\longrightarrow0.
+\]
+上式不限制趋近方向，故极限一定存在。
+
+\stephead{其余三项沿不同方向可能有不同极限}取最简单的斜平面 $f(x,y)=x$，使余项恒为零。
+这时 $\boldsymbol n=(1,0,-1)$，$\boldsymbol v=(x,y,x)$。选取非零向量
+$\boldsymbol\alpha=(0,1,0)$，确有 $\boldsymbol\alpha\cdot\boldsymbol n=0$。直接计算得
+\[
+  \boldsymbol n\times\boldsymbol v=(y,-2x,y),\qquad
+  \boldsymbol\alpha\cdot\boldsymbol v=y,\qquad
+  \boldsymbol\alpha\times\boldsymbol v=(x,0,-x).
+\]
+取模并除以 $r$，沿两条坐标轴趋近原点，所得结果如下。
+\begin{center}
+  \renewcommand{\arraystretch}{1.18}
+  \begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+    \toprule
+    路径 & B：$\sqrt{4x^2+2y^2}/r$ & C：$|y|/r$ & D：$\sqrt2|x|/r$\\
+    \midrule
+    $y=0,\ x\to0$ & $2$ & $0$ & $\sqrt2$\\
+    $x=0,\ y\to0$ & $\sqrt2$ & $1$ & $0$\\
+    \bottomrule
+  \end{tabular*}
+\end{center}
+每一列的两个数都不同，这个例子同时排除了 B、C、D。\answer{A}
+\end{exercise}
+
+\begin{exercise}{2020 年 · 第 4 题}{幂级数的偶数项与收敛半径}{幂级数的绝对收敛区间、子级数、逆否命题、端点判别}
+幂级数 $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 的收敛半径为 $R$，$r$ 为实数。
+    下列哪项成立？（\qquad）
+    \choices[0.6em]
+      {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散 $\Rightarrow |r|\ge R$}
+      {$\displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 收敛 $\Rightarrow |r|\le R$}
+      {$|r|\ge R\Rightarrow \displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 发散}
+      {$|r|\le R\Rightarrow \displaystyle\sum_{n=1}^{\infty}a_{2n}r^{2n}$ 收敛}
+
+\analysisstart
+收敛半径 $R$ 属于原级数。抽取偶数项后，一些决定原级数发散的项可能被全部删掉。
+
+\stephead{先从收敛区间内部出发}若 $|r|<R$，原级数在 $x=r$ 处绝对收敛。由于绝对值非负，
+\[
+  0\le\sum_{n=1}^{\infty}|a_{2n}r^{2n}|
+        \le\sum_{n=1}^{\infty}|a_n r^n|<\infty .
+\]
+偶数项级数也绝对收敛。取逆否命题，若偶数项级数发散，则 $|r|\ge R$，所以 A 正确。
+
+\stephead{B、C 项忽略了奇数项的作用}取 $\sum_{n=0}^\infty x^{2n+1}=x+x^3+\cdots$。
+这是公比为 $x^2$ 的等比级数，$R=1$。取 $r=2$，虽然 $|r|>R$，但偶数项系数全为零，
+偶数项级数仍收敛。这既否定了 B 的推论，也否定了 C 的推论。
+
+\stephead{D 项多包含了端点}取 $\sum_{n=1}^\infty x^{2n}$，仍有 $R=1$。当 $r=1$ 时，
+偶数项级数是 $1+1+\cdots$，发散。把 D 中的 $\le$ 改成 $<$ 才能保证收敛。\answer{A}
+\end{exercise}
+
+\begin{exercise}{2021 年 · 第 7 题}{分块矩阵的秩与消元顺序}{零空间与秩、分块初等变换、构造低阶反例}
+设 $A,B$ 为 $n$ 阶实矩阵，用 $r$ 表示矩阵的秩。
+    以下哪个等式不一定成立？（\qquad）
+    \choices[0.5em]
+      {$r\begin{pmatrix}A&O\\O&A^{\mathsf T}A\end{pmatrix}=2r(A)$}
+      {$r\begin{pmatrix}A&AB\\O&A^{\mathsf T}\end{pmatrix}=2r(A)$}
+      {$r\begin{pmatrix}A&BA\\O&AA^{\mathsf T}\end{pmatrix}=2r(A)$}
+      {$r\begin{pmatrix}A&O\\BA&A^{\mathsf T}\end{pmatrix}=2r(A)$}
+
+\analysisstart
+本题要求找出\textbf{不一定成立}的等式。先把能够消去非对角块的选项化为分块对角矩阵，
+再检验剩下的选项。以下用 $R_i,C_i$ 表示第 $i$ 个分块行、分块列。
+
+\stephead{A 项}若 $Au=0$，显然 $A^{\mathsf T}Au=0$。反过来，若 $A^{\mathsf T}Au=0$，则
+\[
+   0=u^{\mathsf T}A^{\mathsf T}Au=(Au)^{\mathsf T}(Au)=\|Au\|^2,
+\]
+所以 $Au=0$。两个矩阵列数相同、零空间相同，由秩与零空间维数的关系得
+$r(A^{\mathsf T}A)=r(A)$。分块对角矩阵的秩等于对角块的秩之和，故 A 恒成立。
+
+\stephead{B、D 项}消去 $AB$ 时需在分块列的右边乘 $B$，消去 $BA$ 时需在分块行的左边乘 $B$。
+\[
+\begin{aligned}
+  \begin{pmatrix} A&AB\\O&A^{\mathsf T}\end{pmatrix}
+     &\xrightarrow{\ C_2\gets C_2-C_1B\ }
+       \begin{pmatrix} A&O\\O&A^{\mathsf T}\end{pmatrix},\\[3pt]
+  \begin{pmatrix} A&O\\BA&A^{\mathsf T}\end{pmatrix}
+     &\xrightarrow{\ R_2\gets R_2-BR_1\ }
+       \begin{pmatrix} A&O\\O&A^{\mathsf T}\end{pmatrix}.
+\end{aligned}
+\]
+两种操作都能通过加回原来的倍数恢复，因而不改变秩。两式的秩均为 $r(A)+r(A^{\mathsf T})=2r(A)$。
+
+\stephead{C 项}右上块是 $BA$，沿用 B 项的列变换会留下 $BA-AB$。为检验等式，选一对不交换的矩阵，
+使右上块产生新的线性无关列。取
+\[
+ A=\begin{pmatrix}0&1\\0&0\end{pmatrix},\quad
+ B=\begin{pmatrix}0&0\\1&0\end{pmatrix},\qquad
+ BA=\begin{pmatrix}0&0\\0&1\end{pmatrix},\quad
+ AA^{\mathsf T}=\begin{pmatrix}1&0\\0&0\end{pmatrix}.
+\]
+此时 $\left(\begin{smallmatrix}A&BA\\ O&AA^{\mathsf T}\end{smallmatrix}\right)$ 的四列依次为
+$0,e_1,e_3,e_2$，其中 $e_i$ 为四维标准基向量。故秩为 $3$，而 $2r(A)=2$。\answer{C}
+\end{exercise}
+
+\begin{exercise}{2022 年 · 第 5 题}{相似对角化的充分非必要条件}{特征空间、线性无关、相似对角化的充要条件}
+以下哪个条件是三阶矩阵 $A$ 可相似对角化的充分非必要条件？（\qquad）
+    \begin{enumerate}[label=(\Alph*),itemsep=0.3em]
+      \item $A$ 有三个互不相等的特征值。
+      \item $A$ 有三个线性无关的特征向量。
+      \item $A$ 有三个两两线性无关的特征向量。
+      \item $A$ 的属于不同特征值的特征向量相互正交。
+    \end{enumerate}
+
+\analysisstart
+三阶矩阵可对角化，等价于能选出三个线性无关的特征向量。把它们排成可逆矩阵 $P$ 的列，
+就有 $AP=P\operatorname{diag}(\lambda_1,\lambda_2,\lambda_3)$。反过来，对角化等式中的 $P$ 也提供了这样一组基。
+
+\stephead{A 与 B}三个互异特征值各取一个特征向量，它们一定线性无关，所以 A 充分。
+单位矩阵已经是对角矩阵，却只有一个不同的特征值，说明 A 非必要。B 正好是充要条件，故不选。
+
+\stephead{C 项的“两两”与整体有区别}记 $e_1,e_2,e_3$ 为三维标准基。考虑上三角矩阵
+\[
+  M_t=\begin{pmatrix}1&1&0\\0&1&0\\0&0&t\end{pmatrix},\qquad
+  \det(\lambda I-M_t)=(\lambda-1)^2(\lambda-t).
+\]
+取 $t=1$ 时，唯一特征值为 $1$，解 $(M_1-I)x=0$
+得 $x_2=0$，特征空间为 $\operatorname{span}\{e_1,e_3\}$。其中 $e_1,e_3,e_1+e_3$ 两两线性无关，
+整体却线性相关。这个二维空间提供不了三个线性无关的特征向量，故 C 不充分。
+
+\stephead{D 项}取 $t=2$。解 $(M_2-I)x=0$ 得特征空间 $\operatorname{span}\{e_1\}$，
+解 $(M_2-2I)x=0$ 得 $\operatorname{span}\{e_3\}$。两个空间彼此正交，但合起来仍只张成二维空间，
+故 $M_2$ 不可对角化，D 也不充分。\answer{A}
+\end{exercise}
+
+\begin{exercise}{2022 年 · 第 7 题}{含参数的两个向量组何时等价}{向量组等价、列空间、行列式运算、降秩情形}
+设
+    \[
+      \alpha_1=\begin{pmatrix}\lambda\\1\\1\end{pmatrix},\quad
+      \alpha_2=\begin{pmatrix}1\\\lambda\\1\end{pmatrix},\quad
+      \alpha_3=\begin{pmatrix}1\\1\\\lambda\end{pmatrix},\quad
+      \alpha_4=\begin{pmatrix}1\\\lambda\\\lambda^2\end{pmatrix}.
+    \]
+    若向量组 $(\alpha_1,\alpha_2,\alpha_3)$ 与 $(\alpha_1,\alpha_2,\alpha_4)$ 等价，
+    则 $\lambda$ 的取值范围是什么？（\qquad）
+    \choices{$\{0,1\}$}{$\{\lambda\in\mathbb R:\lambda\ne-2\}$}
+            {$\{\lambda\in\mathbb R:\lambda\ne-1,\ \lambda\ne-2\}$}
+            {$\{\lambda\in\mathbb R:\lambda\ne-1\}$}
+
+\analysisstart
+两个向量组等价，当且仅当它们张成同一子空间。若两组都满秩，它们都张成 $\mathbb R^3$。
+若两组秩不同，则不可能等价。若同秩但不满秩，还要比较实际张成的空间。
+
+\stephead{第一组}记 $\Delta_1=\det(\alpha_1,\alpha_2,\alpha_3)$。把三行之和放到第一行，
+提出公因子 $\lambda+2$，再把第一行分别从第二、三行中减去，得到
+\[
+ \Delta_1=(\lambda+2)
+ \begin{vmatrix}1&1&1\\1&\lambda&1\\1&1&\lambda\end{vmatrix}
+ =(\lambda+2)
+ \begin{vmatrix}1&1&1\\0&\lambda-1&0\\0&0&\lambda-1\end{vmatrix}
+ =(\lambda+2)(\lambda-1)^2 .
+\]
+这里是利用行列式对一行的线性性提出因子，未除以 $\lambda+2$，因此 $\lambda=-2$ 也包括在内。
+
+\stephead{第二组}记 $\Delta_2=\det(\alpha_1,\alpha_2,\alpha_4)$。后两列的前两个分量相同，
+将第三列减去第二列，再按第三列展开，得
+\[
+ \Delta_2=\begin{vmatrix}\lambda&1&0\\1&\lambda&0\\1&1&\lambda^2-1\end{vmatrix}
+   =(\lambda^2-1)\begin{vmatrix}\lambda&1\\1&\lambda\end{vmatrix}
+   =(\lambda^2-1)^2 .
+\]
+
+\stephead{逐个检查零点}若 $\lambda\notin\{-2,-1,1\}$，两个行列式都不为零，两组等价。
+其余三种情况如下。
+\begin{center}
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular*}{.9\linewidth}{@{\extracolsep{\fill}}cccl@{}}
+    \toprule
+    $\lambda$ & $\Delta_1$ & $\Delta_2$ & 结论与依据\\
+    \midrule
+    $-2$ & $0$ & $9$ & 只有第二组满秩，不等价\\
+    $-1$ & $4$ & $0$ & 只有第一组满秩，不等价\\
+    $1$  & $0$ & $0$ & 四个向量均为 $(1,1,1)^{\mathsf T}$，两组等价\\
+    \bottomrule
+  \end{tabular*}
+\end{center}
+因此只排除 $-2,-1$。A 漏掉了一般的满秩情形，B 和 D 各少排除了一个值。\answer{C}
+\end{exercise}
+
+\begin{exercise}{2022 年 · 第 10 题}{由条件正态分布求相关系数}{条件期望、全期望公式、全方差公式、协方差}
+已知 $X\sim N(0,1)$，给定 $X=x$ 时，$Y$ 的条件分布为 $N(x,1)$。
+    求 $X,Y$ 的相关系数。（\qquad）
+    \choices{$\dfrac14$}{$\dfrac12$}{$\dfrac{\sqrt3}{3}$}{$\dfrac{\sqrt2}{2}$}
+
+\analysisstart
+条件分布 $Y\mid X=x\sim N(x,1)$ 给出 $E(Y\mid X)=X$、$D(Y\mid X)=1$。
+其中 $1$ 表示固定 $X$ 后 $Y$ 的方差。随着 $X$ 改变，条件均值本身也会变化。
+
+\stephead{先求 $Y$ 的均值和方差}由 $X\sim N(0,1)$ 知 $E(X)=0$、$D(X)=E(X^2)=1$，于是
+\[
+  E(Y)=E[E(Y\mid X)]=0,\qquad
+  D(Y)=\underbrace{E[D(Y\mid X)]}_{1}+\underbrace{D[E(Y\mid X)]}_{1}=2 .
+\]
+\stephead{再求乘积的期望}在给定 $X$ 的条件下，$X$ 可以作为已知量提出，故
+\[
+  E(XY)=E[E(XY\mid X)]=E[X E(Y\mid X)]=E(X^2)=1 .
+\]
+所以 $\operatorname{Cov}(X,Y)=1-0\cdot0=1$，得到
+\[
+  \rho_{XY}=\frac{\operatorname{Cov}(X,Y)}{\sqrt{D(X)D(Y)}}=\frac{1}{\sqrt{1\cdot2}}=\frac{\sqrt2}{2}.
+\]
+分母要用两个标准差的乘积。若直接除以方差的乘积，会误得 B 项的 $\tfrac12$。\answer{D}
+
+\stephead{不用全方差公式如何验算}由条件方差的定义，
+$E(Y^2\mid X)=D(Y\mid X)+[E(Y\mid X)]^2=1+X^2$。
+两边取期望得 $E(Y^2)=2$，再减去 $(E(Y))^2=0$，仍得 $D(Y)=2$。
+\end{exercise}
+
+\begin{exercise}{2023 年 · 第 4 题}{两个收敛级数的绝对收敛性}{级数的线性运算、正项级数、三角不等式、充分性与必要性}
+设 $a_n<b_n$（$n=1,2,\ldots$），且 $\sum_{n=1}^\infty a_n$、$\sum_{n=1}^\infty b_n$
+    均收敛。前一个级数绝对收敛是后一个级数绝对收敛的什么条件？（\qquad）
+    \choices{充分必要条件}{充分非必要条件}{必要非充分条件}{既非充分也非必要条件}
+
+\analysisstart
+已知 $a_n<b_n$，但两项都可能是负数。例如 $-3<-1$，取绝对值后大小反转。
+因此不能直接比较 $|a_n|$ 和 $|b_n|$。题设能保证符号的量是差 $b_n-a_n$。
+
+\stephead{先证明差的级数绝对收敛}记 $d_n=b_n-a_n>0$。由于两个原级数都收敛，
+\[
+  \sum_{n=1}^N |d_n|=\sum_{n=1}^N d_n
+   =\sum_{n=1}^N b_n-\sum_{n=1}^N a_n
+\]
+在 $N\to\infty$ 时趋于两个有限数的差。因此 $\sum |d_n|<\infty$。这一步用到了两个级数
+均收敛，单凭逐项的大小关系得不出这个结论。
+
+\stephead{充分性}若 $\sum |a_n|$ 收敛，由 $b_n=a_n+d_n$ 和三角不等式，
+\[
+   |b_n|\le |a_n|+d_n .
+\]
+右侧的级数收敛，比较判别法给出 $\sum |b_n|$ 收敛。
+
+\stephead{必要性}若 $\sum |b_n|$ 收敛，改写成 $a_n=b_n-d_n$，同理有
+\[
+   |a_n|\le |b_n|+d_n .
+\]
+故 $\sum |a_n|$ 也收敛。两个方向都成立，前者绝对收敛是后者绝对收敛的充要条件。\answer{A}
+\end{exercise}
+
+\begin{exercise}{2023 年 · 第 5 题}{三个分块矩阵的秩如何排序}{分块初等变换、单位块消元、矩阵乘积的秩}
+设 $n$ 阶矩阵 $A,B,C$ 满足 $ABC=O$，$E$ 为 $n$ 阶单位矩阵。
+    下列三个分块矩阵的秩依次记为 $r_1,r_2,r_3$。
+    \[
+      \begin{pmatrix}O&A\\BC&E\end{pmatrix},\qquad
+      \begin{pmatrix}AB&C\\O&E\end{pmatrix},\qquad
+      \begin{pmatrix}E&AB\\AB&O\end{pmatrix}.
+    \]
+    下列哪个关系一定成立？（\qquad）
+    \choices{$r_1\le r_2\le r_3$}{$r_1\le r_3\le r_2$}
+            {$r_3\le r_1\le r_2$}{$r_2\le r_1\le r_3$}
+
+\analysisstart
+三个矩阵都含有单位块 $E$。利用它消去同一行或列上的其他块，便可把每个秩写成
+$n$ 加上一个较小矩阵的秩。下文 $R_i,C_i$ 分别指分块行和分块列。
+
+\stephead{计算 $r_1$}用第二个分块行消去 $A$，同时左上块变成 $-ABC$，正好用上已知条件。
+\[
+  \begin{pmatrix}O&A\\BC&E\end{pmatrix}
+  \xrightarrow{\ R_1\gets R_1-AR_2\ }
+  \begin{pmatrix}-ABC&O\\BC&E\end{pmatrix}
+  =\begin{pmatrix}O&O\\BC&E\end{pmatrix}.
+\]
+只有下面 $n$ 行可能非零，而右下角的 $E$ 保证这 $n$ 行线性无关，故 $r_1=n$。
+
+\stephead{计算 $r_2$}同样用 $R_1\gets R_1-CR_2$ 消元。由于左下块为零，左上块保持不变，
+\[
+   \begin{pmatrix}AB&C\\O&E\end{pmatrix}
+   \longrightarrow \begin{pmatrix}AB&O\\O&E\end{pmatrix},
+   \qquad r_2=n+r(AB).
+\]
+
+\stephead{计算 $r_3$}记 $P=AB$。先消去左下块，再消去右上块，注意乘法次序。
+\[
+  \begin{pmatrix}E&P\\P&O\end{pmatrix}
+  \xrightarrow{\ R_2\gets R_2-PR_1\ }
+  \begin{pmatrix}E&P\\O&-P^2\end{pmatrix}
+  \xrightarrow{\ C_2\gets C_2-C_1P\ }
+  \begin{pmatrix}E&O\\O&-P^2\end{pmatrix}.
+\]
+所以 $r_3=n+r(P^2)$。由于 $P^2$ 的每一列都是 $P$ 各列的线性组合，
+$0\le r(P^2)\le r(P)$，加上 $n$ 即得 $r_1\le r_3\le r_2$。\answer{B}
+
+\stephead{检验另外三种排序}取 $B=E,C=O$，则 $ABC=O$ 自动成立。
+取 $A=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$ 时，$A^2=O$ 而 $r(A)=1$，
+故 $r_1=r_3<r_2$，排除 A、D。取 $A=E$ 时 $r_1<r_3=r_2$，排除 C。
+\end{exercise}
+
+\begin{exercise}{2024 年 · 第 9 题}{条件均匀分布与协方差}{条件期望、全期望公式、协方差、联合密度的支撑区域}
+\compactpage
+设 $X$ 的密度为 $f(x)=\begin{cases}2(1-x),&0<x<1,\\0,&\text{其他}.\end{cases}$
+    给定 $X=x$ 时，$Y$ 在 $(x,1)$ 上服从均匀分布。
+    则 $\operatorname{Cov}(X,Y)=$（\qquad）
+    \choices{$-\dfrac1{36}$}{$-\dfrac1{72}$}{$\dfrac1{72}$}{$\dfrac1{36}$}
+
+\analysisstart
+给定 $X=x$ 时，$Y$ 均匀分布在 $(x,1)$ 上。区间左端点随 $x$ 变化，区间中点就是条件均值。
+由此可以只对 $X$ 积分，求出协方差所需的全部期望。
+
+\stephead{方法一\quad 用条件均值化简}由均匀分布的均值公式，
+\[
+ E(Y\mid X=x)=\frac{x+1}{2},\qquad E(Y\mid X)=\frac{X+1}{2}.
+\]
+先对 $X$ 取条件期望，分别得到
+\[
+ \begin{aligned}
+    E(Y)&=E[E(Y\mid X)]=\tfrac12\bigl(E(X)+1\bigr),\\
+    E(XY)&=E[X E(Y\mid X)]=\tfrac12\bigl(E(X^2)+E(X)\bigr).
+ \end{aligned}
+\]
+两式代入协方差，含 $E(X)$ 的一次项正好抵消：
+\[
+ \operatorname{Cov}(X,Y)=E(XY)-E(X)E(Y)
+ =\tfrac12\bigl[E(X^2)-(E(X))^2\bigr]=\tfrac12 D(X).
+\]
+由题给密度，积分区间为 $(0,1)$，所以
+\[
+ \begin{aligned}
+ E(X)&=2\int_0^1 x(1-x)\,\mathrm{d}x
+      =2\left(\frac12-\frac13\right)=\frac13,\\
+ E(X^2)&=2\int_0^1 x^2(1-x)\,\mathrm{d}x
+      =2\left(\frac13-\frac14\right)=\frac16.
+ \end{aligned}
+\]
+于是 $D(X)=\tfrac16-\tfrac19=\tfrac1{18}$，从而
+$\operatorname{Cov}(X,Y)=\tfrac12\cdot\tfrac1{18}=\tfrac1{36}$。\answer{D}
+
+\stephead{方法二\quad 用联合密度验算}条件均匀分布的密度是区间长度的倒数。仅当
+$0<x<y<1$ 时，才有
+\[
+ f_{X,Y}(x,y)=f_X(x)f_{Y\mid X}(y\mid x)=2(1-x)\cdot\frac1{1-x}=2.
+\]
+其余区域密度为零。由此可见，$(X,Y)$ 在图中的三角形区域上均匀分布。
+\begin{center}
+\begin{minipage}{.36\linewidth}
+\centering
+\begin{tikzpicture}[scale=3.3,font=\small]
+  \fill[ink!12] (0,0)--(0,1)--(1,1)--cycle;
+  \draw[->] (-.1,0)--(1.18,0) node[right] {$x$};
+  \draw[->] (0,-.08)--(0,1.17) node[above] {$y$};
+  \draw[ink,thick] (0,0)--(1,1)--(0,1);
+  \draw[dashed] (1,1)--(1,0) node[below] {$1$};
+  \node[left] at (0,1) {$1$};
+  \node[below left] at (0,0) {$O$};
+  \node[below right] at (.62,.62) {$y=x$};
+  \draw[ink,very thick] (.35,.35)--(.35,1);
+  \draw[dashed] (.35,0) node[below] {$x$}--(.35,.35);
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{.62\linewidth}
+固定 $y\in(0,1)$ 时，$x$ 从 $0$ 变到 $y$。故
+\[
+  f_Y(y)=\int_0^y 2\,\mathrm{d}x=2y,\quad
+  E(Y)=\int_0^1 2y^2\,\mathrm{d}y=\frac23 .
+\]
+再计算混合矩，
+\[
+  E(XY)=\int_0^1\int_0^y 2xy\,\mathrm{d}x\,\mathrm{d}y
+        =\int_0^1 y^3\,\mathrm{d}y=\frac14 .
+\]
+\end{minipage}
+\end{center}
+代回得 $\tfrac14-\tfrac13\cdot\tfrac23=\tfrac1{36}$，与方法一吻合。
+图中的竖线表示给定 $x$ 后 $Y$ 的取值范围。$x$ 增大时，区间中点也增大，与协方差为正相符。
+\end{exercise}
+
+\addtocontents{toc}{\protect\contentsnext}
+\problemgroup{二、填空题}{moretoc}
+
+\begin{exercise}{2020 年 · 第 14 题}{均匀分布下的三角函数协方差}{连续型随机变量函数的期望、奇偶性、分部积分}
+$X$ 在区间 $(-\pi/2,\pi/2)$ 上服从均匀分布。若 $Y=\sin X$，
+    则 $\operatorname{Cov}(X,Y)=\blank$。
+
+\analysisstart
+区间 $(-\pi/2,\pi/2)$ 长度为 $\pi$，故 $X$ 在区间内的密度为 $1/\pi$。由 $Y=\sin X$，
+\[
+  \operatorname{Cov}(X,Y)=E(X\sin X)-E(X)E(\sin X).
+\]
+\stephead{先用对称性}函数 $x$ 和 $\sin x$ 都是奇函数，故 $E(X)=E(\sin X)=0$。
+二者的乘积却是偶函数，且在区间内除原点外均为正。因此
+\[
+  E(X\sin X)=\frac1\pi\int_{-\pi/2}^{\pi/2}x\sin x\,\mathrm{d}x
+       =\frac2\pi\int_0^{\pi/2}x\sin x\,\mathrm{d}x .
+\]
+\stephead{再做分部积分}取 $u=x$，$\mathrm{d}v=\sin x\,\mathrm{d}x$，则 $v=-\cos x$，从而
+\[
+  \int_0^{\pi/2}x\sin x\,\mathrm{d}x=[-x\cos x]_0^{\pi/2}
+       +[\sin x]_0^{\pi/2}=0+1=1.
+\]
+代回得 $\boxed{\operatorname{Cov}(X,Y)=2/\pi}$。两个均值为零只能消去均值的乘积，不能消去混合矩。
+\end{exercise}
+
+\begin{exercise}{2022 年 · 第 13 题}{二元不等式恒成立的参数范围}{恒成立问题与最值、固定变量之和、单调性、等号条件}
+若对所有 $x\ge0,\ y\ge0$ 均有 $x^2+y^2\le k\mathrm{e}^{x+y}$，
+    则 $k$ 的取值范围为 $\blank$。
+
+\analysisstart
+由于 $\mathrm e^{x+y}>0$，题目要求 $k$ 不小于 $(x^2+y^2)\mathrm e^{-(x+y)}$ 在第一象限
+及其边界上的最大值。先固定指数中出现的和 $s=x+y$。
+\[
+   x^2+y^2=s^2-2xy\le s^2,\qquad x,y\ge0 .
+\]
+对每个 $s\ge0$，取 $(x,y)=(s,0)$ 就能达到上界。因此原二元函数的最大值与
+$g(s)=s^2\mathrm e^{-s}$ 在 $s\ge0$ 上的最大值相同。
+
+\stephead{求最大值并核查等号}求导得 $g'(s)=s(2-s)\mathrm e^{-s}$，在 $(0,2)$ 上为正，在
+$(2,+\infty)$ 上为负，故最大值为 $g(2)=4\mathrm e^{-2}$。于是
+\[
+  \boxed{k\in[4\mathrm e^{-2},+\infty)} .
+\]
+当 $k=4\mathrm e^{-2}$ 时，$(2,0)$ 和 $(0,2)$ 均使原式取等。任何更小的 $k$ 在这两点都不成立。
+若只取 $x=y$，得到的是固定 $s$ 时的最小值，会漏掉边界上的最大值。
+\end{exercise}
+
+\begin{exercise}{2023 年 · 第 13 题}{余弦级数中偶数下标系数之和}{傅里叶余弦系数、分部积分、级数的端点取值}
+设 $f$ 是周期为 $2$ 的函数，且在 $[0,1]$ 上有 $f(x)=1-x$。
+    它的余弦展开为 $f(x)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos(n\pi x)$。
+    求 $\displaystyle\sum_{n=1}^\infty a_{2n}=\blank$。
+
+\analysisstart
+周期为 $2$，半周期为 $1$。余弦展开对应偶延拓，故对 $n\ge1$，
+\[
+ \begin{aligned}
+ a_n&=2\int_0^1(1-x)\cos(n\pi x)\,\mathrm{d}x\\
+ &=\left[\frac{2(1-x)\sin(n\pi x)}{n\pi}\right]_0^1
+     +\frac{2}{n\pi}\int_0^1\sin(n\pi x)\,\mathrm{d}x
+   =\frac{2[1-(-1)^n]}{n^2\pi^2}.
+ \end{aligned}
+\]
+每个 $a_{2n}$ 都为零，故 $\boxed{\textstyle\sum_{n=1}^{\infty}a_{2n}=0}$。下标从 $2$ 开始，不计常数项。
+
+\stephead{用端点值验算}偶延拓后在 $0,1$ 处连续。将 $x=0,1$ 代入展开式并相加，奇数项相消，
+得 $f(0)+f(1)=a_0+2\sum_{n\ge1}a_{2n}$。左侧为 $1$，而 $a_0=2\int_0^1(1-x)\,\mathrm{d}x=1$，
+同样得到所求和为零。
+\end{exercise}
+
+\problemgroup{三、简答题}{moretoc}
+
+\begin{exercise}{2018 年 · 第 19 题}{指数递推数列的单调性与极限}{拉格朗日中值定理、数学归纳法、单调有界准则、极限的唯一性}
+数列 $\{x_n\}$ 满足 $x_1>0$ 和
+    $x_n\mathrm{e}^{x_{n+1}}=\mathrm{e}^{x_n}-1$（$n=1,2,\ldots$）。
+    证明它收敛，并求其极限。
+
+\analysisstart
+递推式中的 $\mathrm e^{x_n}-1$ 是指数函数在 $0$ 和 $x_n$ 两点的函数值之差。
+除以 $x_n$ 后得到割线斜率，可以用中值定理把它与 $\mathrm e^{x_{n+1}}$ 直接比较。
+
+\stephead{第一步\quad 同时证明正性与单调性}已知 $x_1>0$。若 $x_n>0$，在 $[0,x_n]$ 上对
+$g(t)=\mathrm e^t$ 应用拉格朗日中值定理，存在 $\xi_n\in(0,x_n)$，使
+\[
+   \mathrm e^{x_{n+1}}=\frac{\mathrm e^{x_n}-\mathrm e^0}{x_n-0}
+        =g'(\xi_n)=\mathrm e^{\xi_n}.
+\]
+指数函数严格递增，故 $x_{n+1}=\xi_n$，即 $0<x_{n+1}<x_n$。由归纳法，这一关系对每个
+$n\ge1$ 成立。数列严格递减且以 $0$ 为下界，必收敛。
+
+\stephead{第二步\quad 排除正极限}记 $\lim x_n=L\ge0$，则 $\lim x_{n+1}=L$。
+在原递推式中取极限，得 $L\mathrm e^L=\mathrm e^L-1$。若 $L>0$，再在 $[0,L]$ 上用一次中值定理，
+可得某个 $\xi\in(0,L)$ 满足
+\[
+    \mathrm e^L=\frac{\mathrm e^L-1}{L}=\mathrm e^\xi<\mathrm e^L,
+\]
+矛盾。因此 $\boxed{\lim_{n\to\infty}x_n=0}$。
+
+\stephead{为什么在原式中取极限}每个 $x_n$ 都严格为正，但极限可能为零。
+直接把 $L$ 代入除过 $x_n$ 的式子会出现 $0/0$，因此只有在假设 $L>0$ 后才除以 $L$。
+\end{exercise}
+
+\begin{exercise}{2018 年 · 第 23 题}{尺度参数的估计及其数字特征}{似然函数、极大值判定、绝对值变换、独立随机变量的方差}
+总体 $X$ 的概率密度为
+    \[
+      f(x;\sigma)=\frac{1}{2\sigma}\mathrm{e}^{-|x|/\sigma},
+      \qquad x\in\mathbb R,\quad \sigma>0.
+    \]
+    设 $X_1,\ldots,X_n$ 是从该总体抽取的简单随机样本。
+    \begin{enumerate}
+      \item 求未知参数 $\sigma$ 的最大似然估计量 $\widehat\sigma$。
+      \item \wrongmark 求 $E(\widehat\sigma)$ 和 $D(\widehat\sigma)$。
+    \end{enumerate}
+
+\analysisstart
+\stephead{（1）求最大似然估计量}固定样本观测值 $x_1,\ldots,x_n$，记 $s=\sum_{i=1}^n|x_i|$。
+由样本独立性，似然函数是各密度的乘积。取对数后，
+\[
+ L(\sigma)=(2\sigma)^{-n}\mathrm e^{-s/\sigma},\qquad
+ \ell(\sigma)=-n\ln(2\sigma)-\frac{s}{\sigma},\qquad
+ \ell'(\sigma)=\frac{s-n\sigma}{\sigma^2}.
+\]
+当 $s>0$ 时，$\ell'$ 在 $(0,s/n)$ 上为正，在 $(s/n,+\infty)$ 上为负，故唯一最大点为 $s/n$。
+换回随机样本，得到
+\[
+  \boxed{\widehat\sigma=\frac1n\sum_{i=1}^n|X_i|}.
+\]
+只有样本全为零时 $s=0$，此时似然在 $\sigma\downarrow0$ 时无界。该事件概率为零，不影响下问。
+
+\stephead{（2）\wrongmark 求期望与方差}先看单个 $U_i=|X_i|$。对 $u>0$，
+$P(U_i\le u)=\int_{-u}^u f(x;\sigma)\,\mathrm{d}x$。对上、下限同时求导得
+\[
+ f_{U_i}(u)=f(u;\sigma)+f(-u;\sigma)=\frac1{\sigma}\mathrm e^{-u/\sigma}.
+\]
+故 $U_i$ 服从率参数为 $1/\sigma$ 的指数分布。令 $t=u/\sigma$，可直接算出
+\[
+ E(U_i)=\sigma\int_0^\infty t\mathrm e^{-t}\,\mathrm{d}t=\sigma,\qquad
+ E(U_i^2)=\sigma^2\int_0^\infty t^2\mathrm e^{-t}\,\mathrm{d}t=2\sigma^2 .
+\]
+从而 $D(U_i)=2\sigma^2-\sigma^2=\sigma^2$。各 $X_i$ 相互独立，分别取绝对值后仍独立，故
+\[
+ \boxed{E(\widehat\sigma)=\frac1n\sum_{i=1}^n E(U_i)=\sigma,\qquad
+ D(\widehat\sigma)=\frac1{n^2}\sum_{i=1}^n D(U_i)=\frac{\sigma^2}{n}} .
+\]
+求方差时，样本均值前的 $1/n$ 要平方。这里取的是各样本绝对值的平均，不能换成样本均值的绝对值。
+\end{exercise}
+
+\begin{exercise}{2019 年 · 第 18 题}{积分数列的递推式与相邻项之比}{定积分的保序性、分部积分、递推关系、夹逼定理}
+定义
+    \[
+      a_n=\int_0^1 x^n\sqrt{1-x^2}\,\mathrm{d}x,\qquad n=0,1,2,\ldots
+    \]
+    \begin{enumerate}
+      \item 证明 $\{a_n\}$ 单调减少，且
+        $a_n=\dfrac{n-1}{n+2}a_{n-2}$（$n\ge 2$）。
+      \item 求 $\displaystyle\lim_{n\to\infty}\frac{a_n}{a_{n-1}}$。
+    \end{enumerate}
+
+\analysisstart
+\stephead{（1）先证单调性}在 $0<x<1$ 上有 $x^n>0$ 且 $1-x>0$，所以
+\[
+  a_n-a_{n+1}=\int_0^1 x^n(1-x)\sqrt{1-x^2}\,\mathrm{d}x>0.
+\]
+又因被积函数在 $(0,1)$ 上为正，故 $a_n>0$。这保证了第（2）问中的比值有意义。
+
+\stephead{建立隔项递推}为使幂次从 $n$ 降到 $n-2$，拆出一个 $x$ 与根式放在一起。
+取 $u=x^{n-1}$，$\mathrm{d}v=x\sqrt{1-x^2}\,\mathrm{d}x$，则 $v=-\tfrac13(1-x^2)^{3/2}$。
+对 $n\ge2$，分部积分给出
+\[
+ \begin{aligned}
+ a_n
+ &=\left[-\tfrac13 x^{n-1}(1-x^2)^{3/2}\right]_0^1
+   +\frac{n-1}{3}\int_0^1 x^{n-2}(1-x^2)^{3/2}\,\mathrm{d}x\\
+ &=\frac{n-1}{3}\int_0^1(x^{n-2}-x^n)\sqrt{1-x^2}\,\mathrm{d}x
+   =\frac{n-1}{3}(a_{n-2}-a_n).
+ \end{aligned}
+\]
+在 $1$ 处根式为零，在 $0$ 处因 $n\ge2$ 有 $x^{n-1}=0$。将含 $a_n$ 的两项合并，可得
+\[
+  (n+2)a_n=(n-1)a_{n-2},\qquad
+  \boxed{a_n=\frac{n-1}{n+2}a_{n-2}}.
+\]
+
+\stephead{（2）从隔项比得到相邻项比}由 $0<a_n<a_{n-1}<a_{n-2}$，固定分子 $a_n$，比较分母，
+\[
+  \frac{n-1}{n+2}=\frac{a_n}{a_{n-2}}<\frac{a_n}{a_{n-1}}<1 .
+\]
+左右两端都趋于 $1$，夹逼得 $\boxed{\lim_{n\to\infty}a_n/a_{n-1}=1}$。
+这样不需要预先假设相邻项之比存在极限。
+\end{exercise}
+
+\begin{exercise}{2019 年 · 第 22 题}{随机符号对分布与独立性的影响}{全概率公式、随机变量变换、协方差、不相关与独立}
+设 $X,Y$ 相互独立。$X$ 服从参数为 $1$ 的指数分布，
+    且 $P\{Y=-1\}=p$、$P\{Y=1\}=1-p$，其中 $0<p<1$。令 $Z=XY$。
+    \begin{enumerate}
+      \item 求 $Z$ 的概率密度。
+      \item 求使 $X$ 和 $Z$ 不相关的 $p$。
+      \item \wrongmark 判断 $X$ 和 $Z$ 是否独立。
+    \end{enumerate}
+
+\analysisstart
+\stephead{（1）按 $Y$ 的符号求密度}因为 $X$ 与 $Y$ 独立，给定 $Y$ 后 $X$ 的分布不变。
+当 $Y=1$ 时 $Z=X$，密度为 $\mathrm e^{-z}$（$z>0$）。当 $Y=-1$ 时 $Z=-X$，
+对 $z<0$ 有 $P(-X\le z)=P(X\ge-z)=\mathrm e^z$，求导得密度 $\mathrm e^z$。按两种概率加权得
+\[
+ f_Z(z)=\begin{cases}
+     p\,\mathrm e^z,&z<0,\\
+     (1-p)\,\mathrm e^{-z},&z>0,\\
+     0,&z=0 .
+ \end{cases}
+\]
+负半轴和正半轴上的积分分别为 $p$ 与 $1-p$，总和为 $1$。单点处的密度值不影响概率。
+
+\stephead{（2）求使协方差为零的 $p$}由 $E(Y)=1-2p$、$D(X)=1$，再用 $X$ 与 $Y$ 的独立性，
+\[
+ \begin{aligned}
+ \operatorname{Cov}(X,Z)
+ &=E(X^2Y)-E(X)E(XY)\\
+ &=\bigl[E(X^2)-(E(X))^2\bigr]E(Y)=1-2p .
+ \end{aligned}
+\]
+故 $X,Z$ 不相关当且仅当 $\boxed{p=1/2}$。
+
+\stephead{（3）\wrongmark 用事件检验独立性}不论 $Y$ 取哪个符号，都有 $|Z|=X$ 几乎处处成立。
+取 $A=\{X>1\}$ 和 $B=\{|Z|>1\}$。两个事件分别只由 $X$ 和 $Z$ 决定，又几乎处处相同，故
+\[
+ P(A\cap B)=P(A)=\mathrm e^{-1}\ne \mathrm e^{-2}=P(A)P(B).
+\]
+所以对所有 $0<p<1$，$X,Z$ 均不独立。即使 $p=1/2$ 使正负号的贡献在协方差中抵消，
+观察 $Z$ 仍能确定 $X$ 的值。
+\end{exercise}
+
+\begin{exercise}{2020 年 · 第 17 题}{由系数递推关系求幂级数的和}{比值判别法、幂级数逐项求导、指标平移、一阶线性微分方程}
+数列 $\{a_n\}$ 满足 $a_1=1$ 及
+    $(n+1)a_{n+1}=(n+\tfrac12)a_n$（$n\ge1$）。证明幂级数
+    $\displaystyle\sum_{n=1}^{\infty}a_nx^n$ 在 $|x|<1$ 时收敛，并求其和函数。
+
+\analysisstart
+\stephead{第一步\quad 确定可以逐项求导的区间}由 $a_1=1$ 及递推式知 $a_n>0$。当 $x\ne0$ 时，
+\[
+  \left|\frac{a_{n+1}x^{n+1}}{a_nx^n}\right|
+  =\frac{n+\tfrac12}{n+1}|x|\longrightarrow |x|.
+\]
+故 $0<|x|<1$ 时级数绝对收敛，$|x|>1$ 时发散。$x=0$ 时各项均为零。
+因此收敛半径为 $1$，在 $(-1,1)$ 内可逐项求导，无须判断两个端点。
+
+\stephead{第二步\quad 把递推式转成关于和函数的方程}令 $S(x)=\sum_{n=1}^{\infty}a_nx^n$。
+求导后将 $a_1$ 单独提出，余下各项的下标从 $2$ 开始，恰好可用递推式：
+\[
+ \begin{aligned}
+  S'(x)&=a_1+\sum_{k=2}^{\infty}k a_k x^{k-1}
+    =1+\sum_{n=1}^{\infty}(n+1)a_{n+1}x^n\\
+   &=1+\sum_{n=1}^{\infty}n a_nx^n+\frac12\sum_{n=1}^{\infty}a_nx^n
+    =1+xS'(x)+\tfrac12S(x).
+ \end{aligned}
+\]
+整理得 $(1-x)S'(x)=\tfrac12(S(x)+2)$，同时由级数的常数项为零知 $S(0)=0$。
+
+\stephead{第三步\quad 解方程并验算}令 $U=S+2$，则 $(1-x)U'=U/2$。将等式两边的差除以
+$\sqrt{1-x}$，可合成乘积的导数，
+\[
+   [\sqrt{1-x}\,U(x)]'
+    =\frac{(1-x)U'(x)-U(x)/2}{\sqrt{1-x}}=0.
+\]
+所以 $\sqrt{1-x}\,U(x)=U(0)=2$，即
+$\boxed{S(x)=2\bigl((1-x)^{-1/2}-1\bigr),\quad |x|<1}$。
+反求导数得 $S'(0)=1=a_1$。若平移指标时漏掉首项，所得结果就无法通过这一检验。
+\end{exercise}
+
+\begin{exercise}{2020 年 · 第 19 题}{从导数上界推断函数的最大绝对值}{最值定理、拉格朗日中值定理、导数界与函数增量、反证法}
+设函数 $f(x)$ 在区间 $[0,2]$ 上具有连续导数，且 $f(0)=f(2)=0$。
+    记 $M=\max_{x\in[0,2]}|f(x)|$，即 $|f(x)|$ 在 $[0,2]$ 上的最大值。证明以下两点。
+    \begin{enumerate}
+      \item 存在一点 $\xi\in(0,2)$，使得 $|f'(\xi)|\ge M$。
+      \item \wrongmark 若对任意 $x\in(0,2)$ 都有 $|f'(x)|\le M$，则 $M=0$。
+    \end{enumerate}
+
+\analysisstart
+连续函数 $|f|$ 在 $[0,2]$ 上能取到最大值。若 $M=0$，则 $f\equiv0$，第（1）问取 $\xi=1$ 即可，
+第（2）问也已成立。以下设 $M>0$，由两个端点的函数值均为零，存在 $c\in(0,2)$ 使 $|f(c)|=M$。
+
+\stephead{（1）分别从两个端点应用中值定理}在 $[0,c]$ 和 $[c,2]$ 上分别有
+$\xi_1\in(0,c)$、$\xi_2\in(c,2)$，满足
+\[
+ |f'(\xi_1)|=\frac{|f(c)-f(0)|}{c}=\frac Mc,\qquad
+ |f'(\xi_2)|=\frac{|f(2)-f(c)|}{2-c}=\frac M{2-c}.
+\]
+两个分母之和是 $2$，至少有一个不超过 $1$。取较小分母对应的点即可得到 $|f'(\xi)|\ge M$。
+
+\stephead{（2）\wrongmark 关键在于排除恰好取等}若处处有 $|f'|\le M$，由上面两式及 $M>0$，
+得 $c\ge1$ 且 $2-c\ge1$，从而 $c=1$。若 $f(1)=-M$，用 $-f$ 代替 $f$，各条件不变。
+因此可以设 $f(1)=M$。
+
+对任意 $x,y\in[0,2]$，由中值定理有 $|f(x)-f(y)|\le M|x-y|$。
+当 $0\le x\le1$ 时，从 $0$ 和 $1$ 两端分别估计，
+\[
+ f(x)\le f(0)+Mx=Mx,\qquad f(x)\ge f(1)-M(1-x)=Mx.
+\]
+所以 $f(x)=Mx$。同理，当 $1\le x\le2$ 时，
+\[
+ M-M(x-1)\le f(x)\le f(2)+M(2-x),
+\]
+两端均为 $M(2-x)$，故 $f(x)=M(2-x)$。这样在 $x=1$ 处，左导数为 $M$，右导数为 $-M$，
+与 $M>0$ 时函数可导矛盾。故只能有 $\boxed{M=0}$。
+\end{exercise}
+
+\begin{exercise}{2020 年 · 第 22 题}{随机选取正态变量后的联合分布}{联合分布函数、按离散变量分类、全概率公式、边缘分布}
+随机变量 $X_1,X_2,X_3$ 相互独立，$X_1,X_2$ 均服从标准正态分布，
+    且 $P(X_3=0)=P(X_3=1)=1/2$。令 $Y=X_3X_1+(1-X_3)X_2$。
+    \begin{enumerate}
+      \item \wrongmark 求 $(X_1,Y)$ 的联合分布函数，用标准正态分布函数 $\Phi$ 表示。
+      \item 证明 $Y$ 服从标准正态分布。
+    \end{enumerate}
+
+\analysisstart
+\stephead{（1）\wrongmark 先看两个不等式约束的是谁}设 $F(x,y)=P(X_1\le x,Y\le y)$。
+随机变量 $X_3$ 只取 $0,1$，且与 $(X_1,X_2)$ 独立。按它的取值分两种情况。
+
+\begin{itemize}[leftmargin=1.7em,itemsep=3pt,topsep=4pt]
+  \item 当 $X_3=0$ 时，$Y=X_2$。两个不等式分别约束独立的 $X_1$ 和 $X_2$，条件概率为
+    $P(X_1\le x,X_2\le y)=\Phi(x)\Phi(y)$。
+  \item 当 $X_3=1$ 时，$Y=X_1$。这次两个不等式同时约束 $X_1$，即 $X_1\le\min\{x,y\}$，
+    条件概率为 $\Phi(\min\{x,y\})$，不能再把两个概率相乘。
+\end{itemize}
+两个分支的权重都是 $1/2$，用全概率公式得
+\[
+  \boxed{F(x,y)=\tfrac12\Phi(x)\Phi(y)+\tfrac12\Phi(\min\{x,y\})},\qquad x,y\in\mathbb R .
+\]
+这里 $x\le y$ 时第二项取 $\tfrac12\Phi(x)$，$x>y$ 时取 $\tfrac12\Phi(y)$。
+
+\stephead{（2）消去对 $X_1$ 的限制}固定 $y$ 令 $x\to+\infty$，此时 $\Phi(x)\to1$ 且最终 $x>y$，
+\[
+ F_Y(y)=\lim_{x\to+\infty}F(x,y)
+      =\tfrac12\Phi(y)+\tfrac12\Phi(y)=\Phi(y).
+\]
+因此 $\boxed{Y\sim N(0,1)}$。尽管 $X_1,Y$ 都是标准正态变量，它们却不独立。
+例如 $F(0,0)=\tfrac12\cdot\tfrac14+\tfrac12\cdot\tfrac12=\tfrac38$，而 $\Phi(0)^2=\tfrac14$。
+\end{exercise}
+
+\begin{exercise}{2022 年 · 第 18 题}{圆弧与直线围成区域上的二重积分}{积分区域分割、极坐标换元、面积元素、三角恒等式}
+设平面区域
+    $D=\{(x,y):y-2\le x\le\sqrt{4-y^2},\ 0\le y\le2\}$。
+    计算
+    \[
+      I=\iint_D\frac{(x-y)^2}{x^2+y^2}\,\mathrm{d}x\,\mathrm{d}y.
+    \]
+
+\analysisstart
+\stephead{第一步\quad 读出径向边界}在每条水平线上，$x$ 从直线 $x=y-2$ 走到右半圆
+$x=\sqrt{4-y^2}$。以 $y$ 轴为界，右边是四分之一圆盘 $D_1$，左边是直角三角形 $D_2$。
+
+\begin{center}
+\begin{minipage}{.39\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.13,font=\small]
+  \fill[ink!10] (0,0)--(2,0) arc (0:90:2)--cycle;
+  \fill[ink!24] (0,0)--(-2,0)--(0,2)--cycle;
+  \draw[->] (-2.42,0)--(2.48,0) node[right] {$x$};
+  \draw[->] (0,-.2)--(0,2.45) node[above] {$y$};
+  \draw[ink,thick] (-2,0)--(0,2) arc (90:0:2);
+  \node[below] at (-2,0) {$-2$};
+  \node[below] at (2,0) {$2$};
+  \node[below] at (0,0) {$O$};
+  \node[above left] at (0,2) {$2$};
+  \node at (.93,.8) {$D_1$};
+  \node at (-.65,.55) {$D_2$};
+  \node[rotate=45,above] at (-1,1) {$y-x=2$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{.59\linewidth}
+令 $x=r\cos\theta,\ y=r\sin\theta$。从原点沿射线向外走，先看它在哪一段边界上离开区域：
+\[
+ \begin{aligned}
+ D_1:\ &0\le\theta\le\pi/2,\quad 0\le r\le2,\\
+ D_2:\ &\pi/2\le\theta\le\pi,\quad
+ 0\le r\le\frac{2}{\sin\theta-\cos\theta}.
+ \end{aligned}
+\]
+第二个上限由 $r(\sin\theta-\cos\theta)=2$ 解出。
+\end{minipage}
+\end{center}
+\stephead{第二步\quad 先对 $r$ 积分}原点以外，被积函数化为 $(\cos\theta-\sin\theta)^2$。
+它在原点附近有界，给原点任意赋值不影响积分。面积元素为 $r\,\mathrm{d}r\,\mathrm{d}\theta$，
+径向积分 $\int_0^R r\,\mathrm{d}r=R^2/2$，故
+\[
+ \begin{aligned}
+ I_1&=2\int_0^{\pi/2}(1-\sin2\theta)\,\mathrm{d}\theta
+     =2\left[\theta+\tfrac12\cos2\theta\right]_0^{\pi/2}=\pi-2,\\
+ I_2&=\int_{\pi/2}^{\pi}(\cos\theta-\sin\theta)^2
+   \frac{2}{(\sin\theta-\cos\theta)^2}\,\mathrm{d}\theta
+    =2\int_{\pi/2}^{\pi}\mathrm{d}\theta=\pi .
+ \end{aligned}
+\]
+三角形部分的径向上限平方恰好约去角度因子。两部分相加得 $\boxed{I=2\pi-2}$。
+\end{exercise}
+
+\begin{exercise}{2022 年 · 第 20 题}{区间上的积分平均值与函数凸性}{区间中点对称化、导数的单调性、积分保序性、反证法}
+设 $f$ 在 $\mathbb R$ 上具有连续的二阶导数。
+    证明 $f''(x)\ge0$ 对所有 $x$ 成立，当且仅当对任意不同的实数 $a,b$ 均有
+    \[
+      f\left(\frac{a+b}{2}\right)\le\frac1{b-a}\int_a^b f(x)\,\mathrm{d}x.
+    \]
+
+\analysisstart
+交换 $a,b$ 时，积分和分母同时变号，故不妨设 $a<b$。令 $m=(a+b)/2$，$h=(b-a)/2>0$。
+以 $m$ 为分界将积分拆成两段，分别令 $x=m-t$ 和 $x=m+t$，得到
+\[
+ \frac{1}{b-a}\int_a^b f(x)\,\mathrm{d}x-f(m)
+  =\frac{1}{2h}\int_0^h\underbrace{\bigl[f(m+t)+f(m-t)-2f(m)\bigr]}_{G(t)}\,\mathrm{d}t .
+\]
+原命题要比较中点的函数值与整个区间的平均值。对称化以后，只需研究 $G$ 在 $[0,h]$ 上的符号。
+
+\stephead{由 $f''\ge0$ 推出积分不等式}此时 $f'$ 单调不减。因为 $m+t\ge m-t$，
+\[
+   G'(t)=f'(m+t)-f'(m-t)\ge0,\qquad G(0)=0.
+\]
+所以 $G(t)\ge0$，其积分也非负。代回等式即得
+$f\bigl((a+b)/2\bigr)\le\frac{1}{b-a}\int_a^b f(x)\,\mathrm{d}x$。
+
+\stephead{由所有区间上的不等式推出 $f''\ge0$}反设存在一点 $m$ 使 $f''(m)<0$。
+由于 $f''$ 连续，能选取足够小的 $h>0$，使 $f''$ 在整个 $[m-h,m+h]$ 上都严格小于零。
+于是 $f'$ 在该区间严格递减，对每个 $0<t\le h$ 均有
+\[
+   G'(t)=f'(m+t)-f'(m-t)<0.
+\]
+由 $G(0)=0$ 得 $G(t)<0$（$0<t\le h$），从而
+\[
+   \frac1{2h}\int_{m-h}^{m+h} f(x)\,\mathrm{d}x-f(m)
+       =\frac1{2h}\int_0^h G(t)\,\mathrm{d}t<0.
+\]
+这与题设对区间 $[m-h,m+h]$ 的要求矛盾。故处处有 $f''\ge0$，两个方向均得证。
+
+\stephead{量词的作用}只知道某一个区间上的积分非负，不能推出被积函数处处非负。
+本题能围绕假定的负值点自由缩小区间，才可使整个积分严格为负。
+\end{exercise}
+
+\begin{exercise}{2023 年 · 第 20 题}{用两端的函数值估计二阶导数}{带拉格朗日余项的泰勒公式、费马定理、介值定理、三角不等式}
+设 $f$ 在 $[-a,a]$ 上具有连续的二阶导数。证明
+    \begin{enumerate}
+      \item 若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使
+        $f''(\xi)=\dfrac{f(a)+f(-a)}{a^2}$。
+      \item 若 $f$ 在 $(-a,a)$ 内取得极值，则存在 $\eta\in(-a,a)$，使
+        $\left|f''(\eta)\right|\ge\dfrac{|f(a)-f(-a)|}{2a^2}$。
+    \end{enumerate}
+
+\analysisstart
+两问的共同目标是消去泰勒公式中的一阶项。第（1）问利用端点关于 $0$ 对称，第（2）问则在
+导数为零的极值点展开。以下 $a>0$。
+
+\stephead{（1）在原点展开后相加}由于 $f(0)=0$，存在 $u\in(0,a)$、$v\in(-a,0)$，使
+\[
+ f(a)=af'(0)+\tfrac{a^2}{2}f''(u),\qquad
+ f(-a)=-af'(0)+\tfrac{a^2}{2}f''(v).
+\]
+相加后除以 $a^2$，得 $\frac{f(a)+f(-a)}{a^2}=\frac{f''(u)+f''(v)}{2}$。
+右边的平均值介于 $f''(u)$ 和 $f''(v)$ 之间，故由连续性，存在 $\xi\in[v,u]\subset(-a,a)$
+使 $f''(\xi)$ 等于该平均值。这里两个余项的中间点可以不同。
+
+\stephead{（2）在极值点展开后相减}设极值点为 $c\in(-a,a)$。由费马定理 $f'(c)=0$。
+分别向右、向左展开，存在 $s\in(c,a)$、$t\in(-a,c)$，使
+\[
+ f(a)-f(-a)=\tfrac12(a-c)^2f''(s)-\tfrac12(a+c)^2f''(t).
+\]
+取 $\eta$ 为 $s,t$ 中使 $|f''|$ 较大的那个点，它必位于开区间内。由三角不等式，
+\[
+ |f(a)-f(-a)|\le\tfrac12\bigl[(a-c)^2+(a+c)^2\bigr]|f''(\eta)|
+   =(a^2+c^2)|f''(\eta)|\le 2a^2|f''(\eta)|.
+\]
+除以 $2a^2$ 即得 $\boxed{|f''(\eta)|\ge |f(a)-f(-a)|/(2a^2)}$。
+\end{exercise}
+
+\begin{exercise}{2023 年 · 第 22 题}{单位圆盘内的联合分布与半径平方}{联合密度的对称性、协方差、独立性判定、分布函数法、极坐标变换}
+\small\compactpage
+二维随机变量 $(X,Y)$ 的联合概率密度为
+    \[
+      f(x,y)=\begin{cases}
+        \dfrac{2}{\pi}(x^2+y^2),& x^2+y^2\le1,\\[0.3em]
+        0,&\text{其他}.
+      \end{cases}
+    \]
+    \begin{enumerate}
+      \item 求 $X,Y$ 的协方差。
+      \item \wrongmark 判断 $X,Y$ 是否相互独立。
+      \item 求 $Z=X^2+Y^2$ 的概率密度。
+    \end{enumerate}
+
+\analysisstart
+记 $D=\{(x,y):x^2+y^2\le1\}$。联合密度在圆盘内只依赖于 $x^2+y^2$。
+计算期望时可利用轴对称性，判断独立性时则要看 $X$ 和 $Y$ 的取值能否任意组合。
+
+\stephead{（1）用对称性求协方差}圆盘内 $|X|,|Y|\le1$，所需期望都存在。关于 $y$ 轴作反射
+$(x,y)\mapsto(-x,y)$，积分区域和密度都不变，$x$ 与 $xy$ 却同时变号。因此
+\[
+ E(X)=\iint_D x f(x,y)\,\mathrm{d}x\,\mathrm{d}y=0,\qquad
+ E(XY)=\iint_D xy f(x,y)\,\mathrm{d}x\,\mathrm{d}y=0.
+\]
+同理，关于 $x$ 轴反射得 $E(Y)=0$。于是 $\boxed{\operatorname{Cov}(X,Y)=E(XY)-E(X)E(Y)=0}$。
+
+\stephead{（2）\wrongmark 找出各自可能、却不能同时发生的事件}
+取 $A=\{X>3/4\}$，$B=\{Y>3/4\}$。选这个阈值是因为 $3/4<1$，而 $2(3/4)^2>1$。
+\begin{center}
+\begin{minipage}{.4\linewidth}
+\centering
+\begin{tikzpicture}[scale=2.05,font=\small]
+  \fill[ink!5] (0,0) circle (1);
+  \pgfmathsetmacro{\capangle}{acos(.75)}
+  \fill[ink!45] (-\capangle:1) arc (-\capangle:\capangle:1) --cycle;
+  \fill[ink!25,rotate=90] (-\capangle:1) arc (-\capangle:\capangle:1) --cycle;
+  \draw[->] (-1.19,0)--(1.26,0) node[right] {$x$};
+  \draw[->] (0,-1.12)--(0,1.23) node[above] {$y$};
+  \draw[ink,thick] (0,0) circle (1);
+  \draw[ink,dashed] (.75,-.88)--(.75,1.06);
+  \draw[ink,dashed] (-.88,.75)--(1.06,.75);
+  \node[below left] at (0,0) {$O$};
+  \node[below left] at (.75,0) {$\tfrac34$};
+  \node[below left] at (0,.75) {$\tfrac34$};
+  \draw[ink,<-] (.86,.22)--(1.15,.48) node[right] {$A$};
+  \draw[ink,<-] (-.26,.85)--(-.62,1.15) node[left] {$B$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{.57\linewidth}
+图中右侧和上方的两个圆弓形都有正面积，且内部的密度严格为正，所以 $P(A)>0$、$P(B)>0$。
+
+若两个事件同时发生，则
+\[
+ X^2+Y^2>\left(\tfrac34\right)^2+\left(\tfrac34\right)^2
+ =\tfrac98>1 ,
+\]
+超出了单位圆盘。因此
+\[
+ P(A\cap B)=0\ne P(A)P(B).
+\]
+这就证明了 $X,Y$ \textbf{不独立}。第（1）问所得的零协方差只能说明它们不相关。
+\end{minipage}
+\end{center}
+
+\stephead{（3）先求 $Z=X^2+Y^2$ 的分布函数}因 $0\le Z\le1$，只需计算 $0<z<1$ 时的概率。
+不等式 $X^2+Y^2\le z$ 描述的是半径为 $\sqrt z$ 的圆盘。取极坐标后，密度中的 $x^2+y^2$
+变为 $r^2$，面积元素还会带来一个因子 $r$，故
+\[
+ \begin{aligned}
+ F_Z(z)&=P(X^2+Y^2\le z)
+   =\int_0^{2\pi}\int_0^{\sqrt z}\frac{2}{\pi}r^2\,r\,\mathrm{d}r\,\mathrm{d}\theta\\
+   &=4\left[\frac{r^4}{4}\right]_0^{\sqrt z}=z^2 .
+ \end{aligned}
+\]
+原点和单位圆周的面积均为零，端点处没有集中概率。补齐区间，再对分布函数求导，得到
+\[
+ F_Z(z)=\begin{cases}
+   0,& z\le0,\\
+   z^2,&0<z<1,\\
+   1,&z\ge1,
+ \end{cases}
+ \qquad
+ \boxed{f_Z(z)=\begin{cases}2z,&0<z<1,\\0,&\text{其他}.\end{cases}}
+\]
+\stephead{核验}密度积分为 $\int_0^1 2z\,\mathrm{d}z=1$。若半径取 $1/2$，对应 $Z\le1/4$，
+概率为 $F_Z(1/4)=1/16$。它小于该圆盘的面积占比 $1/4$，与密度从圆心向外逐渐增大相符。
+\end{exercise}
+
+\end{document}
